@@ -1,342 +1,85 @@
 ---
-case_name: Tapayeva and Others v. Russia
+type: case-law
 court: European Court of Human Rights (Third Section)
-application_no: 24757/18
-date_decided: 2021-12-23
-jurisdiction:
-  primary: ECHR (Strasbourg)
-  binding_on: Was binding on Russia at time of decision (Russia excluded from CoE 2022)
-  origin_country: Russia
-  legal_basis: European Convention on Human Rights, Article 8
-citation_strength: significant — established that culturally/religiously-motivated child removal still violates Article 8
-last_reviewed: 2026-05-16
-location_tags: [europe, russia, echr, strasbourg, article-8, child-removal, cultural-motivation, mother-rights]
+case_name: "Tapayeva and Others v. Russia"
+application_no: "24757/18"
+decision_date: "2021-11-23"
+date_decided: "2021-11-23"
+date_final: "2022-02-23"
+ecli: "ECLI:CE:ECHR:2021:1123JUD002475718"
+citation: "Tapayeva and Others v. Russia, no. 24757/18, 23 November 2021 (final 23 February 2022)"
+jurisdiction: echr
+hudoc_itemid: "001-213371"
+authoritative_url: "https://hudoc.echr.coe.int/eng?i=001-213371"
+verification_status: verified_primary
+last_reviewed: "2027-01-01"
+location_tags: ["europe", "russia", "echr", "strasbourg", "article-8", "article-14", "extended-family-obstruction", "gender-discrimination"]
+citation_strength: "landmark — ECHR violation of both Article 8 and Article 14+8 where authorities failed to enforce widow's custody against paternal grandfather invoking customary patrilineal practices"
 ---
 
 # Tapayeva and Others v. Russia — ECHR (2021), App. no. 24757/18
 
-> **TL;DR.** ECHR ruling holding Russia violated Article 8 by failing to effectively support a mother whose children were forcibly removed and isolated by paternal family members invoking traditional/cultural authority. Important precedent for cases where one parent's family uses cultural or religious framing to justify alienation/removal. The Court held: **state authorities must protect family-life rights regardless of the cultural framing used by obstructing parties.**
+> **TL;DR.** Unanimous Third Section judgment of **23 November 2021** (final **23 February 2022**) holding that Russia violated **Article 8** (in respect of all five applicants: the mother and her four daughters) and **Article 14 taken in conjunction with Article 8** (sex-based discrimination against the mother). Following the father's death in 2015, the paternal grandfather (`B.A.`) kidnapped the four daughters and refused to comply with domestic judgments (including a Supreme Court residence determination) awarding custody to the mother—invoking customary patrilineal authority as "family elder." Authorities not only failed to enforce the custody orders promptly, but later retrospectively legalized the grandfather's unlawful retention.
 
-**Maintained by Alan Markson · Last reviewed:** 2026-05-16 · **License:** [CC BY 4.0](../../LICENSE)
+**Maintained by Alan Markson · Primary-source verified:** 2027-01-01 · **License:** CC BY 4.0
 
 ---
 
 ## Citation
 
-> *Tapayeva and Others v. Russia*, App. no. 24757/18, ECHR (Third Section), Judgment of 23 December 2021.
+> *Tapayeva and Others v. Russia*, App. no. 24757/18, European Court of Human Rights (Third Section), Judgment of 23 November 2021 (final 23 February 2022), ECLI:CE:ECHR:2021:1123JUD002475718.
+
+- **Official HUDOC Judgment (English):** <https://hudoc.echr.coe.int/eng?i=001-213371>
+- **Chamber Composition:** Georges Ravarani (President), Georgios A. Serghides, Dmitry Dedov, María Elósegui, Anja Seibert-Fohr, Andreas Zünd, Mikhail Lobov (judges); Milan Blaško (Section Registrar).
+- **Disposition:** Unanimous violation of **Article 8** (all applicants) and **Article 14 taken in conjunction with Article 8** (first applicant); no need to examine Article 13 separately; EUR 16,250 non-pecuniary damage + EUR 9,196 costs and expenses awarded to the first applicant.
+
+---
+
+## Verified Facts & Parties
+
+- **Applicants:** Five Russian nationals living in Goyty (Urus-Martan District, Chechen Republic): the mother (born 1988, first applicant) and her **four daughters** (born 2008, 2009, 2011, and 2013, second to fifth applicants) (§§ 1–2, 6).
+- **Triggering Events:** The children's father (`Ch.A.`) died on duty on 8 June 2015; the mother and daughters moved to her parents' home (§§ 7–8). The paternal grandfather (`B.A.`) subsequently abducted/retained the four daughters and defied final court judgments—including a Supreme Court determination fixing the children's residence with their mother, their sole surviving parent—claiming that, as the family elder, he wanted his granddaughters raised in his home (§ 116).
+- **Domestic Failure:** Bailiffs and courts failed to enforce the judgments in the mother's favor, and a subsequent domestic judgment retrospectively approved the children's continued residence with `B.A.` without accounting for his unlawful kidnapping and defiance of prior orders (§ 116).
+
+---
 
 ## Holding
 
-Russia violated Article 8 by failing to take adequate measures to enforce the applicant mother's contact + custody rights against organized paternal-family obstruction that invoked cultural-religious authority as justification. The Court held:
-
-1. **Cultural framing does not excuse Article 8 violations** — the obligation to protect family life is content-neutral as to the obstructor's stated motivation
-2. **Organized family-network obstruction** counts as the same Article 8-violating pattern as individual alienator obstruction
-3. **State enforcement duty applies even when politically/culturally sensitive** — courts cannot defer to community norms that violate Convention rights
-
-## Significance
-
-Tapayeva is the **most-detailed ECHR ruling** on:
-
-- **Cultural/religious framing of alienation** — common in cases where one side's family invokes traditional authority
-- **Extended-family organized obstruction** — not just individual alienator but family network
-- **Cross-cultural / cross-faith custody disputes** — increasingly common in mobile global populations
-- **State's duty when cultural deference would dilute Convention protection** — clarifies the obligation cannot be delegated to community norms
-
-Particularly relevant for:
-- Mothers in patriarchal-tradition contexts where paternal family asserts control
-- Cross-cultural marriages where the dominant-culture family uses tradition to alienate the minority-culture parent
-- Religious-community-context PA cases where faith authority is invoked to limit contact
-
-## Practical use
-
-Sample motion language:
-
-> *Per Tapayeva and Others v Russia (ECHR 2021, App. no. 24757/18), the obstructing party's invocation of [cultural/religious/traditional] authority does not modify the State's Article 8 obligation to protect the applicant's family-life rights. The Court is respectfully asked to enforce the applicant's contact + custody rights without regard to the cultural framing offered by the [Respondent / paternal family / community]. State enforcement is content-neutral as to the obstructor's stated justification.*
-
-## Note on Russia + Council of Europe
-
-Russia was expelled from the Council of Europe in March 2022 following the invasion of Ukraine. The Russian Federation is no longer bound by the ECHR or subject to ECHR jurisdiction post-September 2022. **However, Tapayeva remains binding ECHR jurisprudence** applicable in all remaining 46 member states, and continues to be cited in cross-jurisdictional cases involving cultural-framing obstruction.
-
-The doctrine survives the Russia expulsion because it was applied generally — not as a Russia-specific principle.
-
-## Where this applies in PA cases
-
-Modern PA cases where Tapayeva is the right citation:
-
-1. **Extended-family alienation networks** — see [posts/39-when-the-alienator-is-your-partners-mother.md](../../posts/39-when-the-alienator-is-your-partners-mother.md)
-2. **Cross-cultural custody disputes** — see [posts/18-pa-cross-cultural.md](../../posts/18-pa-cross-cultural.md)
-3. **Religious-community-context alienation** — where one side invokes faith authority
-4. **Patriarchal-tradition contexts** — where paternal family asserts control over both parent and child
-5. **High-conflict mixed-tradition divorces** — common in international + immigrant communities
-
-## Citing posts
-
-| # | Post |
-|---:|---|
-| 13 | https://www.antialienate.com/blog/echr-article-8-eu-legal-weapon |
-| 18 | https://www.antialienate.com/blog/pa-cross-cultural |
-| 39 | https://www.antialienate.com/blog/when-the-alienator-is-the-grandparent |
-| 67 | https://www.antialienate.com/blog/article-8-motion-template-pack |
-
-## Primary source
-
-- HUDOC: https://hudoc.echr.coe.int (search Tapayeva v Russia 2021)
-
-## Related entries
-
-- [case-law/echr/mincheva-v-bulgaria-2010.md](./mincheva-v-bulgaria-2010.md)
-- [case-law/echr/cengiz-kilic-v-turkey-2011.md](./cengiz-kilic-v-turkey-2011.md)
-- [case-law/echr/iglesias-casarrubios-v-spain-2016.md](./iglesias-casarrubios-v-spain-2016.md)
-- [case-law/echr/pisica-v-moldova-2024.md](./pisica-v-moldova-2024.md)
-
-## Disclaimer
-
-Wiki entry, not legal advice.
+1. **Article 8 violation (positive obligations & protracted non-enforcement):** Failure by domestic authorities to take reasonable and timely measures to reunite the sole surviving parent with her four children, followed by retrospective legitimation of the grandfather's unlawful retention, violated Article 8 for both the mother and all four children.
+2. **Article 14 + Article 8 violation (sex discrimination & customary stereotypes, §§ 116–119):** Applying custody enforcement legislation in practice against a backdrop of regional gender stereotypes and customary patrilineal practices—resulting in routine non-enforcement of mothers' custody rights without objective and reasonable justification—constituted unlawful discrimination on grounds of sex.
+3. **Extended-family obstruction & de facto consolidation:** State authorities may neither defer to non-parental customary/patrilineal claims that override statutory parental rights nor allow protracted non-enforcement to create a *fait accompli* used to reverse custody retrospectively.
 
 ---
 
-**CC BY 4.0 · [antialienate.com](https://www.antialienate.com)**
+## Verified Verbatim Excerpts (HUDOC `001-213371`)
 
+> **§ 116:** "Turning to the circumstances of the present case, the Court observes that the judgments rendered in favour of the first applicant as the mother of the children and their only surviving parent in line with the Family Code of the Russian Federation, which gives parents priority in custody disputes, were not enforced. The protracted non-enforcement ultimately led to a judgment which, without taking into account that the children's paternal grandfather B.A. had kidnapped the children and refused to comply with the Supreme Court's determination of their place of residence as being with their mother, decided that the children should continue to reside with B.A. and thus retrospectively approved the latter's refusal to return the children to their mother based on his claim that, as the family elder, he wanted his granddaughters to be raised and educated in his home (see paragraphs 42 and 82 above). The authorities thus, without any valid reason, contributed to and legalised a situation in which the mother of the children, as a result of gender stereotypes and prevalence of customary patrilineal practices in the region, was deprived of her right to raise and educate her children."
 
+> **§ 118:** "In the light of the foregoing, the Court finds that the manner in which the relevant legislation was applied in practice in the present case amounted to the first applicant's discrimination on grounds of sex. No objective and reasonable justification was provided by the respondent Government, whose submissions on Article 14 of the Convention were limited to a denial of a violation and a reference to the Constitution of the Russian Federation guaranteeing the enjoyment of equal rights and freedoms to men and women and equal possibilities in exercising them (see paragraph 101 above)."
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- AA-CITE-START -->
+> **§ 119:** "There has accordingly been a violation of Article 14 of the Convention, taken in conjunction with Article 8."
 
 ---
 
-## Sources & authoritative references
+## Courtroom-Safe Sample Submission Language
 
-**Referenced in this page:**
+> *Per Tapayeva and Others v. Russia (App. no. 24757/18, ECtHR Third Section, 23 November 2021, final 23 February 2022, §§ 116–119), domestic authorities violate Article 8—and Article 14 in conjunction with Article 8 where sex-based stereotypes drive non-enforcement—when they fail to enforce valid custody orders promptly against extended-family obstruction or retrospectively legitimize unlawful retention grounded in customary or traditional norms rather than the child's statutory rights and best interests.*
 
-- [HUDOC search: Tapayeva and Others](https://hudoc.echr.coe.int/eng#{%22fulltext%22:[%22Tapayeva and Others%22]})
-- [HUDOC search: Tapayeva](https://hudoc.echr.coe.int/eng#{%22fulltext%22:[%22Tapayeva%22]})
+## Note on Russian Federation Membership
 
-**Topic baseline (independently verifiable):**
-
-- [HUDOC — European Court of Human Rights](https://hudoc.echr.coe.int/)
-- [BAILII — UK / Ireland case law](https://www.bailii.org/)
-- [CanLII — Canadian case law](https://www.canlii.org/)
-- [AustLII — Australian case law](https://www.austlii.edu.au/)
-- [Justia — US case law](https://supreme.justia.com/)
-- [Cornell LII — US legal research](https://www.law.cornell.edu/)
-- [CJEU CURIA — EU Court of Justice](https://curia.europa.eu/)
-
-<!-- AA-CITE-END -->
-
-<!-- AA-CROSSLINK-START -->
+The Russian Federation ceased to be a High Contracting Party to the ECHR on 16 September 2022. *Tapayeva and Others* was decided and became final prior to that date (23 November 2021 / 23 February 2022) and remains part of the European Court's published Article 8 and Article 14 jurisprudence applicable as interpretive authority across the 46 Council of Europe Member States.
 
 ---
 
-## Related on antialienate.com
+## Primary Sources
 
-- [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Significant Others Of Alienators Complicity](https://www.antialienate.com/blog/significant-others-of-alienators-complicity)
-- [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
-- [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
+- **HUDOC (English Judgment, authoritative):** <https://hudoc.echr.coe.int/eng?i=001-213371>
+- **European Convention on Human Rights (Articles 8 & 14):** <https://www.echr.coe.int/documents/d/echr/convention_ENG>
 
-<!-- AA-CROSSLINK-END -->
+## Editorial Errata Note (2027-01-01)
+
+A prior version of this entry (`case-law/echr/tapayeva-v-russia-2021.md`) misstated the judgment date as `2021-12-23` (true date: **23 November 2021**, final **23 February 2022**), omitted the direct HUDOC URL (`001-213371`), and omitted the Court's separate unanimous holding of a violation of **Article 14 taken in conjunction with Article 8**.
+
+---
+
+*Educational reference only; not legal advice. Verify domestic procedural requirements with qualified counsel.*

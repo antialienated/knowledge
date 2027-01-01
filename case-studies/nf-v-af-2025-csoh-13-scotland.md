@@ -51,7 +51,7 @@ Under s.11 of the Children (Scotland) Act 1995, a parent's course of knowingly f
 
 **[31]** (en):
 
-> The family courts are familiar with Dr MacKinlay, and I have no hesitation in confirming that Dr MacKinlay's relevant expertise and experience qualify her to give the skilled opinion evidence she has to assist the court.
+> The family courts are familiar with Dr MacKinlay, and I have no hesitation in confirming that Dr MacKinlay's relevant expertise and experience qualify her to give the skilled opinion evidence she has to assist the court in this case.
 
 <https://www.scotcourts.gov.uk/media/ba1nsc4o/2025csoh13-nf-against-af.pdf>
 
@@ -115,6 +115,7 @@ Residence order in favour of the pursuer refused. No contact order made (includi
 - A direct Scottish Women's Aid case response to NF v AF (as opposed to the Dec 2024 general briefing) is not publicly confirmed.
 - No mainstream Scottish press coverage of NF v AF located at time of writing; consistent with strict anonymisation conventions in Scottish family-law reporting.
 - Lord Stuart deliberately does not adopt 'parental alienation' as a syndrome or diagnosis; he uses 'alienating' and 'alienation' as ordinary-language descriptions grounded in the s.11(7C) statutory definition of 'abuse'.
+- Primary-source verified on 2027-01-01 against live HTTP 200 Scottish Courts and Tribunals Service PDF (https://www.scotcourts.gov.uk/media/ba1nsc4o/2025csoh13-nf-against-af.pdf, 517,718 bytes); replaces any stale HTTP 404 scotcourts.gov.uk/media/1/nf-v-af links. All four verbatim extracts ([31], [51], [69], [74]) verified verbatim against official PDF text (minor omission of 'in this case.' at end of [31] corrected).
 
 *Author: Alan Markson.*
 

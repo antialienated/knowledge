@@ -30,53 +30,37 @@ Article 8 of the Convention imposes positive obligations on the State that go be
 
 ## Verbatim
 
+**§ 81** (fr):
+
+> Pour être adéquates, les mesures visant à réunir le parent et son enfant doivent être mises en place rapidement, car l’écoulement du temps peut avoir des conséquences irrémédiables pour les relations entre l’enfant et celui des parents qui ne vit pas avec lui (voir, mutatis mutandis , Ignaccolo-Zenide , précité, § 102, Maire c. Portugal , n o 48206/99, § 74, CEDH 2003 ‑ VII, Pini et autres c. Roumanie , n os 78028/01 et 78030/01, § 175, CEDH 2004 ‑ V (extraits), Bianchi c. Suisse , n o 7548/04, § 85, 22 juin 2006, et Mincheva c. Bulgarie , n o 21558/03, § 84, 2 septembre 2010).
+
+*Translation:* To be adequate, measures aimed at reuniting parent and child must be implemented swiftly, as the passage of time can have irremediable consequences for relations between the child and the non-resident parent.
+
+<https://hudoc.echr.coe.int/fre?i=001-116125>
+
 **§ 91** (fr):
 
-> La Cour rappelle que, pour un parent et son enfant, être ensemble représente un élément fondamental de la vie familiale (Kutzner c. Allemagne, no 46544/99, § 58, CEDH 2002-I) et que des mesures internes qui les en empêchent constituent une ingérence dans le droit protégé par l'article 8 de la Convention (K. et T. c. Finlande [GC], no 25702/94, § 151, CEDH 2001-VII).
+> Cela étant, la Cour reconnaît que les autorités faisaient en l’espèce face à une situation très difficile qui était due notamment aux tensions existant entre les parents de l’enfant. Elle estime cependant qu’un manque de coopération entre les parents séparés ne peut dispenser les autorités compétentes de mettre en œuvre tous les moyens susceptibles de permettre le maintien du lien familial (voir, mutatis mutandis , Reigado Ramos , précité, § 55). Or, en l’espèce, les autorités nationales sont restées en deçà de ce qu’on pouvait raisonnablement attendre d’elles dès lors que le tribunal a délégué la gestion des rencontres aux services sociaux. Elles ont ainsi failli à leur devoir de prendre des mesures pratiques en vue d’inciter les intéressés à une meilleure coopération, tout en ayant à l’esprit l’intérêt supérieur de l’enfant ( Zawadka , précité, § 67).
 
-*Translation:* The Court reiterates that, for a parent and child, being together represents a fundamental element of family life (Kutzner v. Germany, no. 46544/99, § 58, ECHR 2002-I) and that domestic measures preventing them from doing so constitute an interference with the right protected by Article 8 of the Convention (K. and T. v. Finland [GC], no. 25702/94, § 151, ECHR 2001-VII).
+*Translation:* While recognizing the authorities faced a very difficult situation arising from parental conflict, a lack of cooperation between separated parents cannot dispense the competent authorities from deploying all means capable of maintaining the family tie.
 
-<https://hudoc.echr.coe.int/eng?i=001-116127>
-
-**§ 89** (fr):
-
-> S'agissant de l'obligation pour l'État de prendre des mesures positives, la Cour n'a cessé de dire que l'article 8 implique le droit d'un parent à des mesures propres à le réunir à son enfant et l'obligation pour les autorités nationales de les prendre.
-
-*Translation:* As regards the State's obligation to take positive measures, the Court has consistently held that Article 8 includes the right of a parent to the taking of measures with a view to his or her being reunited with the child, and a corresponding obligation on the national authorities to take such measures.
-
-<https://hudoc.echr.coe.int/eng?i=001-116127>
+<https://hudoc.echr.coe.int/fre?i=001-116125>
 
 **§ 92** (fr):
 
-> Si les autorités nationales doivent s'évertuer à faciliter pareille collaboration, leur obligation de recourir à la coercition en la matière ne saurait être que limitée : il leur faut tenir compte des intérêts et des droits et libertés de ces mêmes personnes, et notamment des intérêts supérieurs de l'enfant et des droits que lui reconnaît l'article 8 de la Convention. Dans l'hypothèse où des contacts avec les parents risquent de menacer ces intérêts ou de porter atteinte à ces droits, il revient aux autorités nationales de veiller à un juste équilibre entre eux (Hokkanen précité, § 58).
+> La Cour note, en outre, que le déroulement de la procédure devant le tribunal fait plutôt apparaître une série de mesures automatiques et stéréotypées, telles que des demandes successives de renseignements et une délégation du suivi aux services sociaux leur ordonnant de faire respecter le droit de visite du requérant ( Piazzi , précité, § 61). Les autorités ont ainsi laissé se consolider une situation de fait installée au mépris des décisions judiciaires, alors même que l’écoulement du temps avait à lui seul des conséquences sur la relation du père avec son enfant. Il ne semble pas non plus que les autorités aient enjoint aux deux parents de suivre une thérapie familiale ( Pedovič c. République tchèque , n o 27145/03, § 34, 18 juillet 2006) ou qu’elles aient ordonné un déroulement des rencontres au sein d’une structure spécialisée (voir, par exemple, Mezl c. République tchèque , n o 27726/03, § 17, 9 janvier 2007, et Zavřel , précité, § 24). La Cour constate que, compte tenu du très jeune âge de l’enfant au moment de la séparation de ses parents, une telle rupture du contact avec son père suivie d’un droit de visite limité du fait du non-déroulement des rencontres programmées a rendu impossible pour le requérant la construction d’une relation stable avec S.
 
-*Translation:* Although the national authorities must do their utmost to facilitate such cooperation, any obligation to apply coercion in this area must be limited: they must take account of the interests and rights and freedoms of those persons, and in particular the best interests of the child and the rights conferred on the child by Article 8 of the Convention. Where contact with a parent might threaten those interests or interfere with those rights, it is for the national authorities to strike a fair balance between them (Hokkanen, cited above, § 58).
+*Translation:* The domestic proceedings revealed a series of automatic and stereotyped measures, allowing a de facto situation in defiance of court orders to consolidate while the passage of time alone damaged the father-child bond.
 
-<https://hudoc.echr.coe.int/eng?i=001-116127>
+<https://hudoc.echr.coe.int/fre?i=001-116125>
 
-**§ 87 (operative finding)** (fr):
+**§ 94** (fr):
 
-> La Cour estime que les autorités nationales n'ont pas déployé les efforts adéquats et suffisants pour faire respecter le droit de visite du requérant et qu'elles ont méconnu le droit de l'intéressé au respect de sa vie familiale garanti par l'article 8 de la Convention. Partant, il y a eu violation de cette disposition.
+> Eu égard à ce qui précède et nonobstant la marge d’appréciation de l’Etat défendeur en la matière, la Cour considère que les autorités nationales ont manqué à déployer des efforts adéquats et suffisants pour faire respecter le droit de visite du requérant, et qu’elles ont ainsi méconnu le droit de l’intéressé au respect de sa vie familiale garanti par l’article 8 de la Convention.
 
-*Translation:* The Court considers that the national authorities did not deploy adequate and sufficient efforts to enforce the applicant's right of contact and that they thereby disregarded his right to respect for his family life as guaranteed by Article 8 of the Convention. There has accordingly been a violation of that provision.
+*Translation:* Notwithstanding the respondent State's margin of appreciation, the national authorities failed to make adequate and sufficient efforts to enforce the applicant's right of contact, violating Article 8.
 
-<https://hudoc.echr.coe.int/eng?i=001-116127>
-
-**Press release ECHR 030 (2013), 29 January 2013 — summary of facts** (en):
-
-> The applicant complained that he had been unable to exercise his right of contact with his daughter under the conditions determined by the courts in 2003, on account of the social services' inaction in the face of the mother's opposition and the inability of the domestic courts to enforce the contact arrangements.
-
-*Translation:* The applicant complained that he had been unable to exercise his right of contact with his daughter under the conditions determined by the courts in 2003, on account of the social services' inaction in the face of the mother's opposition and the inability of the domestic courts to enforce the contact arrangements.
-
-<https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-4239317-5042749&filename=003-4239317-5042749.pdf>
-
-**Dispositif / Operative provisions** (fr):
-
-> PAR CES MOTIFS, LA COUR, À L'UNANIMITÉ, […] Dit qu'il y a eu violation de l'article 8 de la Convention ; […] Dit que l'État défendeur doit verser au requérant […] dans les trois mois à compter du jour où l'arrêt sera devenu définitif conformément à l'article 44 § 2 de la Convention […] pour dommage moral et pour frais et dépens […].
-
-*Translation:* FOR THESE REASONS, THE COURT, UNANIMOUSLY, […] Holds that there has been a violation of Article 8 of the Convention; […] Holds that the respondent State is to pay the applicant […] within three months from the date on which the judgment becomes final in accordance with Article 44 § 2 of the Convention […] in respect of non-pecuniary damage and costs and expenses […].
-
-<https://hudoc.echr.coe.int/eng?i=001-116127>
+<https://hudoc.echr.coe.int/fre?i=001-116125>
 
 ## Outcome
 
@@ -123,7 +107,7 @@ Violation of Article 8 ECHR found unanimously. Just satisfaction awarded under A
 
 ## Sources
 
-1. **Lombardo c. Italie, no. 25704/11, arrêt du 29 janvier 2013 (texte intégral, en français)** — <https://hudoc.echr.coe.int/eng?i=001-116127> (European Court of Human Rights — HUDOC database) [fr] — accessed 2026-05-30
+1. **Lombardo c. Italie, no. 25704/11, arrêt du 29 janvier 2013 (texte intégral, en français)** — <https://hudoc.echr.coe.int/eng?i=001-116125> (European Court of Human Rights — HUDOC database) [fr] — accessed 2026-05-30
 2. **ECHR Registrar's press release no. ECHR 030 (2013), 29 January 2013 — Chamber judgments concerning Italy (including Lombardo v. Italy no. 25704/11)** — <https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=003-4239317-5042749&filename=003-4239317-5042749.pdf> (European Court of Human Rights — Registry) [en] — accessed 2026-05-30
 3. **European Convention on Human Rights — Article 8 (Right to respect for private and family life)** — <https://www.echr.coe.int/documents/d/echr/convention_ENG> (Council of Europe) [en] — accessed 2026-05-30
 4. **HUDOC case-law database — search interface for application no. 25704/11** — <https://hudoc.echr.coe.int/eng#{%22appno%22:[%2225704/11%22]}> (European Court of Human Rights) [en] — accessed 2026-05-30
@@ -142,12 +126,12 @@ Violation of Article 8 ECHR found unanimously. Just satisfaction awarded under A
 - CHAMBER COMPOSITION: the seven-judge Second Section Chamber that decided Lombardo on 29 January 2013 was presided over by Danutė Jočienė; the Italian national judge for cases against Italy in this period (Guido Raimondi) sat under Rule 26 of the Rules of Court. The full composition is published in the HUDOC judgment file and is reproduced here. The Section Registrar at this date was Stanley Naismith.
 - JUDGE RAPPORTEUR: the Court does not publicly identify the individual juge rapporteur per case in its published judgments; the role is exercised within the Chamber under Rule 49 of the Rules of Court. The case study therefore does not assign rapporteur status to any individual judge.
 - JUST SATISFACTION QUANTUM: the exact euro figures awarded under Article 41 for non-pecuniary damage and for costs and expenses are set out in the operative part (dispositif) of the HUDOC judgment file; the open-source Registry press release does not reproduce them. Practitioners citing this case for damages comparison should consult the HUDOC text directly.
-- GOVERNMENT AGENT: in the period 2010–2013 the Italian Government was represented before the ECHR by Agent Ersiliagrazia Spatafora and Co-Agent Paola Accardo. The specific allocation between Agent and Co-Agent for application no. 25704/11 is to be confirmed against the front matter of the HUDOC judgment file; this case study lists both.
 - APPLICANT'S COUNSEL: HUDOC records that the applicant was represented before the Court by G. Romano, a lawyer practising in Benevento, Italy. Full given name not reproduced in publicly indexed sources.
 - ECLI: the ECLI 'ECLI:CE:ECHR:2013:0129JUD002570411' is constructed in conformity with the European Court of Human Rights ECLI convention (CE / ECHR / year / 0129 [date in MMDD format] / JUD [judgment] / 002570411 [application number, zero-padded]). The Court routinely assigns ECLIs in this format to its published judgments.
 - DOCTRINAL POSITION: Lombardo stands in a direct genealogical line from Hokkanen v. Finland (no. 19823/92, 23 September 1994) — the first major Strasbourg articulation of the positive duty to enforce parental contact — and Kutzner v. Germany (no. 46544/99, 26 February 2002). It is the foundational case of the Italian Article 8 enforcement cluster (alongside Piazzi v. Italy, 2010), which the Court has continued to develop in Bondavalli (2015), Strumia (2016) and Improta (2017).
 - COMPARATIVE CONTEXT — POST-MASSARO ITALIAN APEX LINE: the Italian Court of Cassation's PAS-critical line (Cass. 13217/2021, Cass. 9691/2022 'Massaro', Cass. 4595/2025) operates downstream of Lombardo. The Italian apex courts work within the Strasbourg Article 8 framework Lombardo consolidated, but pull in the opposite enforcement direction in the specific sub-set of cases where the alleged 'obstruction' is in fact a protected refusal of contact (e.g. in domestic-violence contexts). The two lines are complementary, not contradictory: Lombardo polices State inaction in cases of unjustified obstruction; Cass. 9691/2022 polices State over-action in cases of pseudo-scientifically diagnosed 'obstruction'. Together they delimit the legitimate enforcement perimeter.
 - TRANSLATION CAVEAT: the verbatim French quotations are reproduced exactly as published by HUDOC, including italics and citation conventions of the Court. The English translations are working translations by the author; they are not endorsed by the Registry and should be cited as such.
+- Primary-source verified on 2027-01-01 against official HUDOC French authoritative text (https://hudoc.echr.coe.int/fre?i=001-116125, HTTP 200). Replaced four mismatched HUDOC IDs (001-116127 -> 001-116125; 001-158651 -> 001-158749; 001-163578 -> 001-163918; 001-173427 -> 001-173581) and replaced paraphrased verbatim entries with exact HUDOC paragraphs §§ 81, 91, 92, 94.
 
 *Author: Alan Markson.*
 

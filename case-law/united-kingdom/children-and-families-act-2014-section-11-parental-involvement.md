@@ -1,30 +1,33 @@
 ---
-title: "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement"
-jurisdiction: united-kingdom
 type: statute
-citation: "Children and Families Act 2014, c. 6, s. 11"
-date_in_force: "2014-10-22"
-last_amended: "current"
-status: in-force
-authoritative_url: https://www.legislation.gov.uk/ukpga/2014/6/section/11
-tags:
-  - parental-involvement-presumption
-  - welfare-checklist
-  - children-act-1989-amendment
-  - section-2A
-  - involvement-defined
+title: "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement (Repeal Pending)"
+status: "in-force-repeal-pending"
+citation: "Children and Families Act 2014, c. 6, s. 11 (amending Children Act 1989, s. 1(2A), (2B), (6), (7))"
+jurisdiction: united-kingdom
+last_amended: "in force pending Courts and Tribunals Bill (Clause 17) repeal"
 pa_relevance: high
+date_in_force: "2014-10-22"
+decision_date: "2014-10-22"
+authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/11"
+verification_status: verified_primary
+last_reviewed: "2027-01-01"
+tags: ["united-kingdom", "england-and-wales", "children-act-1989", "presumption-of-parental-involvement", "repeal", "courts-and-tribunals-bill"]
 ---
 
 # Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement
 
-**Jurisdiction:** England & Wales · **Citation:** Children and Families Act 2014 (c. 6), section 11 · **Authoritative source:** [legislation.gov.uk — s.11](https://www.legislation.gov.uk/ukpga/2014/6/section/11)
+**Jurisdiction:** England & Wales · **Citation:** Children and Families Act 2014 (c. 6), section 11 · **Statutory Status (as of 2027-01-01):** **In force, subject to pending statutory repeal** under the **Courts and Tribunals Bill** (Bill 4083, Clause 17 — Commons Consideration of Lords Amendments scheduled for 6 January 2027; repeal will take effect upon Royal Assent and commencement order).  
+**Authoritative sources:** [legislation.gov.uk — CFA 2014 s.11](https://www.legislation.gov.uk/ukpga/2014/6/section/11) · [UK MoJ Review (Oct 2025)](https://www.gov.uk/government/publications/presumption-of-parental-involvement-review) · [UK Government Repeal Announcement (22 Oct 2025)](https://www.gov.uk/government/news/government-action-to-protect-children-from-abusive-parents) · [UK Parliament — Courts and Tribunals Bill (Bill 4083)](https://bills.parliament.uk/bills/4083)
 
-The statutory presumption that **involvement of each parent in the child's life will further the child's welfare** — unless evidence shows the contrary. This is the closest thing in English law to an explicit anti-alienation provision: it inserts a rebuttable welfare-presumption that, absent risk evidence, both parents should be involved in the child's life.
+> **CRITICAL CURRENCY NOTICE (2025–2027):** On **22 October 2025**, following the 2020 Harm Panel report (*Assessing Risk of Harm to Children and Parents in Private Law Children Cases*) and the Ministry of Justice's *Presumption of Parental Involvement Review* published in October 2025, the UK Government announced its decision to **repeal** the statutory presumption of parental involvement in Children Act 1989, s.1(2A). Repeal legislation was introduced in **Clause 17 of the Courts and Tribunals Bill** (Parliament Bill ID `4083`), whose long title explicitly provides *"to amend section 1 of the Children Act 1989 to remove the presumption relating to the involvement of parents in the life of a child"*. As of 1 January 2027, the Bill is at **Consideration of Lords Amendments** in the House of Commons (sitting scheduled 6 January 2027) and has not yet received Royal Assent (`isAct: false`). Practitioners must verify commencement status on `legislation.gov.uk` before relying on s.1(2A) in any England & Wales filing.
 
-The section operates by amending Children Act 1989, s.1 — adding subsections (2A), (2B), (6) and (7).
+---
 
-## Verbatim text (current consolidated)
+## Statutory Operation
+
+Section 11 of the Children and Families Act 2014 (brought into force on 22 October 2014) amended section 1 of the Children Act 1989 by inserting subsections `(2A)`, `(2B)`, `(6)`, and `(7)`. Those provisions directed courts in private-law s.8 and parental-responsibility proceedings to presume—unless the contrary is shown—that involvement of each parent (where involvement would not put the child at risk of suffering harm) will further the child's welfare, with "involvement" defined in s.1(2B) as direct or indirect involvement of some kind, not any particular division of time.
+
+## Statutory Text as Enacted (Children and Families Act 2014, s. 11)
 
 > **11 Welfare of the child: parental involvement.**
 >
@@ -46,195 +49,51 @@ The section operates by amending Children Act 1989, s.1 — adding subsections (
 > >
 > > (7) The circumstances referred to are that the court is considering whether to make an order under section 4(1)(c) or (2A) or 4ZA(1)(c) or (5) (parental responsibility of parent other than mother)."
 
-## Why this matters for PA
+---
 
-- **The rebuttable presumption is the statutory hinge for PA cases.** Where an alienating parent attempts to procure no-contact or minimal-contact orders without evidence of risk, s.11/s.1(2A) of the CA 1989 places the burden on the alienating party to show why involvement of the targeted parent would harm the child.
-- **The s.1(6)(b) "evidence before the court" trigger** is critical — alienating-parent rhetoric and unevidenced allegations are not sufficient to displace the presumption. The court requires some evidence; bare assertion is not enough.
-- **s.1(2B) — "involvement of some kind, either direct or indirect, but not any particular division of a child's time"** — defeats two common alienating-parent tactics: (a) the claim that "involvement" means equal time (so anything less means no involvement), and (b) the claim that limited contact is functionally equivalent to no involvement.
-- **2024 statutory review (Family Justice Council, MoJ)** has been examining whether s.1(2A) should be strengthened to expressly include "meaningful involvement" or a positive direction in favour of contact, particularly in PA-pattern cases where the presumption has not produced the expected outcomes.
+## Verified Reform & Repeal Chronology (2020–2027)
 
-## Cross-jurisdictional comparison
-
-- **Australia, Family Law Act 1975 s.60B**: similar "meaningful involvement" presumption (replaced 2024 with a more welfare-focused framework after the Australian Law Reform Commission's review).
-- **Canada, Divorce Act s.16(6) (2021 amendments)**: courts consider "the importance of contact with each spouse" but stop short of a presumption.
-- **Italy, Codice Civile art. 337-ter**: a presumption of joint custody / bigenitorialità — stronger statutory wording than English law.
-
-## Related entries
-
-- [Children Act 1989, s.1 — Welfare and No-Order Principles](children-act-1989-section-1.md)
-- [Children Act 1989, s.8 — Child Arrangements Orders](children-act-1989-section-8.md)
-- [Children Act 1989, s.11 — General Principles and Supplementary](children-act-1989-section-11.md)
-- [Children Act 1989, s.31 — Care and Supervision Orders](children-act-1989-section-31-care-and-supervision-orders.md)
-- [Children and Families Act 2014, s.10 — MIAM](children-and-families-act-2014-section-10-miam.md)
-- [Children and Families Act 2014, s.13 — Expert Evidence Control](children-and-families-act-2014-section-13-expert-evidence.md)
-- [Children and Families Act 2014, s.14 — 26-Week Time Limit](children-and-families-act-2014-section-14-26-week-time-limit.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- AA-CITE-START -->
+1. **June 2020 — Ministry of Justice Harm Panel Report:** *Assessing Risk of Harm to Children and Parents in Private Law Children Cases* concluded that the statutory presumption had reinforced a "pro-contact culture" that risked subordinating child safety in cases involving domestic abuse, and recommended an urgent government review.
+2. **December 2024 — Family Justice Council (FJC) Guidance:** Published *Guidance on responding to a child's unexplained reluctance, resistance or refusal to spend time with a parent and allegations of alienating behaviour* (endorsed by Sir Andrew McFarlane P), requiring domestic abuse and safety issues to be determined first before any inquiry into alienating behaviours (later reinforced in *Re Y (Experts and Alienating Behaviour: The Modern Approach)* `[2026] EWFC 38`).
+3. **21–22 October 2025 — MoJ Review Published & Repeal Announced:** The Ministry of Justice published the *Presumption of Parental Involvement Review* (`gov.uk/government/publications/presumption-of-parental-involvement-review`), and Deputy Prime Minister / Justice Secretary David Lammy announced on 22 October 2025 (`gov.uk/government/news/government-action-to-protect-children-from-abusive-parents`) that the Government would **repeal** the statutory presumption of parental involvement from the Children Act 1989.
+4. **2026–2027 — Courts and Tribunals Bill (Bill 4083, Clause 17):** Introduced in the House of Commons in early 2026 to remove s.1(2A) from the Children Act 1989. Following passage through Commons and Lords, Commons Consideration of Lords Amendments was scheduled for **6 January 2027**. Upon Royal Assent and commencement by the Lord Chancellor, family courts will determine child arrangements solely under the **s.1(1) paramount welfare principle** and the **s.1(3) welfare checklist** without any statutory pro-contact presumption.
 
 ---
 
-## Sources & authoritative references
+## Practical Implications for England & Wales Submissions
 
-**Referenced in this page:**
-
-- [Children Act 1989](https://www.legislation.gov.uk/ukpga/1989/41)
-
-**Topic baseline (independently verifiable):**
-
-- [HUDOC — European Court of Human Rights](https://hudoc.echr.coe.int/)
-- [BAILII — UK / Ireland case law](https://www.bailii.org/)
-- [CanLII — Canadian case law](https://www.canlii.org/)
-- [AustLII — Australian case law](https://www.austlii.edu.au/)
-- [Justia — US case law](https://supreme.justia.com/)
-- [Cornell LII — US legal research](https://www.law.cornell.edu/)
-- [CJEU CURIA — EU Court of Justice](https://curia.europa.eu/)
-
-<!-- AA-CITE-END -->
-
-<!-- AA-CROSSLINK-START -->
+- **Do not rely on s.1(2A) as an expanding pro-contact doctrine:** Framing submissions around a statutory "presumption of contact" is legally outdated and directly contrary to UK legislative and judicial direction.
+- **Anchor submissions in s.1(1) welfare paramountcy, the s.1(3) welfare checklist, and the FJC 3-part test:** Consistent with `evidence/uk-fjc-parliament-alienating-behaviours-2026.md`, `evidence/uk-fjc-guidance-2024.md`, and *Re Y* `[2026] EWFC 38`, safe parents challenging unjustified obstruction should build dated behavioral evidence across (1) the child's reluctance, resistance, or refusal (RRR), (2) absence of safety risk or appropriate justified rejection (AJR), and (3) specific direct or indirect alienating behaviours by the other parent.
+- **Safety-first sequencing:** Where domestic abuse is alleged, courts must resolve fact-finding on domestic abuse before evaluating alienating behaviour (*Re H-N* `[2021] EWCA Civ 448`; FJC Guidance Dec 2024; *Re Y* `[2026] EWFC 38` para [75]).
 
 ---
 
-## Related on antialienate.com
+## Cross-Jurisdictional Comparison
 
-- [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)
-- [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
-- [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
+- **Australia, Family Law Amendment Act 2023 (Cth) (in force 6 May 2024):** Repealed the former `s.61DA` presumption of equal shared parental responsibility and restructured `s.60CC` around safety-primary best-interests factors—the closest Commonwealth parallel to the UK's pending repeal of s.1(2A).
+- **Canada, Divorce Act s.16 (Bill C-78, in force 1 March 2021):** Applies a best-interests-only standard with primary consideration to physical, emotional, and psychological safety, security, and well-being (`s.16(2)`), alongside willingness to support the child's relationship with the other spouse (`s.16(3)(c)`) and maximum parenting time consistent with best interests (`s.16(6)`), without an automatic presumption.
 
-<!-- AA-CROSSLINK-END -->
+---
+
+## Official Primary Sources
+
+- **Children and Families Act 2014, s. 11:** <https://www.legislation.gov.uk/ukpga/2014/6/section/11>
+- **Children Act 1989, s. 1:** <https://www.legislation.gov.uk/ukpga/1989/41/section/1>
+- **Ministry of Justice, *Presumption of parental involvement review* (Oct 2025):** <https://www.gov.uk/government/publications/presumption-of-parental-involvement-review>
+- **Ministry of Justice Press Release, *Government action to protect children from abusive parents* (22 Oct 2025):** <https://www.gov.uk/government/news/government-action-to-protect-children-from-abusive-parents>
+- **UK Parliament — *Courts and Tribunals Bill* (Bill 4083):** <https://bills.parliament.uk/bills/4083>
+
+## Related Entries
+
+- [UK FJC Guidance & Parliament Status (2024–2026)](../../evidence/uk-fjc-parliament-alienating-behaviours-2026.md)
+- [UK FJC Guidance on Alienating Behaviour (Dec 2024)](../../evidence/uk-fjc-guidance-2024.md)
+- [Re Y (Experts and Alienating Behaviour: The Modern Approach) [2026] EWFC 38](../../case-studies/re-y-2026-ewfc-38.md)
+- [Children Act 1989, s. 1 — Welfare and No-Order Principles](./children-act-1989-section-1.md)
+
+## Editorial Errata Note (2027-01-01)
+
+A prior version of this entry asserted that a 2024 MoJ/FJC review was *"examining whether s.1(2A) should be strengthened to expressly include 'meaningful involvement' or a positive direction in favour of contact."* That claim was 180° opposite to official UK policy and contradicted `uk-fjc-parliament-alienating-behaviours-2026.md`. Primary-source verification via GOV.UK and the UK Parliament Bills API confirmed the October 2025 MoJ repeal announcement and Clause 17 of the Courts and Tribunals Bill (Bill 4083).
+
+---
+
+*Educational reference only; not legal advice. Verify current commencement status on legislation.gov.uk before filing.*

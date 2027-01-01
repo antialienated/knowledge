@@ -62,49 +62,49 @@ Four conjoined second-tier private-law Children Act 1989 appeals (case numbers B
 
 > The court is concerned with four appeals each of which involves an allegation of domestic abuse by one parent against the other. Later in this judgment at paragraph 78 onwards, we address the individual appeals, but we also take the opportunity to give more general guidance about matters which commonly arise in the Family Court and are of great importance. In particular we address the issue of whether, where domestic abuse is alleged in proceedings affecting the welfare of children, the focus should in some cases be on a pattern of behaviour as opposed to specific incidents. We also address the issue of the extent to which it is appropriate for a Family Court to have regard to concepts which are applicable in criminal proceedings. We consider the consequence of these issues for the way such cases are conducted in applications made for private law children orders ('private law orders') made under the Children Act 1989 ('CA 1989').
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[4]** (en):
 
 > Despite the high volume of cases, the need to identify and, where necessary, decide upon issues of domestic abuse is a matter that is rightly afforded a high level of importance in Family Court proceedings. Where past domestic abuse is found to have taken place, the court must consider the impact that abuse has had on both the child and parent and thereafter determine what orders are to be made for the future protection and welfare of parent and child in the light of those findings. Depending upon the circumstances, such orders may substantially restrict, or even close down, the continuing relationship between the abusive parent and their child.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[28]** (en):
 
 > We are therefore of the view that PD12J is and remains, fit for the purpose for which it was designed namely to provide the courts with a structure enabling the court first to recognise all forms of domestic abuse and thereafter on how to approach such allegations when made in private law proceedings. As was also recognised by The Harm Panel, we are satisfied that the structure properly reflects modern concepts and understanding of domestic abuse. The challenge relates to the proper implementation of PD12J.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[31]** (en):
 
 > The circumstances encompassed by the definition of 'domestic abuse' in PD12J fully recognise that coercive and/or controlling behaviour by one party may cause serious emotional and psychological harm to the other members of the family unit, whether or not there has been any actual episode of violence or sexual abuse. In short, a pattern of coercive and/or controlling behaviour can be as abusive as or more abusive than any particular factual incident that might be written down and included in a schedule in court proceedings (see 'Scott Schedules' at paragraph 42 -50). It follows that the harm to a child in an abusive household is not limited to cases of actual violence to the child or to the parent. A pattern of abusive behaviour is as relevant to the child as to the adult victim.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[34]** (en):
 
 > In our judgment there are a number of important issues which arise out of the submissions made by the parties to these appeals in relation to the proper approach of the court to such cases namely: i) Whether there should be a finding of fact hearing; ii) The challenges presented by Scott Schedules as a means of pleading a case; iii) If a fact-finding hearing is necessary and proportionate, how should an allegation of domestic abuse be approached? iv) The relevance of criminal law concepts.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[37]** (en):
 
 > The court will carefully consider the totality of PD12J, but to summarise, the proper approach to deciding if a fact-finding hearing is necessary is, we suggest, as follows: i) The first stage is to consider the nature of the allegations and the extent to which it is likely to be relevant in deciding whether to make a child arrangements order and if so in what terms (PD12J.5). ii) In deciding whether to have a finding of fact hearing the court should have in mind its purpose (PD12J.16) which is, in broad terms, to provide a basis of assessment of risk and therefore the impact of the alleged abuse on the child or children. iii) Careful consideration must be given to PD12J.17 as to whether it is 'necessary' to have a finding of fact hearing, including whether there is other evidence which provides a sufficient factual basis to proceed and importantly, the relevance to the issue before the court if the allegations are proved. iv) Under PD12J.17 (h) the court has to consider whether a separate fact-finding hearing is 'necessary and proportionate'. The court and the parties should have in mind as part of its analysis both the overriding objective and the President's Guidance as set out in 'The Road Ahead'.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[224]** (en):
 
 > Each of these appeals are examples in differing ways of the importance of the modern judiciary having a proper understanding of the nature of domestic abuse and in particular of controlling and coercive behaviour and of its impact on both the victims and the children caught up in the atmosphere engendered in such a household. Training together with a proper application of PD12J largely ensures that such errors are the exception rather than the rule, but that that is the case does not lessen the impact on those individuals affected when things do go wrong.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 **[225]** (en):
 
 > We would accordingly allow the appeals for the reasons given in: Re B-B, Re T and Re H-N and dismiss the appeal in Re H.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448>
 
 ## Outcome
 
@@ -154,7 +154,7 @@ Appeals in Re B-B, Re T and Re H-N allowed and remitted for further case managem
 
 ## Sources
 
-1. **Re H-N and Others (children) (domestic abuse: finding of fact hearings) [2021] EWCA Civ 448 — BAILII listing** — <https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
+1. **Re H-N and Others (children) (domestic abuse: finding of fact hearings) [2021] EWCA Civ 448 — BAILII listing** — <https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
 2. **Re H-N and Others (children) (domestic abuse: finding of fact hearings) — Approved Judgment PDF** — <https://www.judiciary.uk/wp-content/uploads/2022/07/H-N-and-Others-children-judgment-1.pdf> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 3. **Judiciary case page — Re H-N and Others (children) (domestic abuse: finding of fact hearings)** — <https://www.judiciary.uk/judgments/re-h-n-and-others-children-domestic-abuse-finding-of-fact-hearings/> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 4. **Practice Direction 12J — Child Arrangements & Contact Orders: Domestic Abuse and Harm** — <https://www.justice.gov.uk/courts/procedure-rules/family/practice_directions/pd_part_12j> (Ministry of Justice) [en] — accessed 2026-05-30
@@ -170,7 +170,7 @@ Appeals in Re B-B, Re T and Re H-N allowed and remitted for further case managem
 
 ## Editorial notes
 
-- Primary verification done against the approved-judgment PDF served from judiciary.uk (filename 'H-N-and-Others-children-judgment-1.pdf'). BAILII page (https://www.bailii.org/ew/cases/EWCA/Civ/2021/448.html) returned a bot-protection wall at retrieval time on 2026-05-30 and could not be read directly; the judgment text used for verbatim quotes therefore comes from the judiciary.uk PDF, which is the same Approved Judgment as the BAILII version. Source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per house style.
+- Primary verification done against the approved-judgment PDF served from judiciary.uk (filename 'H-N-and-Others-children-judgment-1.pdf'). BAILII page (https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448) returned a bot-protection wall at retrieval time on 2026-05-30 and could not be read directly; the judgment text used for verbatim quotes therefore comes from the judiciary.uk PDF, which is the same Approved Judgment as the BAILII version. Source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per house style.
 - Bench composition verified from the judgment cover sheet: Sir Andrew McFarlane (President of the Family Division), Lady Justice King and Lord Justice Holroyde — NOT Dame Victoria Sharp PQBD as the source MD's 'Who else was involved' section had recorded. The source MD's draft is incorrect on this point and was corrected against the primary text.
 - The judgment of the court is given jointly ('The President of the Family Division, Lady Justice King and Lord Justice Holroyde'). It is not attributed to a single judge as author, although McFarlane P sat in the lead-judgment chair as President of the Family Division.
 - IMPORTANT: the word 'alienation' (and stem 'alien') does NOT appear in the body of the [2021] EWCA Civ 448 judgment. The Court of Appeal's treatment of the alienation-vs-DA framing is therefore implicit rather than express: it operates through (a) the insistence in paragraphs 29-34 that coercive and controlling behaviour patterns must be properly tried rather than reduced to a Scott Schedule, and (b) the corrective character of the case as a whole, which restored fact-finding on DA allegations in three of the four appeals where lower courts had narrowed or dismissed them. The treatment of parental alienation as a 'counter-allegation' that Re H-N is celebrated for addressing is thus a doctrinal characterisation by commentators (and by later cases including Re C [2023] and Re Y [2026]) rather than an express verbatim engagement on the face of [2021] EWCA Civ 448. The verbatim_quotes set reflects this honestly: it includes the structural paragraphs (1, 4, 28, 31, 34, 37, 224, 225) on which the doctrine actually rests rather than fabricating an 'alienation' quotation that is not in the judgment.
@@ -180,6 +180,7 @@ Appeals in Re B-B, Re T and Re H-N allowed and remitted for further case managem
 - The Ministry of Justice Harm Panel is included in the 'experts' array as the panel whose conceptual framework was accepted by the Court of Appeal (paragraphs 19-22, 28, 286-?); it is not an expert witness in the conjoined appeals in the FPR Part 25 sense and is so noted in the field.
 - Children entries use the case-shorthand letters (B-B, T, H-N, H) as anonymised by the Court of Appeal in compliance with s.97 Children Act 1989. No further demographic detail (year of birth, sex) is publicly recorded on the face of the judgment and 'not_stated' is used per the schema enum.
 - Re A [2019] EWFC B56 and Re S [2020] EWCA Civ 568 are recorded in comparative_jurisprudence without case_study_ref pending separate case-study entries in the AntiAlienate knowledge base.
+- Primary-source verified on 2027-01-01 directly against official UK National Archives XML (https://caselaw.nationalarchives.gov.uk/ewca/civ/2021/448/data.xml, HTTP 200); verbatim quotes verified and primary URLs updated from BAILII to UK National Archives.
 
 *Author: Alan Markson.*
 

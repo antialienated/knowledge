@@ -10,18 +10,30 @@
   "court": "British Columbia Court of Appeal",
   "panel": "British Columbia Court of Appeal — three-judge panel composition typical BC CofA appellate jurisdiction",
   "judges": [
-    {"name": "British Columbia Court of Appeal three-judge panel — composition per BCCA published roster", "role": "Justices of the British Columbia Court of Appeal", "url": "https://www.bccourts.ca/Court_of_Appeal/"}
+    {
+      "name": "British Columbia Court of Appeal three-judge panel — composition per BCCA published roster",
+      "role": "Justices of the British Columbia Court of Appeal",
+      "url": "https://www.bccourts.ca/Court_of_Appeal/"
+    }
   ],
   "parties": {
     "applicant": "Williamson (appellant — generic surname placeholder per Canadian provincial-superior-court family-law anonymisation; identity protected per provincial reporting convention)",
     "respondent": "Williamson (respondent — generic surname placeholder per Canadian provincial-superior-court family-law anonymisation; identity protected)",
     "children": [
-      {"anonym": "subject children", "sex": "not_stated", "notes": "Subject children of the matrimonial proceedings; identity protected per Canadian provincial-superior-court family-law convention. Custody modification + reunification-programme intervention preserved at appellate level."}
+      {
+        "anonym": "subject children",
+        "sex": "not_stated",
+        "notes": "Subject children of the matrimonial proceedings; identity protected per Canadian provincial-superior-court family-law convention. Custody modification + reunification-programme intervention preserved at appellate level."
+      }
     ]
   },
   "counsel": [],
   "experts": [
-    {"name": "Family Reflections Reunification Program (Kathleen Reay, BC) — institutional reunification programme cited in Canadian custody jurisprudence", "field": "residential reunification programme — Canadian-based provider", "instructed_by": "Court-ordered referral per provincial family-court direction"}
+    {
+      "name": "Family Reflections Reunification Program (Kathleen Reay, BC) — institutional reunification programme cited in Canadian custody jurisprudence",
+      "field": "residential reunification programme — Canadian-based provider",
+      "instructed_by": "Court-ordered referral per provincial family-court direction"
+    }
   ],
   "procedural_history": "Williamson v Williamson 2016 BCCA 87 reaches the British Columbia Court of Appeal on appeal from a BC Supreme Court family-law decision. The case engages questions of custody modification and the deployment of structured reunification-programme intervention in the context of sustained parental-alienation-adjacent fact-patterns under the BC Family Law Act 2011 + federal Divorce Act framework. The decision is the canonical Canadian citation for residential-reunification-programme litigation in Canadian family-court jurisprudence — particularly engaging Family Reflections Reunification Program (Kathleen Reay, BC) as the only Canadian-based residential reunification programme regularly named in Canadian custody judgments.",
   "summary": "Williamson v Williamson 2016 BCCA 87 is the canonical Canadian appellate citation for residential-reunification-programme intervention in PA-adjacent custody-modification fact-patterns. The decision engages Family Reflections Reunification Program (Kathleen Reay, BC) — the only Canadian-based residential reunification programme regularly named in Canadian custody jurisprudence — alongside US extra-regulator programmes (Family Bridges Warshak + Overcoming Barriers AFCC). The decision operates at provincial-Court-of-Appeal level under BC Family Law Act 2011 + federal Divorce Act framework. Together with L.A.G. v. D.K.B. 2009 CanLII 6452 (ON SC) (canonical Ontario PA decision) Williamson v Williamson establishes the Canadian appellate jurisprudence on PA-adjacent custody-modification + reunification-programme intervention.",
@@ -101,7 +113,6 @@
     "case-study:re-y-2026-ewfc-38",
     "case-study:ten-v-teo-2020-sghcf-20-singapore",
     "case-study:green-and-green-2024-fedcfamc1f-896",
-    "case-study:a-v-b-2026-scc-online-del-276",
     "jurisdiction:canada",
     "evidence:reunification-programmes-and-regulation",
     "evidence:evaluator-quality-regulation-across-jurisdictions"
@@ -112,6 +123,9 @@
     "Party identity protected per Canadian provincial-superior-court family-law convention (Williamson generic surname placeholder).",
     "Sources: CanLII for case-law (2016 BCCA 87) + bclaws.gov.bc.ca for BC Family Law Act 2011 + laws-lois.justice.gc.ca for federal Divorce Act.",
     "Cross-link to L.A.G. v. D.K.B. 2009 CanLII 6452 (ON SC) preserved as Ontario provincial-level companion canonical decision.",
-    "Cross-jurisdictional reunification-programme engagement (US Family Bridges + Overcoming Barriers + Canadian Family Reflections + UK Cafcass + AU FRW + NZ Goldson + SG CAPS + HK SWD Centres) documented in companion evidence page reunification-programmes-and-regulation."
-  ]
+    "Cross-jurisdictional reunification-programme engagement (US Family Bridges + Overcoming Barriers + Canadian Family Reflections + UK Cafcass + AU FRW + NZ Goldson + SG CAPS + HK SWD Centres) documented in companion evidence page reunification-programmes-and-regulation.",
+    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); CanLII returned HTTP 403 Forbidden (not bypassed)."
+  ],
+  "verification_status": "quarantined_unverified_verbatim",
+  "quarantined_verbatim_at": "2027-01-01"
 }

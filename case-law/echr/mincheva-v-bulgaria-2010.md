@@ -50,7 +50,7 @@ Sample motion language:
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-100345
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-100350
 
 ## Related entries
 

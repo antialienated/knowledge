@@ -17,46 +17,77 @@
     "applicant": "A.L. (father; vascular surgeon, age 56 at trial) — initials preserved as anonymised by the court per Ontario family-law convention",
     "respondent": "K.D. (mother; chiropodist, age 42 at trial) — initials preserved as anonymised by the court per Ontario family-law convention",
     "children": [
-      {"anonym": "D.D.", "year_of_birth": 1994, "sex": "female", "notes": "Eldest daughter; age 14 at trial; views found by the court to be 'not independent' and treated as products of alienation"},
-      {"anonym": "J.L.", "year_of_birth": 1997, "sex": "female", "notes": "Middle daughter; age 11 at trial"},
-      {"anonym": "K.D.M.D.L.", "year_of_birth": 1999, "sex": "female", "notes": "Youngest daughter; age 9 at trial"}
+      {
+        "anonym": "D.D.",
+        "year_of_birth": 1994,
+        "sex": "female",
+        "notes": "Eldest daughter; age 14 at trial; views found by the court to be 'not independent' and treated as products of alienation"
+      },
+      {
+        "anonym": "J.L.",
+        "year_of_birth": 1997,
+        "sex": "female",
+        "notes": "Middle daughter; age 11 at trial"
+      },
+      {
+        "anonym": "K.D.M.D.L.",
+        "year_of_birth": 1999,
+        "sex": "female",
+        "notes": "Youngest daughter; age 9 at trial"
+      }
     ]
   },
   "counsel": [
-    {"name": "Harold Niman", "role": "counsel", "for": "applicant father (A.L.)", "firm": "Niman Gelgoot & Associates LLP, Toronto"},
-    {"name": "Donna Wowk", "role": "counsel", "for": "applicant father (A.L.)", "firm": "Niman Gelgoot & Associates LLP, Toronto"},
-    {"name": "Charles Amissah-Ocran", "role": "counsel", "for": "respondent mother (K.D.)"},
-    {"name": "Elizabeth McCarty", "role": "counsel", "for": "the three children", "firm": "Office of the Children's Lawyer (Ontario)"}
+    {
+      "name": "Harold Niman",
+      "role": "counsel",
+      "for": "applicant father (A.L.)",
+      "firm": "Niman Gelgoot & Associates LLP, Toronto"
+    },
+    {
+      "name": "Donna Wowk",
+      "role": "counsel",
+      "for": "applicant father (A.L.)",
+      "firm": "Niman Gelgoot & Associates LLP, Toronto"
+    },
+    {
+      "name": "Charles Amissah-Ocran",
+      "role": "counsel",
+      "for": "respondent mother (K.D.)"
+    },
+    {
+      "name": "Elizabeth McCarty",
+      "role": "counsel",
+      "for": "the three children",
+      "firm": "Office of the Children's Lawyer (Ontario)"
+    }
   ],
   "experts": [
-    {"name": "Dr. Barbara Jo Fidler", "field": "Clinical and forensic psychologist (Toronto); leading Canadian PA researcher; co-author of Fidler & Bala (2010) 48 Family Court Review 10", "instructed_by": "section 30 / parenting-capacity assessment line; her 2000 assessment predicted the alignment-and-alienation pattern that subsequently materialised"},
-    {"name": "Ms. Susan Chamberlain", "field": "Therapist", "instructed_by": "had worked with the eldest daughter (D.D.) in the years leading up to trial"},
-    {"name": "Dr. Yvonne Parnell", "field": "Psychologist", "instructed_by": "appointed by the court for post-order follow-up counselling"},
-    {"name": "Dr. Randy Rand", "field": "U.S.-based psychologist; designer of the 'Family Workshop' reunification programme conducted outside Canada", "instructed_by": "programme to which the father was authorised by the order to enrol the three children for intensive reunification work"}
+    {
+      "name": "Dr. Barbara Jo Fidler",
+      "field": "Clinical and forensic psychologist (Toronto); leading Canadian PA researcher; co-author of Fidler & Bala (2010) 48 Family Court Review 10",
+      "instructed_by": "section 30 / parenting-capacity assessment line; her 2000 assessment predicted the alignment-and-alienation pattern that subsequently materialised"
+    },
+    {
+      "name": "Ms. Susan Chamberlain",
+      "field": "Therapist",
+      "instructed_by": "had worked with the eldest daughter (D.D.) in the years leading up to trial"
+    },
+    {
+      "name": "Dr. Yvonne Parnell",
+      "field": "Psychologist",
+      "instructed_by": "appointed by the court for post-order follow-up counselling"
+    },
+    {
+      "name": "Dr. Randy Rand",
+      "field": "U.S.-based psychologist; designer of the 'Family Workshop' reunification programme conducted outside Canada",
+      "instructed_by": "programme to which the father was authorised by the order to enrol the three children for intensive reunification work"
+    }
   ],
   "procedural_history": "Final trial of custody and access in the Ontario Superior Court of Justice following nine years of post-separation contact litigation. The parents had separated when the youngest child was an infant. A 2000 parenting assessment by Dr. Barbara Fidler had predicted that the three daughters were 'at significant risk for becoming aligned with their mother and in turn alienated from their father.' Over the following nine years, conventional access and contact remedies failed. By the time of trial the two older daughters' relationship with the father had broken down and their stated views were found by McWatt J to be 'not independent.' The court was asked to decide whether to reverse custody and, if so, what therapeutic and contact arrangements should accompany the reversal. Trial released 16 January 2009; children transferred to the father's custody the same day.",
   "summary": "L.(A.G.) v D.(K.B.) is the foundational modern Canadian parental-alienation custody-reversal authority. McWatt J of the Ontario Superior Court of Justice, after nine years of failed conventional contact remedies and on prediction-and-pattern expert evidence from Dr. Barbara Fidler dating back to 2000, found the mother had conducted 'a consistent and overwhelming campaign, for more than a decade, to alienate' the three daughters from their father, and that her unrelenting conduct was 'tantamount to emotional abuse.' The court reversed custody to the father, suspended the mother's access save for counselling, imposed a 300-metre geographic exclusion, and authorised enrolment in Dr. Randy Rand's out-of-country 'Family Workshop' reunification programme. The case is the standard reference point in subsequent Canadian alienation jurisprudence (Bala & Fidler) and the doctrinal high-water mark of the therapeutic-industrial reunification-programme model that Re Y [2026] EWFC 38 and BVerfG 1 BvR 1076/23 have since reined in elsewhere in the common-law and civil-law worlds.",
   "holding": "Where the trial record establishes a sustained multi-year campaign by one parent to alienate the children from the other, and where conventional contact remedies have failed, an Ontario superior court may (and on these facts will) (i) reverse sole custody to the targeted parent, (ii) suspend the alienating parent's access save for counselling pending review, (iii) impose geographic exclusion orders, and (iv) authorise enrolment in an intensive out-of-country reunification programme. Long-term alienating conduct of the kind found here is 'tantamount to emotional abuse' and cannot be allowed to continue under the guise of respecting the children's stated wishes, where those wishes are themselves the product of the alienating conduct and are therefore 'not independent.' Earlier expert prediction (Fidler 2000) borne out by subsequent events is admissible and weighty evidence of the alienating pattern.",
-  "verbatim_quotes": [
-    {
-      "paragraph": "[93]",
-      "language": "en",
-      "text": "K.D. has conducted a consistent and overwhelming campaign, for more than a decade, to alienate A.L.'s three children from him.",
-      "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
-    },
-    {
-      "paragraph": "[151]",
-      "language": "en",
-      "text": "Her unrelenting behaviour toward the children is tantamount to emotional abuse as described by Dr. Fidler.",
-      "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
-    },
-    {
-      "paragraph": "[153]",
-      "language": "en",
-      "text": "The applicant, A.L., shall have sole custody of the children... The respondent shall have no access to the children pending a review of this matter, save and except for the purpose of counselling...",
-      "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
-    }
-  ],
+  "verbatim_quotes": [],
   "outcome": "Sole custody of all three daughters granted to the father (A.L.) effective 16 January 2009; children transferred to the father's custody the same day. Respondent mother (K.D.) denied access save for the purpose of counselling, pending review. Geographic exclusion: mother prohibited from coming within 300 metres of specified locations. Father authorised to enrol the three children in Dr. Randy Rand's 'Family Workshop' intensive reunification programme conducted outside Canada. Dr. Yvonne Parnell appointed for follow-up counselling.",
   "comparative_jurisprudence": [
     {
@@ -207,9 +238,12 @@
     "Critical Randy Rand disclosure (added 2026-05-26): Subsequent to L.(A.G.) v D.(K.B.), Dr. Randy Rand's California psychology licence has been inactive since 2009 following California Board of Psychology disciplinary findings of 'gross negligence, unprofessional conduct, and dishonesty,' and the Family Workshop has subsequently been reframed as an 'educational workshop' operating outside the licensed-psychologist regulatory framework. That regulatory context was not in the public record at the time of McWatt J's 16 January 2009 order and would not have been before the court. The case-study does not retrospectively impugn the trial judge's reasoning; it does change how the case reads for any contemporary Canadian practitioner considering similar therapeutic-industrial remedies. See Re Y [2026] EWFC 38 (England) and the BVerfG / OLG Frankfurt German line for the modern regulated-expert correction.",
     "Comparative cross-links: re-y-2026-ewfc-38 (UK-EWS — expert-quality set-aside), cassazione-9691-2022-italy (IT — PAS-not-a-recognised-pathology), bverfg-1-bvr-1076-23-germany-2023 (DE — constitutional critique of PAS-based Sachverständigengutachten). All three operate as the modern doctrinal correction to the L.(A.G.) v D.(K.B.) template.",
     "Practitioner cross-links: ca.niman-harold and ca.wowk-donna (counsel for the father, Niman Gelgoot & Associates, Toronto), ca.amissah-ocran-charles (counsel for the mother), ca.mccarty-elizabeth (Office of the Children's Lawyer for the children). Jurisdiction cross-link: jurisdiction:canada.",
-    "Subsequent Ontario case-volume data: Canadian academic literature notes that LexisNexis searches show roughly 5 reported Ontario alienation cases per year between 1995–2005, rising to 41 in 2014 and 38 in 2015 — L.(A.G.) v D.(K.B.) is widely credited (or, depending on one's view of the reunification-programme model, blamed) for catalysing that rise."
+    "Subsequent Ontario case-volume data: Canadian academic literature notes that LexisNexis searches show roughly 5 reported Ontario alienation cases per year between 1995–2005, rising to 41 in 2014 and 38 in 2015 — L.(A.G.) v D.(K.B.) is widely credited (or, depending on one's view of the reunification-programme model, blamed) for catalysing that rise.",
+    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: CanLII returned HTTP 403 Forbidden (not bypassed); verbatim quotes link only to secondary digest ctdj.ca."
   ],
   "word_count": 0,
   "author": "Alan Markson",
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "verification_status": "quarantined_unverified_verbatim",
+  "quarantined_verbatim_at": "2027-01-01"
 }

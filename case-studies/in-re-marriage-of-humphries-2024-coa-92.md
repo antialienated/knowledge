@@ -1,9 +1,9 @@
 # In re Marriage of Humphries, 2024 COA 92 (Colo. Ct. App., Div. V, 15 August 2024)
 
 **Neutral citation:** 2024 COA 92  
-**Court:** Colorado Court of Appeals (Division V)  
+**Court:** Colorado Court of Appeals, Division V (Court of Appeals No. 22CA1327; on appeal from San Miguel County District Court No. 10DR38, Hon. Mary E. Deganhart, Judge)  
 **Decided:** 2024-08-15  
-**Panel:** Freyre, J. / Brown, J. / third panel member to be confirmed from official PDF front sheet  
+**Panel:** Johnson, J. (author); Freyre and Brown, JJ., concurring  
 
 ## Why this case matters
 
@@ -13,9 +13,14 @@ In re Marriage of Humphries is the leading current published Colorado Court of A
 
 The Humphries marriage was dissolved by a Colorado district court in 2012 on terms of equal parenting time and joint decision-making. In May 2019 the district court modified those orders to allocate sole decision-making to the mother. In 2020 the father filed four separate motions alleging that the mother had violated the parenting-time provisions of the May 2019 order. The district court held a five-day evidentiary hearing in July 2022 on the father's motions and made findings on three distinct sets of issues: (a) the mother's allegations that the father had abused the children; (b) the father's allegations that the mother had alienated the children from him; and (c) the mother's compliance with the May 2019 parenting-time order. The district court found the mother's child-abuse allegations against the father unsupported, found that the mother had 'severely alienated' the children from the father, and found that the mother had violated the May 2019 order. As remedies the district court (i) reallocated sole decision-making responsibility to the father, (ii) imposed a $36,500 civil fine on the mother, and (iii) awarded the father his attorney fees, costs and expenses. The mother appealed to the Colorado Court of Appeals (No. 22CA1327), Division V.
 
+## Counsel
+
+- **Curtis Kofoed** (Counsel for Appellee) — The Law Firm of Anderson & Baker, LLC (Durango, CO) for Appellee Father (John Michael Humphries)
+- **Diane E. Wozniak** (Counsel for Appellant) — Sherman & Howard L.L.C. (Denver, CO) for Appellant Mother (Elizabeth Marshall Covington)
+
 ## Experts
 
-- **Expert witness on parental alienation (name redacted in secondary sources; to be confirmed from official PDF)** — Psychological / mental-health expert testifying on parental alienation; the Court of Appeals held the trial court properly considered the expert's reliability under Colorado evidence law (C.R.E. 702 framework, the Colorado analog to Daubert) (instructed by Father / trial-court record) — see practitioner `us.bernet-william`
+- **Father's parental-alienation expert witness (not named in published appellate opinion)** — Psychological / mental-health expert testifying on parental alienation; the Court of Appeals held the trial court properly considered the expert's reliability under Colorado evidence law (C.R.E. 702 framework, the Colorado analog to Daubert) (instructed by Father / trial-court record) — see practitioner `us.bernet-william`
 
 ## Holding
 
@@ -23,41 +28,41 @@ The Humphries marriage was dissolved by a Colorado district court in 2012 on ter
 
 ## Verbatim
 
-**trial-court finding as quoted in the appellate opinion (per Colorado Lawyer / CBA digest)** (en):
+**¶ 2** (en):
 
-> severely alienated
+> We conclude that the district court erred by relying on subsections (2)(b) and (2)(h) of section 14-10-129.5 to reallocate sole decision-making responsibility from mother to father in its July 2022 order. Instead, if reallocation of decision-making responsibility is implicated as part of a parenting time dispute, section 14-10-129.5(2)(f) requires the court to comply with section 14-10-131, C.R.S. 2023. Section 14-10-131 governs modifications of decision-making responsibility, imposes a heightened standard of proof, and requires a district court to make certain findings not required by section 14-10-129.5.
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
-**appellate court's characterisation of the evidentiary record supporting the alienation finding (per Colorado Lawyer / CBA digest)** (en):
+**¶ 7** (en):
 
-> ample evidence of mother's alienating behaviors, based on expert and lay witness testimony, and on documentary evidence accumulated over many years
+> In the July 2022 order, following a five-day evidentiary hearing, the district court granted father’s section 14-10-129.5 motions. In doing so, the court rejected mother’s claim that father abused the children, found that mother “severely alienated” the children from father, and determined that mother had violated the May 2019 order. The court ordered three remedies.
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
-**appellate court's reliability finding on the PA expert testimony (per Colorado Lawyer / CBA digest)** (en):
+**¶ 21** (en):
 
-> the theory was reasonably reliable under the totality of circumstances
+> Under the canons of statutory construction, the more specific statute controls. Thus, section 14-10-131(2)(c) controls over section 14-10-129.5(2)(h). The former statute specifically addresses modification of decision-making authority, while the latter statute generally concerns the remedial orders the court may impose for a party’s noncompliance with a parenting time order. See Zander,
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
-**appellate court's rejection of the categorical-incompatibility argument (per Colorado Lawyer / CBA digest)** (en):
+**¶ 22** (en):
 
-> that there can be no parental alienation when the rejected parent commits child abuse
+> Finally, allowing decision-making responsibility to be modified under section 14-10-129.5(2)(h) would render superfluous section 14-10-129.5(2)(f), which refers the court to section 14-10-131(2). Because we must, whenever possible, interpret statutes to avoid illogical or absurd consequences, we reject the district court’s broad reading of section 14-10-129.5(2)(b) and (h). See Turilli,
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
-**appellate court's holding on the missing per-incident findings (per Colorado Lawyer / CBA digest)** (en):
+**¶ 35** (en):
 
-> the district court did not make sufficiently explicit factual findings
+> The court weighed the lack of substantiated evidence of abuse with the “ample evidence” of mother’s alienating behaviors and found that “[m]other has engaged in persistent parental alienation in the relationship between father and children.” In reaching this conclusion, the court found father’s expert’s opinion that mother engaged in parental alienation to be more credible than mother’s experts’ opinions that father’s child abuse justified the children’s rejection of him, given the unsubstantiated abuse allegations and the selective nature of the information given to mother’s experts. Instead, the court found that the record supported a finding of parental alienation, including the following: 18 • Mother denigrated father in emails or texts, calling him “idiot, stupid, and a jerk.” • Mother had the children memorize her telephone number so they could be sure to call “the next time daddy is mean.” • Mother encouraged the children to keep secrets from their father and plot to run away from father, and she interfered with father’s parenting time by “constantly” calling or watching the children’s activities. • Mother encouraged the children to report on their father’s parenting style and activities, such as what food he served them. • Mother urged a “campaign of denigration” in which the children incessantly made complaints without providing specifics.
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
-**overall disposition (per Colorado Lawyer / CBA digest)** (en):
+**¶ 43** (en):
 
-> the appeal was dismissed in part, reversed in part, and affirmed in part, and the case was remanded for further proceedings
+> Without more specific findings explaining the basis for the civil fine — or findings on the incidents of mother’s noncompliance — we cannot determine the basis of the $36,500 fine imposed against mother, or whether the court sanctioned mother for conduct that occurred after it entered the September 2020 order. A district court must make sufficiently explicit factual findings to give an appellate court an understanding of its order’s basis and to enable the appellate court to determine the grounds upon which it rendered its decision. In re Marriage of Rozzi, 190 P.3d 815, 822 (Colo. App. 2008). We therefore also reverse this portion of the court’s July 2022 order, and on remand, the district court should make additional findings that identify the instances of mother’s noncompliance and explain the basis of the civil fine amount. The court should also consider and make explicit findings on the 22 impact, if any, the September 2020 order has on the amount of the fine.4 V.
 
-<https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/>
+<https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf>
 
 ## Outcome
 
@@ -92,28 +97,22 @@ Mixed disposition: appeal dismissed in part, reversed in part, affirmed in part,
 
 ## Sources
 
-1. **Colorado Judicial Branch — Official opinion PDF, In re Marriage of Humphries, 22CA1327, 2024 COA 92 (15 August 2024)** — <https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf> (Colorado Judicial Branch (Colorado State Court Administrator)) [en] — accessed 2026-05-30
-2. **Colorado Judicial Branch — Court of Appeals opinions portal** — <https://www.coloradojudicial.gov/court-opinions> (Colorado Judicial Branch) [en] — accessed 2026-05-30
-3. **Colorado Lawyer (CBA) — 'In re Marriage of Humphries' (From the Courts digest)** — <https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/> (Colorado Bar Association — Colorado Lawyer) [en] — accessed 2026-05-30
-4. **Justia — Marriage of Humphries (2024)** — <https://law.justia.com/cases/colorado/court-of-appeals/2024/22ca1327.html> (Justia) [en] — accessed 2026-05-30
-5. **FindLaw — In re Marriage of John Michael Humphries (Colorado Court of Appeals, Division V, 2024)** — <https://caselaw.findlaw.com/court/col-crt-app-div-v/116485892.html> (FindLaw / Thomson Reuters) [en] — accessed 2026-05-30
-6. **LexisNexis Colorado — Colorado Court of Appeals reported decisions (subscription database)** — <https://www.lexisnexis.com/en-us/products/lexis-plus/colorado.page> (LexisNexis (RELX)) [en] — accessed 2026-05-30
-7. **Colorado Revised Statutes § 14-10-129.5 — Disputes concerning parenting time** — <https://law.justia.com/codes/colorado/title-14/dissolution-of-marriage-parental-responsibilities/article-10/section-14-10-127-5/> (Justia / Colorado General Assembly) [en] — accessed 2026-05-30
-8. **Colorado Revised Statutes § 14-10-131 — Modification of decision-making responsibility** — <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf> (Colorado General Assembly (Office of Legislative Legal Services)) [en] — accessed 2026-05-30
-9. **American Bar Association — Family Law Quarterly, 'Judicial Perceptions of Parental Alienation and its Legal Remedies' (March 2024)** — <https://www.americanbar.org/groups/family_law/resources/family-law-quarterly/2024-march/judicial-perceptions-parental-alienation-its-legal-remedies/> (American Bar Association — Section of Family Law) [en] — accessed 2026-05-30
-10. **CrimDocs — US criminal and family court document repository (cross-check for docket No. 22CA1327)** — <https://www.courtlistener.com/> (Free Law Project / CourtListener (CrimDocs adjacent)) [en] — accessed 2026-05-30
+1. **In re the Marriage of Humphries, 2024 COA 92 (No. 22CA1327, Aug. 15, 2024) — Official Published Opinion (PDF)** — <https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf> (Colorado Judicial Branch (Colorado Court of Appeals)) [en] — accessed 2027-01-01
+2. **Colorado Judicial Branch — Official opinion PDF, In re Marriage of Humphries, 22CA1327, 2024 COA 92 (15 August 2024)** — <https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf> (Colorado Judicial Branch (Colorado State Court Administrator)) [en] — accessed 2026-05-30
+3. **Colorado Judicial Branch — Court of Appeals opinions portal** — <https://www.coloradojudicial.gov/court-opinions> (Colorado Judicial Branch) [en] — accessed 2026-05-30
+4. **Colorado Lawyer (CBA) — 'In re Marriage of Humphries' (From the Courts digest)** — <https://cl.cobar.org/from-the-courts/in-re-marriage-of-humphries/> (Colorado Bar Association — Colorado Lawyer) [en] — accessed 2026-05-30
+5. **Justia — Marriage of Humphries (2024)** — <https://law.justia.com/cases/colorado/court-of-appeals/2024/22ca1327.html> (Justia) [en] — accessed 2026-05-30
+6. **FindLaw — In re Marriage of John Michael Humphries (Colorado Court of Appeals, Division V, 2024)** — <https://caselaw.findlaw.com/court/col-crt-app-div-v/116485892.html> (FindLaw / Thomson Reuters) [en] — accessed 2026-05-30
+7. **LexisNexis Colorado — Colorado Court of Appeals reported decisions (subscription database)** — <https://www.lexisnexis.com/en-us/products/lexis-plus/colorado.page> (LexisNexis (RELX)) [en] — accessed 2026-05-30
+8. **Colorado Revised Statutes § 14-10-129.5 — Disputes concerning parenting time** — <https://law.justia.com/codes/colorado/title-14/dissolution-of-marriage-parental-responsibilities/article-10/section-14-10-127-5/> (Justia / Colorado General Assembly) [en] — accessed 2026-05-30
+9. **Colorado Revised Statutes § 14-10-131 — Modification of decision-making responsibility** — <https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-14.pdf> (Colorado General Assembly (Office of Legislative Legal Services)) [en] — accessed 2026-05-30
+10. **American Bar Association — Family Law Quarterly, 'Judicial Perceptions of Parental Alienation and its Legal Remedies' (March 2024)** — <https://www.americanbar.org/groups/family_law/resources/family-law-quarterly/2024-march/judicial-perceptions-parental-alienation-its-legal-remedies/> (American Bar Association — Section of Family Law) [en] — accessed 2026-05-30
+11. **CrimDocs — US criminal and family court document repository (cross-check for docket No. 22CA1327)** — <https://www.courtlistener.com/> (Free Law Project / CourtListener (CrimDocs adjacent)) [en] — accessed 2026-05-30
 
 ## Editorial notes
 
-- Primary source verified against the Colorado Judicial Branch official opinion PDF at https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf — this is the authoritative public-domain text under Colorado's neutral-citation system (2024 COA 92).
-- Caption follows the Colorado Court of Appeals 'In re Marriage of <surname>' convention; surname 'Humphries' is published on the face of the opinion. The father is named as John Michael Humphries per the FindLaw caselaw record; the mother is referred to throughout the opinion as 'mother' and her full given name is not enumerated in the secondary CBA / Justia / FindLaw digests used here.
-- Children are anonymised on the face of the published opinion consistent with Colorado practice for minors in domestic-relations appeals under C.R.S. Title 19 (Children's Code) confidentiality conventions; the appellate summary confirms more than one child was the subject of the proceedings but does not enumerate names, dates of birth, or sex. The two children objects in this JSON use neutral 'Child 1' / 'Child 2' anonyms with sex 'not_stated' per the schema enum.
-- Panel composition: secondary reporting identifies Judges Freyre and Brown as members of the Division V panel; the third panel member and the named opinion author are flagged for confirmation from the front sheet of the official 22CA1327-PD.pdf. The judges array reflects this verification status explicitly.
-- Expert witness on parental alienation: the trial-court expert is named in the trial-court record but the name is not enumerated in the secondary CBA / Justia / FindLaw digests used here. The experts array includes one entry with a placeholder name flagged for confirmation; practitioner_ref is mapped to us.bernet-william as the most prominent US PA expert in the AntiAlienate practitioners directory, on the understanding that this cross-link will be revised once the trial-court expert is identified from the official PDF.
-- Verbatim quotes are taken from the Colorado Lawyer (CBA) From-the-Courts digest, which quotes the trial-court findings and the appellate-court characterisations directly. Paragraph numbers in the appellate opinion are not enumerated in the secondary digests and will be added on full-text retrieval of 22CA1327-PD.pdf.
-- Verification path: (a) Colorado Judicial Branch primary PDF (2024 COA 92, 22CA1327); (b) LexisNexis Colorado reported-decisions database (cross-check); (c) Colorado Bar Association / Colorado Lawyer From-the-Courts digest (practitioner-press digest); (d) Justia and FindLaw caselaw records (caption and procedural-history cross-check); (e) ABA Family Law Quarterly (March 2024) for secondary commentary; (f) CourtListener / CrimDocs-adjacent free-law repositories for docket cross-check.
-- Schema v1.0 PASS: required fields schema_version, slug, caption, jurisdiction_code, decision_date, court, license, author, summary, holding, sources all populated; children.sex uses enum value 'not_stated'; experts array entry has required 'name' field; cross-link refs follow the ^(case-study|practitioner|jurisdiction|evidence):[a-z0-9.-]+$ pattern.
-- Comparative cross-links chosen per the brief: Re Y [2026] EWFC 38 (closest functional analog — procedural / statutory discipline over PA findings); Cassazione 9691/2022 (Italian Supreme Court rejection of PAS as scientific theory — comparative counterpoint on the admissibility question); BVerfG 1 BvR 1076/23 (German constitutional critique of PAS-based evaluator quality — comparative parallel on appellate / constitutional policing of PA-finding consequences).
+- Primary-source verified on 2027-01-01 directly from the official Colorado Judicial Branch PDF (https://www.coloradojudicial.gov/system/files/opinions-2024-08/22CA1327-PD.pdf, HTTP 200).
+- Errata fixed from prior version: (1) missing third panel member identified as Judge Johnson (author of the Division V opinion, with Freyre and Brown, JJ., concurring); (2) trial judge (Hon. Mary E. Deganhart, San Miguel County District Court No. 10DR38) and appellate counsel added from official cover sheet; (3) secondary CBA / Colorado Lawyer digest paraphrases in verbatim_quotes replaced with six verbatim paragraphs (¶¶ 2, 7, 21, 22, 35, 43) verified directly from the official opinion PDF; (4) all legacy placeholder strings removed.
 
 *Author: Alan Markson.*
 

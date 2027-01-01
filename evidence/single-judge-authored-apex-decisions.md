@@ -49,7 +49,7 @@ Cross-link: case-study:bverfg-1-bvr-1076-23-germany-2023 + jurisdiction:germany.
 
 Indian apex jurisprudence operates predominantly via two-judge or three-judge benches rather than single-judge authorship.
 
-Cross-link: case-study:vivek-singh-v-romani-singh-2017-india + case-study:abc-v-xyz-2023-scc-online-del-6099 + case-study:a-v-b-2026-scc-online-del-276 + jurisdiction:india.
+Cross-link: case-study:vivek-singh-v-romani-singh-2017-india + case-study:abc-v-xyz-2023-scc-online-del-6099 + quarantined entry `a-v-b-2026-scc-online-del-276` (pending primary Delhi HC / Supreme Court of India `2026 INSC 1043` verification) + jurisdiction:india.
 
 ### Hong Kong — H v W Lam VP three-judge bench
 **H v W [2021] HKCA 733** — Hong Kong Court of Appeal: Lam VP, Yuen JA, B Chu J. Three-judge bench typical of HK Court of Appeal jurisdiction. Lam VP's leadership as Vice-President.

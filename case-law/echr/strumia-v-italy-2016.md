@@ -96,7 +96,7 @@ When the State has 6+ tools and uses 1, Strumia is your citation.
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-163910
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-164523
 
 ## Related entries
 
@@ -104,7 +104,7 @@ When the State has 6+ tools and uses 1, Strumia is your citation.
 - [case-law/echr/improta-v-italy-2017.md](./improta-v-italy-2017.md)
 - [case-law/echr/solarino-v-italy-2017.md](./solarino-v-italy-2017.md)
 - [case-law/echr/lombardo-v-italy-2013.md](./lombardo-v-italy-2013.md)
-- [case-law/echr/pisica-v-moldova-2024.md](./pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](./pisica-v-moldova-2019.md)
 - [case-law/echr/strand-lobben-v-norway-2019.md](./strand-lobben-v-norway-2019.md)
 
 ## Disclaimer

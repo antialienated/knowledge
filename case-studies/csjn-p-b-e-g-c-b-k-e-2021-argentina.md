@@ -29,56 +29,6 @@ Es la primera sentencia de la Corte Suprema de Justicia de la Nación argentina 
 
 1) En conflictos de revinculación maternofilial donde la pericia psicológica del Cuerpo de Peritos y Consultores Técnicos de la Defensoría General de la Nación constata que el rechazo de los hijos hacia un progenitor puede haberse originado en la alienación con el discurso del progenitor conviviente, el interés superior del niño (art. 3 CDN; art. 75 inc. 22 CN; Ley 26.061; art. 706 CCyC) prima sobre la aplicación estricta del acuerdo de tenencia homologado. 2) El derecho del niño a ser oído (art. 12 CDN) no exime al tribunal de evaluar si la voluntad manifestada es genuina o producto de la influencia alienante, debiendo ponderarse mediante prueba pericial. 3) El progenitor conviviente carga con el deber afirmativo de permitir y favorecer la vinculación del niño con el progenitor no conviviente, sin incurrir en conductas obstruccionistas — deber que conecta con el régimen punitivo de Ley 24.270 (impedimento de contacto) y los arts. 639 inc. 'a', 646, 652 y 671 del Código Civil y Comercial. 4) En casos de alienación de larga data, la respuesta judicial óptima no es el cambio abrupto de residencia sino la revinculación progresiva supervisada por equipo técnico interdisciplinario.
 
-## Verbatim
-
-**CSJN, considerando 17 (7-X-2021, CSJ 1813/2018/RH1), citado y reproducido por Mizrahi, La Ley 12-IV-2022, p. 8, TR La Ley AR/DOC/1227/2022; y por la SCBA en su sentencia de 9-VIII-2024 (C. 121.539), págs. 19/23.** (es):
-
-> [el rechazo de los niños hacia su madre] pudo haberse originado en la alienación con el discurso paterno ayudado por la posición de la madre.
-
-*Translation:* [the children's rejection of their mother] could have originated in the alienation with the paternal discourse aided by the mother's position.
-
-<https://alienacionparental.com.ar/wp-content/uploads/2024/09/NUEVOS-FALLOS-QUE-RECONOCEN-LA-ALIENACION-PARENTAL.pdf>
-
-**SCBA, sentencia 9-VIII-2024, C. 121.539, voto Kogan, importando verbatim el lenguaje del fallo CSJN 7-X-2021 (págs. 19/23). Este es el puente operativo entre el reconocimiento federal y la ejecución provincial.** (es):
-
-> La madre deberá maximizar esfuerzos para regenerar la relación con sus hijos y el padre deberá permitir y favorecer esa vinculación, sin incurrir en conductas obstruccionistas.
-
-*Translation:* The mother must maximise efforts to regenerate the relationship with her children, and the father must permit and favour that bonding, without engaging in obstructive conduct.
-
-<https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf>
-
-**SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 2 (voto Kogan; Torres, Violini, Mancini por los mismos fundamentos).** (es):
-
-> Toda vez que los jóvenes han manifestado que desean continuar viviendo con su padre, corresponde dejar sin efecto el fallo que había ordenado el reintegro inmediato de ellos al domicilio de su progenitora pues tales conclusiones surgen de las evaluaciones realizadas por distintos peritos pertenecientes a los equipos técnicos auxiliares; sin perjuicio de la conveniencia del inicio de una revinculación progresiva con la progenitora.
-
-*Translation:* Whereas the young people have stated that they wish to continue living with their father, the ruling that had ordered their immediate return to their mother's home must be set aside, since such conclusions emerge from the assessments carried out by various experts of the auxiliary technical teams; without prejudice to the advisability of initiating a progressive re-bonding process with the mother.
-
-<https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf>
-
-**SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 3, citando arts. 3 y 12 CDN; 75 inc. 22 CN; art. 3 Ley 26.061; arts. 1, 2, 639 inc. 'a' y 706 del Código Civil y Comercial.** (es):
-
-> La valoración de estos elementos probatorios llevan a afirmar que el interés superior de los jóvenes deb[e] primar por sobre la aplicación estricta del acuerdo, poniendo en el centro de la escena los intereses y necesidades de los niños, priorizándolos frente a los de los adultos, en consonancia con una mirada constitucional convencional.
-
-*Translation:* The assessment of these evidentiary elements leads to the affirmation that the best interests of the young people must prevail over the strict application of the agreement, placing the children's interests and needs at the centre of the scene, prioritising them over those of the adults, in line with a constitutional-conventional perspective.
-
-<https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf>
-
-**SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 5.** (es):
-
-> A los fines de garantizar el contacto con ambos progenitores (art. 9, CDN), esta nueva vinculación deberá ser abordada de manera distinta a la intentada hasta el momento, debiendo tenerse en especial consideración las terapias que individualmente adultos y niños han desarrollado con el objeto principal de recomponer los lazos familiares, resguardando los derechos de los jóvenes.
-
-*Translation:* In order to guarantee contact with both parents (Art. 9, CRC), this new bonding must be approached differently from the manner attempted up to now, with special consideration to be given to the therapies that adults and children have individually developed with the principal aim of rebuilding family bonds, safeguarding the rights of the young people.
-
-<https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf>
-
-**Conclusión pericial del equipo técnico auxiliar (Lic. Varela y Lic. Scoglia), fs. 69 vta., citada y adoptada por la SCBA en su sentencia 9-VIII-2024.** (es):
-
-> Sin perjuicio de su residencia definitiva se entiende conveniente el inicio de una revinculación progresiva con la progenitora, la que debería respetar los tiempos y necesidades específicas de los niños.
-
-*Translation:* Without prejudice to their definitive residence, it is deemed advisable to initiate a progressive re-bonding process with the mother, which should respect the children's specific timing and needs.
-
-<https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf>
-
 ## Outcome
 
 CSJN (7-X-2021, CSJ 1813/2018/RH1): hace lugar al recurso de queja, acepta en sus considerandos la hipótesis pericial de alienación, y devuelve a la SCBA para nueva sentencia conforme al interés superior del niño y al derecho a ser oído. SCBA (9-VIII-2024, C. 121.539, fallo unánime — Kogan ponente; Torres, Violini, Mancini por los mismos fundamentos; Camps secretario): (a) hace lugar al recurso extraordinario de inaplicabilidad de ley; (b) deja sin efecto la sentencia de la Cámara de Apelación de Zárate-Campana de 17-XII-2016 que había ordenado el reintegro inmediato; (c) mantiene la residencia de los hijos con el padre; (d) ordena el inicio de una revinculación maternofilial progresiva bajo supervisión del cuerpo técnico auxiliar; (e) impone a la madre el deber de maximizar esfuerzos para regenerar la relación; (f) impone al padre el deber afirmativo de permitir y favorecer la vinculación sin conductas obstruccionistas; (g) devuelve el expediente al juzgado de origen para re-ejecución.
@@ -145,6 +95,7 @@ CSJN (7-X-2021, CSJ 1813/2018/RH1): hace lugar al recurso de queja, acepta en su
 - Marco normativo argentino — anclajes estatutarios: (a) Código Civil y Comercial art. 671 (deberes de los hijos respecto de los padres; respeto a la persona del progenitor no conviviente); arts. 638, 639 inc. 'a', 646, 652, 706 CCyC (responsabilidad parental, interés superior del niño, principios procesales del fuero de familia); (b) Ley 24.270 de 1993 — Impedimento de Contacto (tipificación penal de la obstrucción al régimen de comunicación; backbone penal del enforcement argentino; pre-existente en 17 años a la Lei brasileña 12.318/2010 de Alienação Parental); (c) Ley 26.061 de Protección Integral; (d) Constitución Nacional art. 75 inc. 22 (jerarquía constitucional del CDN); (e) CDN arts. 3, 9 y 12.
 - STANCE final: RECONOCIMIENTO FEDERAL SIN LEY ESPECÍFICA. La CSJN argentina alcanza el reconocimiento doctrinal de la alienación parental por vía interpretativa del interés superior del niño y la valoración pericial — sin contar con una ley específica como la brasileña Lei 12.318/2010. Demuestra que el reconocimiento apex de la alienación parental es operativamente posible sin legislación dedicada, anclándolo en el CDN + el CCyC + la Ley 24.270. Posiciona a Argentina junto a Brasil (STJ 2024), México (SCJN 2017) y España (STS 2017) en el cuadrilátero apex iberoamericano de reconocimiento. La sentencia provincial SCBA de 9-VIII-2024 instrumenta operativamente el fallo federal — el patrón es exportable como modelo federal-provincial de enforcement.
 - Lección comparada — caso de larga data: como en TEN v TEO (Singapur 2020), la SCBA NO transfiere la residencia de vuelta a la madre pese a constatar que la alienación fue causa probable de la ruptura. Tras casi nueve años de convivencia con el padre, la realidad consolidada hace dañoso el cambio abrupto; la SCBA elige revinculación estructurada bajo supervisión técnica. Patrón visible en múltiples jurisdicciones para casos de alienación de larga duración.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All verbatim quotes link to third-party advocacy/NGO PDFs (alienacionparental.com.ar, asapmi.org.ar) rather than official CSJN (csjn.gov.ar / sjconsulta.csjn.gov.ar) primary text.
 
 *Author: Alan Markson.*
 

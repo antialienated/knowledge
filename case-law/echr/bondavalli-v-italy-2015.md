@@ -79,7 +79,7 @@ The judgment builds on the earlier Article 8 family-life line including *K. and 
 
 ## Primary source links
 
-- **HUDOC (official ECHR database):** https://hudoc.echr.coe.int/eng?i=001-158595
+- **HUDOC (official ECHR database):** https://hudoc.echr.coe.int/eng?i=001-158749
 - **Application form:** https://www.echr.coe.int (4-month time limit from final domestic decision under Protocol 15)
 
 ## Related entries

@@ -29,37 +29,29 @@ Article 8 of the Convention has been violated. Italy's positive obligation to ta
 
 ## Verbatim
 
-**En droit / In law — finding on Article 8 (Italian translation published by the Italian Ministry of Justice, file SDU1269983)** (it):
+**§ 121** (fr):
 
-> le autorità nazionali non abbiano fatto sforzi adeguati e sufficienti per far rispettare il diritto di visita del ricorrente
+> Certes, la Cour reconnaît que les autorités étaient confrontées en l’espèce à une situation très difficile qui découlait notamment des tensions existant entre les parents de l’enfant. Elle admet que la non-réalisation du droit de visite du requérant était imputable surtout au refus manifeste de la mère, puis à celui de l’enfant, programmé par cette dernière. Cependant, un manque de coopération entre les parents séparés ne peut dispenser les autorités compétentes de mettre en œuvre tous les moyens susceptibles de permettre le maintien du lien familial ( Nicolò Santilli , précité, § 74 ; Lombardo , précité, § 91 ; et Zavřel , précité, § 52).
 
-*Translation:* the national authorities did not make adequate and sufficient efforts to enforce the applicant's right of contact
+*Translation:* While recognizing the authorities faced a very difficult situation arising from parental tensions and the mother's refusal followed by the child's programmed refusal, a lack of cooperation between separated parents cannot dispense authorities from deploying all means capable of maintaining the family tie.
 
-<https://www.giustizia.it/giustizia/it/mg_1_20_1.page?facetNode_1=1_2%282016%29&facetNode_2=1_2%28201606%29&facetNode_3=1_2%2820160623%29&facetNode_4=0_8_1_4&contentId=SDU1269983&previsiousPage=mg_1_20>
+<https://hudoc.echr.coe.int/fre?i=001-164523>
 
-**Par ces motifs / Operative part — declaration of violation (Italian translation, Italian Ministry of Justice)** (it):
+**§ 122** (fr):
 
-> vi è stata violazione dell'articolo 8 della Convenzione
+> En effet, les autorités n’ont pas fait preuve de la diligence qui s’imposait en l’espèce et sont restées en deçà de ce qu’on pouvait raisonnablement attendre d’elles. En particulier, les juridictions internes n’ont pas pris les mesures appropriées pour créer les conditions nécessaires à la pleine réalisation du droit de visite du père de l’enfant ( Bondavalli , précité § 81, Macready c. République tchèque , n os 4824/06 et 15512/08, § 66, 22 avril 2010, et Piazzi , précité, § 61). Elles n’ont pas pris, dès le début de la séparation quand l’enfant avait seulement trois ans et avait une attitude positive vis-à-vis du requérant, des mesures utiles visant à l’instauration de contacts effectifs et elles ont ensuite toléré pendant environ huit ans que la mère, par son comportement, empêchât l’établissement d’une véritable relation entre le requérant et l’enfant. La Cour relève que le déroulement de la procédure devant le tribunal fait plutôt apparaître une série de mesures automatiques et stéréotypées, telles que des demandes successives de renseignements et une délégation du suivi de la famille aux services sociaux assortie de l’obligation pour ceux-ci de faire respecter le droit de visite du requérant ( Lombardo , précité § 92, et Piazzi , précité, § 61). Ainsi, la Cour estime-t-elle que les autorités ont laissé se consolider une situation de fait installée au mépris des décisions judiciaires.
 
-*Translation:* there has been a violation of Article 8 of the Convention
+*Translation:* Authorities failed to display the required diligence and fell short of what could reasonably be expected, failing to create the conditions necessary for the full realization of the father's right of contact.
 
-<https://www.giustizia.it/giustizia/it/mg_1_20_1.page?facetNode_1=1_2%282016%29&facetNode_2=1_2%28201606%29&facetNode_3=1_2%2820160623%29&facetNode_4=0_8_1_4&contentId=SDU1269983&previsiousPage=mg_1_20>
+<https://hudoc.echr.coe.int/fre?i=001-164523>
 
-**Article 41 — just satisfaction (Italian translation, Italian Ministry of Justice)** (it):
+**§ 124** (fr):
 
-> la Corte accorda all'interessato la somma di 15.000 EUR
+> Eu égard à ce qui précède et nonobstant la marge d’appréciation de l’État défendeur en la matière, la Cour considère que les autorités nationales n’ont pas déployé les efforts adéquats et suffisants pour faire respecter le droit de visite du requérant et qu’elles ont méconnu le droit de l’intéressé au respect de sa vie familiale.
 
-*Translation:* the Court awards the applicant the sum of EUR 15,000
+*Translation:* Notwithstanding the respondent State's margin of appreciation, the national authorities failed to make adequate and sufficient efforts to enforce the applicant's contact rights, violating Article 8.
 
-<https://www.giustizia.it/giustizia/it/mg_1_20_1.page?facetNode_1=1_2%282016%29&facetNode_2=1_2%28201606%29&facetNode_3=1_2%2820160623%29&facetNode_4=0_8_1_4&contentId=SDU1269983&previsiousPage=mg_1_20>
-
-**En droit — settled positive-obligations standard reiterated by the First Section (Strasbourg formulation as restated across the Italy Article 8 cluster: Lombardo, Bondavalli, Strumia, Improta, Solarino, R.V. and Others)** (fr):
-
-> les procédures relatives à l'exercice de l'autorité parentale, y compris l'exécution de la décision rendue à leur issue, exigent un traitement urgent, car le passage du temps peut avoir des conséquences irrémédiables pour les relations entre l'enfant et celui des parents qui ne vit pas avec lui
-
-*Translation:* proceedings concerning the exercise of parental authority, including the enforcement of the decision issued at their conclusion, require expedited treatment, because the passage of time may have irremediable consequences for the relationship between the child and the parent who does not live with them
-
-<https://hudoc.echr.coe.int/eng?i=001-163918>
+<https://hudoc.echr.coe.int/fre?i=001-164523>
 
 ## Outcome
 
@@ -67,10 +59,10 @@ Unanimous finding of a violation of Article 8 ECHR. Under Article 41 the Court a
 
 ## Comparative jurisprudence
 
-- **Lombardo v. Italy, no. 25704/11, ECHR judgment 29 January 2013** (INT) — [`case-study:lombardo-v-italy-echr-25704-11-2013`](./case-study:lombardo-v-italy-echr-25704-11-2013.md) — Direct companion in the Strasbourg jurisprudential line ('filone giurisprudenziale') on Italy's failure to enforce parental contact under Article 8. Lombardo is the earlier capostipite ruling articulating the 'exceptional diligence' standard that Strumia consolidates across a longer (≈eight-year) factual timeline.
-- **Improta v. Italy, no. 66396/14, ECHR judgment 4 May 2017** (INT) — [`case-study:improta-v-italy-echr-66396-14-2017`](./case-study:improta-v-italy-echr-66396-14-2017.md) — Direct companion: the successor Italy Article 8 contact-enforcement ruling decided eleven months after Strumia. Improta restates the same positive-obligations doctrine (state diligence, passivity engages responsibility) and explicitly cites Strumia in the Strasbourg cluster on the principio di bigenitorialità.
-- **Cassazione, Sez. I Civile, ordinanza n. 9691 del 24 marzo 2022** (IT) — [`case-study:cassazione-9691-2022-italy`](./case-study:cassazione-9691-2022-italy.md) — Italian apex civil court ruling (Laura Massaro case) that cites the Strasbourg Italy Article 8 cluster — including Strumia — as part of the supranational backdrop against the processual use of PAS. Strumia's institutional-diligence frame complements 9691's pseudoscience-rejection frame from the opposite end of the contact-enforcement spectrum.
-- **Cassazione, Sez. I Civile, ordinanza n. 4595 del 21 febbraio 2025** (IT) — [`case-study:cassazione-4595-2025-italy`](./case-study:cassazione-4595-2025-italy.md) — Most recent Italian apex consolidation of the methodological standard for CTU psychological assessments in custody/contact matters and the duty to hear the child. Together with Strumia, it frames the Italian system's continuing structural difficulty in translating contact orders into effective parent–child relationships — Strasbourg measuring the state's diligence, Cassation measuring the trial court's epistemic discipline.
+- **Lombardo v. Italy, no. 25704/11, ECHR judgment 29 January 2013** (INT) — [`lombardo-v-italy-echr-25704-11-2013`](./lombardo-v-italy-echr-25704-11-2013.md) — Direct companion in the Strasbourg jurisprudential line ('filone giurisprudenziale') on Italy's failure to enforce parental contact under Article 8. Lombardo is the earlier capostipite ruling articulating the 'exceptional diligence' standard that Strumia consolidates across a longer (≈eight-year) factual timeline.
+- **Improta v. Italy, no. 66396/14, ECHR judgment 4 May 2017** (INT) — [`improta-v-italy-echr-66396-14-2017`](./improta-v-italy-echr-66396-14-2017.md) — Direct companion: the successor Italy Article 8 contact-enforcement ruling decided eleven months after Strumia. Improta restates the same positive-obligations doctrine (state diligence, passivity engages responsibility) and explicitly cites Strumia in the Strasbourg cluster on the principio di bigenitorialità.
+- **Cassazione, Sez. I Civile, ordinanza n. 9691 del 24 marzo 2022** (IT) — [`cassazione-9691-2022-italy`](./cassazione-9691-2022-italy.md) — Italian apex civil court ruling (Laura Massaro case) that cites the Strasbourg Italy Article 8 cluster — including Strumia — as part of the supranational backdrop against the processual use of PAS. Strumia's institutional-diligence frame complements 9691's pseudoscience-rejection frame from the opposite end of the contact-enforcement spectrum.
+- **Cassazione, Sez. I Civile, ordinanza n. 4595 del 21 febbraio 2025** (IT) — [`cassazione-4595-2025-italy`](./cassazione-4595-2025-italy.md) — Most recent Italian apex consolidation of the methodological standard for CTU psychological assessments in custody/contact matters and the duty to hear the child. Together with Strumia, it frames the Italian system's continuing structural difficulty in translating contact orders into effective parent–child relationships — Strasbourg measuring the state's diligence, Cassation measuring the trial court's epistemic discipline.
 - **Bondavalli v. Italy, no. 35532/12, ECHR judgment 17 November 2015** (INT) — Strasbourg Article 8 ruling against Italy decided seven months before Strumia. Same First-Section positive-obligations doctrine applied to a CTU-dependent contact obstruction; named together with Strumia by Italian commentators (Giustizia Insieme, Boiano 2022) as part of the Italy 'filone' jurisprudence.
 - **Solarino v. Italy, no. 76171/13, ECHR judgment 9 February 2017** (INT) — Strasbourg Article 8 ruling against Italy decided eight months after Strumia. Same doctrine applied where the Italian courts had relied on stale CTU material and failed to test allegations of abuse — Strumia's procedural-passivity ratio extended to the evidential-standard dimension.
 - **R.V. and Others v. Italy, no. 37748/13, ECHR judgment 18 July 2019** (INT) — Subsequent Strasbourg Italy Article 8 ruling on contact-order enforcement against an obstructing resident parent. Renews the Strumia line three years later and confirms that Italy's structural problem persists notwithstanding the 2016 Strumia indictment.
@@ -100,13 +92,14 @@ Unanimous finding of a violation of Article 8 ECHR. Under Article 41 the Court a
 
 ## Sources
 
-1. **HUDOC — Strumia v. Italy, no. 53377/13, judgment of 23 June 2016 (case landing, English/French)** — <https://hudoc.echr.coe.int/eng?i=001-163918> (Council of Europe — European Court of Human Rights) [fr-en] — accessed 2026-05-30
-2. **Italian Ministry of Justice — official Italian translation and summary of Strumia c. Italia (file SDU1269983)** — <https://www.giustizia.it/giustizia/it/mg_1_20_1.page?facetNode_1=1_2%282016%29&facetNode_2=1_2%28201606%29&facetNode_3=1_2%2820160623%29&facetNode_4=0_8_1_4&contentId=SDU1269983&previsiousPage=mg_1_20> (Ministero della Giustizia — Italian Republic) [it] — accessed 2026-05-30
-3. **ECHR Italy country press factsheet (January 2026 edition)** — <https://www.echr.coe.int/documents/d/echr/cp_italy_eng> (Council of Europe — ECHR Press Unit) [en] — accessed 2026-05-30
-4. **ECtHR Press Unit — 'Parental Rights' factsheet** — <https://www.echr.coe.int/documents/d/echr/fs_parental_eng> (Council of Europe — ECHR Press Unit) [en] — accessed 2026-05-30
-5. **Sara Pezzuolo — 'Corte Europea dei Diritti dell'Uomo: Strumia c. Italia (n. 53377/13), Strasburgo 23.06.2016'** — <http://www.sarapezzuolo.it/corte-europea-dei-diritti-dell-uomo-strumia-c-italia-n-53377-13-strasburgo-23-06-2016> (Studio Legale Sara Pezzuolo (Italian family-law commentary)) [it] — accessed 2026-05-30
-6. **Centro di Ateneo per i Diritti Umani — Index of ECtHR Italy Article 8 judgments (part 1)** — <https://unipd-centrodirittiumani.it/en/topics/european-court-of-human-rights-judgements-against-italy-on-violations-of-article-8-echr-part-1> (Università degli Studi di Padova — Human Rights Centre) [en-it] — accessed 2026-05-30
-7. **Giustizia Insieme — Boiano, 'La Cassazione disconosce la scientificità della c.d. sindrome da alienazione parentale. Commento a Cass. Civ. ord. 24 marzo 2022, n. 9691' (situates Strumia in the Italy Article 8 cluster)** — <https://www.giustiziainsieme.it/it/minori-e-famiglia/2395-la-cassazione-disconosce-la-scientificita-della-c-d-sindrome-da-alienazione-parentale-commento-a-cass-civ-ord-24-marzo-2022-n-9691> (Giustizia Insieme (rivista giuridica)) [it] — accessed 2026-05-30
+1. **Affaire Strumia c. Italie (no. 53377/13, 23 juin 2016) — Official HUDOC French Judgment** — <https://hudoc.echr.coe.int/fre?i=001-164523> (European Court of Human Rights (HUDOC)) [fr] — accessed 2027-01-01
+2. **HUDOC — Strumia v. Italy, no. 53377/13, judgment of 23 June 2016 (case landing, English/French)** — <https://hudoc.echr.coe.int/eng?i=001-163918> (Council of Europe — European Court of Human Rights) [fr-en] — accessed 2026-05-30
+3. **Italian Ministry of Justice — official Italian translation and summary of Strumia c. Italia (file SDU1269983)** — <https://www.giustizia.it/giustizia/it/mg_1_20_1.page?facetNode_1=1_2%282016%29&facetNode_2=1_2%28201606%29&facetNode_3=1_2%2820160623%29&facetNode_4=0_8_1_4&contentId=SDU1269983&previsiousPage=mg_1_20> (Ministero della Giustizia — Italian Republic) [it] — accessed 2026-05-30
+4. **ECHR Italy country press factsheet (January 2026 edition)** — <https://www.echr.coe.int/documents/d/echr/cp_italy_eng> (Council of Europe — ECHR Press Unit) [en] — accessed 2026-05-30
+5. **ECtHR Press Unit — 'Parental Rights' factsheet** — <https://www.echr.coe.int/documents/d/echr/fs_parental_eng> (Council of Europe — ECHR Press Unit) [en] — accessed 2026-05-30
+6. **Sara Pezzuolo — 'Corte Europea dei Diritti dell'Uomo: Strumia c. Italia (n. 53377/13), Strasburgo 23.06.2016'** — <http://www.sarapezzuolo.it/corte-europea-dei-diritti-dell-uomo-strumia-c-italia-n-53377-13-strasburgo-23-06-2016> (Studio Legale Sara Pezzuolo (Italian family-law commentary)) [it] — accessed 2026-05-30
+7. **Centro di Ateneo per i Diritti Umani — Index of ECtHR Italy Article 8 judgments (part 1)** — <https://unipd-centrodirittiumani.it/en/topics/european-court-of-human-rights-judgements-against-italy-on-violations-of-article-8-echr-part-1> (Università degli Studi di Padova — Human Rights Centre) [en-it] — accessed 2026-05-30
+8. **Giustizia Insieme — Boiano, 'La Cassazione disconosce la scientificità della c.d. sindrome da alienazione parentale. Commento a Cass. Civ. ord. 24 marzo 2022, n. 9691' (situates Strumia in the Italy Article 8 cluster)** — <https://www.giustiziainsieme.it/it/minori-e-famiglia/2395-la-cassazione-disconosce-la-scientificita-della-c-d-sindrome-da-alienazione-parentale-commento-a-cass-civ-ord-24-marzo-2022-n-9691> (Giustizia Insieme (rivista giuridica)) [it] — accessed 2026-05-30
 
 ## Editorial notes
 
@@ -118,6 +111,7 @@ Unanimous finding of a violation of Article 8 ECHR. Under Article 41 the Court a
 - ECLI: the European Case Law Identifier 'ECLI:CE:ECHR:2016:0623JUD005337713' is reconstructed per the standard ECHR ECLI convention (court code CE:ECHR, decision date YYYYMMDD, JUD + application number padded); the ECLI is not displayed on the HUDOC landing for older 2016 judgments in the same way it is for post-2020 judgments.
 - DOCTRINAL FRAMING: the judgment does NOT use the term 'parental alienation' or endorse any psychological diagnostic framework. Its operative reasoning is institutional (state diligence under Article 8) rather than diagnostic. Care should be taken in advocacy literature not to over-read Strumia as Strasbourg authority for the clinical reality of alienation as a syndrome.
 - COMPARATIVE FRAME: Strumia is paired in this case-study cluster with Lombardo v. Italy (2013) and Improta v. Italy (2017) as the canonical Italy Article 8 contact-enforcement trilogy; with Cassazione 9691/2022 and 4595/2025 as the domestic apex Italian counterpart, supplying the methodological-discipline frame that complements Strasbourg's institutional-diligence frame.
+- Primary-source verified on 2027-01-01 directly against official HUDOC French authoritative text (https://hudoc.echr.coe.int/fre?i=001-164523, HTTP 200; English entry: 001-163918; Italian MoJ translation: 001-167396). Verbatim paragraphs §§ 121, 122, 124 verified verbatim.
 
 *Author: Alan Markson.*
 

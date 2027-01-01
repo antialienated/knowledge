@@ -35,61 +35,61 @@ Father's application under s.8 Children Act 1989 to vary a shared-care child arr
 
 > As to alienation, we do not intend to add to the debate about labels. We agree with Sir Andrew McFarlane (see [2018] Fam Law 988) that where behaviour is abusive, protective action must be considered whether or not the behaviour arises from a syndrome or diagnosed condition. It is nevertheless necessary to identify in broad terms what we are speaking about. For working purposes, the CAFCASS definition of alienation is sufficient: 'When a child's resistance/hostility towards one parent is not justified and is the result of psychological manipulation by the other parent.' To that may be added that the manipulation of the child by the other parent need not be malicious or even deliberate. It is the process that matters, not the motive.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[9]** (en):
 
 > Where a child's relationship with one parent is not working for no apparent good reason, signs of alienation may be found on the part of the other parent. These may include portraying the other parent in an unduly negative light to the child, suggesting that the other parent does not love the child, providing unnecessary reassurance to the child about time with the other parent, contacting the child excessively when with the other parent, and making unfounded allegations or insinuations, particularly of sexual abuse.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[10]** (en):
 
 > Where a process of alienation is found to exist, there is a spectrum of severity and the remedy will depend upon an assessment of all aspects of the child's welfare, and not merely those that concern the relationship that may be under threat. The court's first inclination will be to reason with parents and seek to persuade them to take the right course for their child's sake, and it will only make orders when it is better than not to do so. Once orders are required, the court's powers include those provided by sections 11A to 11O of the Children Act 1989, and extend to consideration of a more fundamental revision of the arrangements for the child. We agree that whilst a change in the child's main home is a highly significant alteration in that child's circumstances, such a change is not regarded as 'a last resort': Re L (A Child) [2019] EWHC 867 (Fam) at [53] to [59] per Sir Andrew McFarlane P. The judge must consider all the circumstances and choose the best welfare solution.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[11]** (en):
 
 > Cases at the upper end of the spectrum of alienation place exceptional demands on the court. It will recognise that the more distant the relationship with the unfavoured parent becomes, the more limited its powers become. It must take a medium to long term view and not accord excessive weight to short-term problems: Re O (Contact: Imposition of Conditions) [1995] 2 FLR 124 per Sir Thomas Bingham MR at 129. It must, in short, take action when and where it can do so to the child's advantage.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[13]** (en):
 
 > In summary, in a situation of parental alienation the obligation on the court is to respond with exceptional diligence and take whatever effective measures are available. The situation calls for judicial resolve because the line of least resistance is likely to be less stressful for the child and for the court in the short term. But it does not represent a solution to the problem. Inaction will probably reinforce the position of the stronger party at the expense of the weaker party and the bar will be raised for the next attempt at intervention. Above all, the obligation on the court is to keep the child's medium to long term welfare at the forefront of its mind and wherever possible to uphold the child and parent's right to respect for family life before it is breached. In making its overall welfare decision the court must therefore be alert to early signs of alienation. What will amount to effective action will be a matter of judgement, but it is emphatically not necessary to wait for serious, worse still irreparable, harm to be done before appropriate action is taken. It is easier to conclude that decisive action was needed after it has become too late to take it.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[93]** (en):
 
 > Finally on this aspect of the matter, the dismissal of the father's application at a point where the mother was yet to give any undertakings at all represented a clear failure to get to grips with the rooted problem that the judge had identified. … The inability of the court to identify undertakings that were both voluntary and sufficient should have alerted the judge to the intractable nature of the problem. In the situation that then existed, the harm arising from [the named high-control group] (both from its teachings and its divisive effect) was set to continue.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[94]** (en):
 
 > The second way in which we consider the judge to have been in error concerns his response to his findings of alienation. Having found that a process of alienation had started to occur, he did not in our judgement take effective steps to counter it. By the time of the order of 15 January, the relationship between Lara and her father was in considerable difficulties. The court's response was to re-instruct Ms Ware to advise the parents. However, even if advice from any quarter was likely to be effective, the mother showed no sign of being amenable to receiving it from Ms Ware. The orders made following the dismissal of the father's application were not made in any recognisable proceedings and disclose no identifiable strategy for addressing the damage that was being caused to Lara's relationship with her father. There was no incentive for the mother to change her approach of laying all problems at the father's door, with time passing all the while.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[97]** (en):
 
 > We do not find a balancing-up of these factors in the judgment. At paragraph 119 the judge simply states a firmly-reached conclusion. We infer that he found that the harm arising from a move to the father's care would outweigh all other forms of harm. In our view, that minimised the continuing and untreated harm to Lara from [the named high-control group] and from the developing parental alienation while at the same time it gave inordinate weight to the disadvantages of change designed to address the deep-seated problems within the family.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[101]** (en):
 
 > … she has no way of understanding that a very significant contributor to this process, if it is not indeed its cause, is the mother's adherence to [the named high-control group]. It is a pervasive source of ongoing harm to Lara, emotionally and psychologically, and may make her vulnerable to eating disorders. We consider that unless decisive counter-measures are taken the influence of the belief system and the distancing of Lara from her father are likely to become entrenched as she grows older. … She views [the named high-control group] as a vital and benign entity. She has not begun to understand the substance of the judge's findings and the concerns expressed by others. That is how cults work.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 **[104]** (en):
 
 > We find the arguments finely balanced. In the end, and not without hesitation, we have concluded that the risks involved in postponing a final decision are just worth taking. … With the agreement of the President of the Family Division, we shall remit the father's application for early final determination by him. By determining the matter in this way we are giving the mother a very short respite during which she will have one last chance to take her own steps to leave [the named high-control group], start intensive therapy, and reverse the process of alienation of Lara from her father. … Above all, and so that the parties are left in no doubt, we warn that we foresee that without a wholesale transformation in the mother's position the court at the further hearing is likely to find it necessary to transfer Lara's care to her father.
 
-<https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html>
+<https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568>
 
 ## Outcome
 
@@ -140,7 +140,7 @@ Mother's application for permission to cross-appeal refused. Father's appeal all
 
 ## Sources
 
-1. **Re S (Parental Alienation: Cult) [2020] EWCA Civ 568 — BAILII listing** — <https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
+1. **Re S (Parental Alienation: Cult) [2020] EWCA Civ 568 — BAILII listing** — <https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
 2. **Re S (A Child) — Approved Judgment PDF (29 April 2020)** — <https://www.judiciary.uk/wp-content/uploads/2020/04/re-s-a-child-judgment290420.pdf> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 3. **Judiciary case page — Re S (Parental Alienation: Cult)** — <https://www.judiciary.uk/judgments/re-s-parental-alienation-cult/> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 4. **Re S (Parental Alienation: Cult: Transfer of Primary Care) [2020] EWHC 1940 (Fam) — Williams J (remitted welfare hearing)** — <https://www.bailii.org/ew/cases/EWHC/Fam/2020/1940.html> (BAILII) [en] — accessed 2026-05-30
@@ -151,12 +151,12 @@ Mother's application for permission to cross-appeal refused. Father's appeal all
 9. **The Transparency Project — Choosing the course which is less stressful to the child** — <https://transparencyproject.org.uk/choosing-the-course-which-is-less-stressful-to-the-child/> (The Transparency Project) [en] — accessed 2026-05-30
 10. **Re G (Education: Religious Upbringing) [2012] EWCA Civ 1233 — BAILII** — <https://www.bailii.org/ew/cases/EWCA/Civ/2012/1233.html> (BAILII) [en] — accessed 2026-05-30
 11. **Re L (A Child) [2019] EWHC 867 (Fam) (Sir Andrew McFarlane P) — BAILII** — <https://www.bailii.org/ew/cases/EWHC/Fam/2019/867.html> (BAILII) [en] — accessed 2026-05-30
-12. **Pisica v Moldova (App. No. 23641/17), ECtHR 29 October 2019** — <https://hudoc.echr.coe.int/eng?i=001-197036> (European Court of Human Rights (HUDOC)) [en] — accessed 2026-05-30
+12. **Pisica v Moldova (App. No. 23641/17), ECtHR 29 October 2019** — <https://hudoc.echr.coe.int/eng?i=001-197214> (European Court of Human Rights (HUDOC)) [en] — accessed 2026-05-30
 13. **Family Law Journal — Sir Andrew McFarlane, 'Parental Alienation' [2018] Fam Law 988** — <https://www.lexisnexis.co.uk/legal/journals/family-law> (LexisNexis (Family Law Journal)) [en] — accessed 2026-05-30
 
 ## Editorial notes
 
-- Primary verification done against the Approved Judgment PDF hosted at judiciary.uk (filename 're-s-a-child-judgment290420.pdf', 31 pages, [2020] EWCA Civ 568, Case No B4/2020/0318). BAILII (https://www.bailii.org/ew/cases/EWCA/Civ/2020/568.html) returned an Anubis bot-protection challenge wall at retrieval time on 2026-05-31 (UTC) and could not be read directly; the judgment text used for the verbatim_quotes block therefore comes from the judiciary.uk Approved Judgment PDF, which is the same Approved Judgment as the BAILII version. The source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per AntiAlienate house style.
+- Primary verification done against the Approved Judgment PDF hosted at judiciary.uk (filename 're-s-a-child-judgment290420.pdf', 31 pages, [2020] EWCA Civ 568, Case No B4/2020/0318). BAILII (https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568) returned an Anubis bot-protection challenge wall at retrieval time on 2026-05-31 (UTC) and could not be read directly; the judgment text used for the verbatim_quotes block therefore comes from the judiciary.uk Approved Judgment PDF, which is the same Approved Judgment as the BAILII version. The source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per AntiAlienate house style.
 - Anonymisation policy: the Court of Appeal anonymised the child (pseudonym 'Lara') and the parents (mother / father) per s.97 Children Act 1989. The Court did NOT anonymise the cult/group or its founder, both of whom were publicly named in the judgment. The AntiAlienate knowledge-base editorial policy is to redact the cult/group name in the case-study output even where the Court named it on the face of the judgment, in order to (a) keep the doctrinal frame portable across high-control-group fact patterns, (b) avoid drawing the AntiAlienate KB into the group's reputation-litigation track, and (c) honour the s.97-anonymised child whose identity is more easily reverse-engineered when the named-group fact is foregrounded. Verbatim quotes at paras 93, 97, 101 and 104 therefore substitute '[the named high-control group]' for the group's name as it appears on the face of the judgment; the original text is available at the source_url. This editorial substitution is explicitly flagged here rather than passed off as the court's own anonymisation.
 - Counsel block: Will Tyler QC and Kate Grieve appeared pro bono for the appellant father (Peacock & Co Solicitors); Portia O'Connor appeared for the respondent mother (Pegasus Legal LDP). QC suffix is retained as on the 2020 front sheet (Mr Tyler took silk before the September 2022 demise of HM Queen Elizabeth II).
 - Experts block: Helena Ware (Independent Social Worker / formerly an experienced Children's Guardian) was the central expert at first instance and was re-instructed by the Court of Appeal's remittal order. Rev Dr David Millikan (Australian expert on cults and new religious movements) is the original-instance evidential source on the group's structural character; his evidence was given in Australian proceedings (Benhayon v Rockett NSW Supreme Court, jury verdict 2018) and was relied upon by HHJ Meston QC. The Cafcass officer entry uses the institutional name rather than a personal name because the personal identity of the Cafcass officer is not load-bearing on the appellate ratio and is not foregrounded on the face of the judgment.
@@ -167,6 +167,7 @@ Mother's application for permission to cross-appeal refused. Father's appeal all
 - Brief required cross-link to 'Family Law Journal commentary': the McFarlane LJ article '[2018] Fam Law 988' is expressly relied upon at para 8 of Re S ('We agree with Sir Andrew McFarlane (see [2018] Fam Law 988)') and is the most direct Family Law Journal commentary the judgment itself acknowledges. Direct stable URL to that article is not freely available; the publisher landing page is supplied with explicit 'unverifiable URL' flagging.
 - ECLI not assigned: the [2020] EWCA Civ 568 neutral citation is the canonical identifier; no ECLI is recorded on the face of the judgment.
 - The case is sometimes mis-cited as the work of a single judge. It is properly attributed: 'Lord Justice Peter Jackson, giving the judgment of the Court' (i.e. of McCombe LJ, King LJ and Peter Jackson LJ jointly). The judges array reflects the joint character of the judgment with Peter Jackson LJ noted as author.
+- Primary-source verified on 2027-01-01 directly against official UK National Archives XML (https://caselaw.nationalarchives.gov.uk/ewca/civ/2020/568/data.xml, HTTP 200); verbatim quotes verified and primary URLs updated from BAILII to UK National Archives.
 
 *Author: Alan Markson.*
 

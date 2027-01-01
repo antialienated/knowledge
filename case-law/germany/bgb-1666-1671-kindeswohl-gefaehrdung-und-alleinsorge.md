@@ -142,7 +142,7 @@ Sections 1666 and 1671 together provide the **two principal mechanisms by which 
 
 - **Companion BGB statutes:** [BGB §§ 1626 + 1684 (Elterliche Sorge + Umgang + Wohlverhaltensgebot)](/case-law/germany/bgb-1626-1684-elterliche-sorge-umgang-verbatim/) · [BGB §§ 1626-1697b summary](/case-law/germany/bgb-1626-1697b-elterliche-sorge/)
 - **Leading BGH authority:** [BGH XII ZB 565/15 (2018)](/case-law/germany/bgh-xii-zb-565-2018/) — coached child wishes (directly engages § 1671(1)(2) test)
-- **ECHR positive-obligations line:** [ECHR Article 8](/case-law/echr/echr-article-8-right-to-respect-for-private-and-family-life/) · [Sahin/Sommerfeld v Germany (2003)](/case-law/european-court-of-human-rights/sahin-sommerfeld-v-germany-2003-hearing-the-child/)
+- **ECHR positive-obligations line:** [ECHR Article 8](/case-law/echr/echr-article-8-right-to-respect-for-private-and-family-life/) · [Sahin/Sommerfeld v Germany (2003)](/case-law/echr/sahin-sommerfeld-v-germany-2003-hearing-the-child/)
 - **Procedural companion:** FamFG (Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit) — governs Familiengericht procedure
 - **Comparable European framework:** [Italian Codice Civile art. 337-quater (affidamento esclusivo)](/case-law/italy/codice-civile-art-337-quater-affidamento-esclusivo/) — Italian analogue for sole custody
 - **Jurisdiction page:** [Germany](/jurisdictions/germany/)

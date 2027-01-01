@@ -2,7 +2,7 @@
   "manifest_version": "1.1",
   "repository": "antialienated/knowledge",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-01T17:49:32Z",
+  "generated": "2027-01-01T18:02:55Z",
   "schemas": {
     "practitioner": "https://knowledge.antialienate.com/schemas/practitioner.schema.json",
     "case-study": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
@@ -39,8 +39,8 @@
   "counts": {
     "practitioners_therapists": 20,
     "practitioners_lawyers": 10,
-    "case_studies": 38,
-    "case_law": 299,
+    "case_studies": 37,
+    "case_law": 295,
     "jurisdictions": 359,
     "evidence_pages": 29,
     "playbooks": 13,

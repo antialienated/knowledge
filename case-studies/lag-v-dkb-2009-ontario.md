@@ -31,26 +31,6 @@ Final trial of custody and access in the Ontario Superior Court of Justice follo
 
 Where the trial record establishes a sustained multi-year campaign by one parent to alienate the children from the other, and where conventional contact remedies have failed, an Ontario superior court may (and on these facts will) (i) reverse sole custody to the targeted parent, (ii) suspend the alienating parent's access save for counselling pending review, (iii) impose geographic exclusion orders, and (iv) authorise enrolment in an intensive out-of-country reunification programme. Long-term alienating conduct of the kind found here is 'tantamount to emotional abuse' and cannot be allowed to continue under the guise of respecting the children's stated wishes, where those wishes are themselves the product of the alienating conduct and are therefore 'not independent.' Earlier expert prediction (Fidler 2000) borne out by subsequent events is admissible and weighty evidence of the alienating pattern.
 
-## Verbatim
-
-**[93]** (en):
-
-> K.D. has conducted a consistent and overwhelming campaign, for more than a decade, to alienate A.L.'s three children from him.
-
-<https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/>
-
-**[151]** (en):
-
-> Her unrelenting behaviour toward the children is tantamount to emotional abuse as described by Dr. Fidler.
-
-<https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/>
-
-**[153]** (en):
-
-> The applicant, A.L., shall have sole custody of the children... The respondent shall have no access to the children pending a review of this matter, save and except for the purpose of counselling...
-
-<https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/>
-
 ## Outcome
 
 Sole custody of all three daughters granted to the father (A.L.) effective 16 January 2009; children transferred to the father's custody the same day. Respondent mother (K.D.) denied access save for the purpose of counselling, pending review. Geographic exclusion: mother prohibited from coming within 300 metres of specified locations. Father authorised to enrol the three children in Dr. Randy Rand's 'Family Workshop' intensive reunification programme conducted outside Canada. Dr. Yvonne Parnell appointed for follow-up counselling.
@@ -107,6 +87,7 @@ Sole custody of all three daughters granted to the father (A.L.) effective 16 Ja
 - Comparative cross-links: re-y-2026-ewfc-38 (UK-EWS — expert-quality set-aside), cassazione-9691-2022-italy (IT — PAS-not-a-recognised-pathology), bverfg-1-bvr-1076-23-germany-2023 (DE — constitutional critique of PAS-based Sachverständigengutachten). All three operate as the modern doctrinal correction to the L.(A.G.) v D.(K.B.) template.
 - Practitioner cross-links: ca.niman-harold and ca.wowk-donna (counsel for the father, Niman Gelgoot & Associates, Toronto), ca.amissah-ocran-charles (counsel for the mother), ca.mccarty-elizabeth (Office of the Children's Lawyer for the children). Jurisdiction cross-link: jurisdiction:canada.
 - Subsequent Ontario case-volume data: Canadian academic literature notes that LexisNexis searches show roughly 5 reported Ontario alienation cases per year between 1995–2005, rising to 41 in 2014 and 38 in 2015 — L.(A.G.) v D.(K.B.) is widely credited (or, depending on one's view of the reunification-programme model, blamed) for catalysing that rise.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: CanLII returned HTTP 403 Forbidden (not bypassed); verbatim quotes link only to secondary digest ctdj.ca.
 
 *Author: Alan Markson.*
 

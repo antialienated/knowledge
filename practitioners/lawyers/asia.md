@@ -38,7 +38,7 @@ New Delhi · Delhi (Supreme Court of India) · Geeta Luthra & Associates / Indep
 
 *Notes: Senior Advocate designation 2007 (SCI); Cambridge LLM + MPhil; named counsel of record verified in SCI judgment PDF, CaseMine commentary and Indian Kanoon. Bar Council registration number not publicly displayed. IAFL India fellow profile confirms current standing.*
 
-**See also:** `jurisdiction:india`, `case-study:vivek-singh-v-romani-singh-2017-india`, `case-study:abc-v-xyz-2023-scc-online-del-6099`, `case-study:a-v-b-2026-scc-online-del-276`, `practitioner:in.kanungo-iti`, `practitioner:in.malhotra-anil`, `practitioner:in.anand-pinky`
+**See also:** `jurisdiction:india`, `case-study:vivek-singh-v-romani-singh-2017-india`, `case-study:abc-v-xyz-2023-scc-online-del-6099`, `practitioner:in.kanungo-iti`, `practitioner:in.malhotra-anil`, `practitioner:in.anand-pinky`
 
 <sub>ID: `in.luthra-geeta`</sub>
 

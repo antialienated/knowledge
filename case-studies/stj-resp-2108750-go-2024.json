@@ -7,7 +7,10 @@
   "court": "Superior Tribunal de Justiça (Terceira Turma)",
   "panel": "Terceira Turma do STJ (composição nominal não verificável a partir das fontes secundárias consultadas; o periódico Conjur e o dossiê Parental identificam o colegiado como Terceira Turma do STJ sem listar os Ministros presentes na sessão)",
   "judges": [
-    {"name": "Ministro Relator (nome não verificável a partir das fontes secundárias consultadas)", "role": "Relator — Terceira Turma do STJ"}
+    {
+      "name": "Ministro Relator (nome não verificável a partir das fontes secundárias consultadas)",
+      "role": "Relator — Terceira Turma do STJ"
+    }
   ],
   "parties": {
     "applicant": "Recorrente — anonimizado conforme convenção brasileira de privacidade em matéria de família e infância (LGPD — Lei nº 13.709/2018, art. 14; ECA — Lei nº 8.069/1990, art. 247; CPC/2015, art. 189, II)",
@@ -21,39 +24,33 @@
     ]
   },
   "counsel": [
-    {"name": "não verificável a partir das fontes secundárias consultadas", "role": "advogado(a) constituído(a)", "for": "Recorrente"},
-    {"name": "não verificável a partir das fontes secundárias consultadas", "role": "advogado(a) constituído(a)", "for": "Recorrido"},
-    {"name": "Ministério Público do Estado de Goiás (Promotoria de Justiça da Infância e Juventude / Vara de Família)", "role": "custos legis / interveniente obrigatório", "for": "interesse da criança (art. 5º da Lei 12.318/2010; art. 201 do ECA)"}
+    {
+      "name": "não verificável a partir das fontes secundárias consultadas",
+      "role": "advogado(a) constituído(a)",
+      "for": "Recorrente"
+    },
+    {
+      "name": "não verificável a partir das fontes secundárias consultadas",
+      "role": "advogado(a) constituído(a)",
+      "for": "Recorrido"
+    },
+    {
+      "name": "Ministério Público do Estado de Goiás (Promotoria de Justiça da Infância e Juventude / Vara de Família)",
+      "role": "custos legis / interveniente obrigatório",
+      "for": "interesse da criança (art. 5º da Lei 12.318/2010; art. 201 do ECA)"
+    }
   ],
   "experts": [
-    {"name": "Perito(a) psicológico(a) / equipe biopsicossocial (nome não verificável a partir das fontes secundárias consultadas)", "field": "Perícia psicológica ou avaliação biopsicossocial em sede de família (art. 5º da Lei 12.318/2010)", "instructed_by": "Juízo da Vara de Família de Goiás (primeira instância)"}
+    {
+      "name": "Perito(a) psicológico(a) / equipe biopsicossocial (nome não verificável a partir das fontes secundárias consultadas)",
+      "field": "Perícia psicológica ou avaliação biopsicossocial em sede de família (art. 5º da Lei 12.318/2010)",
+      "instructed_by": "Juízo da Vara de Família de Goiás (primeira instância)"
+    }
   ],
   "procedural_history": "Recurso especial interposto com fundamento no art. 105, III, da Constituição Federal, decidido pela Terceira Turma do Superior Tribunal de Justiça em 2024. A demanda originária tramitou perante Vara de Família do Estado de Goiás (primeira instância) e foi objeto de recurso ao Tribunal de Justiça do Estado de Goiás (TJGO), cuja decisão veio então a ser impugnada por REsp ao STJ. Os autos envolveram alegações recíprocas: de um lado, alienação parental imputada a um dos genitores sob o regime da Lei nº 12.318, de 26 de agosto de 2010; de outro, abuso sexual contra a criança imputado ao outro genitor, no marco do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990) e da Convenção sobre os Direitos da Criança (promulgada pelo Decreto nº 99.710/1990). O Ministério Público atuou como custos legis em todas as instâncias (art. 5º, caput, da Lei 12.318/2010; art. 201 do ECA). A Terceira Turma anulou atos processuais praticados nas instâncias ordinárias por insuficiência da instrução probatória, determinando o retorno dos autos para que a ampla instrução probatória — perícia psicológica ou biopsicossocial (art. 5º da Lei 12.318/2010) e exame técnico equivalente da alegação de abuso sexual — fosse efetivamente realizada antes de qualquer providência sancionatória sob o art. 6º da Lei 12.318/2010 (em especial a alteração ou inversão de guarda). Os números dos autos nas instâncias ordinárias, a data exata do julgamento e da publicação em DJe, e a composição nominal da Terceira Turma na sessão de julgamento não são verificáveis a partir das fontes secundárias consultadas (Conjur, Parental, GEMA-IBDFAM) e demandariam verificação direta no portal de jurisprudência do STJ em scon.stj.jus.br.",
   "summary": "REsp 2.108.750/GO é o pronunciamento de 2024 em que a Terceira Turma do STJ enfrenta a tensão metodológica central da jurisprudência brasileira sobre alienação parental: como deve o juízo de família proceder quando os autos contêm, simultaneamente, alegação de conduta alienadora por um dos genitores (Lei 12.318/2010) e alegação de abuso sexual contra a criança imputada ao outro genitor (ECA — Lei 8.069/1990; Convenção sobre os Direitos da Criança, art. 19). A Turma anula atos processuais das instâncias ordinárias por insuficiência de instrução probatória, fixando a doutrina da 'cautela probatória intensificada' do art. 5º da Lei 12.318/2010 lido em chave de simetria recíproca: nenhum dos dois rótulos — alienação parental ou abuso sexual — pode dispensar a perícia psicológica ou biopsicossocial nem suprir a ampla instrução probatória, especialmente quando a sanção pretendida é a alteração ou inversão de guarda (art. 6º, V, da Lei 12.318/2010). O precedente articula-se com REsp 1.859.228/SP (Rel. Min. Nancy Andrighi) na construção da doutrina da 'não-automaticidade' do STJ em alienação parental e é decidido no exato ano em que a Câmara dos Deputados, pela Comissão de Constituição e Justiça (3 dez. 2025), aprovou o PL 1.372/2023 que pretende a revogação integral da Lei 12.318/2010.",
   "holding": "Em recurso especial de família que envolve alegações recíprocas de alienação parental (Lei nº 12.318/2010) e de abuso sexual contra criança ou adolescente (ECA — Lei nº 8.069/1990; Convenção sobre os Direitos da Criança), a cautela probatória do STJ se intensifica em proporção à gravidade da sanção pretendida sob o art. 6º da Lei 12.318/2010 — em particular a alteração ou inversão de guarda do art. 6º, V. A perícia psicológica ou biopsicossocial prevista no art. 5º da Lei 12.318/2010 não é prova absoluta, mas sua dispensa só se justifica quando o conjunto probatório for excepcionalmente robusto; tratando-se simultaneamente de alegação de abuso sexual, exige-se ademais o exame técnico equivalente exigido pela legislação protetiva da criança. Atos processuais praticados pelas instâncias ordinárias sem essa ampla instrução probatória devem ser anulados, sob pena de gerar dano irreversível ao desenvolvimento da criança. A doutrina é simétrica: nem o rótulo de alienação parental nem o de abuso sexual pode substituir o dever de instrução probatória; ambos exigem demonstração técnica e fática antes da aplicação das sanções mais disruptivas.",
-  "verbatim_quotes": [
-    {
-      "paragraph": "Ratio decidendi — cautela probatória intensificada (reportado por Conjur, 2 jan. 2026)",
-      "language": "pt",
-      "text": "A cautela probatória do STJ se intensifica quando o debate envolve a aplicação das sanções previstas na Lei de Alienação Parental, especialmente a alteração de guarda.",
-      "translation_en": "The STJ's evidentiary caution intensifies when the debate involves the application of the sanctions provided for in the Parental Alienation Law, especially the change of custody.",
-      "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
-    },
-    {
-      "paragraph": "Ratio decidendi — perícia não é prova absoluta mas sua dispensa exige conjunto probatório excepcionalmente robusto (reportado por Conjur, 2 jan. 2026)",
-      "language": "pt",
-      "text": "Embora a corte reconheça que o exame pericial não é prova absoluta, a jurisprudência indica que a sua dispensa só se justifica quando o conjunto probatório é excepcionalmente robusto.",
-      "translation_en": "Although the Court recognises that expert examination is not absolute proof, the jurisprudence indicates that its waiver is only justified when the body of evidence is exceptionally robust.",
-      "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
-    },
-    {
-      "paragraph": "Síntese doutrinária extraída do acórdão pela imprensa jurídica — dano irreversível em decisões precipitadas sem suporte técnico (reportado por Conjur, 2 jan. 2026)",
-      "language": "pt",
-      "text": "Decisões precipitadas, sem suficiente suporte técnico, podem gerar dano irreversível ao desenvolvimento da criança.",
-      "translation_en": "Hasty decisions, without sufficient technical support, can generate irreversible damage to the development of the child.",
-      "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
-    }
-  ],
+  "verbatim_quotes": [],
   "outcome": "Recurso especial provido para anular atos processuais praticados nas instâncias ordinárias por insuficiência de instrução probatória, com determinação de retorno dos autos ao juízo de origem (Vara de Família/GO) para que se proceda à ampla instrução probatória — perícia psicológica ou biopsicossocial nos termos do art. 5º da Lei 12.318/2010 e exame técnico equivalente da alegação de abuso sexual no marco do ECA — antes de qualquer aplicação das sanções do art. 6º da Lei 12.318/2010, em especial a alteração ou inversão de guarda do art. 6º, V. Anonimização das partes conforme art. 247 do ECA, art. 189, II, do CPC/2015 e art. 14 da LGPD (Lei nº 13.709/2018). Dispositivo e termos exatos do P.Q.M. não verificáveis a partir das fontes secundárias consultadas; recomenda-se verificação direta no portal de jurisprudência do STJ.",
   "comparative_jurisprudence": [
     {
@@ -255,9 +252,12 @@
     "CONTRIBUIÇÃO METODOLÓGICA ORIGINAL: o ponto sistemicamente importante de REsp 2.108.750/GO — e a razão de sua catalogação como precedente comparativo — é a simetria recíproca: a Turma exige instrução probatória autônoma tanto para a alegação de alienação parental quanto para a alegação de abuso sexual, sem hierarquizar uma sobre a outra. Esta simetria é o que aproxima a resposta brasileira da literatura crítica internacional (Joan Meier nos EUA, Adrienne Barnett na Inglaterra, rede PROCHILD na UE), ainda que o STJ a alcance por via processual e não por via de revisão substantiva do conceito.",
     "CONTEXTO POLÍTICO-LEGISLATIVO: REsp 2.108.750/GO é decidido no mesmo ano em que o PL 1.372/2023 (revogação integral da Lei 12.318/2010) ganha tração na Câmara dos Deputados — aprovado pela CCJ em 3 dez. 2025 por 37 a 28 votos. O Conselho Nacional de Direitos Humanos, o Conselho Nacional de Saúde e a ONU recomendaram a revogação com base em fundamentação substantivamente análoga à preocupação que a Terceira Turma endereça por via processual.",
     "CROSS-LINK INSTITUCIONAL: as referências a practitioner:br.cfp (Conselho Federal de Psicologia — Nota Técnica nº 4/2022/GTEC/CG) e practitioner:br.cfess (Conselho Federal de Serviço Social — Nota Técnica conjunta de dez. 2022) integram o diretório institucional brasileiro de psicólogos e assistentes sociais (BR therapists v2) e devem ser lidas como o equivalente institucional, em sede de classes profissionais regulamentadas, do que o STJ realiza em sede jurisdicional: limitar o uso processual do enquadramento de alienação parental quando houver alegação concorrente de violência intrafamiliar.",
-    "ECLI / CITAÇÃO NEUTRA: o sistema brasileiro de jurisprudência do STJ não atribui formalmente um ECLI; a citação canônica é 'STJ, REsp 2.108.750/GO, 3ª Turma, 2024' até que a data exata e o Ministro Relator sejam verificados em fonte primária."
+    "ECLI / CITAÇÃO NEUTRA: o sistema brasileiro de jurisprudência do STJ não atribui formalmente um ECLI; a citação canônica é 'STJ, REsp 2.108.750/GO, 3ª Turma, 2024' até que a data exata e o Ministro Relator sejam verificados em fonte primária.",
+    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All three ## Verbatim entries are secondary Portuguese summaries attributed to Conjur ('reportado por Conjur, 2 jan. 2026') with unverified exact judgment date and Relator."
   ],
   "word_count": 2480,
   "author": "Alan Markson",
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "verification_status": "quarantined_unverified_verbatim",
+  "quarantined_verbatim_at": "2027-01-01"
 }

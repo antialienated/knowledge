@@ -28,72 +28,6 @@ I genitori si separarono consensualmente con omologa del 6 febbraio 2019, con af
 
 Il giudice di merito non può fondare un provvedimento di affidamento sulla diagnosi peritale di una patologia o di un costrutto personologico (PAS, MMS o equivalenti, ivi inclusi parafrasi lessicali quali 'processo progressivo e cronico di denigrazione e delegittimazione della figura paterna', 'funzionamento personologico simbiotico'), anche se la patologia fosse scientificamente indiscussa, e a maggior ragione se dubbia: deve invece accertare in fatto i comportamenti pregiudizievoli con i comuni mezzi di prova tipici e specifici della materia, incluse le presunzioni (Cass. 13217/2021; Cass. 9691/2022; Cass. 3576/2024). Specularmente, di fronte ad allegazioni di violenza domestica e assistita corroborate da elementi indizianti, il giudice civile non può ritenere il dato dispositivamente neutralizzato dalla sola archiviazione del procedimento penale: gli obblighi di valutazione e protezione discendenti dalla Convenzione di Istanbul (artt. 3, 26, 31, 32, 48) e dalla giurisprudenza CEDU (Talpis; I.M. e altri; Errico; A.S. e M.S.; Landini; Piazzi; Lombardo) impongono un autonomo screening della violenza, che non può essere supplito né eluso dall'adesione a una diagnosi PA-orientata. Ancora: l'ascolto del minore ultradodicenne (e dell'infradodicenne capace di discernimento) costituisce adempimento non delegabile al CTU e non surrogabile dalla relazione peritale, pena nullità. Il principio di diritto enunciato a § 10 dell'ordinanza è specificamente vincolato per il giudice del rinvio.
 
-## Verbatim
-
-**§ 11.4 — diagnosi vs. condotta** (it):
-
-> Non è infatti ammissibile far discendere dalla diagnosi di una patologia, anche se scientificamente indiscussa e a maggior ragione se dubbia, una presunzione di colpevolezza o di inadeguatezza al ruolo di genitore, scissa dalla valutazione in fatto dei comportamenti. Nel processo si giudicano i fatti e i comportamenti…
-
-*Translation:* It is not in fact permissible to derive from the diagnosis of a pathology — even if scientifically undisputed, and all the more so if doubtful — a presumption of guilt or of inadequacy in the parental role, divorced from the factual evaluation of conduct. In legal proceedings what is judged is facts and conduct…
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 11.3 — string-cite della linea apicale 13217 + 9691 + 3576** (it):
-
-> … il giudice è tenuto ad accertare la veridicità [dei] comportamenti pregiudizievoli per il minore, utilizzando i comuni mezzi di prova, tipici e specifici della materia, incluse le presunzioni, ed a motivare adeguatamente, senza che sia decisivo il giudizio astratto sulla validità o invalidità scientifica della patologia diagnosticata (Cass. n. 13217 del 17/05/2021; Cass. n. 9691 del 24/03/2022; Cass. n. 3576 dell'08/02/2024).
-
-*Translation:* …the judge is required to ascertain the truthfulness of [conduct] prejudicial to the minor, using the common means of evidence typical and specific to the matter, including presumptions, and to motivate adequately, without the abstract judgment on the scientific validity or invalidity of the diagnosed pathology being decisive (Cass. no. 13217 of 17/05/2021; Cass. no. 9691 of 24/03/2022; Cass. no. 3576 of 08/02/2024).
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 11.2 — non riconoscimento scientifico maggioritario e nota Ministero della Salute 29.05.2020** (it):
-
-> … determinate diagnosi non sono riconosciute dalla maggioranza della comunità scientifica …
-
-*Translation:* …certain diagnoses are not recognised by the majority of the scientific community…
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 11 (sintesi del decreto della Corte d'Appello di Bologna riprodotta in motivazione)** (it):
-
-> il rifiuto verso il padre, emerso solo dopo la separazione, dipende non già da 'un traumatismo interpersonale riconducibile a comportamenti impropri o violenti paterni' ma da un 'processo progressivo e cronico di denigrazione e delegittimazione della figura paterna'
-
-*Translation:* the rejection of the father, having emerged only after the separation, depends not on 'an interpersonal trauma attributable to improper or violent paternal conduct' but on a 'progressive and chronic process of denigration and delegitimisation of the paternal figure'
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 11 (descrizione personologica materna riprodotta in motivazione)** (it):
-
-> presenta un funzionamento personologico che favorisce legami simbiotici… in cui il diverso viene escluso e ostracizzato
-
-*Translation:* she presents a personological functioning that favours symbiotic bonds… in which what is different is excluded and ostracised
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 17 — divieto di presunzione contro chi denuncia PA + speculare cautela** (it):
-
-> meno ancora si deve presumere che ogniqualvolta un genitore ostacoli i contatti tra i figli e l'altro genitore e questi denunci la cd. PAS, lo faccia per occultare le proprie responsabilità in ordine alle violenze agite sul partner.
-
-*Translation:* still less must it be presumed that whenever one parent obstructs contact between the children and the other parent and the other denounces so-called PAS, that they do so to conceal their own responsibility for violence committed against the partner.
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**§ 17 — speculare cautela sulle allegazioni strumentali di violenza** (it):
-
-> … non si può e non si deve consentire che un'allegazione di violenza domestica infondata o peggio strumentale possa essere utilizzata per contrastare il diritto dei figli di mantenere armoniosi ed equilibrati i rapporti con entrambi i genitori…
-
-*Translation:* …it cannot and must not be permitted that an unfounded or, worse, instrumental allegation of domestic violence be used to obstruct the children's right to maintain harmonious and balanced relationships with both parents…
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
-**Sintesi della motivazione della Corte d'Appello di Bologna che la Cassazione qualifica come 'erronea'** (it):
-
-> [le denunce penali] non hanno diretta rilevanza in questa sede
-
-*Translation:* [the criminal complaints] have no direct relevance in this venue
-
-<https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf>
-
 ## Outcome
 
 Cassa con rinvio. La Sez. I accoglie in parte i primi due motivi, dichiara assorbito il terzo, cassa il decreto della Corte d'Appello di Bologna n. 1141/2024 del 21 maggio 2024 e rinvia la causa alla Corte d'Appello di Bologna in diversa composizione, con espresso obbligo per il giudice del rinvio di attenersi ai principi enunciati ai paragrafi 10, 12, 12.1, 18, 18.1 e 18.2 dell'ordinanza. Anonimizzazione disposta ex D.Lgs. 30 giugno 2003 n. 196, art. 52.
@@ -179,6 +113,7 @@ Cassa con rinvio. La Sez. I accoglie in parte i primi due motivi, dichiara assor
 - NON VERIFICABILE DA FONTE PRIMARIA: l'identità nominale dei genitori e dei minori è coperta dall'anonimizzazione disposta nel dispositivo ex art. 52 D.Lgs. 196/2003; le iniziali Ri.El., Mo.Ma., Mo.Lo., Mo.Ja. sono quelle pubblicate nel testo del provvedimento secondo la convenzione delle 'iniziali doppie' della Cassazione civile.
 - POSIZIONE NELLA TRIADE: Cass. 4595/2025 chiude la triade apicale italiana 13217/2021 → 9691/2022 → 4595/2025 (con pronuncia ponte 3576/2024). Specifico contributo proprio di 4595/2025: (a) applica la ratio della linea a un caso in cui la sigla 'PAS' non è pronunciata dal CTU né dalla Corte d'Appello (è il calco lessicale del costrutto a sorreggere il decreto); (b) ancora la critica metodologica alla diagnosi-senza-condotta al dovere CEDU–Istanbul Convention di screening autonomo della violenza domestica; (c) consolida la non delegabilità dell'ascolto del minore al CTU, con principio di diritto vincolante per il giudice del rinvio; (d) recepisce esplicitamente la nota Ministero Salute 29.05.2020 in motivazione (passaggio assente in 9691/2022).
 - RICEZIONE CLINICO-FORENSE CRITICA: Mazzeo, Manotti e la rete CISMAI hanno utilizzato Cass. 4595/2025 come avallo apicale del proprio posizionamento metodologico critico-PA. La letteratura clinico-forense pro-PA italiana (cfr. Centro Studi Livatino, Pingitore in alcune annotazioni — qui usato come fonte primaria della cronologia dei commenti, NON come avallo della posizione editoriale AntiAlienate) ha invece letto 4595/2025 in modo più contenuto, enfatizzando il bilanciamento del § 17 (divieto speculare di presumere strumentalità delle allegazioni PA quando provengono dal genitore violento).
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All verbatim quotes link to a private newsletter PDF (ecnews.it) plus portal-root-only https://www.cortedicassazione.it/.
 
 *Author: Alan Markson.*
 

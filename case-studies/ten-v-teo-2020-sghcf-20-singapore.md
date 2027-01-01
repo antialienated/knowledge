@@ -23,80 +23,6 @@ Divorce proceedings commenced 2012. First custody order May 2013 (joint custody,
 
 Where a parent with care-and-control engages in excessive gatekeeping or alienating behaviour, the law expects that parent to cease such behaviour and to support the reunification efforts so far as he or she can; the law does not, however, force children to love a parent. The children's stated views may not reflect authentic perspectives where they have been influenced by a parental figure over a sustained period, and counsellor reports prepared for litigation must be viewed cautiously. Sole custody is reserved for exceptional circumstances (CX v CY [2005] 3 SLR(R) 690 applied); acrimony and even alienating conduct do not automatically displace joint custody, and where alienation has hardened over years a forced transfer of care or forced contact may cause further harm and is not in the children's best interests. The section 68 Women's Charter duty to maintain children does not vary based on access or personal relationship.
 
-## Verbatim
-
-**37** (en):
-
-> I found it likely that there was excessive gatekeeping or alienating behaviour by the Father, through conduct arising whether intentionally or unintentionally from his words and acts.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**37** (en):
-
-> framed in an unbalanced manner
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**43** (en):
-
-> The Father repeatedly defied orders for supervised visitation or access by claiming that the Children were resistant.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**43** (en):
-
-> It was, and remains, the responsibility of the Father as the parent with care and control, to facilitate the reunion between the Children and the Mother. The law does not 'force' children to love a parent... The law does, however, expect a parent not to engage in alienating behaviour, and to support the reunification efforts as far as he or she can.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**43** (en):
-
-> Here, the Father did not merely fail to be facilitative, the reports and evidence available on the relationship breakdown between the Mother and the Children suggested he had exhibited excessive gatekeeping or polarising conduct.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**44** (en):
-
-> Having considered the evidence available before me, I found that the Father had undermined the Children's emotional and psychological wellbeing by failing to cease this behaviour over the past years.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**48** (en):
-
-> An order for sole custody of a child is only made in exceptional circumstances, such as where one parent physically, sexually, or emotionally abuses the child. Acrimony alone is not sufficient to justify a sole custody order.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**50** (en):
-
-> Generally, an order for sole custody would have the consequence of depriving children of the guidance and input of the non-custody parent in major issues affecting their upbringing — as such, it should not be made too readily.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**56** (en):
-
-> I found that the best interests of the Children required the Mother to cease direct contact with them until they were ready and willing to meet her. This would be painful for the Mother, but I was of the opinion that pushing the Children to connect with the Mother now might cause a further deterioration of whatever remained of their relationship with her.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**63** (en):
-
-> I assured the Mother that this was a sum that the Children would require for their basic necessities each month in any event, including their school fees, food and daily expenses.
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**65** (en):
-
-> it was time for litigation to conclude, for the Children's sake
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
-**66** (en):
-
-> in time, the Children will rediscover their relationship with the Mother
-
-<https://www.elitigation.sg/gd/s/2020_SGHCF_20>
-
 ## Outcome
 
 Both cross-appeals dismissed on the principal points. Joint custody maintained; care-and-control remained with the Father; the Father empowered to make the final decision where parents could not agree. Direct contact between Mother and children suspended until the children are ready and willing to meet the Mother. The Father's application that the Mother be psychiatrically assessed before contact was rejected. Overseas travel: Father may take the children abroad for up to one month at a time on one week's notice to the Mother (upward variation from the 24-hour interim arrangement); school trips permitted on prompt notification; Father to hold the children's passports and birth certificates. Maintenance: Mother to pay S$1,500 per month for both children (substantially below the Father's claim of S$3,761.35). No further review hearings fixed.
@@ -123,7 +49,7 @@ Both cross-appeals dismissed on the principal points. Joint custody maintained; 
 - Singapore High Court (Family Division) (2025) — [2025] SGHCF 12 — <https://www.elitigation.sg/gd/gd/2025_SGHCF_12/pdf>
   - Subsequent SGHCF decision citing the TEN v TEO framework on alienating behaviour and excessive gatekeeping in a contested custody matter.
 - Singapore Law Watch / Singapore Academy of Law (2021) — Commentary collection on parental-alienation and gatekeeping doctrine — <https://www.singaporelawwatch.sg/>
-  - Singapore Law Watch (SAL) commentary collection treating TEN v TEO as the doctrinal anchor for 'alienating behaviour' analysis in the Singapore family bar; discrete article URL to be confirmed from SAL/LawNet archives.
+  - Singapore Law Watch (SAL) commentary collection treating TEN v TEO as the doctrinal anchor for 'alienating behaviour' analysis in the Singapore family bar; discrete article URL not independently verified from primary text from SAL/LawNet archives.
 
 ## See also
 
@@ -165,6 +91,7 @@ Both cross-appeals dismissed on the principal points. Joint custody maintained; 
 - The practitioner cross-link 'practitioner:sg.aware' anchors the Singapore therapists v2 critique held in the AntiAlienate practitioner directory; the discrete practitioner record is maintained separately.
 - Subsequent reception entries [2024] SGCA 1 and [2025] SGHCF 12 are cited from the AntiAlienate source MD; the discrete paragraphs in which those judgments cite TEN v TEO are flagged for in-text page-pin confirmation at publication time.
 - Earlier directions hearings on 6 March 2019 and 21 October 2019 and the final hearing on 15 July 2020 are taken from the procedural history as set out in the published judgment; the 23 November 2020 hand-down is the decision_date used here.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official Singapore eLitigation URL returned HTTP 403 Forbidden (not bypassed); verbatim excerpts could not be independently re-verified via HTTP 200.
 
 *Author: Alan Markson.*
 

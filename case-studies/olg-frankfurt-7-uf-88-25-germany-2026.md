@@ -20,24 +20,6 @@ Sorge-und-Umgangs-Verfahren before an unnamed Familiengericht (Amtsgericht) with
 
 A Sachverständigengutachten whose central reasoning rests on PAS or Eltern-Kind-Entfremdung as a construct is nicht tragfähig as a basis for residence- or contact-altering family-court orders. A child's refusal of contact with one parent cannot be inferred pauschal to be manipulation by the other parent; multi-factorial causal analysis is required. Sibling differentiation must be preserved. Repeated-appointment evaluators must meet the BRAK/DFGT *Mindestanforderungen* 3. Aufl. 2025 standard (Approbation, forensic Fachkunde, Methodentransparenz) in addition to the BVerfG-derived prohibition on PAS as construct.
 
-## Verbatim
-
-**Leitsatz** (de):
-
-> Verweigert ein Kind den Umgang mit einem Elternteil, kann das nicht pauschal darauf zurückgeführt werden, dass der Elternteil, bei dem das Kind wohnt, das Kind manipuliert.
-
-*Translation:* If a child refuses contact with one parent, that cannot be inferred wholesale to be manipulation by the parent with whom the child resides.
-
-<https://www.olg-frankfurt.justiz.hessen.de/presse/pressemitteilungen>
-
-**Pressemitteilung 03/2026** (de):
-
-> Ein auf das Konzept des sogenannten Parental Alienation Syndrom (PAS) gestütztes Gutachten ist als Grundlage einer kindeswohlorientierten Entscheidung nicht tragfähig; der dem PAS-Konstrukt zugrunde liegende Zirkelschluss ist methodisch untauglich.
-
-*Translation:* A Gutachten based on the so-called Parental Alienation Syndrome (PAS) construct is not a sound basis for a child-welfare-oriented decision; the circular reasoning underlying the PAS construct is methodologically unsuitable.
-
-<https://www.olg-frankfurt.justiz.hessen.de/presse/pressemitteilungen>
-
 ## Outcome
 
 AG-Anordnung der Aufenthaltswechsel zum Vater aufgehoben; alleinige elterliche Sorge einschließlich Aufenthaltsbestimmungsrecht auf die Mutter übertragen; Beschluss nicht anfechtbar.
@@ -84,6 +66,7 @@ AG-Anordnung der Aufenthaltswechsel zum Vater aufgehoben; alleinige elterliche S
 - Explicit cross-reference to BVerfG Rn. 34 in the Beschluss text cannot be confirmed without the Volltext; the cite is reconstructed from PM language echoing the BVerfG holding.
 - No NJW / NZFam / FamRZ Anmerkung located at time of writing (early Jan 2026 decision).
 - Any Folgeentscheidungen (other OLGe applying it) and any BPtK / DFGT statement applying the Mindestanforderungen are flagged as forward-looking research.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Verbatim quotes link only to OLG Frankfurt press-release index page (not a specific judgment/press-release permalink); full court decision text not independently retrieved via HTTP 200.
 
 *Author: Alan Markson.*
 

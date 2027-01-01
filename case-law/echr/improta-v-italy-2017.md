@@ -77,7 +77,7 @@ Improta is the doctrinal anchor for the delay-itself-as-violation argument that 
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-173289
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-173368
 
 ## Related entries
 

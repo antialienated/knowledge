@@ -199,6 +199,17 @@ class TestManifestExclusionsAndInclusions(unittest.TestCase):
         self.assertEqual(res_strict.returncode, 1)
         self.assertIn("FAIL", res_strict.stdout)
 
+        # Step 3 guard: bin/aa-build validate must also fail on active placeholder verbatim_quotes
+        res_val_fail = run_build(self.tmp, "validate")
+        self.assertEqual(res_val_fail.returncode, 1)
+        self.assertIn("placeholder text in active verbatim_quotes", res_val_fail.stderr)
+
+        # Quarantining the entry clears the active validate gate
+        data["status"] = "quarantined"
+        cs_path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        res_val_ok = run_build(self.tmp, "validate")
+        self.assertEqual(res_val_ok.returncode, 0, res_val_ok.stderr + res_val_ok.stdout)
+
 
 class TestLiveRepoCanonicalContract(unittest.TestCase):
     """Verify the actual antialienated/knowledge repository satisfies Step 2 invariants."""
@@ -227,10 +238,21 @@ class TestLiveRepoCanonicalContract(unittest.TestCase):
         ):
             self.assertIn(slug, cs_slugs)
 
-        # Verify case-law count matches index.json
+        # Verify quarantined a-v-b-2026-scc-online-del-276 is excluded from live index & manifest
+        self.assertNotIn("a-v-b-2026-scc-online-del-276", cs_slugs)
+        self.assertNotIn("a-v-b-2026-scc-online-del-276", manifest_path.read_text(encoding="utf-8"))
+
+        # Verify case-law count matches index.json and ECHR consolidation (81 jurisdictions)
         cl_index = json.loads((REPO_ROOT / "case-law" / "index.json").read_text(encoding="utf-8"))
         self.assertEqual(m["counts"]["case_law"], cl_index["count"])
-        self.assertEqual(len(cl_index["jurisdictions"]), 82)
+        self.assertEqual(len(cl_index["jurisdictions"]), 81)
+        echr_slugs = {e["slug"] for e in cl_index["jurisdictions"]["echr"]}
+        self.assertIn("pisica-v-moldova-2019", echr_slugs)
+        self.assertIn("zj-v-lithuania-2014", echr_slugs)
+        self.assertIn("pedersen-and-others-v-norway-2020", echr_slugs)
+        self.assertNotIn("pisica-v-moldova-2024", echr_slugs)
+        self.assertNotIn("zj-v-lithuania-2022", echr_slugs)
+        self.assertNotIn("european-court-of-human-rights", cl_index["jurisdictions"])
 
     def test_tier1_assets_and_zero_bloat(self) -> None:
         for req in ("LICENSE", "LICENSE-DATA", "ARCHITECTURE.md", "CONTRIBUTING.md", "mkdocs.yml"):

@@ -10,18 +10,30 @@
   "court": "Supreme Court of Appeal of South Africa",
   "panel": "Supreme Court of Appeal — three or five-judge composition typical SCA appellate jurisdiction",
   "judges": [
-    {"name": "Supreme Court of Appeal panel — composition per SCA published roster", "role": "Justices of the Supreme Court of Appeal", "url": "https://www.supremecourtofappeal.org.za/"}
+    {
+      "name": "Supreme Court of Appeal panel — composition per SCA published roster",
+      "role": "Justices of the Supreme Court of Appeal",
+      "url": "https://www.supremecourtofappeal.org.za/"
+    }
   ],
   "parties": {
     "applicant": "ZDE (appellant — anonymised per SA family-law convention)",
     "respondent": "CE (respondent — anonymised per SA family-law convention)",
     "children": [
-      {"anonym": "minor child", "sex": "not_stated", "notes": "Subject child of the custody / parental-responsibility dispute; identity protected per SA family-law anonymisation convention. The Division Bench characterisation of sustained alienating conduct preserved."}
+      {
+        "anonym": "minor child",
+        "sex": "not_stated",
+        "notes": "Subject child of the custody / parental-responsibility dispute; identity protected per SA family-law anonymisation convention. The Division Bench characterisation of sustained alienating conduct preserved."
+      }
     ]
   },
   "counsel": [],
   "experts": [
-    {"name": "HPCSA-registered forensic psychologist (named on record per SA convention preserving expert accountability)", "field": "forensic psychology — court-appointed assessor in SA family-court proceedings", "instructed_by": "Court / parties under Children's Act 38/2005 + Mediation in Certain Divorce Matters Act 24/1987 Family Advocate referral framework"}
+    {
+      "name": "HPCSA-registered forensic psychologist (named on record per SA convention preserving expert accountability)",
+      "field": "forensic psychology — court-appointed assessor in SA family-court proceedings",
+      "instructed_by": "Court / parties under Children's Act 38/2005 + Mediation in Certain Divorce Matters Act 24/1987 Family Advocate referral framework"
+    }
   ],
   "procedural_history": "ZDE v CE [2024] ZASCA 159 reaches the Supreme Court of Appeal on appeal from a provincial-division High Court family-law decision. The case follows the T.L.D v B.G [2023] ZAGPJHC 801 (Adams J, Gauteng Local Division Johannesburg, 13 July 2023) High Court line crystallising parental alienation as a clinically and judicially recognised phenomenon in South African family-law jurisprudence. ZDE v CE consolidates the SA apex-appellate engagement with PA-construct adjacent reasoning at SCA level, providing the South African SCA's principal apex-appellate authority on alienating-conduct findings within the Children's Act 38/2005 best-interests framework.",
   "summary": "ZDE v CE [2024] ZASCA 159 is the Supreme Court of Appeal of South Africa apex-appellate engagement with parental-alienation-adjacent reasoning in the post-T.L.D v B.G [2023] ZAGPJHC 801 line. The decision operates at SCA level above the provincial-division High Court precedent established by Adams J in TLD v BG, providing the South African apex-appellate consolidation of substantive PA-recognition under Children's Act 38/2005 s.7 best-interests factors. The decision sits alongside other Anglo-Saxon and continental apex recognition decisions (England Re Y EWFC 38 + Singapore TEN v TEO SGHCF 20 + India Vivek Singh 2017 SC + Delhi HC binomial ABC v XYZ / A v B) as part of the global apex recognition cluster of the early-2020s. South African doctrine combines apex-court recognition with HPCSA 4-category statutory psychology regulation + 2021 Martalas-chair SA Standards of Practice for Forensic Assessments evaluator-quality anchor.",
@@ -117,6 +129,9 @@
     "Party identity protected per SA family-law anonymisation convention (ZDE / CE initials per SA SCA convention).",
     "SA convention preserves NAMED HPCSA-registered forensic-psychology expert accountability while protecting child identity — distinctive SA pattern within the corpus (see evidence:anonymisation-conventions-across-jurisdictions structural_finding 3).",
     "Sources: SAFLII for SCA case-law + gov.za for Children's Act 38/2005 + Constitution s.28(2) + HPCSA for psychology regulator.",
-    "Cross-link to T.L.D v B.G case study preserved in comparative_jurisprudence as foundational provincial-division authority."
-  ]
+    "Cross-link to T.L.D v B.G case study preserved in comparative_jurisprudence as foundational provincial-division authority.",
+    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); SAFLII returned HTTP 403 Forbidden (not bypassed)."
+  ],
+  "verification_status": "quarantined_unverified_verbatim",
+  "quarantined_verbatim_at": "2027-01-01"
 }

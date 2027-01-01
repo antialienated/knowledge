@@ -98,7 +98,7 @@ Sample Irish motion language:
 ## Related entries
 
 - [case-law/united-kingdom/re-c-2023-ewhc-345-fam.md](../united-kingdom/re-c-2023-ewhc-345-fam.md)
-- [case-law/echr/pisica-v-moldova-2024.md](../echr/pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](../echr/pisica-v-moldova-2019.md)
 - [case-law/echr/improta-v-italy-2017.md](../echr/improta-v-italy-2017.md)
 - [statutes/brussels-iib-2019-1111.md](../../statutes/brussels-iib-2019-1111.md)
 - [case-law/belgium/penal-code-art-432.md](../belgium/penal-code-art-432.md)

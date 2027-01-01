@@ -116,7 +116,7 @@ Netherlands ratified Hague 1980 in 1990. Dutch Central Authority (Centrale Autor
 - [case-law/belgium/penal-code-art-432.md](../belgium/penal-code-art-432.md)
 - [case-law/germany/bgh-xii-zb-565-2018.md](../germany/bgh-xii-zb-565-2018.md)
 - [statutes/brussels-iib-2019-1111.md](../../statutes/brussels-iib-2019-1111.md)
-- [case-law/echr/pisica-v-moldova-2024.md](../echr/pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](../echr/pisica-v-moldova-2019.md)
 
 ## Disclaimer
 

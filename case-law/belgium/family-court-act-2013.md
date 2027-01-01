@@ -81,7 +81,7 @@ The Belgian PA stack is now complete:
 | **Grandparent contact right** | [Civil Code Art. 375bis](./civil-code-art-375bis-grandparents.md) |
 | **Criminal enforcement** | [Penal Code Art. 432](./penal-code-art-432.md) |
 | **EU cross-border** | [Brussels IIb](../../statutes/brussels-iib-2019-1111.md) |
-| **ECHR Article 8** | [Pisică v Moldova 2024](../echr/pisica-v-moldova-2024.md) + 10 other Article 8 cases |
+| **ECHR Article 8** | [Pisică v Moldova 2024](../echr/pisica-v-moldova-2019.md) + 10 other Article 8 cases |
 
 ## Citing posts
 
@@ -104,7 +104,7 @@ The Belgian PA stack is now complete:
 - [case-law/belgium/penal-code-art-432.md](./penal-code-art-432.md)
 - [case-law/netherlands/burgerlijk-wetboek-boek-1-omgangsregeling.md](../netherlands/burgerlijk-wetboek-boek-1-omgangsregeling.md) — Benelux cross-border context
 - [statutes/brussels-iib-2019-1111.md](../../statutes/brussels-iib-2019-1111.md)
-- [case-law/echr/pisica-v-moldova-2024.md](../echr/pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](../echr/pisica-v-moldova-2019.md)
 
 ## Disclaimer
 

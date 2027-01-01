@@ -68,7 +68,7 @@ Sample motion language:
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-107774
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-107719
 
 ## Related entries
 

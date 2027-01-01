@@ -1,5 +1,8 @@
 ---
-jurisdiction: Council of Europe (ECHR) — binding on 46 Member States
+jurisdiction: echr
+decision_date: "2000-01-25"
+verification_status: verified_primary
+last_reviewed: "2027-01-01"
 binding_on: All Member State courts as interpretive authority; Romania as respondent
 citation_strength: Foundational pre-Improta ruling (most-cited Art. 8 contact case from the 2000s)
 location_tags: [echr, council-of-europe, romania, hague-1980, landmark]

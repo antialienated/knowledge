@@ -2,24 +2,8 @@
   "schema": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
   "type": "case-study",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-01T17:49:32Z",
+  "generated": "2027-01-01T18:02:55Z",
   "cases": [
-    {
-      "path": "case-studies/a-v-b-2026-scc-online-del-276.json",
-      "json_url": "https://knowledge.antialienate.com/case-studies/a-v-b-2026-scc-online-del-276.json",
-      "md_url": null,
-      "html_url": "https://knowledge.antialienate.com/case-studies/a-v-b-2026-scc-online-del-276/",
-      "slug": "a-v-b-2026-scc-online-del-276",
-      "caption": "A v B, 2026 SCC OnLine Del 276",
-      "ecli": null,
-      "neutral_citation": "2026 SCC OnLine Del 276",
-      "jurisdiction_code": "IN",
-      "decision_date": "2026-02-01",
-      "court": "High Court of Delhi (Division Bench)",
-      "schema_version": "1.0",
-      "references_count": 5,
-      "sources_count": 4
-    },
     {
       "path": "case-studies/abc-v-xyz-2023-scc-online-del-6099.json",
       "json_url": "https://knowledge.antialienate.com/case-studies/abc-v-xyz-2023-scc-online-del-6099.json",
@@ -190,8 +174,8 @@
       "ecli": null,
       "neutral_citation": "[2024] FedCFamC1F 896",
       "jurisdiction_code": "AU",
-      "decision_date": "2024-10-31",
-      "court": "Federal Circuit and Family Court of Australia (Division 1)",
+      "decision_date": "2024-12-19",
+      "court": "Federal Circuit and Family Court of Australia (Division 1) — File No. SYC 1811 of 2023",
       "schema_version": "1.0",
       "references_count": 6,
       "sources_count": 13
@@ -235,14 +219,14 @@
       "html_url": "https://knowledge.antialienate.com/case-studies/improta-v-italy-echr-66396-14-2017/",
       "slug": "improta-v-italy-echr-66396-14-2017",
       "caption": "Improta v. Italy, no. 66396/14",
-      "ecli": null,
+      "ecli": "ECLI:CE:ECHR:2017:0504JUD006639614",
       "neutral_citation": null,
       "jurisdiction_code": "INT",
       "decision_date": "2017-05-04",
       "court": "European Court of Human Rights (Section)",
       "schema_version": "1.0",
       "references_count": 5,
-      "sources_count": 9
+      "sources_count": 10
     },
     {
       "path": "case-studies/in-re-marriage-of-humphries-2024-coa-92.json",
@@ -255,10 +239,10 @@
       "neutral_citation": "2024 COA 92",
       "jurisdiction_code": "US",
       "decision_date": "2024-08-15",
-      "court": "Colorado Court of Appeals (Division V)",
+      "court": "Colorado Court of Appeals, Division V (Court of Appeals No. 22CA1327; on appeal from San Miguel County District Court No. 10DR38, Hon. Mary E. Deganhart, Judge)",
       "schema_version": "1.0",
       "references_count": 7,
-      "sources_count": 10
+      "sources_count": 11
     },
     {
       "path": "case-studies/lag-v-dkb-2009-ontario.json",
@@ -398,11 +382,11 @@
       "ecli": null,
       "neutral_citation": "[2026] EWFC 38",
       "jurisdiction_code": "UK-EWS",
-      "decision_date": "2026-02-10",
-      "court": "Family Court sitting in the High Court of Justice (Family Division), England and Wales",
+      "decision_date": "2026-02-20",
+      "court": "Family Court (Royal Courts of Justice, Strand, London), England and Wales — Case No. ME25P00554",
       "schema_version": "1.0",
       "references_count": 7,
-      "sources_count": 7
+      "sources_count": 6
     },
     {
       "path": "case-studies/saikosai-reiwa-2-kyo-4-2021-japan.json",
@@ -498,7 +482,7 @@
       "court": "European Court of Human Rights (First Section, Chamber)",
       "schema_version": "1.0",
       "references_count": 5,
-      "sources_count": 7
+      "sources_count": 8
     },
     {
       "path": "case-studies/sts-519-2017-spain.json",
@@ -593,7 +577,7 @@
       "decision_date": "2016-03-01",
       "court": "British Columbia Court of Appeal",
       "schema_version": "1.0",
-      "references_count": 8,
+      "references_count": 7,
       "sources_count": 4
     },
     {

@@ -17,14 +17,6 @@ Matrimonial proceedings under the Hindu Marriage Act 1955 originated at the Fami
 
 Parental alienation by the custodial parent of the child from a non-neglectful, otherwise capable parent constitutes an 'extreme act of mental cruelty' for the purposes of Hindu Marriage Act 1955 s.13(1)(ia) grounding divorce. The High Court of Delhi (Division Bench) applies the Supreme Court framing in Vivek Singh v Romani Singh (2017) 3 SCC 231 — which expressly defined 'The Parental Alienation Syndrome' — to the matrimonial-relief context, treating sustained alienating conduct as more than a custody-welfare factor: it is fault-divorce ground. The doctrinal implication: Indian law treats alienating conduct as actionable both under guardianship welfare (Vivek Singh apex frame, Guardians and Wards Act 1890 + HMGA 1956) AND under matrimonial fault (HMA s.13(1)(ia) cruelty doctrine).
 
-## Verbatim
-
-**headline characterisation reported in subsequent legal commentary (SCC Online blog 1 October 2023) of the Division Bench's holding under HMA s.13(1)(ia)** (en):
-
-> Alienation of the child from his father is an extreme act of mental cruelty
-
-<https://www.scconline.com/blog/post/2023/10/01/delhi-hc-alienation-of-the-child-from-his-father-is-an-extreme-act-of-mental-cruelty-legal-news/>
-
 ## Outcome
 
 Father's appeal allowed. Divorce granted on grounds of mental cruelty under HMA s.13(1)(ia), the substantive cruelty being characterised as the mother's sustained alienating conduct against the non-neglectful father. Establishes the Delhi High Court doctrinal line that subsequent decisions (A v B 2026 SCC OnLine Del 276; subsequent reported Delhi HC PA judgments) have followed.
@@ -66,6 +58,7 @@ Father's appeal allowed. Divorce granted on grounds of mental cruelty under HMA 
 - Sources: SCC Online blog 1.10.2023 + Delhi High Court reportable judgments archive. Verbatim full-judgment text not freely available in open sources; characterisation per SCC Online commentary.
 - Cross-link to A v B 2026 SCC OnLine Del 276 (Delhi HC custody-transfer line) preserved in subsequent_reception.
 - Asian apex recognition cluster (Vivek Singh + ABC v XYZ + TEN v TEO + H v W) cross-linked in comparative_jurisprudence.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Verbatim block relies on secondary SCC Online blog headline characterisation rather than official HTTP 200 Delhi High Court judgment PDF; editorial notes explicitly admit 'Verbatim full-judgment text not freely available in open sources'.
 
 *Author: Alan Markson.*
 

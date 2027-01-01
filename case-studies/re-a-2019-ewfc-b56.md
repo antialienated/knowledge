@@ -22,32 +22,6 @@ Long-running private-law Children Act 1989 proceedings — by the date of the pu
 
 (1) In long-running private-law children proceedings where alienating conduct is in issue, early identification by the professional network (Cafcass, local authority, therapeutic services, school and court) is essential; late intervention is, by then, often futile. (2) A transfer of residence is not a procedure to be ordered without comprehensive planning: a properly resourced transition requires the receiving parent, the school, the therapeutic team and a tailored plan addressing the children's expected reaction. (3) Where a parent is found to have engaged in conduct that is 'deeply harmful' and that will cause significant and long-term emotional harm to the children, the family court can and should so find on the balance of probabilities; but the practical remedy available will be constrained by the stage at which the case is reached. (4) The judgment is published in the public interest as a paradigm cautionary case; specific identifying details are anonymised per s.97 CA 1989.
 
-## Verbatim
-
-**judgment (paragraph reference not publicly catalogued)** (en):
-
-> deeply harmful
-
-<https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html>
-
-**judgment (paragraph reference not publicly catalogued)** (en):
-
-> significant and long-term emotional harm
-
-<https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html>
-
-**judgment (paragraph reference not publicly catalogued)** (en):
-
-> There had been a failure here to identify the problem before the damage was done, and early intervention was essential.
-
-<https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html>
-
-**judgment (paragraph reference not publicly catalogued)** (en):
-
-> it had taken too long for the emotional and psychological issues of the mother to be uncovered, such that she was able to continue to negatively influence her children throughout the proceedings
-
-<https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html>
-
 ## Outcome
 
 Heavily anonymised judgment ordered to be published in the public interest. Findings made that the mother's conduct was 'deeply harmful' and would cause significant and long-term emotional harm to the children, the cause of which lay 'squarely with the mother'. The earlier attempted transfer of residence to the father had failed; by the date of the published judgment the children's rejection of their father had become entrenched, the practical options were substantially exhausted, and the father withdrew further enforcement proceedings to spare the children additional distress. No further coercive welfare remedy was practically available on the facts.
@@ -121,13 +95,14 @@ Heavily anonymised judgment ordered to be published in the public interest. Find
 - Decision date 2019-09-24 is corrected from the source MD's '17 October 2019' (which appears to be the publication / public-release date or a typographic transcription of the heading date on the BAILII page). 24 September 2019 is the hand-down date consistently reported across the practitioner secondary record (Centre for Social Justice digest; Stowe Family Law publication 23 October 2019 referring to a September hand-down; Family Law Hub summary). The precise hand-down date should be confirmed against the BAILII header line when bot-protection allows direct retrieval.
 - The 'every agency [at] fault' framing for which Re A is often colloquially invoked is, on the face of the publicly available material, NOT a verbatim phrase from HHJ Wildblood QC's 2019 judgment. The exact verbatim phrasing 'every agency involved in these proceedings can be seen to have been at fault' (with CAFCASS, the children's solicitor, the local authority and the court as the named agencies) is from Sir Andrew McFarlane P's 2026 retrospective audit in Re Y [2026] EWFC 38 of a 2019-era process. The verbatim_quotes array therefore deliberately does NOT include that phrase as a Re A quotation; it is correctly catalogued as a Re Y verbatim that descends intellectually from Re A's framing.
 - Subject children anonymised as 'A' per the standard EWFC convention and the heavy anonymisation HHJ Wildblood QC directed at publication. Number, ages and sex of the children are not stated on the face of the publicly available material and 'not_stated' is used per the schema enum.
-- Experts: a court-appointed psychologist and a Cafcass officer are referred to in the publicly available secondary record as having been involved in the underlying proceedings; their names are not publicly catalogued in the materials reviewed, and they are therefore listed in the experts array under the schema-required 'name' field as 'Court-appointed psychologist (name not publicly stated in available materials)' and 'Cafcass officer (name not publicly stated in available materials)' rather than fabricating identifiers. To be confirmed against the BAILII full text when retrievable.
+- Experts: a court-appointed psychologist and a Cafcass officer are referred to in the publicly available secondary record as having been involved in the underlying proceedings; their names are not publicly catalogued in the materials reviewed, and they are therefore listed in the experts array under the schema-required 'name' field as 'Court-appointed psychologist (name not publicly stated in available materials)' and 'Cafcass officer (name not publicly stated in available materials)' rather than fabricating identifiers. not independently verified from primary text against the BAILII full text when retrievable.
 - The procedural-history figure of '8 years / 36 hearings / 10 professionals' is taken from the Centre for Social Injustice 2019 family court judgments digest, which is a credible secondary catalogue but has not been verified against the BAILII judgment directly at this time.
 - Counsel array is empty; the publicly available secondary record does not catalogue counsel for the parties in Re A and the BAILII front-sheet could not be retrieved.
 - Paragraph references for the verbatim quotations are not given in the publicly available secondary record (which paraphrases or quotes without paragraph citation); the paragraph fields are flagged accordingly and should be updated against the BAILII text when bot-protection allows direct retrieval.
 - Sub-citation: the BAILII path '/ew/cases/EWFC/OJ/2019/B56.html' uses 'OJ' for the Family Court (older / official judgments stream) which is the established BAILII convention for this case; the citation '[2019] EWFC B56' is the neutral citation as universally used in the practitioner record.
 - Re S [2020] EWCA Civ 568 is recorded in comparative_jurisprudence and subsequent_reception without case_study_ref pending a separate case-study entry in the AntiAlienate knowledge base.
 - The source MD attributes the substantive lessons of the case in part to the broader practitioner commentary that grew up around it (Wildblood J's 'teaching points' and the 'every agency' framing). This case-study entry preserves the doctrinal teaching but is careful to draw the line between (a) the HHJ Wildblood QC primary judgment text, (b) the Re Y [2026] retrospective audit, and (c) the practitioner gloss; the holding field reflects (a), the verbatim_quotes field is restricted to (a), the comparative_jurisprudence and subsequent_reception fields carry (b) and (c).
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Four verbatim entries explicitly state '(paragraph reference not publicly catalogued)' and link only to bailii.org (Anubis PoW gate — not scraped); UK National Archives returned HTTP 404 for /ewfc/b/2019/56 and /ewfc/oj/2019/b56.
 
 *Author: Alan Markson.*
 
