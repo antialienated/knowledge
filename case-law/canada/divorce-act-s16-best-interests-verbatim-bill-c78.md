@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Divorce Act s. 16 — Best interests of the child (verbatim, post Bill C-78, effective 2021-03-01)
-status: in-force
-citation: Divorce Act, RSC 1985, c. 3 (2nd Supp.), s. 16 (as amended by Bill C-78, SC 2019, c. 16, effective 2021-03-01)
+title: "Divorce Act s. 16 — Best interests of the child (verbatim, post Bill C-78, effective 2021-03-01)"
 jurisdiction: canada
-last_amended: current
+type: statute
+citation: "Divorce Act, RSC 1985, c. 3 (2nd Supp.), s. 16 (as amended by Bill C-78, SC 2019, c. 16, effective 2021-03-01)"
+date_in_force: "2021-03-01 (Bill C-78 commencement); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://laws-lois.justice.gc.ca/eng/acts/D-3.4/section-16.html
+tags:
+  - best-interests
+  - divorce-act
+  - bill-c-78
+  - parenting-time
+  - decision-making-responsibility
 pa_relevance: high
-date_in_force: 2021-03-01 (Bill C-78 commencement); current consolidated
-authoritative_url: "https://laws-lois.justice.gc.ca/eng/acts/D-3.4/section-16.html"
 ---
 
 # Divorce Act s. 16 — Best interests of the child (verbatim, post Bill C-78, effective 2021-03-01)

@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Cooperation-duty statutory map — Nordic + DACH comparative (Wohlverhaltensgebot family)
-status: in-force
-citation: Comparative entry — BGB § 1684 (DE) + ABGB § 159 (AT) + Barnelova § 42 (NO) + Föräldrabalken kap 6 § 15 (SE) + Barnalög art. 46 (IS)
+title: "Cooperation-duty statutory map — Nordic + DACH comparative (Wohlverhaltensgebot family)"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — BGB § 1684 (DE) + ABGB § 159 (AT) + Barnelova § 42 (NO) + Föräldrabalken kap 6 § 15 (SE) + Barnalög art. 46 (IS)"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/cooperation-duty-statutory-map-nordic-dach/
+tags:
+  - comparative-law
+  - wohlverhaltensgebot
+  - cooperation-duty
+  - non-disparagement
+  - statutory-anti-pa
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/cooperation-duty-statutory-map-nordic-dach/"
 ---
 
 # Cooperation-duty statutory map — Nordic + DACH comparative (Wohlverhaltensgebot family)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 332 — Reintegrazione nella responsabilità genitoriale
-status: in-force
-citation: Codice Civile, art. 332
+title: "Codice Civile, art. 332 — Reintegrazione nella responsabilità genitoriale"
 jurisdiction: italy
-last_amended: current (Lex 219/2012 + D.lgs. 154/2013 'responsabilità genitoriale' terminology)
+type: statute
+citation: "Codice Civile, art. 332"
+date_in_force: "1942-03-16"
+last_amended: "current (Lex 219/2012 + D.lgs. 154/2013 'responsabilità genitoriale' terminology)"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art332.html
+tags:
+  - reintegrazione
+  - responsabilita-genitoriale
+  - cessazione-ragioni
+  - exclusion-pericolo
+  - rehabilitation
 pa_relevance: medium
-date_in_force: 1942-03-16
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art332.html"
 ---
 
 # Codice Civile, art. 332 — Reintegrazione nella responsabilità genitoriale

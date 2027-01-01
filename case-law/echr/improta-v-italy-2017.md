@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (First Section)
 case_name: Improta v. Italy
-date_decided: 2017-05-04
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "administrative-delay", "italian-line", "enforcement"]
+court: European Court of Human Rights (First Section)
 application_no: 66396/14
+date_decided: 2017-05-04
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Italy
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — established that administrative delay alone constitutes an Article 8 violation
+last_reviewed: 2026-05-16
+location_tags: [europe, italy, echr, strasbourg, article-8, administrative-delay, italian-line, enforcement]
 ---
 
 # Improta v. Italy — ECHR (2017), App. no. 66396/14

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)
-status: in-force
-citation: Tex. Fam. Code §§ 153.001, 153.002, 153.134 (current consolidated)
+title: "Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)"
 jurisdiction: united-states
-last_amended: current
+type: statute
+citation: "Tex. Fam. Code §§ 153.001, 153.002, 153.134 (current consolidated)"
+date_in_force: "1995 (Tex. Fam. Code recodification); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://statutes.capitol.texas.gov/Docs/FA/htm/FA.153.htm
+tags:
+  - best-interests
+  - conservatorship
+  - texas-family-code
+  - frequent-and-continuing-contact
+  - sole-vs-joint-managing-conservator
 pa_relevance: high
-date_in_force: 1995 (Tex. Fam. Code recodification); current consolidated
-authoritative_url: "https://statutes.capitol.texas.gov/Docs/FA/htm/FA.153.htm"
 ---
 
 # Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Barnelova § 31 — Child's right to influence decisions (verbatim, official EN translation)
-status: in-force
-citation: Lov om barn og foreldre (barnelova) 8 April 1981 No. 7, § 31
+title: "Barnelova § 31 — Child's right to influence decisions (verbatim, official EN translation)"
 jurisdiction: norway
-last_amended: current
+type: statute
+citation: "Lov om barn og foreldre (barnelova) 8 April 1981 No. 7, § 31"
+date_in_force: "1982-01-01 (current consolidated)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://lovdata.no/dokument/NLE/lov/1981-04-08-7/KAPITTEL_2#%C2%A731
+tags:
+  - childs-voice
+  - barnelova
+  - age-threshold
+  - childs-right-to-be-heard
+  - section-31
 pa_relevance: high
-date_in_force: 1982-01-01 (current consolidated)
-authoritative_url: "https://lovdata.no/dokument/NLE/lov/1981-04-08-7/KAPITTEL_2#%C2%A731"
 ---
 
 # Barnelova § 31 — Child's right to influence decisions (verbatim, official EN translation)

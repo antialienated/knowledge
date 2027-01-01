@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Matrimonial and Family Proceedings Act 1984, Part 4B — Prohibition of Cross-Examination in Person (ss.31Q–31U)
-status: in-force
-citation: Matrimonial and Family Proceedings Act 1984, c. 42, Pt. 4B (inserted by Domestic Abuse Act 2021, s. 65)
+title: "Matrimonial and Family Proceedings Act 1984, Part 4B — Prohibition of Cross-Examination in Person (ss.31Q–31U)"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Matrimonial and Family Proceedings Act 1984, c. 42, Pt. 4B (inserted by Domestic Abuse Act 2021, s. 65)"
+date_in_force: "2022-07-21"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1984/42/part/4B
+tags:
+  - cross-examination-ban
+  - in-person-prohibition
+  - protective-injunction
+  - specified-evidence
+  - qualified-legal-representative
 pa_relevance: high
-date_in_force: 2022-07-21
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1984/42/part/4B"
 ---
 
 # Matrimonial and Family Proceedings Act 1984, Part 4B — Prohibition of Cross-Examination in Person in Family Proceedings

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Barnelova §§ 42-43a — Samværsrett + supervised access (verbatim, official EN translation)
-status: in-force
-citation: Lov om barn og foreldre (barnelova) 8 April 1981 No. 7, §§ 42, 43, 43 a
+title: "Barnelova §§ 42-43a — Samværsrett + supervised access (verbatim, official EN translation)"
 jurisdiction: norway
-last_amended: current (multiple amendments through 2024)
+type: statute
+citation: "Lov om barn og foreldre (barnelova) 8 April 1981 No. 7, §§ 42, 43, 43 a"
+date_in_force: "1982-01-01"
+last_amended: "current (multiple amendments through 2024)"
+status: in-force
+authoritative_url: https://lovdata.no/dokument/NLE/lov/1981-04-08-7
+tags:
+  - samvaersrett
+  - right-of-access
+  - barnelova
+  - supervised-access
+  - childrens-act-norway
 pa_relevance: high
-date_in_force: 1982-01-01
-authoritative_url: "https://lovdata.no/dokument/NLE/lov/1981-04-08-7"
 ---
 
 # Barnelova §§ 42 + 43 + 43a — Samværsrett + supervised access (verbatim, official EN translation)

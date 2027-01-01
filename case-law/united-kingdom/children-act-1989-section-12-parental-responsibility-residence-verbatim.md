@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, s. 12 — Residence and parental responsibility (verbatim)
-status: in-force
-citation: Children Act 1989, section 12
+title: "Children Act 1989, s. 12 — Residence and parental responsibility (verbatim)"
 jurisdiction: united-kingdom
-last_amended: current (HFEA 2008 + CFA 2014 amendments)
+type: statute
+citation: "Children Act 1989, section 12"
+date_in_force: "1991-10-14 (CA 1989 commencement)"
+last_amended: "current (HFEA 2008 + CFA 2014 amendments)"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/12
+tags:
+  - section-12
+  - parental-responsibility
+  - residence-order
+  - child-arrangements-order
+  - childrens-act-1989
 pa_relevance: high
-date_in_force: 1991-10-14 (CA 1989 commencement)
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/12"
 ---
 
 # Children Act 1989, s. 12 — Residence and parental responsibility (verbatim)

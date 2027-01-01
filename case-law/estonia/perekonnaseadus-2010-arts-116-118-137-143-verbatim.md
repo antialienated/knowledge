@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Estonia — Perekonnaseadus (Family Law Act) 2010 §§ 116 + 118 + 137 + 143 — Parental rights + joint exercise + custody (verbatim)
-status: in-force
-citation: Perekonnaseadus (Family Law Act, RT I 2009, 60, 395) §§ 116, 118, 137, 143
+title: "Estonia — Perekonnaseadus (Family Law Act) 2010 §§ 116 + 118 + 137 + 143 — Parental rights + joint exercise + custody (verbatim)"
 jurisdiction: estonia
-last_amended: current
+type: statute
+citation: "Perekonnaseadus (Family Law Act, RT I 2009, 60, 395) §§ 116, 118, 137, 143"
+date_in_force: "2010-07-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.riigiteataja.ee/en/eli/509072021015/consolide
+tags:
+  - perekonnaseadus
+  - hooldusoigus
+  - joint-parental-rights
+  - estonia
+  - welfare-of-the-child
 pa_relevance: high
-date_in_force: 2010-07-01; current consolidated
-authoritative_url: "https://www.riigiteataja.ee/en/eli/509072021015/consolide"
 ---
 
 # Estonia — Perekonnaseadus (Family Law Act) 2010 §§ 116 + 118 + 137 + 143 — Parental rights + joint exercise + custody (verbatim)

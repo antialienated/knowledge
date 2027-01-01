@@ -1,12 +1,16 @@
 ---
-court: Bundesgerichtshof, XII. Zivilsenat (German Federal Court of Justice, 12th Civil Senate)
 case_name: BGH XII ZB 565/15 (German Federal Court of Justice on child wishes + alienation)
-case_number: XII ZB 565/15
+court: Bundesgerichtshof, XII. Zivilsenat (German Federal Court of Justice, 12th Civil Senate)
+case_number: "XII ZB 565/15"
 date_decided: 2018-05-30
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "germany", "bgh", "bundesgerichtshof", "family-court", "child-wishes", "alienation-influence"]
+jurisdiction:
+  primary: Germany (Federal — civil)
+  binding_on: All German family courts on points of law
+  origin_country: Germany
+  legal_basis: BGB §§ 1666, 1697a; FamFG § 159 (child's hearing right)
 citation_strength: significant — leading German appellate authority on weighing child's stated wishes when alienation pattern is documented
+last_reviewed: 2026-05-16
+location_tags: [europe, germany, bgh, bundesgerichtshof, family-court, child-wishes, alienation-influence]
 ---
 
 # BGH XII ZB 565/15 — German Federal Court of Justice on Coached Child Wishes

@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: East Asian joint-custody reform comparative — JP, KR, TW, CN, HK
-status: in-force
-citation: JP Civil Code arts. 818+819+824-2 (2024 reform) · KR Civil Act arts. 909+909-2+837+837-2 (2025 reform) · TW Civil Code art. 1055 (1996 reform) · CN Civil Code arts. 1058-1086 (2021 codification) · HK Guardianship of Minors Ordinance art. 3 Cap. 13
+title: "East Asian joint-custody reform comparative — JP, KR, TW, CN, HK"
 jurisdiction: comparative
+type: comparative
+citation: "JP Civil Code arts. 818+819+824-2 (2024 reform) · KR Civil Act arts. 909+909-2+837+837-2 (2025 reform) · TW Civil Code art. 1055 (1996 reform) · CN Civil Code arts. 1058-1086 (2021 codification) · HK Guardianship of Minors Ordinance art. 3 Cap. 13"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - east-asian-comparative
+  - joint-custody-reform
+  - 2024-2025-reforms
+  - parental-authority
+  - sole-custody-tradition
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # East Asian joint-custody reform comparative — JP, KR, TW, CN, HK

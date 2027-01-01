@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Third Section)
 case_name: Iglesias Casarrubios and Cantalapiedra Iglesias v. Spain
-date_decided: 2016-10-11
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "spain", "echr", "strasbourg", "article-6", "article-8", "child-hearing-right", "spanish-line"]
+court: European Court of Human Rights (Third Section)
 application_no: 23298/12
+date_decided: 2016-10-11
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Spain
+  legal_basis: European Convention on Human Rights, Article 6 + Article 8
 citation_strength: significant — Spanish-line ECHR ruling on child's hearing right + procedural fairness
+last_reviewed: 2026-05-16
+location_tags: [europe, spain, echr, strasbourg, article-6, article-8, child-hearing-right, spanish-line]
 ---
 
 # Iglesias Casarrubios and Cantalapiedra Iglesias v. Spain — ECHR (2016), App. no. 23298/12

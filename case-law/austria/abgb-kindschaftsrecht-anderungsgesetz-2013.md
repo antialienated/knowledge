@@ -1,13 +1,13 @@
 ---
-year: 2013 reform; 2024 amendments
-court: Oberster Gerichtshof (OGH)
-binding_on: All Austrian courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: Yes
 jurisdiction: Austria
-location_tags: ["austria", "vienna", "salzburg", "graz"]
+binding_on: All Austrian courts
 citation_strength: Foundational statute
+location_tags: [austria, vienna, salzburg, graz]
+court: Oberster Gerichtshof (OGH)
+year: 2013 reform; 2024 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: Yes
 ---
 
 # Austria ABGB — KindNamRAG 2013

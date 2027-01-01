@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1696 — Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1696
+title: "BGB § 1696 — Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1696"
+date_in_force: "1900-01-01 (BGB enactment); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1696.html
+tags:
+  - abanderung
+  - bgb-1696
+  - rehabilitation
+  - modification-of-orders
+  - kindeswohl
 pa_relevance: medium
-date_in_force: 1900-01-01 (BGB enactment); current consolidated
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1696.html"
 ---
 
 # BGB § 1696 — Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche (verbatim)

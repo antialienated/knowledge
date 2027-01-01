@@ -1,8 +1,3 @@
----
-title: README
-jurisdiction: vietnam
-tags: []
----
 # Vietnam — Case Law and Statutes
 
 3 verbatim statute and judgment entries for Vietnam, each with its primary-source citation, binding scope and parental-alienation relevance. JSON siblings are the source of truth; each `.md` is rendered.

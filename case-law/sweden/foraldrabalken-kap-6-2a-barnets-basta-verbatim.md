@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Föräldrabalken 6 kap. 2a § — Barnets bästa (verbatim)
-status: in-force
-citation: Föräldrabalken 6 kap. 2a §
+title: "Föräldrabalken 6 kap. 2a § — Barnets bästa (verbatim)"
 jurisdiction: sweden
-last_amended: 2022 (Strängare syn på våld + 2024 implementations)
+type: statute
+citation: "Föräldrabalken 6 kap. 2a §"
+date_in_force: "2006-07-01 (reform); current consolidated"
+last_amended: "2022 (Strängare syn på våld + 2024 implementations)"
+status: in-force
+authoritative_url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/
+tags:
+  - barnets-basta
+  - foraldrabalken-6-2a
+  - vardnad
+  - umgange
+  - risk-skada
 pa_relevance: high
-date_in_force: 2006-07-01 (reform); current consolidated
-authoritative_url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/"
 ---
 
 # Föräldrabalken 6 kap. 2a § — Barnets bästa (verbatim)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
 title: "Domestic Abuse Act 2021, Section 63 — Special Measures in Family Proceedings: Victims of Domestic Abuse"
-status: in-force
-citation: Domestic Abuse Act 2021, c. 17, s. 63
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Domestic Abuse Act 2021, c. 17, s. 63"
+date_in_force: "2021-10-01"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2021/17/section/63
+tags:
+  - special-measures
+  - family-proceedings
+  - vulnerability-presumption
+  - cross-examination-bar
+  - participation-directions
 pa_relevance: high
-date_in_force: 2021-10-01
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2021/17/section/63"
 ---
 
 # Domestic Abuse Act 2021, Section 63 — Special Measures in Family Proceedings: Victims of Domestic Abuse

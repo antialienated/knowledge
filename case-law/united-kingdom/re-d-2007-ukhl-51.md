@@ -1,12 +1,16 @@
 ---
-court: House of Lords (UK — now Supreme Court)
 case_name: "Re D (A Child) (Abduction: Rights of Custody) [2007] UKHL 51"
+court: House of Lords (UK — now Supreme Court)
+neutral_citation: "[2007] UKHL 51; [2007] 1 AC 619"
 date_decided: 2007-11-16
-jurisdiction: 
-last_reviewed: 2026-05-17
-location_tags: ["united-kingdom", "house-of-lords", "hague-convention", "ne-exeat", "international-abduction", "custody-rights"]
-neutral_citation: [2007] UKHL 51; [2007] 1 AC 619
+jurisdiction:
+  primary: United Kingdom (House of Lords — now Supreme Court)
+  binding_on: All UK courts on points of law
+  origin_country: United Kingdom
+  legal_basis: 1980 Hague Convention on Civil Aspects of International Child Abduction; Children Act 1989
 citation_strength: landmark — UK House of Lords parallel to Abbott v Abbott (USA) on ne exeat = Hague custody right
+last_reviewed: 2026-05-17
+location_tags: [united-kingdom, house-of-lords, hague-convention, ne-exeat, international-abduction, custody-rights]
 ---
 
 # Re D (A Child) (Abduction: Rights of Custody) — [2007] UKHL 51

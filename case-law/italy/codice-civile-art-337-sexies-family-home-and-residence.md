@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 337-sexies — Assegnazione della casa familiare e prescrizioni in tema di residenza
-status: in-force
-citation: Codice Civile, art. 337-sexies
+title: "Codice Civile, art. 337-sexies — Assegnazione della casa familiare e prescrizioni in tema di residenza"
 jurisdiction: italy
-last_amended: current
+type: statute
+citation: "Codice Civile, art. 337-sexies"
+date_in_force: "2014-02-07"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337sexies.html
+tags:
+  - casa-familiare
+  - residenza
+  - relocation
+  - comunicazione-cambiamento-residenza
+  - opponibilita-terzi
 pa_relevance: high
-date_in_force: 2014-02-07
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337sexies.html"
 ---
 
 # Codice Civile, art. 337-sexies — Assegnazione della casa familiare e prescrizioni in tema di residenza

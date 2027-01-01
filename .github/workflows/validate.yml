@@ -1,0 +1,93 @@
+name: Validate knowledge base
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install build & validation deps
+        run: pip install -r requirements.txt
+
+      - name: Validate JSON schemas
+        run: python bin/aa-build validate
+
+      - name: Cross-link resolution (strict)
+        run: python bin/aa-build refs --strict
+
+      - name: Render drift detection
+        run: |
+          python bin/aa-build render
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Rendered MD files differ from JSON sources. Run 'python bin/aa-build render' locally and commit the result."
+            git --no-pager diff
+            exit 1
+          fi
+
+      - name: Placeholder verbatim quotes check (Step 2 report-only; Step 3 flips to --strict)
+        run: python bin/aa-build check-placeholders
+        # Once Step 3 clears all remaining 'to be confirmed' / 'TBD' verbatim placeholders,
+        # replace the line above with:
+        # run: python bin/aa-build check-placeholders --strict
+
+      - name: Run build & exclusion unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Zero-bloat and corruption guard
+        run: |
+          python - <<'PY'
+          import os, subprocess, sys
+          files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+          forbidden_prefixes = ("videos/", "infographics/heros/", "_site/")
+          bad = [f for f in files if f.startswith(forbidden_prefixes) or f == "bin/aa-sync"]
+          assert not bad, f"Forbidden paths committed: {bad}"
+          oversized = [f for f in files if os.path.isfile(f) and os.path.getsize(f) > 5 * 1024 * 1024]
+          assert not oversized, f"Files exceeding 5 MB: {oversized}"
+          corrupted = []
+          for f in files:
+              if f.endswith(".md") and os.path.isfile(f):
+                  with open(f, encoding="utf-8", errors="ignore") as fh:
+                      if "[object Object]" in fh.read():
+                          corrupted.append(f)
+          assert not corrupted, f"Corrupted [object Object] markdown files: {corrupted[:10]}"
+          print(f"hygiene OK: {len(files)} tracked files, 0 forbidden, 0 oversized, 0 corrupted")
+          PY
+
+      - name: Stage docs and test static MkDocs build
+        run: |
+          rm -rf docs _site && mkdir -p docs
+          for d in */; do
+            name="${d%/}"
+            case "$name" in docs|_site|.git|.github|node_modules|.venv|.venv-aa|quarantine|review-queue|tests|bin) continue ;; esac
+            ln -s "../$name" "docs/$name"
+          done
+          for f in README.md ARCHITECTURE.md CONTRIBUTING.md LICENSE LICENSE-DATA manifest.json; do
+            [ -f "$f" ] && ln -s "../$f" "docs/$f" || true
+          done
+          mkdocs build --site-dir _site
+          python - <<'PY'
+          import json, os
+          for f in ["_site/manifest.json", "_site/case-law/index.json", "_site/case-studies/index.json"]:
+              assert os.path.exists(f), f"MISSING: {f}"
+              json.load(open(f, encoding="utf-8"))
+          assert os.path.isdir("_site/schemas"), "MISSING: _site/schemas"
+          assert os.path.isdir("_site/infographics"), "MISSING: _site/infographics"
+          m = json.load(open("_site/manifest.json", encoding="utf-8"))
+          assert m["repository"] == "antialienated/knowledge"
+          assert m["counts"]["case_studies"] >= 38
+          assert m["counts"]["case_law"] >= 290
+          assert m["counts"]["playbooks"] >= 13
+          assert m["counts"]["evidence_pages"] >= 29
+          print("static build contract OK:", m["counts"])
+          PY
+          rm -rf docs _site

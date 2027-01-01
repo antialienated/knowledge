@@ -1,13 +1,17 @@
 ---
+statute_name: "UN Convention on the Rights of the Child — Articles 3, 9, and 12 (best-interests, non-separation from parents, views of the child)"
 court: National courts of all 196 States Parties; UN Committee on the Rights of the Child (concluding observations + General Comments + individual communications under Optional Protocol 3)
-fetched: 2026-06-13
-licence: Public (international treaty text published by OHCHR)
-source_url: "https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/crc.pdf"
-jurisdiction: 
-statute_name: UN Convention on the Rights of the Child — Articles 3, 9, and 12 (best-interests, non-separation from parents, views of the child)
-last_reviewed: 2026-06-13
-location_tags: ["uncrc", "united-nations", "article-3", "article-9", "article-12", "best-interests-of-the-child", "non-separation", "views-of-the-child", "child-participation", "human-rights-of-the-child"]
+jurisdiction:
+  primary: International (United Nations — UN General Assembly resolution 44/25 of 20 November 1989)
+  binding_on: 196 States Parties (every UN member state except the United States — US has signed but not ratified). The Convention has the highest level of ratification of any human-rights treaty in history.
+  origin_country: International (UN — opened for signature New York, 20 November 1989)
+  legal_basis: Convention on the Rights of the Child, UN Treaty Series Vol. 1577 p. 3 (entered into force 2 September 1990)
 citation_strength: foundational — the substantive universal human-rights framework for children, cited in every developed family-law system; Article 3 best-interests + Article 9 non-separation + Article 12 views-of-the-child triad is universally invoked in PA-context litigation
+last_reviewed: 2026-06-13
+location_tags: [uncrc, united-nations, article-3, article-9, article-12, best-interests-of-the-child, non-separation, views-of-the-child, child-participation, human-rights-of-the-child]
+source_url: https://www.ohchr.org/sites/default/files/Documents/ProfessionalInterest/crc.pdf
+licence: Public (international treaty text published by OHCHR)
+fetched: 2026-06-13
 ---
 
 # UN Convention on the Rights of the Child — Articles 3, 9, and 12

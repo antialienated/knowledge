@@ -1,13 +1,17 @@
 ---
-tags: 
-type: comparative-doctrinal-index
-title: Comparative-doctrinal layer — index and navigation
-status: in-force
-citation: Index entry for the nine-entry comparative-doctrinal layer
+title: "Comparative-doctrinal layer — index and navigation"
 jurisdiction: comparative
+type: comparative-doctrinal-index
+citation: "Index entry for the nine-entry comparative-doctrinal layer"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/
+tags:
+  - comparative-law
+  - doctrinal-layer
+  - index
+  - navigation
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/"
 ---
 
 # Comparative-doctrinal layer — index and navigation

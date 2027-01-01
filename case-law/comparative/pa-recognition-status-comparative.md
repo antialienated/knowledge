@@ -1,13 +1,17 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Parental alienation — recognition-status comparative across jurisdictions
-status: in-force
-citation: Comparative entry — juridical recognition of parental alienation in 20+ jurisdictions
+title: "Parental alienation — recognition-status comparative across jurisdictions"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — juridical recognition of parental alienation in 20+ jurisdictions"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/pa-recognition-status-comparative/
+tags:
+  - pa-recognition
+  - syndromal-vs-functional
+  - juridical-recognition
+  - comparative-law
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/pa-recognition-status-comparative/"
 ---
 
 # Parental alienation — recognition-status comparative across jurisdictions

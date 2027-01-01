@@ -1,13 +1,13 @@
 ---
-year: 2005 (Zakon o rodine 36/2005); 2010 + 2016 + 2022 amendments
-court: Najvyssi sud SR + Ustavny sud SR
-binding_on: All Slovak courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Slovakia
-location_tags: ["slovakia", "slovensko", "bratislava", "kosice", "central-europe"]
+binding_on: All Slovak courts
 citation_strength: Foundational statute
+location_tags: [slovakia, slovensko, bratislava, kosice, central-europe]
+court: Najvyssi sud SR + Ustavny sud SR
+year: 2005 (Zakon o rodine 36/2005); 2010 + 2016 + 2022 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
 ---
 
 # Slovensko Zakon o rodine 36/2005

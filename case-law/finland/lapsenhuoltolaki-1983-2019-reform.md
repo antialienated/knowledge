@@ -1,14 +1,14 @@
 ---
-year: 1983 originating; 2019 reform (HE 88/2018 vp)
-court: Korkein oikeus (KKO — Supreme Court of Finland)
-binding_on: All Finnish courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Finland
-location_tags: ["finland", "suomi", "helsinki", "espoo", "tampere", "turku", "oulu", "nordic"]
-related_cases: ["KKO 2018:30", "KKO 2021:74"]
+binding_on: All Finnish courts
 citation_strength: Foundational statute (Laki lapsen huollosta ja tapaamisoikeudesta)
+location_tags: [finland, suomi, helsinki, espoo, tampere, turku, oulu, nordic]
+court: Korkein oikeus (KKO — Supreme Court of Finland)
+year: 1983 originating; 2019 reform (HE 88/2018 vp)
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [KKO 2018:30, KKO 2021:74]
 ---
 
 # Suomi Lapsenhuoltolaki (Child Custody Act 1983 + 2019 reform)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: FamFG § 156 — Hinwirken auf Einvernehmen (verbatim)
-status: in-force
-citation: Gesetz über das Verfahren in Familiensachen § 156
+title: "FamFG § 156 — Hinwirken auf Einvernehmen (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Gesetz über das Verfahren in Familiensachen § 156"
+date_in_force: "2009-09-01 (FamFG enactment, replacing FGG)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/famfg/__156.html
+tags:
+  - hinwirken-einvernehmen
+  - famfg-156
+  - mediation
+  - erziehungsberatung
+  - cochem-procedural-anchor
 pa_relevance: high
-date_in_force: 2009-09-01 (FamFG enactment, replacing FGG)
-authoritative_url: "https://www.gesetze-im-internet.de/famfg/__156.html"
 ---
 
 # FamFG § 156 — Hinwirken auf Einvernehmen (verbatim)

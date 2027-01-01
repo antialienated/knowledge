@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 sections 91 + 91A — Effect/duration of orders + section 91(14) anti-vexatious-application restrictions (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-14
-licence: Open Government Licence v3.0 (Crown copyright)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/91A"
-jurisdiction: 
-statute_name: Children Act 1989 sections 91 + 91A — Effect/duration of orders + section 91(14) anti-vexatious-application restrictions (United Kingdom — England and Wales)
-last_reviewed: 2026-06-14
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "section-91", "section-91A", "section-91-14", "barring-order", "anti-vexatious-application", "domestic-abuse-act-2021", "risk-of-harm", "post-order-application-restriction"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41, sections 91 + 91A. Section 91 in original 1989 enactment. **Section 91A inserted by Domestic Abuse Act 2021 s.67(1)**, in force 19 May 2022 — codifies and strengthens the anti-vexatious-application regime around section 91(14) orders, with explicit "risk of harm" trigger.
 citation_strength: foundational — s.91(14) "barring orders" are the operative tool against repeated/oppressive applications; the s.91A 2022 codification (inserted by DAA 2021) made them substantially more available in domestic-abuse and PA-context cases
+last_reviewed: 2026-06-14
+location_tags: [united-kingdom, england, wales, children-act-1989, section-91, section-91A, section-91-14, barring-order, anti-vexatious-application, domestic-abuse-act-2021, risk-of-harm, post-order-application-restriction]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/91A
+licence: Open Government Licence v3.0 (Crown copyright)
+fetched: 2026-06-14
 ---
 
 # Children Act 1989 ss.91 + 91A — Effect/duration of orders + s.91(14) anti-vexatious-application restrictions

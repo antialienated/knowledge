@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: luat-hon-nhan-gia-dinh-2014-arts-68-87-quyen-nghia-vu-cha-me-verbatim
-tags: ["statute", "verbatim", "marriage-family-law", "parental-rights", "direct-care", "visitation", "joint-exercise", "anti-obstruction", "non-hague", "diaspora"]
-title: Vietnam Luật Hôn nhân và Gia đình arts. 68 · 69 · 71 · 81 · 82 · 83 · 84 · 85 · 87 — Parental Rights and Direct Care (Verbatim)
-country: VN
-language: ["vi", "en"]
 jurisdiction: vietnam
-last_reviewed: 2026-07-13
+slug: luat-hon-nhan-gia-dinh-2014-arts-68-87-quyen-nghia-vu-cha-me-verbatim
+title: "Vietnam Luật Hôn nhân và Gia đình arts. 68 · 69 · 71 · 81 · 82 · 83 · 84 · 85 · 87 — Parental Rights and Direct Care (Verbatim)"
+kind: statute-verbatim
+country: VN
+language: [vi, en]
 date_effective: 2015-01-01
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, marriage-family-law, parental-rights, direct-care, visitation, joint-exercise, anti-obstruction, non-hague, diaspora]
 ---
 
 # Vietnam Luật Hôn nhân và Gia đình 2014 — Parental Rights and Direct Care (Verbatim)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1666a — Grundsatz der Verhältnismäßigkeit; Vorrang öffentlicher Hilfen (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1666a
+title: "BGB § 1666a — Grundsatz der Verhältnismäßigkeit; Vorrang öffentlicher Hilfen (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1666a"
+date_in_force: "1979-09-13 (introduction); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1666a.html
+tags:
+  - verhaltnismassigkeit
+  - bgb-1666a
+  - subsidiaritat
+  - offentliche-hilfen
+  - trennungsschwelle
 pa_relevance: high
-date_in_force: 1979-09-13 (introduction); current consolidated
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1666a.html"
 ---
 
 # BGB § 1666a — Grundsatz der Verhältnismäßigkeit; Vorrang öffentlicher Hilfen (verbatim)

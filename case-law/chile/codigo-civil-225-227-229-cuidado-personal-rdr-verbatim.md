@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Código Civil arts. 225 + 227 + 229 — Cuidado personal + Relación directa y regular (verbatim, Ley 20.680/2013)
-status: in-force
-citation: Código Civil de Chile arts. 225, 227, 229 (post Ley 20.680/2013)
+title: "Código Civil arts. 225 + 227 + 229 — Cuidado personal + Relación directa y regular (verbatim, Ley 20.680/2013)"
 jurisdiction: chile
-last_amended: current
+type: statute
+citation: "Código Civil de Chile arts. 225, 227, 229 (post Ley 20.680/2013)"
+date_in_force: "2013-06-21 (Ley 20.680); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.bcn.cl/leychile/navegar?idNorma=172986
+tags:
+  - cuidado-personal
+  - relacion-directa-y-regular
+  - codigo-civil
+  - interes-superior-del-nino
+  - corresponsabilidad
 pa_relevance: high
-date_in_force: 2013-06-21 (Ley 20.680); current consolidated
-authoritative_url: "https://www.bcn.cl/leychile/navegar?idNorma=172986"
 ---
 
 # Código Civil arts. 225 + 227 + 229 — Cuidado personal + Relación directa y regular (verbatim, Ley 20.680/2013)

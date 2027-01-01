@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Family Law Act 1975 s. 60CC — Best interests of the child (verbatim, post FLAA 2023 / 6 May 2024)
-status: in-force
-citation: Family Law Act 1975 (Cth) s. 60CC (as amended by Family Law Amendment Act 2023, effective 2024-05-06)
+title: "Family Law Act 1975 s. 60CC — Best interests of the child (verbatim, post FLAA 2023 / 6 May 2024)"
 jurisdiction: australia
-last_amended: 2024 (Family Law Amendment Act 2023)
+type: statute
+citation: "Family Law Act 1975 (Cth) s. 60CC (as amended by Family Law Amendment Act 2023, effective 2024-05-06)"
+date_in_force: "2024-05-06 (FLAA 2023 commencement); current consolidated"
+last_amended: "2024 (Family Law Amendment Act 2023)"
+status: in-force
+authoritative_url: https://www.legislation.gov.au/C2004A02366/latest/text
+tags:
+  - best-interests
+  - family-law-act
+  - s-60cc
+  - meaningful-relationship
+  - safety-paramountcy
 pa_relevance: high
-date_in_force: 2024-05-06 (FLAA 2023 commencement); current consolidated
-authoritative_url: "https://www.legislation.gov.au/C2004A02366/latest/text"
 ---
 
 # Family Law Act 1975 s. 60CC — Best interests of the child (verbatim, post FLAA 2023 / 6 May 2024)

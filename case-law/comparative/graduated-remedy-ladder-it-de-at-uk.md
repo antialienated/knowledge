@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Graduated-remedy ladder for alienating-conduct cases — Italy, Germany, Austria, UK comparative
-status: in-force
-citation: Comparative entry — CC arts. 333/330/332 (IT) + BGB §§ 1666/1671/1684(3) (DE) + ABGB §§ 181/187(2) (AT) + Children Act 1989 ss. 8/31/91A (UK)
+title: "Graduated-remedy ladder for alienating-conduct cases — Italy, Germany, Austria, UK comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — CC arts. 333/330/332 (IT) + BGB §§ 1666/1671/1684(3) (DE) + ABGB §§ 181/187(2) (AT) + Children Act 1989 ss. 8/31/91A (UK)"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/graduated-remedy-ladder-it-de-at-uk/
+tags:
+  - comparative-law
+  - graduated-remedies
+  - decadenza
+  - kindeswohlgefahrdung
+  - care-order
+  - remedy-ladder
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/graduated-remedy-ladder-it-de-at-uk/"
 ---
 
 # Graduated-remedy ladder for alienating-conduct cases — Italy, Germany, Austria, UK comparative

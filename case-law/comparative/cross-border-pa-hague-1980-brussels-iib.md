@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Cross-border parental alienation — Hague 1980, Hague 1996, Brussels IIb intersection
-status: in-force
-citation: Comparative entry — Hague Convention 1980 + Hague Convention 1996 + Brussels IIb Regulation 2019/1111
+title: "Cross-border parental alienation — Hague 1980, Hague 1996, Brussels IIb intersection"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — Hague Convention 1980 + Hague Convention 1996 + Brussels IIb Regulation 2019/1111"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/cross-border-pa-hague-1980-brussels-iib/
+tags:
+  - hague-1980
+  - hague-1996
+  - brussels-iib
+  - cross-border
+  - international-abduction
+  - grave-risk-13b
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/cross-border-pa-hague-1980-brussels-iib/"
 ---
 
 # Cross-border parental alienation — Hague 1980, Hague 1996, Brussels IIb intersection

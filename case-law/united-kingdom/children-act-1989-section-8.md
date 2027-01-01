@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 section 8 — Child arrangements orders and other orders with respect to children (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-13
-licence: Open Government Licence v3.0 (Crown copyright)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/8"
-jurisdiction: 
-statute_name: Children Act 1989 section 8 — Child arrangements orders and other orders with respect to children (United Kingdom — England and Wales)
-last_reviewed: 2026-06-13
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "section-8", "child-arrangements-order", "prohibited-steps-order", "specific-issue-order", "family-proceedings"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41 (UK Public General Act), section 8 (as amended by Children and Families Act 2014 s.12 — renaming "residence + contact orders" to "child arrangements orders")
 citation_strength: foundational — the substantive orders-toolkit statute for English and Welsh family courts; all PA-context applications are made under one of the three section-8 order categories
+last_reviewed: 2026-06-13
+location_tags: [united-kingdom, england, wales, children-act-1989, section-8, child-arrangements-order, prohibited-steps-order, specific-issue-order, family-proceedings]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/8
+licence: Open Government Licence v3.0 (Crown copyright)
+fetched: 2026-06-13
 ---
 
 # Children Act 1989 section 8 — Child arrangements orders and other orders with respect to children

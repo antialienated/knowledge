@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, s. 11J — Enforcement orders (verbatim)
-status: in-force
-citation: Children Act 1989, section 11J
+title: "Children Act 1989, s. 11J — Enforcement orders (verbatim)"
 jurisdiction: united-kingdom
-last_amended: current (Children and Families Act 2014 amendments to 'child arrangements order')
+type: statute
+citation: "Children Act 1989, section 11J"
+date_in_force: "2008-12-08 (CCA 2006 s. 4 insertion)"
+last_amended: "current (Children and Families Act 2014 amendments to 'child arrangements order')"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11J
+tags:
+  - enforcement-order
+  - section-11J
+  - unpaid-work
+  - childrens-act-1989
+  - contact-breach
 pa_relevance: high
-date_in_force: 2008-12-08 (CCA 2006 s. 4 insertion)
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/11J"
 ---
 
 # Children Act 1989, s. 11J — Enforcement orders (verbatim)

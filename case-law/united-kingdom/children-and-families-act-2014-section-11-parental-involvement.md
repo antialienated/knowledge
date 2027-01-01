@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
 title: "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement"
-status: in-force
-citation: Children and Families Act 2014, c. 6, s. 11
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children and Families Act 2014, c. 6, s. 11"
+date_in_force: "2014-10-22"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2014/6/section/11
+tags:
+  - parental-involvement-presumption
+  - welfare-checklist
+  - children-act-1989-amendment
+  - section-2A
+  - involvement-defined
 pa_relevance: high
-date_in_force: 2014-10-22
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/11"
 ---
 
 # Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement

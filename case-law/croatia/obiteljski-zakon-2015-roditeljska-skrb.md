@@ -1,14 +1,14 @@
 ---
-year: 2015 (Obiteljski zakon NN 103/2015); 2019 + 2022 amendments
-court: Vrhovni sud Republike Hrvatske + Ustavni sud
-binding_on: All Croatian courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Croatia
-location_tags: ["croatia", "hrvatska", "zagreb", "split", "rijeka", "osijek", "adriatic", "balkans"]
-related_cases: ["VSRH Rev 1612/2019-2", "Croatian Constitutional Court U-III-3168/2020"]
+binding_on: All Croatian courts
 citation_strength: Foundational statute (Obiteljski zakon NN 103/2015)
+location_tags: [croatia, hrvatska, zagreb, split, rijeka, osijek, adriatic, balkans]
+court: Vrhovni sud Republike Hrvatske + Ustavni sud
+year: 2015 (Obiteljski zakon NN 103/2015); 2019 + 2022 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [VSRH Rev 1612/2019-2, Croatian Constitutional Court U-III-3168/2020]
 ---
 
 # Hrvatska Obiteljski Zakon (NN 103/2015)

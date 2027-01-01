@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Družinski zakonik arts. 141 + 143 + 144 — Skupna starševska skrb + stiki (verbatim)
-status: in-force
-citation: Družinski zakonik (DZ; Uradni list RS, št. 15/17) arts. 141, 143, 144
+title: "Družinski zakonik arts. 141 + 143 + 144 — Skupna starševska skrb + stiki (verbatim)"
 jurisdiction: slovenia
-last_amended: current
+type: statute
+citation: "Družinski zakonik (DZ; Uradni list RS, št. 15/17) arts. 141, 143, 144"
+date_in_force: "2019-04-15; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: http://www.pisrs.si/Pis.web/pregledPredpisa?id=ZAKO7556
+tags:
+  - starsevska-skrb
+  - stiki
+  - druzinski-zakonik
+  - korist-otroka
+  - druzinsko-pravo
 pa_relevance: high
-date_in_force: 2019-04-15; current consolidated
-authoritative_url: "http://www.pisrs.si/Pis.web/pregledPredpisa?id=ZAKO7556"
 ---
 
 # Družinski zakonik arts. 141 + 143 + 144 — Skupna starševska skrb + stiki (verbatim)

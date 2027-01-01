@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Barnelova § 48 — Det viktigaste omsynet til barnets beste (verbatim)
-status: in-force
-citation: Lov om barn og foreldre (barnelova) 8 april 1981 nr 7, § 48
+title: "Barnelova § 48 — Det viktigaste omsynet til barnets beste (verbatim)"
 jurisdiction: norway
-last_amended: 2024 (2024-revisions); current
+type: statute
+citation: "Lov om barn og foreldre (barnelova) 8 april 1981 nr 7, § 48"
+date_in_force: "1981-04-08; current consolidated"
+last_amended: "2024 (2024-revisions); current"
+status: in-force
+authoritative_url: https://lovdata.no/dokument/NL/lov/1981-04-08-7/§48
+tags:
+  - barnets-beste
+  - barnelova-48
+  - omsynet-til-vald
+  - omsynet-til-overgrep
+  - paramountcy
 pa_relevance: high
-date_in_force: 1981-04-08; current consolidated
-authoritative_url: "https://lovdata.no/dokument/NL/lov/1981-04-08-7/§48"
 ---
 
 # Barnelova § 48 — Det viktigaste omsynet til barnets beste (verbatim)

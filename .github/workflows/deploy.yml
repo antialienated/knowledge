@@ -1,0 +1,82 @@
+name: Build & Deploy knowledge.antialienate.com
+
+# Git is the single source of truth: pushes to main on antialienated/knowledge
+# validate, build, and deploy to Firebase Hosting (when FIREBASE_TOKEN is set).
+# Pull requests never deploy live hosting.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+concurrency:
+  group: kb-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    if: github.repository == 'antialienated/knowledge'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install build deps
+        run: pip install -r requirements.txt
+
+      - name: Validate schemas, refs, and regenerate manifest + case-law JSON
+        run: |
+          python bin/aa-build validate
+          python bin/aa-build refs --strict
+          python bin/aa-build caselaw
+          python bin/aa-build manifest
+
+      - name: Stage content into docs/
+        run: |
+          rm -rf docs && mkdir -p docs
+          for d in */; do
+            name="${d%/}"
+            case "$name" in docs|_site|.git|.github|node_modules|.venv|.venv-aa|quarantine|review-queue|tests|bin) continue ;; esac
+            ln -s "../$name" "docs/$name"
+          done
+          for f in README.md ARCHITECTURE.md CONTRIBUTING.md LICENSE LICENSE-DATA manifest.json; do
+            [ -f "$f" ] && ln -s "../$f" "docs/$f" || true
+          done
+
+      - name: Build site
+        run: mkdocs build --site-dir _site
+
+      - name: Validate artifacts (gate — deploy only if the data contract holds)
+        run: |
+          python - <<'PY'
+          import json, os
+          for f in ["_site/manifest.json", "_site/case-law/index.json", "_site/case-studies/index.json"]:
+              assert os.path.exists(f), f"MISSING: {f}"
+              json.load(open(f, encoding="utf-8"))
+          assert os.path.isdir("_site/schemas"), "MISSING: _site/schemas"
+          assert os.path.isdir("_site/infographics"), "MISSING: _site/infographics"
+          cl = json.load(open("_site/case-law/index.json", encoding="utf-8"))
+          assert cl.get("count", 0) > 200, f"case-law count suspicious: {cl.get('count')}"
+          print("contract OK:", cl["count"], "case-law entries")
+          PY
+
+      - name: Deploy to Firebase Hosting
+        if: env.HAS_FIREBASE_TOKEN == 'true'
+        env:
+          HAS_FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN != '' }}
+        run: |
+          npm install -g firebase-tools@13 >/dev/null 2>&1
+          firebase deploy --only hosting:knowledge --project antialienate-knowledge \
+            --non-interactive --token "${{ secrets.FIREBASE_TOKEN }}"
+
+      - name: Post-deploy smoke test
+        if: env.HAS_FIREBASE_TOKEN == 'true'
+        env:
+          HAS_FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN != '' }}
+        run: |
+          sleep 10
+          ct=$(curl -sI "https://knowledge.antialienate.com/manifest.json" | grep -i '^content-type' || true)
+          echo "live manifest content-type: $ct"
+          echo "$ct" | grep -qi "application/json" || { echo "SMOKE FAIL: manifest not JSON"; exit 1; }

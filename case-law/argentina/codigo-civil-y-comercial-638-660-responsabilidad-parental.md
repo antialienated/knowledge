@@ -1,14 +1,14 @@
 ---
-year: 2014 (CCCN); 2019 + 2022 amendments
-court: Corte Suprema de Justicia de la Nacion (CSJN) + Camara Nacional Civil
-binding_on: All Argentine federal + provincial courts (national civil and commercial code)
-hague_1980: Signatory
-echr_anchor: Not party to ECHR; but cites Inter-American Court of Human Rights jurisprudence
-brussels_iib: N/A (non-EU)
 jurisdiction: Argentina
-location_tags: ["argentina", "buenos-aires", "cordoba", "rosario", "mendoza", "hispanophone", "mercosur"]
-related_cases: ["CSJN Fallos 333:1376 (2010 SAP)", "CSJN Fallos 339:1571 (2016)", "Camara Nacional Civil Sala B 2020"]
+binding_on: All Argentine federal + provincial courts (national civil and commercial code)
 citation_strength: Foundational statute (Codigo Civil y Comercial de la Nacion 2014)
+location_tags: [argentina, buenos-aires, cordoba, rosario, mendoza, hispanophone, mercosur]
+court: Corte Suprema de Justicia de la Nacion (CSJN) + Camara Nacional Civil
+year: 2014 (CCCN); 2019 + 2022 amendments
+echr_anchor: Not party to ECHR; but cites Inter-American Court of Human Rights jurisprudence
+hague_1980: Signatory
+brussels_iib: N/A (non-EU)
+related_cases: [CSJN Fallos 333:1376 (2010 SAP), CSJN Fallos 339:1571 (2016), Camara Nacional Civil Sala B 2020]
 ---
 
 # Argentina Codigo Civil y Comercial — Responsabilidad Parental (arts. 638-660)

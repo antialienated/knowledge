@@ -1,14 +1,14 @@
 ---
-year: 2010 (Perekonnaseadus); 2014 + 2022 amendments
-court: Riigikohus (Supreme Court of Estonia) + Konstitutsiooniline kohus
-binding_on: All Estonian courts (national family code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Estonia
-location_tags: ["estonia", "eesti", "tallinn", "tartu", "narva", "baltic", "e-residency"]
-related_cases: ["RKTKo 2-19-3845", "Estonia jurisprudence developing"]
+binding_on: All Estonian courts (national family code)
 citation_strength: Foundational statute (Perekonnaseadus 2010)
+location_tags: [estonia, eesti, tallinn, tartu, narva, baltic, e-residency]
+court: Riigikohus (Supreme Court of Estonia) + Konstitutsiooniline kohus
+year: 2010 (Perekonnaseadus); 2014 + 2022 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [RKTKo 2-19-3845, Estonia jurisprudence developing]
 ---
 
 # Eesti Perekonnaseadus (2010) — Vanemate Oigused

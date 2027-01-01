@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Second Section)
 case_name: Cengiz Kılıç v. Turkey
-date_decided: 2011-12-06
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "turkey", "echr", "strasbourg", "article-8", "contact-enforcement", "state-duty"]
+court: European Court of Human Rights (Second Section)
 application_no: 16192/06
+date_decided: 2011-12-06
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Turkey
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: significant — Turkish-line authority on state enforcement duty in custody/contact disputes
+last_reviewed: 2026-05-16
+location_tags: [europe, turkey, echr, strasbourg, article-8, contact-enforcement, state-duty]
 ---
 
 # Cengiz Kılıç v. Turkey — ECHR (2011), App. no. 16192/06

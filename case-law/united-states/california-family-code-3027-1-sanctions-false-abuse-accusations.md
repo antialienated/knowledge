@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: California Family Code Section 3027.1 — Sanctions for Knowingly False Child-Abuse Accusations
-status: in-force
-citation: California Family Code § 3027.1
+title: "California Family Code Section 3027.1 — Sanctions for Knowingly False Child-Abuse Accusations"
 jurisdiction: united-states
-last_amended: 2000-09-28 (renumbered)
+type: statute
+citation: "California Family Code § 3027.1"
+date_in_force: "2001-01-01"
+last_amended: "2000-09-28 (renumbered)"
+status: in-force
+authoritative_url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.1.&lawCode=FAM
+tags:
+  - false-abuse-accusations
+  - sanctions
+  - attorney-fees
+  - order-to-show-cause
+  - alienation-deterrent
 pa_relevance: high
-date_in_force: 2001-01-01
-authoritative_url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.1.&lawCode=FAM"
 ---
 
 # California Family Code Section 3027.1 — Sanctions for Knowingly False Child-Abuse Accusations

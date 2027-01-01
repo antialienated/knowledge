@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Kodeks rodzinny i opiekuńczy art. 113 + 113¹-113⁶ — Kontakty z dzieckiem (verbatim)
-status: in-force
-citation: Ustawa z dnia 25 lutego 1964 r. — Kodeks rodzinny i opiekuńczy art. 113, 113¹, 113², 113³, 113⁴, 113⁵, 113⁶
+title: "Kodeks rodzinny i opiekuńczy art. 113 + 113¹-113⁶ — Kontakty z dzieckiem (verbatim)"
 jurisdiction: poland
-last_amended: current
+type: statute
+citation: "Ustawa z dnia 25 lutego 1964 r. — Kodeks rodzinny i opiekuńczy art. 113, 113¹, 113², 113³, 113⁴, 113⁵, 113⁶"
+date_in_force: "2009-06-13 (nowelizacja); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640090059
+tags:
+  - kontakty-z-dzieckiem
+  - kodeks-rodzinny
+  - art-113-kro
+  - dobro-dziecka
+  - prawo-obowiazek-utrzymywania
 pa_relevance: high
-date_in_force: 2009-06-13 (nowelizacja); current consolidated
-authoritative_url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640090059"
 ---
 
 # Kodeks rodzinny i opiekuńczy art. 113 + 113¹-113⁶ — Kontakty z dzieckiem (verbatim)

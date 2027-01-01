@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Zákon o rodine §§ 24 + 25 + 28 — Rodičovská zodpovednosť + styk + úprava (verbatim)
-status: in-force
-citation: Zákon č. 36/2005 Z. z. o rodine §§ 24, 25, 28
+title: "Zákon o rodine §§ 24 + 25 + 28 — Rodičovská zodpovednosť + styk + úprava (verbatim)"
 jurisdiction: slovakia
-last_amended: current
+type: statute
+citation: "Zákon č. 36/2005 Z. z. o rodine §§ 24, 25, 28"
+date_in_force: "2005-04-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/36/
+tags:
+  - rodicovska-zodpovednost
+  - styk-s-dietatom
+  - zakon-o-rodine
+  - zaujem-dietata
+  - rodinne-pravo
 pa_relevance: high
-date_in_force: 2005-04-01; current consolidated
-authoritative_url: "https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/36/"
 ---
 
 # Zákon o rodine §§ 24 + 25 + 28 — Rodičovská zodpovednosť + styk + úprava (verbatim)

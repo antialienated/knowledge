@@ -1,10 +1,14 @@
 ---
+statute_name: "South Africa — Children's Act 38 of 2005 (Care, Contact + Parental Responsibilities)"
 court: South African High Courts (Family Division) + Children's Courts + Constitutional Court
-jurisdiction: 
-statute_name: South Africa — Children's Act 38 of 2005 (Care, Contact + Parental Responsibilities)
-last_reviewed: 2026-05-17
-location_tags: ["south-africa", "africa", "childrens-act", "parental-responsibilities", "ubuntu", "hague-signatory", "constitutional"]
+jurisdiction:
+  primary: South Africa (national)
+  binding_on: All South African family + children's courts
+  origin_country: South Africa
+  legal_basis: Children's Act 38 of 2005 (in force from 2010); Constitution of the Republic of South Africa, 1996 (s. 28 children's rights); Hague Convention 1980 ratified 1997
 citation_strength: foundational — primary South African statutory framework for parental responsibilities + contact
+last_reviewed: 2026-05-17
+location_tags: [south-africa, africa, childrens-act, parental-responsibilities, ubuntu, hague-signatory, constitutional]
 ---
 
 # South Africa — Children's Act 38 of 2005

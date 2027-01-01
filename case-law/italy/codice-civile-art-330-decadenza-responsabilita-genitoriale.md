@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 330 — Decadenza dalla responsabilità genitoriale sui figli
-status: in-force
-citation: Codice Civile, art. 330
+title: "Codice Civile, art. 330 — Decadenza dalla responsabilità genitoriale sui figli"
 jurisdiction: italy
-last_amended: current (Lex 219/2012 + D.lgs. 154/2013 'responsabilità genitoriale' terminology)
+type: statute
+citation: "Codice Civile, art. 330"
+date_in_force: "1942-03-16"
+last_amended: "current (Lex 219/2012 + D.lgs. 154/2013 'responsabilità genitoriale' terminology)"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art330.html
+tags:
+  - decadenza
+  - responsabilita-genitoriale
+  - grave-pregiudizio
+  - allontanamento
+  - maximum-remedy
 pa_relevance: high
-date_in_force: 1942-03-16
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art330.html"
 ---
 
 # Codice Civile, art. 330 — Decadenza dalla responsabilità genitoriale sui figli

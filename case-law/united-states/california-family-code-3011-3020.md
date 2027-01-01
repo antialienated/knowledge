@@ -1,10 +1,14 @@
 ---
+statute_name: "California Family Code §§ 3011, 3020, 3040 — Best Interests + Custody Determinations"
 court: California Superior Courts (Family Law Division) + California Courts of Appeal
-jurisdiction: 
-statute_name: California Family Code §§ 3011, 3020, 3040 — Best Interests + Custody Determinations
-last_reviewed: 2026-05-17
-location_tags: ["united-states", "california", "family-code", "best-interests", "custody", "fc-3011", "fc-3020", "lamusga", "relocation"]
+jurisdiction:
+  primary: California (state)
+  binding_on: All California family courts
+  origin_country: United States (state-level)
+  legal_basis: California Family Code (statutory) + In re Marriage of LaMusga [2004] 32 Cal.4th 1072 + subsequent appellate refinements
 citation_strength: foundational — most influential US state-level family-court framework; widely cited by other US states
+last_reviewed: 2026-05-17
+location_tags: [united-states, california, family-code, best-interests, custody, fc-3011, fc-3020, lamusga, relocation]
 ---
 
 # California Family Code §§ 3011, 3020, 3040 — Best Interests + Custody Framework

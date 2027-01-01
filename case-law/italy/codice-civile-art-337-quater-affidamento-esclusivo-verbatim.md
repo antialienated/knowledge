@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 337-quater — Affidamento a un solo genitore (verbatim)
-status: in-force
-citation: Codice Civile, art. 337-quater
+title: "Codice Civile, art. 337-quater — Affidamento a un solo genitore (verbatim)"
 jurisdiction: italy
-last_amended: current
+type: statute
+citation: "Codice Civile, art. 337-quater"
+date_in_force: "2013-02-07 (post-Lex 219/2012 + D.lgs. 154/2013 reform)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quater.html
+tags:
+  - affidamento-esclusivo
+  - art-337-quater
+  - sole-custody
+  - responsabilita-genitoriale
+  - false-allegation-sanction
 pa_relevance: high
-date_in_force: 2013-02-07 (post-Lex 219/2012 + D.lgs. 154/2013 reform)
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quater.html"
 ---
 
 # Codice Civile, art. 337-quater — Affidamento a un solo genitore (verbatim)

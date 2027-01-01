@@ -1,14 +1,14 @@
 ---
-year: 2006 (Ley 1098 Codigo de Infancia y Adolescencia); Codigo Civil 1873; 2019 + 2023 amendments
-court: Corte Suprema de Justicia + Corte Constitucional + Tribunales de Familia
-binding_on: All Colombian courts; ICBF (national child welfare agency) administrative orders
-hague_1980: Signatory
-echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
-brussels_iib: N/A (non-EU)
 jurisdiction: Colombia
-location_tags: ["colombia", "bogota", "medellin", "cali", "barranquilla", "hispanophone"]
-related_cases: ["CC T-587/2017", "CC T-396/2019", "CSJ Sala Civil Rad. 11001-22-10-000-2020"]
+binding_on: All Colombian courts; ICBF (national child welfare agency) administrative orders
 citation_strength: Foundational statute (Codigo de la Infancia y la Adolescencia, Ley 1098/2006)
+location_tags: [colombia, bogota, medellin, cali, barranquilla, hispanophone]
+court: Corte Suprema de Justicia + Corte Constitucional + Tribunales de Familia
+year: 2006 (Ley 1098 Codigo de Infancia y Adolescencia); Codigo Civil 1873; 2019 + 2023 amendments
+echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
+hague_1980: Signatory
+brussels_iib: N/A (non-EU)
+related_cases: [CC T-587/2017, CC T-396/2019, CSJ Sala Civil Rad. 11001-22-10-000-2020]
 ---
 
 # Colombia Codigo de Infancia y Adolescencia + Codigo Civil — Patria Potestad y Custodia

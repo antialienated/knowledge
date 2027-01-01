@@ -1,14 +1,14 @@
 ---
-year: 1958 originating Civil Act; 1991 + 2007 + 2015 family-law reforms; Family Litigation Act 1990
-court: Supreme Court of Korea (Daebeopwon) + Constitutional Court (Hunbeopjaepanso) + Family Court (Gajeongbeobwon)
-binding_on: All Korean civil + family courts
-hague_1980: Signatory (acceded 2012)
-echr_anchor: Not party to ECHR; member of UNCRC (1991)
-brussels_iib: N/A (non-EU)
 jurisdiction: South Korea
-location_tags: ["south-korea", "korea", "kr", "seoul", "busan", "incheon", "daegu", "asia"]
-related_cases: ["Supreme Court 2019Meu12777", "Constitutional Court 2008Hun-Ma1226"]
+binding_on: All Korean civil + family courts
 citation_strength: Foundational statute (Civil Act + Family Litigation Act)
+location_tags: [south-korea, korea, kr, seoul, busan, incheon, daegu, asia]
+court: Supreme Court of Korea (Daebeopwon) + Constitutional Court (Hunbeopjaepanso) + Family Court (Gajeongbeobwon)
+year: 1958 originating Civil Act; 1991 + 2007 + 2015 family-law reforms; Family Litigation Act 1990
+echr_anchor: Not party to ECHR; member of UNCRC (1991)
+hague_1980: Signatory (acceded 2012)
+brussels_iib: N/A (non-EU)
+related_cases: [Supreme Court 2019Meu12777, Constitutional Court 2008Hun-Ma1226]
 ---
 
 # South Korea Civil Act + Family Litigation Act — Parental Authority

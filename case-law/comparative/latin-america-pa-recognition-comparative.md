@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Latin American PA-recognition comparative — BR, MX, AR, CO, CL
-status: in-force
-citation: BR Lei 12.318/2010 · MX CDMX CC art. 323 Septimus · AR CCyC arts. 638-655 · CO Ley 1098/2006 · CL CC + Ley 19.947/2004
+title: "Latin American PA-recognition comparative — BR, MX, AR, CO, CL"
 jurisdiction: comparative
+type: comparative
+citation: "BR Lei 12.318/2010 · MX CDMX CC art. 323 Septimus · AR CCyC arts. 638-655 · CO Ley 1098/2006 · CL CC + Ley 19.947/2004"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - latin-america-comparative
+  - pa-recognition
+  - alienacao-parental
+  - alienacion-parental
+  - comparative-doctrinal-layer
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Latin American PA-recognition comparative — BR, MX, AR, CO, CL

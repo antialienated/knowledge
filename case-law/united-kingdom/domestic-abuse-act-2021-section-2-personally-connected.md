@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Domestic Abuse Act 2021, Section 2 — Definition of 'Personally Connected'
-status: in-force
-citation: Domestic Abuse Act 2021, c. 17, s. 2
+title: "Domestic Abuse Act 2021, Section 2 — Definition of 'Personally Connected'"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Domestic Abuse Act 2021, c. 17, s. 2"
+date_in_force: "2021-10-01"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2021/17/section/2
+tags:
+  - personally-connected
+  - parental-relationship
+  - intimate-personal-relationship
+  - relatives
+  - civil-partnership
 pa_relevance: high
-date_in_force: 2021-10-01
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2021/17/section/2"
 ---
 
 # Domestic Abuse Act 2021, Section 2 — Definition of "Personally Connected"

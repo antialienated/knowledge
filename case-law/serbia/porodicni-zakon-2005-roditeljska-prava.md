@@ -1,14 +1,14 @@
 ---
-year: 2005 (Porodicni zakon 18/2005); 2011 + 2015 amendments
-court: Vrhovni kasacioni sud Srbije + Ustavni sud
-binding_on: All Serbian courts (national family code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: Non-EU (candidate state)
 jurisdiction: Serbia
-location_tags: ["serbia", "srbija", "beograd", "belgrade", "novi-sad", "nis", "kragujevac", "balkans"]
-related_cases: ["VKS Rev 4326/2015", "Ustavni sud Uz-4326/2015", "V.A.M. v Serbia HUDOC"]
+binding_on: All Serbian courts (national family code)
 citation_strength: Foundational statute (Porodicni zakon 18/2005)
+location_tags: [serbia, srbija, beograd, belgrade, novi-sad, nis, kragujevac, balkans]
+court: Vrhovni kasacioni sud Srbije + Ustavni sud
+year: 2005 (Porodicni zakon 18/2005); 2011 + 2015 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: Non-EU (candidate state)
+related_cases: [VKS Rev 4326/2015, Ustavni sud Uz-4326/2015, V.A.M. v Serbia HUDOC]
 ---
 
 # Srbija Porodicni Zakon (18/2005)

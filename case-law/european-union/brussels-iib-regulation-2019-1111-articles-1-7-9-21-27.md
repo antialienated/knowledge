@@ -1,13 +1,17 @@
 ---
+statute_name: "Brussels IIb Regulation — Council Regulation (EU) 2019/1111 of 25 June 2019 on jurisdiction, the recognition and enforcement of decisions in matrimonial matters and the matters of parental responsibility, and on international child abduction (recast)"
 court: National courts of EU Member States (except Denmark, which has not opted into Brussels IIb); Court of Justice of the European Union (CJEU) for interpretation
-fetched: 2026-06-14
-licence: Public — EU Official Journal text
-source_url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1111"
-jurisdiction: 
-statute_name: Brussels IIb Regulation — Council Regulation (EU) 2019/1111 of 25 June 2019 on jurisdiction, the recognition and enforcement of decisions in matrimonial matters and the matters of parental responsibility, and on international child abduction (recast)
-last_reviewed: 2026-06-14
-location_tags: ["european-union", "brussels-iib", "regulation-2019-1111", "parental-responsibility", "habitual-residence", "wrongful-removal", "international-child-abduction", "right-of-child-to-be-heard", "recognition-and-enforcement", "hague-convention-1980-complement"]
+jurisdiction:
+  primary: European Union (26 Member States — all EU Member States except Denmark)
+  binding_on: 26 EU Member States — directly applicable EU regulation
+  origin_country: European Union (Council Regulation, adopted 25 June 2019)
+  legal_basis: Council Regulation (EU) 2019/1111 of 25 June 2019 (recast of Brussels IIa Regulation 2201/2003)
 citation_strength: foundational — the operative EU cross-border framework for matrimonial + parental-responsibility jurisdiction, recognition, and enforcement; supersedes the 1980 Hague Convention as between Brussels IIb Member States while complementing it in operation
+last_reviewed: 2026-06-14
+location_tags: [european-union, brussels-iib, regulation-2019-1111, parental-responsibility, habitual-residence, wrongful-removal, international-child-abduction, right-of-child-to-be-heard, recognition-and-enforcement, hague-convention-1980-complement]
+source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1111
+licence: Public — EU Official Journal text
+fetched: 2026-06-14
 ---
 
 # Brussels IIb Regulation — Council Regulation (EU) 2019/1111

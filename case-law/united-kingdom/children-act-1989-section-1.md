@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 section 1 — Welfare of the child (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-13
-licence: Open Government Licence v3.0 (Crown copyright; UK government statutory text)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/1"
-jurisdiction: 
-statute_name: Children Act 1989 section 1 — Welfare of the child (United Kingdom — England and Wales)
-last_reviewed: 2026-06-13
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "welfare-paramountcy", "welfare-checklist", "parental-involvement-presumption", "section-1"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales; persuasive in Northern Ireland under analogous Children (NI) Order 1995
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41 (UK Public General Act) — section 1 (welfare paramountcy + welfare checklist + presumption of parental involvement)
 citation_strength: foundational — the substantive welfare-paramountcy + welfare-checklist statute for the entire England-and-Wales family-law framework; cited in every contested children-law case
+last_reviewed: 2026-06-13
+location_tags: [united-kingdom, england, wales, children-act-1989, welfare-paramountcy, welfare-checklist, parental-involvement-presumption, section-1]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/1
+licence: Open Government Licence v3.0 (Crown copyright; UK government statutory text)
+fetched: 2026-06-13
 ---
 
 # Children Act 1989 section 1 — Welfare of the child

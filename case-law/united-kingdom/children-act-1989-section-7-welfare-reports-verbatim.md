@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, s. 7 — Welfare reports (verbatim)
-status: in-force
-citation: Children Act 1989, section 7
+title: "Children Act 1989, s. 7 — Welfare reports (verbatim)"
 jurisdiction: united-kingdom
-last_amended: current (CRA 2005 + later amendments)
+type: statute
+citation: "Children Act 1989, section 7"
+date_in_force: "1991-10-14 (CA 1989 commencement)"
+last_amended: "current (CRA 2005 + later amendments)"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/7
+tags:
+  - section-7
+  - welfare-report
+  - cafcass
+  - s7-report
+  - childrens-act-1989
 pa_relevance: high
-date_in_force: 1991-10-14 (CA 1989 commencement)
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/7"
 ---
 
 # Children Act 1989, s. 7 — Welfare reports (verbatim)

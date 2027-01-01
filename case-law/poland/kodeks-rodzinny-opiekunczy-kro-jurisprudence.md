@@ -1,14 +1,14 @@
 ---
-year: 1964 KRO; major 2008 reform (Ustawa o wspieraniu rodziny); 2015 + 2023 amendments
-court: Sad Najwyzszy (Supreme Court) + Trybunal Konstytucyjny (Constitutional Tribunal)
-binding_on: All Polish courts (national family code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Poland
-location_tags: ["poland", "polska", "warsaw", "warszawa", "krakow", "gdansk", "wroclaw", "poznan"]
-related_cases: ["SN III CZP 80/13", "SN IV CSK 22/16", "P. and S. v Poland HUDOC"]
+binding_on: All Polish courts (national family code)
 citation_strength: Foundational statute (Kodeks Rodzinny i Opiekunczy 1964 + 2008 + 2015 reforms)
+location_tags: [poland, polska, warsaw, warszawa, krakow, gdansk, wroclaw, poznan]
+court: Sad Najwyzszy (Supreme Court) + Trybunal Konstytucyjny (Constitutional Tribunal)
+year: 1964 KRO; major 2008 reform (Ustawa o wspieraniu rodziny); 2015 + 2023 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [SN III CZP 80/13, SN IV CSK 22/16, P. and S. v Poland HUDOC]
 ---
 
 # Polska Kodeks Rodzinny i Opiekunczy (KRO) — Wladza Rodzicielska

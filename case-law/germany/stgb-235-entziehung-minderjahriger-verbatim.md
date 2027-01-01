@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: StGB § 235 — Entziehung Minderjähriger (verbatim)
-status: in-force
-citation: Strafgesetzbuch § 235
+title: "StGB § 235 — Entziehung Minderjähriger (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Strafgesetzbuch § 235"
+date_in_force: "1871-01-01 (StGB enactment); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/stgb/__235.html
+tags:
+  - entziehung-minderjähriger
+  - stgb-235
+  - kindesentziehung
+  - criminal-abduction
+  - ausland
 pa_relevance: high
-date_in_force: 1871-01-01 (StGB enactment); current consolidated
-authoritative_url: "https://www.gesetze-im-internet.de/stgb/__235.html"
 ---
 
 # StGB § 235 — Entziehung Minderjähriger (verbatim)

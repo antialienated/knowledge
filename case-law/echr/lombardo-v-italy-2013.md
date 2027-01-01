@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Second Section)
 case_name: Lombardo v. Italy
-date_decided: 2013-01-29
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "time-doctrine", "irreversibility"]
+court: European Court of Human Rights (Second Section)
 application_no: 25704/11
+date_decided: 2013-01-29
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Italy
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — established the "irreversibility of time" principle later cited in Bondavalli + Improta lines
+last_reviewed: 2026-05-15
+location_tags: [europe, italy, echr, strasbourg, article-8, time-doctrine, irreversibility]
 ---
 
 # Lombardo v. Italy — ECHR (2013), App. no. 25704/11

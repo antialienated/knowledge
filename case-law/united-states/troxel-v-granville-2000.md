@@ -1,12 +1,16 @@
 ---
-court: Supreme Court of the United States
-citation: 530 U.S. 57 (2000)
 case_name: Troxel v. Granville
+court: Supreme Court of the United States
+citation: "530 U.S. 57 (2000)"
 date_decided: 2000-06-05
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["united-states", "scotus", "federal", "14th-amendment", "due-process", "grandparent-rights", "parental-rights"]
+jurisdiction:
+  primary: United States (Federal — constitutional)
+  binding_on: All US state and federal courts
+  origin_country: United States
+  legal_basis: 14th Amendment Due Process Clause
 citation_strength: landmark — defines the constitutional framework for non-parent (incl. grandparent) visitation petitions
+last_reviewed: 2026-05-16
+location_tags: [united-states, scotus, federal, 14th-amendment, due-process, grandparent-rights, parental-rights]
 ---
 
 # Troxel v. Granville — 530 U.S. 57 (2000)

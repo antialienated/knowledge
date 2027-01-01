@@ -1,14 +1,14 @@
 ---
-year: 1961 Women's Charter; 1934 GIA; 2014 Family Justice Act major reform
-court: Court of Appeal + High Court (Family Justice Courts)
-binding_on: All Singapore civil courts; Syariah Court for Muslim parties on personal status
-hague_1980: Signatory (acceded 2010)
-echr_anchor: Not party to ECHR (not Council of Europe state); but cites UK common-law family jurisprudence persuasively
-brussels_iib: N/A (non-EU)
 jurisdiction: Singapore
-location_tags: ["singapore", "sg", "asean", "south-east-asia", "common-law"]
-related_cases: ["BNS v BNT [2017] SGCA 22", "UYK v UYJ [2020] SGHCF 9", "ABW v ABV [2014] SGHC 29"]
+binding_on: All Singapore civil courts; Syariah Court for Muslim parties on personal status
 citation_strength: Foundational statute (Women's Charter Cap. 353 + Guardianship of Infants Act Cap. 122)
+location_tags: [singapore, sg, asean, south-east-asia, common-law]
+court: Court of Appeal + High Court (Family Justice Courts)
+year: 1961 Women's Charter; 1934 GIA; 2014 Family Justice Act major reform
+echr_anchor: Not party to ECHR (not Council of Europe state); but cites UK common-law family jurisprudence persuasively
+hague_1980: Signatory (acceded 2010)
+brussels_iib: N/A (non-EU)
+related_cases: [BNS v BNT [2017] SGCA 22, UYK v UYJ [2020] SGHCF 9, ABW v ABV [2014] SGHC 29]
 ---
 
 # Singapore Women's Charter + Guardianship of Infants Act

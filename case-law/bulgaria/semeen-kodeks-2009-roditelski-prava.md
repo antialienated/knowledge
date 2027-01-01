@@ -1,14 +1,14 @@
 ---
-year: 2009 (Semeen kodeks); 2019 + 2023 amendments
-court: Varhoven kasacionen sad (VKS — Supreme Court of Cassation) + Konstitutsionen sad
-binding_on: All Bulgarian courts (national family code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Bulgaria
-location_tags: ["bulgaria", "balgariya", "sofia", "plovdiv", "varna", "burgas", "balkans"]
-related_cases: ["VKS Resh 245/2018-IV g.o.", "VKS Resh 33/2021-IV g.o.", "Bevacqua and S. v Bulgaria HUDOC"]
+binding_on: All Bulgarian courts (national family code)
 citation_strength: Foundational statute (Semeen kodeks 2009)
+location_tags: [bulgaria, balgariya, sofia, plovdiv, varna, burgas, balkans]
+court: Varhoven kasacionen sad (VKS — Supreme Court of Cassation) + Konstitutsionen sad
+year: 2009 (Semeen kodeks); 2019 + 2023 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [VKS Resh 245/2018-IV g.o., VKS Resh 33/2021-IV g.o., Bevacqua and S. v Bulgaria HUDOC]
 ---
 
 # Balgariya Semeen Kodeks (2009)

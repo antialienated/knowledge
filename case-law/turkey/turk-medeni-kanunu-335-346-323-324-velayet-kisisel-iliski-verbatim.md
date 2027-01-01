@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: turk-medeni-kanunu-335-346-323-324-velayet-kisisel-iliski-verbatim
-tags: ["statute", "verbatim", "civil-code", "velayet", "ortak-velayet", "kisisel-iliski", "joint-custody", "contact", "anti-obstruction", "diaspora"]
-title: Turkey Türk Medeni Kanunu arts. 323 · 324 · 335 · 336 · 337 · 339 · 342 · 346 — Velayet and Kişisel İlişki (Verbatim)
-country: TR
-language: ["tr", "en"]
 jurisdiction: turkey
-last_reviewed: 2026-07-13
+slug: turk-medeni-kanunu-335-346-323-324-velayet-kisisel-iliski-verbatim
+title: "Turkey Türk Medeni Kanunu arts. 323 · 324 · 335 · 336 · 337 · 339 · 342 · 346 — Velayet and Kişisel İlişki (Verbatim)"
+kind: statute-verbatim
+country: TR
+language: [tr, en]
 date_effective: 2002-01-01
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, civil-code, velayet, ortak-velayet, kisisel-iliski, joint-custody, contact, anti-obstruction, diaspora]
 ---
 
 # Turkey Türk Medeni Kanunu — Velayet ve Kişisel İlişki (Verbatim)

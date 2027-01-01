@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Therapeutic intervention paradigms in PA cases — court-ordered programs comparative
-status: in-force
-citation: Comparative entry — court-ordered therapeutic intervention across PA-relevant jurisdictions
+title: "Therapeutic intervention paradigms in PA cases — court-ordered programs comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — court-ordered therapeutic intervention across PA-relevant jurisdictions"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/therapeutic-intervention-paradigms-comparative/
+tags:
+  - therapeutic-intervention
+  - reunification
+  - cochem
+  - family-therapy
+  - parenting-coordination
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/therapeutic-intervention-paradigms-comparative/"
 ---
 
 # Therapeutic intervention paradigms in PA cases — court-ordered programs comparative

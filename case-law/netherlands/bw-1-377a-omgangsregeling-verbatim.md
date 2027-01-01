@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
 title: "Burgerlijk Wetboek 1:377a — Recht op omgang (verbatim)"
-status: in-force
-citation: Burgerlijk Wetboek Boek 1 art. 377a
 jurisdiction: netherlands
-last_amended: 2009-03-01 (Wet bevordering voortgezet ouderschap en zorgvuldige scheiding)
+type: statute
+citation: "Burgerlijk Wetboek Boek 1 art. 377a"
+date_in_force: "1995-01-02 (Wet bevordering voortgezet ouderschap); current consolidated"
+last_amended: "2009-03-01 (Wet bevordering voortgezet ouderschap en zorgvuldige scheiding)"
+status: in-force
+authoritative_url: https://wetten.overheid.nl/BWBR0002656/2024-01-01/0/Boek1/Titeldeel15/Afdeling2/Artikel377a
+tags:
+  - omgangsregeling
+  - bw-1-377a
+  - contact-recht
+  - ontzeggingsgronden
+  - voortgezet-ouderschap
 pa_relevance: high
-date_in_force: 1995-01-02 (Wet bevordering voortgezet ouderschap); current consolidated
-authoritative_url: "https://wetten.overheid.nl/BWBR0002656/2024-01-01/0/Boek1/Titeldeel15/Afdeling2/Artikel377a"
 ---
 
 # Burgerlijk Wetboek 1:377a — Recht op omgang (verbatim)

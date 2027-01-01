@@ -1,13 +1,17 @@
 ---
+statute_name: "ECHR Article 8 — Right to respect for private and family life (European Convention on Human Rights)"
 court: European Court of Human Rights (Strasbourg) + all national courts of 46 Council of Europe member states
-fetched: 2026-06-13
-licence: Public (international treaty text; UK Schedule 1 incorporation under Open Government Licence v3.0)
-source_url: "https://www.legislation.gov.uk/ukpga/1998/42/schedule/1"
-jurisdiction: 
-statute_name: ECHR Article 8 — Right to respect for private and family life (European Convention on Human Rights)
-last_reviewed: 2026-06-13
-location_tags: ["council-of-europe", "echr", "article-8", "right-to-respect-for-private-and-family-life", "strasbourg", "positive-obligations", "contact-enforcement", "family-court", "parental-authority"]
+jurisdiction:
+  primary: Council of Europe (46 member states, as at 2026 — Russia expelled March 2022)
+  binding_on: All 46 Council of Europe member states; enforceable via national constitutional review + ECtHR individual application under Article 34
+  origin_country: International (Council of Europe — signed Rome, 4 November 1950)
+  legal_basis: Convention for the Protection of Human Rights and Fundamental Freedoms, Council of Europe Treaty Series No. 5, Article 8 (Right to respect for private and family life); in force 3 September 1953; UK incorporation via Human Rights Act 1998 Schedule 1
 citation_strength: foundational — the single most important human-rights anchor for family-court jurisprudence in Europe; cited in every contested children-law decision touching contact/custody/parental-authority across all 46 Council of Europe member states
+last_reviewed: 2026-06-13
+location_tags: [council-of-europe, echr, article-8, right-to-respect-for-private-and-family-life, strasbourg, positive-obligations, contact-enforcement, family-court, parental-authority]
+source_url: https://www.legislation.gov.uk/ukpga/1998/42/schedule/1
+licence: Public (international treaty text; UK Schedule 1 incorporation under Open Government Licence v3.0)
+fetched: 2026-06-13
 ---
 
 # ECHR Article 8 — Right to respect for private and family life

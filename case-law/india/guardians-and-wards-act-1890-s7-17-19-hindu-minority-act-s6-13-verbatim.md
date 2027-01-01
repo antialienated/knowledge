@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: India — Guardians and Wards Act 1890 ss. 7 + 17 + 19 + Hindu Minority and Guardianship Act 1956 ss. 6 + 13 (verbatim)
-status: in-force
-citation: Guardians and Wards Act 1890 (Act VIII of 1890) ss. 7, 17, 19; Hindu Minority and Guardianship Act 1956 (Act 32 of 1956) ss. 6, 13
+title: "India — Guardians and Wards Act 1890 ss. 7 + 17 + 19 + Hindu Minority and Guardianship Act 1956 ss. 6 + 13 (verbatim)"
 jurisdiction: india
-last_amended: current
+type: statute
+citation: "Guardians and Wards Act 1890 (Act VIII of 1890) ss. 7, 17, 19; Hindu Minority and Guardianship Act 1956 (Act 32 of 1956) ss. 6, 13"
+date_in_force: "1890 (GWA); 1956 (HMGA); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.indiacode.nic.in/handle/123456789/2382
+tags:
+  - guardianship
+  - welfare-of-the-minor
+  - hindu-minority-and-guardianship-act
+  - guardians-and-wards-act
+  - personal-law
 pa_relevance: high
-date_in_force: 1890 (GWA); 1956 (HMGA); current consolidated
-authoritative_url: "https://www.indiacode.nic.in/handle/123456789/2382"
 ---
 
 # India — Guardians and Wards Act 1890 ss. 7 + 17 + 19 + Hindu Minority and Guardianship Act 1956 ss. 6 + 13 (verbatim)

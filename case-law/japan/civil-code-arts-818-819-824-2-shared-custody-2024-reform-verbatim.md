@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: 民法 (Civil Code) arts. 818 + 819 + 824-2 — Joint custody + alternation framework (verbatim, 2024 reform)
-status: in-force
-citation: 民法 (Civil Code) arts. 818, 819, 824-2 (as amended by Reiwa 6 Law No. 33 of 2024)
+title: "民法 (Civil Code) arts. 818 + 819 + 824-2 — Joint custody + alternation framework (verbatim, 2024 reform)"
 jurisdiction: japan
-last_amended: 2024 (Reiwa 6 Law No. 33)
+type: statute
+citation: "民法 (Civil Code) arts. 818, 819, 824-2 (as amended by Reiwa 6 Law No. 33 of 2024)"
+date_in_force: "2026-04-01 (effective date of 2024 reform); current consolidated"
+last_amended: "2024 (Reiwa 6 Law No. 33)"
+status: in-force
+authoritative_url: https://elaws.e-gov.go.jp/document?lawid=129AC0000000089
+tags:
+  - shared-custody
+  - shinken
+  - kyodo-shinken
+  - civil-code-reform-2024
+  - alternation-framework
 pa_relevance: high
-date_in_force: 2026-04-01 (effective date of 2024 reform); current consolidated
-authoritative_url: "https://elaws.e-gov.go.jp/document?lawid=129AC0000000089"
 ---
 
 # 民法 (Civil Code) arts. 818 + 819 + 824-2 — Joint custody + alternation framework (verbatim, 2024 reform)

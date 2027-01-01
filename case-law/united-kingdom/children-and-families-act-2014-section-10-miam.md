@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children and Families Act 2014, Section 10 — Family Mediation Information and Assessment Meetings (MIAMs)
-status: in-force
-citation: Children and Families Act 2014, c. 6, s. 10
+title: "Children and Families Act 2014, Section 10 — Family Mediation Information and Assessment Meetings (MIAMs)"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children and Families Act 2014, c. 6, s. 10"
+date_in_force: "2014-04-22"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2014/6/section/10
+tags:
+  - miam
+  - mediation
+  - pre-action
+  - family-procedure-rules
+  - relevant-family-application
 pa_relevance: high
-date_in_force: 2014-04-22
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/10"
 ---
 
 # Children and Families Act 2014, Section 10 — Family Mediation Information and Assessment Meetings (MIAMs)

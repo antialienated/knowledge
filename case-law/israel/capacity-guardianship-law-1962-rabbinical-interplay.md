@@ -1,14 +1,14 @@
 ---
-year: 1962 originating; 1995 Family Courts Law; Schnitt Committee 2008
-court: Beit HaMishpat HaElyon (Supreme Court of Israel)
-binding_on: All Israeli courts (Family Courts + Rabbinical Courts on personal-status matters)
-hague_1980: Signatory
-echr_anchor: Not party to ECHR; but Israel cites Strasbourg jurisprudence persuasively
-brussels_iib: N/A (non-EU)
 jurisdiction: Israel
-location_tags: ["israel", "tel-aviv", "jerusalem", "haifa", "beersheba", "hebrew", "diaspora"]
-related_cases: ["BSh 5710/09 Anonymous v Anonymous", "FamA 5072/10", "HCJ 7395/07"]
+binding_on: All Israeli courts (Family Courts + Rabbinical Courts on personal-status matters)
 citation_strength: Foundational statute (Capacity and Guardianship Law 5722-1962)
+location_tags: [israel, tel-aviv, jerusalem, haifa, beersheba, hebrew, diaspora]
+court: Beit HaMishpat HaElyon (Supreme Court of Israel)
+year: 1962 originating; 1995 Family Courts Law; Schnitt Committee 2008
+echr_anchor: Not party to ECHR; but Israel cites Strasbourg jurisprudence persuasively
+hague_1980: Signatory
+brussels_iib: N/A (non-EU)
+related_cases: [BSh 5710/09 Anonymous v Anonymous, FamA 5072/10, HCJ 7395/07]
 ---
 
 # Israel Capacity and Guardianship Law 1962 + Rabbinical-Civil Interplay

@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 section 16 — Family assistance orders (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-13
-licence: Open Government Licence v3.0 (Crown copyright)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/16"
-jurisdiction: 
-statute_name: Children Act 1989 section 16 — Family assistance orders (United Kingdom — England and Wales)
-last_reviewed: 2026-06-13
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "section-16", "family-assistance-order", "cafcass", "contact-rebuilding", "advise-assist-befriend", "child-arrangements-order"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41, section 16 (substantially amended by Children and Adoption Act 2006 + Children and Families Act 2014 for child-arrangements-order terminology)
 citation_strength: foundational — the family-assistance-order statute supporting Cafcass / local-authority intervention to advise, assist and (where appropriate) befriend persons in PA-relevant proceedings; engaged routinely where the court wants ongoing professional input to support contact-rebuilding
+last_reviewed: 2026-06-13
+location_tags: [united-kingdom, england, wales, children-act-1989, section-16, family-assistance-order, cafcass, contact-rebuilding, advise-assist-befriend, child-arrangements-order]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/16
+licence: Open Government Licence v3.0 (Crown copyright)
+fetched: 2026-06-13
 ---
 
 # Children Act 1989 section 16 — Family assistance orders

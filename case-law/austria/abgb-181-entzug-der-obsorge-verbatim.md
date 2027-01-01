@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: ABGB § 181 — Entziehung oder Einschränkung der Obsorge (verbatim, Absatz 1)
-status: in-force
-citation: Allgemeines Bürgerliches Gesetzbuch § 181
+title: "ABGB § 181 — Entziehung oder Einschränkung der Obsorge (verbatim, Absatz 1)"
 jurisdiction: austria
-last_amended: current
+type: statute
+citation: "Allgemeines Bürgerliches Gesetzbuch § 181"
+date_in_force: "current consolidated (post-KindNamRÄG 2013)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=181
+tags:
+  - entzug-obsorge
+  - abgb-181
+  - kindeswohlgefahrdung
+  - apex-tier-remedy
+  - austrian-graduated-remedy
 pa_relevance: high
-date_in_force: current consolidated (post-KindNamRÄG 2013)
-authoritative_url: "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=181"
 ---
 
 # ABGB § 181 — Entziehung oder Einschränkung der Obsorge (verbatim, Absatz 1)

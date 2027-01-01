@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (First Section)
 case_name: Strumia v. Italy
-date_decided: 2016-06-23
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "exceptional-diligence", "italian-line", "enforcement"]
+court: European Court of Human Rights (First Section)
 application_no: 53377/13
+date_decided: 2016-06-23
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Italy
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — established the "exceptional diligence" standard for state enforcement of contact orders
+last_reviewed: 2026-05-16
+location_tags: [europe, italy, echr, strasbourg, article-8, exceptional-diligence, italian-line, enforcement]
 ---
 
 # Strumia v. Italy — ECHR (2016), App. no. 53377/13

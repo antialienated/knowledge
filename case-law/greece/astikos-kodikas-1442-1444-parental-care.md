@@ -1,14 +1,14 @@
 ---
-year: 1946 originating AK; major Law 4800/2021 reform
-court: Areios Pagos (Supreme Civil Court of Greece)
-binding_on: All Greek courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Greece
-location_tags: ["greece", "ellada", "hellas", "athens", "athina", "thessaloniki", "patras", "crete"]
-related_cases: ["AP 1681/2017", "AP 1090/2020", "Fourkiotis v Greece HUDOC"]
+binding_on: All Greek courts (national civil code)
 citation_strength: Foundational statute (Astikos Kodikas + Law 4800/2021)
+location_tags: [greece, ellada, hellas, athens, athina, thessaloniki, patras, crete]
+court: Areios Pagos (Supreme Civil Court of Greece)
+year: 1946 originating AK; major Law 4800/2021 reform
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [AP 1681/2017, AP 1090/2020, Fourkiotis v Greece HUDOC]
 ---
 
 # Ellada Astikos Kodikas — Goniki Merimna Reform (Law 4800/2021)

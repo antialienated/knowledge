@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: California Family Code Section 3027 — Allegations of Child Abuse During Custody Proceedings
-status: in-force
-citation: California Family Code § 3027
+title: "California Family Code Section 3027 — Allegations of Child Abuse During Custody Proceedings"
 jurisdiction: united-states
-last_amended: 2010-09-30 (AB 939)
+type: statute
+citation: "California Family Code § 3027"
+date_in_force: "2011-01-01"
+last_amended: "2010-09-30 (AB 939)"
+status: in-force
+authoritative_url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.&lawCode=FAM
+tags:
+  - child-abuse-allegations
+  - child-welfare-services-investigation
+  - temporary-protective-steps
+  - false-allegations
+  - sec-328-wic
 pa_relevance: high
-date_in_force: 2011-01-01
-authoritative_url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.&lawCode=FAM"
 ---
 
 # California Family Code Section 3027 — Allegations of Child Abuse During Custody Proceedings

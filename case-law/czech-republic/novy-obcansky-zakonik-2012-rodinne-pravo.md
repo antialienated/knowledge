@@ -1,14 +1,14 @@
 ---
-year: 2012 (NOZ enacted, effective 2014); replaces 1964 Family Act
-court: Nejvyssi soud + Ustavni soud (Supreme Court + Constitutional Court)
-binding_on: All Czech courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Czech Republic
-location_tags: ["czech-republic", "ceska-republika", "prague", "praha", "brno", "ostrava", "plzen"]
-related_cases: ["I.US 3216/13", "II.US 2155/16", "Petrov and Others v Czech Republic (HUDOC)"]
+binding_on: All Czech courts (national civil code)
 citation_strength: Foundational statute (NOZ — Novy obcansky zakonik / Act 89/2012)
+location_tags: [czech-republic, ceska-republika, prague, praha, brno, ostrava, plzen]
+court: Nejvyssi soud + Ustavni soud (Supreme Court + Constitutional Court)
+year: 2012 (NOZ enacted, effective 2014); replaces 1964 Family Act
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [I.US 3216/13, II.US 2155/16, Petrov and Others v Czech Republic (HUDOC)]
 ---
 
 # Cesko Novy obcansky zakonik (NOZ 2012) — Rodinne pravo

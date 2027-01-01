@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Código Civil y Comercial arts. 638 + 641 + 651 + 652 + 655 + 706 — Responsabilidad parental + cuidado personal compartido (verbatim)
-status: in-force
-citation: Ley 26.994 — Código Civil y Comercial de la Nación arts. 638, 641, 651, 652, 655, 706
+title: "Código Civil y Comercial arts. 638 + 641 + 651 + 652 + 655 + 706 — Responsabilidad parental + cuidado personal compartido (verbatim)"
 jurisdiction: argentina
-last_amended: current
+type: statute
+citation: "Ley 26.994 — Código Civil y Comercial de la Nación arts. 638, 641, 651, 652, 655, 706"
+date_in_force: "2015-08-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm
+tags:
+  - responsabilidad-parental
+  - cuidado-personal-compartido
+  - codigo-civil-y-comercial
+  - interes-superior-del-nino
+  - coparentalidad
 pa_relevance: high
-date_in_force: 2015-08-01; current consolidated
-authoritative_url: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm"
 ---
 
 # Código Civil y Comercial arts. 638 + 641 + 651 + 652 + 655 + 706 — Responsabilidad parental + cuidado personal compartido (verbatim)

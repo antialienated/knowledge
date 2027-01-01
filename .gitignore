@@ -1,0 +1,65 @@
+# OS / editor cruft
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.cer
+secrets/
+credentials/
+.aws/
+.config/gh/
+
+# Build / runtime / staging
+node_modules/
+dist/
+build/
+.cache/
+*.log
+_site/
+docs/
+.venv/
+.venv-aa/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Heavy media — never commit binary bloat to Git (host in object storage / CDN)
+videos/
+infographics/heros/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.psd
+*.ai
+*.sketch
+
+# Temporary working files
+*.tmp
+*.bak
+*.draft
+DRAFT-*
+SCRATCH-*
+
+# Personal / non-public attribution
+ADAM-*
+adam-*
+*-personal.md
+*-internal.md

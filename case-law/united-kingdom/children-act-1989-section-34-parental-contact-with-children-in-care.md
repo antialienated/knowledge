@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, Section 34 — Parental Contact with Children in Care
-status: in-force
-citation: Children Act 1989, c. 41, s. 34
+title: "Children Act 1989, Section 34 — Parental Contact with Children in Care"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children Act 1989, c. 41, s. 34"
+date_in_force: "1991-10-14"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/34
+tags:
+  - parental-contact
+  - care-order
+  - reasonable-contact-duty
+  - local-authority
+  - section-34-order
 pa_relevance: high
-date_in_force: 1991-10-14
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/34"
 ---
 
 # Children Act 1989, Section 34 — Parental Contact with Children in Care

@@ -1,14 +1,14 @@
 ---
-year: 2009 enacted (effective 2011); replaces 1865 Civil Code + 1953 Family Code
-court: Inalta Curte de Casatie si Justitie (ICCJ) + Curtea Constitutionala
-binding_on: All Romanian courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Romania
-location_tags: ["romania", "bucuresti", "bucharest", "cluj-napoca", "timisoara", "iasi", "transilvania"]
-related_cases: ["ICCJ Decizia 2/2018", "Curtea Constitutionala Decizia 478/2021", "Strumia v Italy + RO citations"]
+binding_on: All Romanian courts (national civil code)
 citation_strength: Foundational statute (Codul Civil 287/2009)
+location_tags: [romania, bucuresti, bucharest, cluj-napoca, timisoara, iasi, transilvania]
+court: Inalta Curte de Casatie si Justitie (ICCJ) + Curtea Constitutionala
+year: 2009 enacted (effective 2011); replaces 1865 Civil Code + 1953 Family Code
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [ICCJ Decizia 2/2018, Curtea Constitutionala Decizia 478/2021, Strumia v Italy + RO citations]
 ---
 
 # Romania Codul Civil — Autoritatea Parinteasca

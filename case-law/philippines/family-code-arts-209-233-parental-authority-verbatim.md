@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: family-code-arts-209-233-parental-authority-verbatim
-tags: ["statute", "verbatim", "family-code", "parental-authority", "custody", "tender-age", "non-hague", "diaspora", "ofw"]
-title: Philippines Family Code (EO 209) arts. 209 · 211 · 212 · 213 · 214 · 220 · 225 · 231 · 232 · 233 — Parental Authority and Custody (Verbatim)
-country: PH
-language: ["en", "tl"]
 jurisdiction: philippines
-last_reviewed: 2026-07-13
+slug: family-code-arts-209-233-parental-authority-verbatim
+title: "Philippines Family Code (EO 209) arts. 209 · 211 · 212 · 213 · 214 · 220 · 225 · 231 · 232 · 233 — Parental Authority and Custody (Verbatim)"
+kind: statute-verbatim
+country: PH
+language: [en, tl]
 date_effective: 1988-08-03
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, family-code, parental-authority, custody, tender-age, non-hague, diaspora, ofw]
 ---
 
 # Philippines Family Code (EO 209, 1988) — Parental Authority and Custody (Verbatim)

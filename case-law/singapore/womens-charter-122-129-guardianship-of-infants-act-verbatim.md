@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: womens-charter-122-129-guardianship-of-infants-act-verbatim
-tags: ["statute", "verbatim", "family-law", "custody", "guardianship", "welfare-paramountcy", "joint-parental-authority", "hague-1980", "common-law", "asian-hub"]
-title: Singapore Women's Charter sections 122 · 124 · 125 · 126 · 127 · 128 · 129 and Guardianship of Infants Act sections 3 · 5 · 8 · 9 (Verbatim)
-country: SG
-language: ["en"]
 jurisdiction: singapore
-last_reviewed: 2026-07-13
+slug: womens-charter-122-129-guardianship-of-infants-act-verbatim
+title: "Singapore Women's Charter sections 122 · 124 · 125 · 126 · 127 · 128 · 129 and Guardianship of Infants Act sections 3 · 5 · 8 · 9 (Verbatim)"
+kind: statute-verbatim
+country: SG
+language: [en]
 date_effective: 1961-09-15
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, family-law, custody, guardianship, welfare-paramountcy, joint-parental-authority, hague-1980, common-law, asian-hub]
 ---
 
 # Singapore Women's Charter and Guardianship of Infants Act — Custody and Guardianship (Verbatim)

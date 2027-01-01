@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Switzerland — ZGB arts. 298 + 298a + 298b — Joint parental care post-2014 reform (verbatim)
-status: in-force
-citation: Schweizerisches Zivilgesetzbuch (ZGB) arts. 298, 298a, 298b, 298d (as amended by Federal Act of 21 June 2013, effective 2014-07-01)
+title: "Switzerland — ZGB arts. 298 + 298a + 298b — Joint parental care post-2014 reform (verbatim)"
 jurisdiction: switzerland
-last_amended: current
+type: statute
+citation: "Schweizerisches Zivilgesetzbuch (ZGB) arts. 298, 298a, 298b, 298d (as amended by Federal Act of 21 June 2013, effective 2014-07-01)"
+date_in_force: "2014-07-01 (Joint Parental Care Reform)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de
+tags:
+  - elterliche-sorge
+  - gemeinsame-sorge
+  - zgb-298
+  - zgb-298a
+  - 2014-reform
 pa_relevance: high
-date_in_force: 2014-07-01 (Joint Parental Care Reform)
-authoritative_url: "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de"
 ---
 
 # Switzerland — ZGB arts. 298 + 298a + 298b — Joint parental care post-2014 reform (verbatim)

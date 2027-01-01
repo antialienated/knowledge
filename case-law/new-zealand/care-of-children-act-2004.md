@@ -1,10 +1,14 @@
 ---
+statute_name: "Care of Children Act 2004 (NZ) — Day-to-Day Care + Contact Framework"
 court: Family Court of New Zealand + Court of Appeal
-jurisdiction: 
-statute_name: Care of Children Act 2004 (NZ) — Day-to-Day Care + Contact Framework
-last_reviewed: 2026-05-17
-location_tags: ["new-zealand", "oceania", "care-of-children-act", "day-to-day-care", "contact", "family-court", "hague-signatory"]
+jurisdiction:
+  primary: New Zealand (national)
+  binding_on: All NZ Family Courts
+  origin_country: New Zealand
+  legal_basis: Care of Children Act 2004 (replaced Guardianship Act 1968); Hague Convention 1980 ratified 1991
 citation_strength: foundational — primary New Zealand statutory framework for parental responsibility + contact
+last_reviewed: 2026-05-17
+location_tags: [new-zealand, oceania, care-of-children-act, day-to-day-care, contact, family-court, hague-signatory]
 ---
 
 # Care of Children Act 2004 (NZ) — Day-to-Day Care + Contact Framework

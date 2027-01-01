@@ -1,13 +1,17 @@
 ---
+statute_name: "California Family Code §§ 3011, 3020, 3040 — Best-interests factors, public policy, custody preference order (verbatim text)"
 court: California Superior Courts (Family Law Division) + California Courts of Appeal + California Supreme Court
-fetched: 2026-06-14
-licence: Public domain — California state statutes
-source_url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3011."
-jurisdiction: 
-statute_name: California Family Code §§ 3011, 3020, 3040 — Best-interests factors, public policy, custody preference order (verbatim text)
-last_reviewed: 2026-06-14
-location_tags: ["united-states", "california", "family-code", "fc-3011", "fc-3020", "fc-3040", "best-interests-factors", "frequent-and-continuing-contact", "friendly-parent-factor", "sb-599", "sb-495"]
+jurisdiction:
+  primary: California (state)
+  binding_on: All California family courts
+  origin_country: United States (state-level)
+  legal_basis: California Family Code Division 8 (Custody of Children), Part 1 Chapter 2 (§ 3011 best-interests factors), Part 2 Chapter 1 (§ 3020 public policy), Part 2 Chapter 2 (§ 3040 custody preference order)
 citation_strength: foundational — the most influential US state-level family-court framework; widely cited by other US states as persuasive authority
+last_reviewed: 2026-06-14
+location_tags: [united-states, california, family-code, fc-3011, fc-3020, fc-3040, best-interests-factors, frequent-and-continuing-contact, friendly-parent-factor, sb-599, sb-495]
+source_url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=3011.
+licence: Public domain — California state statutes
+fetched: 2026-06-14
 ---
 
 # California Family Code §§ 3011, 3020, 3040 — Verbatim text

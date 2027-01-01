@@ -1,14 +1,14 @@
 ---
-year: 2003 Child Rights Act (federal); state adoption varies; Matrimonial Causes Act 1970
-court: Supreme Court of Nigeria + Court of Appeal + State High Courts + Sharia Courts (12 northern states)
-binding_on: Federal courts + state courts (varies by state adoption of Child Rights Act)
-hague_1980: Signatory (acceded 2017)
-echr_anchor: Not party to ECHR; bound by African Charter + ACRWC
-brussels_iib: N/A
 jurisdiction: Nigeria
-location_tags: ["nigeria", "lagos", "abuja", "kano", "ibadan", "africa", "west-africa", "common-law", "sharia-parallel"]
-related_cases: ["Owolabi v Owolabi (2012) Court of Appeal", "Egungun v Egungun (2010)"]
+binding_on: Federal courts + state courts (varies by state adoption of Child Rights Act)
 citation_strength: Foundational statute (CRA 2003 — federal model law)
+location_tags: [nigeria, lagos, abuja, kano, ibadan, africa, west-africa, common-law, sharia-parallel]
+court: Supreme Court of Nigeria + Court of Appeal + State High Courts + Sharia Courts (12 northern states)
+year: 2003 Child Rights Act (federal); state adoption varies; Matrimonial Causes Act 1970
+echr_anchor: Not party to ECHR; bound by African Charter + ACRWC
+hague_1980: Signatory (acceded 2017)
+brussels_iib: N/A
+related_cases: [Owolabi v Owolabi (2012) Court of Appeal, Egungun v Egungun (2010)]
 ---
 
 # Nigeria Child Rights Act 2003 + Matrimonial Causes Act 1970 — Custody Framework

@@ -1,0 +1,164 @@
+site_name: AntiAlienate Knowledge
+site_description: The open-source highway for parental alienation — case studies, evidence, playbooks, jurisdictions, practitioner directory.
+site_url: https://knowledge.antialienate.com
+repo_url: https://github.com/antialienated/knowledge
+repo_name: antialienated/knowledge
+edit_uri: edit/main/
+copyright: 'CC BY 4.0 · AntiAlienate.com'
+
+# docs_dir points at the build-time staged `docs/` directory.
+# CI and `bin/aa-preflight` symlink each root-level content directory into
+# `docs/` BEFORE mkdocs runs, so source files stay in the canonical flat layout
+# at the repo root while MkDocs builds cleanly into `_site/`.
+docs_dir: docs
+site_dir: _site
+
+theme:
+  name: material
+  palette:
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.prune
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+plugins:
+  - search
+  - awesome-pages
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.magiclink:
+      repo_url_shorthand: true
+      user: antialienated
+      repo: knowledge
+  - pymdownx.smartsymbols
+  - pymdownx.tilde
+  - pymdownx.caret
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/antialienated/knowledge
+    - icon: fontawesome/solid/globe
+      link: https://www.antialienate.com
+
+nav:
+  - Home: README.md
+
+  - Start Here:
+    - Overview: README.md
+    - The Debate (recognition vs critique): the-debate/recognition-vs-critique.md
+    - Playbooks for parents: playbooks/README.md
+    - Glossary: glossary/glossary.md
+
+  - Playbooks:
+    - Overview: playbooks/README.md
+    - First 90 Days: playbooks/first-90-days.md
+    - Court Prep: playbooks/court-prep-checklist.md
+    - Working With Your Lawyer: playbooks/working-with-lawyer.md
+    - Evaluator Selection: playbooks/evaluator-selection.md
+    - Reunification Therapy: playbooks/reunification-therapy.md
+    - Reunification & Two Parents (USA & Europe): playbooks/reunification-two-parents-playbook.md
+    - Documentation System: playbooks/documentation-system.md
+    - Teen Alienation: playbooks/teen-alienation.md
+    - Accused of Alienation: playbooks/accused-of-alienation.md
+    - Cross-Border / Hague: playbooks/cross-border-hague.md
+    - Grandparent Alienation: playbooks/grandparent-pa.md
+    - PA + Domestic Violence: playbooks/pa-and-domestic-violence.md
+    - Step-Parent Dynamics: playbooks/step-parent-dynamics.md
+
+  - Knowledge Base:
+    - Overview: case-law/README.md
+    - Case Law (statutes + judgments): case-law/README.md
+    - Jurisdictions (by country): jurisdictions/README.md
+    - Case Studies: case-studies/README.md
+    - Evidence & Research: evidence/README.md
+    - UK FJC & Parliament (2024–2026): evidence/uk-fjc-parliament-alienating-behaviours-2026.md
+
+  - People:
+    - Overview: influencers/README.md
+    - Influencers: influencers/README.md
+    - Practitioners (lawyers + therapists): practitioners/README.md
+
+  - Resources:
+    - Overview: resources/README.md
+    - Research Databases: resources/research-databases.md
+    - Key Books: resources/key-books.md
+    - Templates: templates/README.md
+    - Clinical Materials: clinical/README.md
+    - Comparative Analyses: comparative/README.md
+    - Infographics: infographics/README.md
+    - Tools: tools/README.md
+
+  - About:
+    - Open Source: open-source/README.md
+    - Architecture: ARCHITECTURE.md
+    - Verified Publishers: publishers/README.md
+    - Community: community/README.md
+    - Contributing: CONTRIBUTING.md
+
+# Override mkdocs's default-exclude of /templates/ — the directory is our
+# practical-templates content (parent-facing forms), not Jinja2 theme templates.
+# Strictly exclude quarantine/, review-queue/, tests/, and dashboard/.
+exclude_docs: |
+  !/templates/
+  !/templates/**
+  /quarantine/
+  /quarantine/**
+  /review-queue/
+  /review-queue/**
+  /tests/
+  /tests/**
+  /dashboard/
+  /dashboard/**
+
+not_in_nav: |
+  /press/
+  /docs/
+  /MEMORY.md
+  /digest/
+  /infographics/
+  /landmark-cases/
+  /dashboard/
+  /data/
+  /posts/
+  /statutes/
+  /research/
+  /videos/
+  /schemas/

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Αστικός Κώδικας arts. 1510 + 1513 + 1518 — Γονική μέριμνα + συνεπιμέλεια + επικοινωνία (verbatim, post Ν. 4800/2021)
-status: in-force
-citation: Αστικός Κώδικας arts. 1510, 1513, 1518 (as amended by N. 4800/2021)
+title: "Αστικός Κώδικας arts. 1510 + 1513 + 1518 — Γονική μέριμνα + συνεπιμέλεια + επικοινωνία (verbatim, post Ν. 4800/2021)"
 jurisdiction: greece
-last_amended: current
+type: statute
+citation: "Αστικός Κώδικας arts. 1510, 1513, 1518 (as amended by N. 4800/2021)"
+date_in_force: "2021-09-15 (N. 4800/2021); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20210100081
+tags:
+  - goniki-merimna
+  - synepimeleia
+  - epikoinonia
+  - astikos-kodikas
+  - n-4800-2021
 pa_relevance: high
-date_in_force: 2021-09-15 (N. 4800/2021); current consolidated
-authoritative_url: "https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20210100081"
 ---
 
 # Αστικός Κώδικας arts. 1510 + 1513 + 1518 — Γονική μέριμνα + συνεπιμέλεια + επικοινωνία (verbatim, post Ν. 4800/2021)

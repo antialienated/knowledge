@@ -1,13 +1,17 @@
 ---
+statute_name: "K.S.A. 23-3203 — Factors considered in determination of legal custody, residency and parenting time of a child (Kansas)"
 court: Kansas District Courts (Family Law Division) + Kansas Court of Appeals + Supreme Court of Kansas
-fetched: 2026-06-13
-licence: Public domain — Kansas state statute
-source_url: "https://www.kslegislature.gov/li_2022/b2021_22/statute/023_000_0000_chapter/023_032_0000_article/023_032_0003_section/023_032_0003_k/"
-jurisdiction: 
-statute_name: K.S.A. 23-3203 — Factors considered in determination of legal custody, residency and parenting time of a child (Kansas)
-last_reviewed: 2026-06-13
-location_tags: ["united-states", "kansas", "k.s.a.-23-3203", "custody", "residency", "parenting-time", "best-interests", "domestic-violence", "friendly-parent-factor"]
+jurisdiction:
+  primary: Kansas (state)
+  binding_on: All Kansas family courts
+  origin_country: United States (state-level)
+  legal_basis: Kansas Statutes Annotated (K.S.A.) Chapter 23 (Family Law), Article 32 (Custody, Residency and Visitation), § 3203 — codified at K.S.A. 23-3203
 citation_strength: foundational — Kansas best-interests-of-the-child statutory factors framework
+last_reviewed: 2026-06-13
+location_tags: [united-states, kansas, k.s.a.-23-3203, custody, residency, parenting-time, best-interests, domestic-violence, friendly-parent-factor]
+source_url: https://www.kslegislature.gov/li_2022/b2021_22/statute/023_000_0000_chapter/023_032_0000_article/023_032_0003_section/023_032_0003_k/
+licence: Public domain — Kansas state statute
+fetched: 2026-06-13
 ---
 
 # K.S.A. 23-3203 — Kansas Custody, Residency and Parenting Time Factors

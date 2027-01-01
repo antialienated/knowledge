@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: lra-1976-gia-1961-civil-track-verbatim
-tags: ["statute", "verbatim", "family-law", "custody", "guardianship", "welfare-paramountcy", "joint-custody", "dual-track", "common-law", "non-hague", "southeast-asia"]
-title: Malaysia Law Reform (Marriage and Divorce) Act 1976 s. 87 · 88 · 91 · 92 · 96 · 98 and Guardianship of Infants Act 1961 s. 3 · 5 · 8 · 10 (Verbatim)
-country: MY
-language: ["en", "ms"]
 jurisdiction: malaysia
-last_reviewed: 2026-07-13
+slug: lra-1976-gia-1961-civil-track-verbatim
+title: "Malaysia Law Reform (Marriage and Divorce) Act 1976 s. 87 · 88 · 91 · 92 · 96 · 98 and Guardianship of Infants Act 1961 s. 3 · 5 · 8 · 10 (Verbatim)"
+kind: statute-verbatim
+country: MY
+language: [en, ms]
 date_effective: 1982-03-01
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, family-law, custody, guardianship, welfare-paramountcy, joint-custody, dual-track, common-law, non-hague, southeast-asia]
 ---
 
 # Malaysia Civil Track — LRA 1976 and GIA 1961 (Verbatim)

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Código Civil arts. 92 + 94 + 156 — Patria potestad + custodia + régimen de visitas (verbatim, post LO 8/2021)
-status: in-force
-citation: Código Civil español arts. 92, 94, 156 (post LO 8/2021 + Ley 8/2021)
+title: "Código Civil arts. 92 + 94 + 156 — Patria potestad + custodia + régimen de visitas (verbatim, post LO 8/2021)"
 jurisdiction: spain
-last_amended: current
+type: statute
+citation: "Código Civil español arts. 92, 94, 156 (post LO 8/2021 + Ley 8/2021)"
+date_in_force: "2005-07-08 (Ley 15/2005 modified art. 92); reforma 2021 (LO 8/2021 + Ley 8/2021)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763
+tags:
+  - patria-potestad
+  - custodia-compartida
+  - regimen-de-visitas
+  - codigo-civil
+  - interes-superior-del-menor
 pa_relevance: high
-date_in_force: 2005-07-08 (Ley 15/2005 modified art. 92); reforma 2021 (LO 8/2021 + Ley 8/2021)
-authoritative_url: "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
 ---
 
 # Código Civil arts. 92 + 94 + 156 — Patria potestad + custodia + régimen de visitas (verbatim, post LO 8/2021)

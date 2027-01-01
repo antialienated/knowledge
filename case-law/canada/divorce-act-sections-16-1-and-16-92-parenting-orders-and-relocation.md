@@ -1,13 +1,17 @@
 ---
+statute_name: "Divorce Act (Canada) sections 16.1 + 16.92 — Parenting orders + Relocation factors (post-Bill C-78, in force 1 March 2021)"
 court: All Canadian superior courts hearing divorce proceedings + provincial Courts of Appeal + Supreme Court of Canada
-fetched: 2026-06-14
-licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order
-source_url: "https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.1.html"
-jurisdiction: 
-statute_name: Divorce Act (Canada) sections 16.1 + 16.92 — Parenting orders + Relocation factors (post-Bill C-78, in force 1 March 2021)
-last_reviewed: 2026-06-14
-location_tags: ["canada", "divorce-act", "section-16.1", "section-16.92", "parenting-order", "relocation-factors", "decision-making-responsibility", "parenting-time", "family-dispute-resolution", "supervision", "prohibition-on-removal", "bill-c-78"]
+jurisdiction:
+  primary: Canada (federal — applies in all provinces and territories for divorce proceedings)
+  binding_on: All courts of superior jurisdiction in Canada hearing matters under the Divorce Act
+  origin_country: Canada
+  legal_basis: Divorce Act, R.S.C., 1985, c. 3 (2nd Supp.), sections 16.1 + 16.92, as added by S.C. 2019, c. 16, s. 12 (Bill C-78), in force 1 March 2021
 citation_strength: foundational — section 16.1 is the post-Bill-C-78 parenting-orders statute; section 16.92 is the 7-paragraph relocation-factors statute. Together they form the operational architecture for parenting-order and relocation decisions in Canadian divorce proceedings
+last_reviewed: 2026-06-14
+location_tags: [canada, divorce-act, section-16.1, section-16.92, parenting-order, relocation-factors, decision-making-responsibility, parenting-time, family-dispute-resolution, supervision, prohibition-on-removal, bill-c-78]
+source_url: https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.1.html
+licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order
+fetched: 2026-06-14
 ---
 
 # Divorce Act (Canada) sections 16.1 + 16.92 — Parenting orders + Relocation factors

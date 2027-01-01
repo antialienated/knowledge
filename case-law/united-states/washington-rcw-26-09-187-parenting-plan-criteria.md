@@ -1,13 +1,17 @@
 ---
+statute_name: "Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan (Washington State)"
 court: Washington Superior Courts (Family Division) + Court of Appeals of Washington + Washington Supreme Court
-fetched: 2026-06-13
-licence: Public domain — Washington state statute
-source_url: "https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.187"
-jurisdiction: 
-statute_name: Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan (Washington State)
-last_reviewed: 2026-06-13
-location_tags: ["united-states", "washington", "rcw-26.09.187", "parenting-plan", "residential-schedule", "decision-making-authority", "dispute-resolution-process", "limiting-factors"]
+jurisdiction:
+  primary: Washington (state)
+  binding_on: All Washington Superior Courts hearing parenting-plan proceedings
+  origin_country: United States (state-level)
+  legal_basis: Revised Code of Washington (RCW) Title 26 (Domestic Relations), Chapter 26.09 (Dissolution Proceedings — Legal Separation), section 26.09.187
 citation_strength: foundational — Washington's primary parenting-plan-residential-schedule statute; one of the most procedurally detailed best-interests frameworks in any US state
+last_reviewed: 2026-06-13
+location_tags: [united-states, washington, rcw-26.09.187, parenting-plan, residential-schedule, decision-making-authority, dispute-resolution-process, limiting-factors]
+source_url: https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.187
+licence: Public domain — Washington state statute
+fetched: 2026-06-13
 ---
 
 # Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan

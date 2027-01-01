@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)
-status: in-force
-citation: Tenn. Code Ann. §§ 36-6-101, 36-6-106, 36-6-404 (as amended)
+title: "Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)"
 jurisdiction: united-states
-last_amended: current
+type: statute
+citation: "Tenn. Code Ann. §§ 36-6-101, 36-6-106, 36-6-404 (as amended)"
+date_in_force: "1997 PPA enactment; 2018 PA-pattern amendments; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://advance.lexis.com/api/document?collection=statutes-legislation&id=urn:contentItem:4WN5-MK60-R03N-04CR-00008-00
+tags:
+  - parenting-plan-act
+  - best-interests
+  - parental-alienation-statute
+  - tennessee
+  - friendly-parent-factor
 pa_relevance: high
-date_in_force: 1997 PPA enactment; 2018 PA-pattern amendments; current consolidated
-authoritative_url: "https://advance.lexis.com/api/document?collection=statutes-legislation&id=urn:contentItem:4WN5-MK60-R03N-04CR-00008-00"
 ---
 
 # Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)

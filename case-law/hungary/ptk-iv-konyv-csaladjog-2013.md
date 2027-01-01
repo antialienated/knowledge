@@ -1,14 +1,14 @@
 ---
-year: 2013 (Ptk Act V); replaces 1959 Civil Code + 1952 Family Act
-court: Kuria (Supreme Court of Hungary) + Alkotmanybirosag (Constitutional Court)
-binding_on: All Hungarian courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Hungary
-location_tags: ["hungary", "magyarorszag", "budapest", "debrecen", "szeged", "miskolc", "pecs"]
-related_cases: ["BH 2018.4", "Pfv.II.21.834/2018", "Kovacs and Others v Hungary"]
+binding_on: All Hungarian courts (national civil code)
 citation_strength: Foundational statute (Polgari Torvenykonyv Act V of 2013)
+location_tags: [hungary, magyarorszag, budapest, debrecen, szeged, miskolc, pecs]
+court: Kuria (Supreme Court of Hungary) + Alkotmanybirosag (Constitutional Court)
+year: 2013 (Ptk Act V); replaces 1959 Civil Code + 1952 Family Act
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [BH 2018.4, Pfv.II.21.834/2018, Kovacs and Others v Hungary]
 ---
 
 # Magyarorszag Polgari Torvenykonyv (Ptk 2013) — Csaladjog (Book IV)

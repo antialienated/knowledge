@@ -1,14 +1,14 @@
 ---
-year: 1804 originating CC; Loi Taubira 4 mars 2002 reform; Loi 30 sept 2024
-court: Cour de cassation (Chambre civile) + Conseil constitutionnel
-binding_on: All French courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: France
-location_tags: ["france", "paris", "lyon", "marseille", "toulouse", "nice", "francophone"]
-related_cases: ["Cass civ 1re 11.5.2022 21-12.728", "Cass civ 1re 18.5.2022 20-22.099", "Maire v France ECHR"]
+binding_on: All French courts (national civil code)
 citation_strength: Foundational statute (Code Civil + Loi Taubira 2002 + Loi 2019)
+location_tags: [france, paris, lyon, marseille, toulouse, nice, francophone]
+court: Cour de cassation (Chambre civile) + Conseil constitutionnel
+year: 1804 originating CC; Loi Taubira 4 mars 2002 reform; Loi 30 sept 2024
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [Cass civ 1re 11.5.2022 21-12.728, Cass civ 1re 18.5.2022 20-22.099, Maire v France ECHR]
 ---
 
 # France Code Civil — Autorité Parentale (arts. 371-1 à 377)

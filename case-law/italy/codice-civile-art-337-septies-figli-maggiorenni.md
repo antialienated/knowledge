@@ -1,14 +1,18 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 337-septies — Disposizioni in favore dei figli maggiorenni
-status: in-force
-citation: Codice Civile, art. 337-septies
+title: "Codice Civile, art. 337-septies — Disposizioni in favore dei figli maggiorenni"
 jurisdiction: italy
-last_amended: current
+type: statute
+citation: "Codice Civile, art. 337-septies"
+date_in_force: "2014-02-07"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337septies.html
+tags:
+  - figli-maggiorenni
+  - assegno-mantenimento
+  - figli-portatori-handicap
+  - figli-economicamente-non-autosufficienti
 pa_relevance: medium
-date_in_force: 2014-02-07
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337septies.html"
 ---
 
 # Codice Civile, art. 337-septies — Disposizioni in favore dei figli maggiorenni

@@ -1,13 +1,17 @@
 ---
+statute_name: "UN Committee on the Rights of the Child — General Comment No. 14 (2013) on the right of the child to have his or her best interests taken as a primary consideration"
 court: National courts of all 196 States Parties; UN Committee on the Rights of the Child (interpretive authority)
-fetched: 2026-06-14
-licence: Public (international UN document published by OHCHR)
-source_url: "https://www2.ohchr.org/english/bodies/crc/docs/GC/CRC_C_GC_14_ENG.pdf"
-jurisdiction: 
-statute_name: UN Committee on the Rights of the Child — General Comment No. 14 (2013) on the right of the child to have his or her best interests taken as a primary consideration
-last_reviewed: 2026-06-14
-location_tags: ["uncrc", "united-nations", "general-comment-14", "best-interests-of-the-child", "article-3", "three-dimensional-framework", "family-preservation", "both-parents-contact", "last-resort-separation"]
+jurisdiction:
+  primary: International (United Nations — UN Committee on the Rights of the Child)
+  binding_on: While General Comments are not formally binding, they are authoritative interpretations of Convention provisions by the treaty-monitoring body and are routinely cited in national family-law cases as persuasive authority; the European Court of Human Rights and national constitutional courts have cited General Comment No. 14 extensively
+  origin_country: International (UN Committee on the Rights of the Child)
+  legal_basis: General Comment No. 14 (CRC/C/GC/14), adopted 29 May 2013 at the 62nd session of the UN Committee on the Rights of the Child — interpretive elaboration of UNCRC Article 3, paragraph 1
 citation_strength: foundational interpretive document — the authoritative international elaboration of the Article 3 best-interests principle, cited by ECtHR + national family courts globally
+last_reviewed: 2026-06-14
+location_tags: [uncrc, united-nations, general-comment-14, best-interests-of-the-child, article-3, three-dimensional-framework, family-preservation, both-parents-contact, last-resort-separation]
+source_url: https://www2.ohchr.org/english/bodies/crc/docs/GC/CRC_C_GC_14_ENG.pdf
+licence: Public (international UN document published by OHCHR)
+fetched: 2026-06-14
 ---
 
 # UN CRC General Comment No. 14 (2013) — Best interests of the child as a primary consideration

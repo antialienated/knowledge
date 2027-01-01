@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 section 11 — General principles and supplementary provisions (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-13
-licence: Open Government Licence v3.0 (Crown copyright)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/11"
-jurisdiction: 
-statute_name: Children Act 1989 section 11 — General principles and supplementary provisions (United Kingdom — England and Wales)
-last_reviewed: 2026-06-13
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "section-11", "no-delay-principle", "timetabling", "child-arrangements-orders", "section-8-order"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41, section 11 (as amended by Children and Families Act 2014 to update terminology for child arrangements orders)
 citation_strength: foundational — the timetabling + general-principles statute that structures every section 8 proceeding in England and Wales
+last_reviewed: 2026-06-13
+location_tags: [united-kingdom, england, wales, children-act-1989, section-11, no-delay-principle, timetabling, child-arrangements-orders, section-8-order]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11
+licence: Open Government Licence v3.0 (Crown copyright)
+fetched: 2026-06-13
 ---
 
 # Children Act 1989 section 11 — General principles and supplementary provisions

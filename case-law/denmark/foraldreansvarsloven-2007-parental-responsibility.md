@@ -1,14 +1,14 @@
 ---
-year: 2007 originating; 2012 + 2019 reforms (Familieretshuset)
-court: Hojesteret (Supreme Court of Denmark)
-binding_on: All Danish courts (national family law)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: Non-EU opt-out; Lugano applies
 jurisdiction: Denmark
-location_tags: ["denmark", "danmark", "copenhagen", "kobenhavn", "aarhus", "odense", "nordic"]
-related_cases: ["U.2018.2227.H", "U.2021.4032.H"]
+binding_on: All Danish courts (national family law)
 citation_strength: Foundational statute
+location_tags: [denmark, danmark, copenhagen, kobenhavn, aarhus, odense, nordic]
+court: Hojesteret (Supreme Court of Denmark)
+year: 2007 originating; 2012 + 2019 reforms (Familieretshuset)
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: Non-EU opt-out; Lugano applies
+related_cases: [U.2018.2227.H, U.2021.4032.H]
 ---
 
 # Danmark Foraldreansvarsloven (Parental Responsibility Act 2007)

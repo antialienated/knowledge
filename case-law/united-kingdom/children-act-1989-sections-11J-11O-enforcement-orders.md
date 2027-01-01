@@ -1,13 +1,17 @@
 ---
+statute_name: "Children Act 1989 sections 11J & 11O — Enforcement orders + financial compensation for breach of child arrangements orders (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
-fetched: 2026-06-13
-licence: Open Government Licence v3.0 (Crown copyright)
-source_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/11J"
-jurisdiction: 
-statute_name: Children Act 1989 sections 11J & 11O — Enforcement orders + financial compensation for breach of child arrangements orders (United Kingdom — England and Wales)
-last_reviewed: 2026-06-13
-location_tags: ["united-kingdom", "england", "wales", "children-act-1989", "section-11J", "section-11O", "enforcement-order", "unpaid-work-requirement", "financial-compensation", "reasonable-excuse", "contact-enforcement"]
+jurisdiction:
+  primary: England and Wales
+  binding_on: All family courts in England and Wales
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 c.41, sections 11J and 11O (sections 11A-11P enforcement framework added by Children and Adoption Act 2006; terminology updated by Children and Families Act 2014 for "child arrangements orders")
 citation_strength: foundational — the operative statutory enforcement framework for CAO breach in England and Wales; the canonical PA-context contact-enforcement statutes
+last_reviewed: 2026-06-13
+location_tags: [united-kingdom, england, wales, children-act-1989, section-11J, section-11O, enforcement-order, unpaid-work-requirement, financial-compensation, reasonable-excuse, contact-enforcement]
+source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11J
+licence: Open Government Licence v3.0 (Crown copyright)
+fetched: 2026-06-13
 ---
 
 # Children Act 1989 ss.11J & 11O — Enforcement orders + financial compensation

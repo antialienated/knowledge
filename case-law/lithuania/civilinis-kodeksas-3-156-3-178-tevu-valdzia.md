@@ -1,14 +1,14 @@
 ---
-year: 2000 (Civilinis kodeksas); 2008 + 2017 family-law amendments
-court: Aukstiausiasis Teismas (Supreme Court) + Konstitucinis Teismas
-binding_on: All Lithuanian courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Lithuania
-location_tags: ["lithuania", "lietuva", "vilnius", "kaunas", "klaipeda", "baltic"]
-related_cases: ["LAT 3K-3-122/2018", "LAT 3K-3-310/2020"]
+binding_on: All Lithuanian courts (national civil code)
 citation_strength: Foundational statute (Civilinis kodeksas 2000)
+location_tags: [lithuania, lietuva, vilnius, kaunas, klaipeda, baltic]
+court: Aukstiausiasis Teismas (Supreme Court) + Konstitucinis Teismas
+year: 2000 (Civilinis kodeksas); 2008 + 2017 family-law amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [LAT 3K-3-122/2018, LAT 3K-3-310/2020]
 ---
 
 # Lietuva Civilinis Kodeksas — Trecioji Knyga (Family Law)

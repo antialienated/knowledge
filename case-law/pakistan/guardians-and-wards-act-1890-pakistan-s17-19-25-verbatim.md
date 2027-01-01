@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Pakistan — Guardians and Wards Act 1890 ss. 17 + 19 + 25 (verbatim)
-status: in-force
-citation: Guardians and Wards Act 1890 (Act VIII of 1890) as in force in Pakistan, ss. 17, 19, 25; Family Courts Act 1964; Muslim Family Laws Ordinance 1961
+title: "Pakistan — Guardians and Wards Act 1890 ss. 17 + 19 + 25 (verbatim)"
 jurisdiction: pakistan
-last_amended: current (with successive provincial-level amendments)
+type: statute
+citation: "Guardians and Wards Act 1890 (Act VIII of 1890) as in force in Pakistan, ss. 17, 19, 25; Family Courts Act 1964; Muslim Family Laws Ordinance 1961"
+date_in_force: "1890; current consolidated"
+last_amended: "current (with successive provincial-level amendments)"
+status: in-force
+authoritative_url: https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NjYg%3D%3D-sg-jjjjjjjjjjjjj
+tags:
+  - guardians-and-wards-act
+  - hizanat
+  - muslim-family-law
+  - welfare-of-the-minor
+  - shariat
 pa_relevance: high
-date_in_force: 1890; current consolidated
-authoritative_url: "https://www.pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2NjYg%3D%3D-sg-jjjjjjjjjjjjj"
 ---
 
 # Pakistan — Guardians and Wards Act 1890 ss. 17 + 19 + 25 (verbatim)

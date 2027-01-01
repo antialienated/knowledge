@@ -1,10 +1,14 @@
 ---
+statute_name: "Mexico — Código Civil Federal + Convención sobre Sustracción Internacional (Hague signatory)"
 court: Juzgados de lo Familiar + Tribunales Superiores de Justicia + Suprema Corte de Justicia de la Nación (SCJN)
-jurisdiction: 
-statute_name: Mexico — Código Civil Federal + Convención sobre Sustracción Internacional (Hague signatory)
-last_reviewed: 2026-05-17
-location_tags: ["mexico", "latin-america", "north-america", "codigo-civil", "hague-signatory", "lgdnna", "us-mexico-border", "diaspora"]
+jurisdiction:
+  primary: Mexico (federal + state)
+  binding_on: All Mexican family courts (SCJN on points of constitutional law)
+  origin_country: Mexico
+  legal_basis: Código Civil Federal + state Civil Codes (32 states); Hague Convention 1980 ratified 1991; Constitution Article 4 (children's rights); LGDNNA (2014)
 citation_strength: foundational — primary Mexican framework + critical context for US-Mexico cross-border PA cases (~37M Mexican-Americans + 1.6M US-Mexico ongoing custody disputes)
+last_reviewed: 2026-05-17
+location_tags: [mexico, latin-america, north-america, codigo-civil, hague-signatory, lgdnna, us-mexico-border, diaspora]
 ---
 
 # Mexico — Código Civil + Hague Convention Framework

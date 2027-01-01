@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Code civil belge arts. 374 + 374/2 — Autorité parentale conjointe + hébergement égalitaire (verbatim)
-status: in-force
-citation: Code civil belge arts. 374, 374/2
+title: "Code civil belge arts. 374 + 374/2 — Autorité parentale conjointe + hébergement égalitaire (verbatim)"
 jurisdiction: belgium
-last_amended: current
+type: statute
+citation: "Code civil belge arts. 374, 374/2"
+date_in_force: "2006-09-14 (loi du 18 juillet 2006 — hébergement égalitaire); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel
+tags:
+  - autorite-parentale-conjointe
+  - hebergement-egalitaire
+  - code-civil-374
+  - bigenitorialita
+  - loi-2006-18-juillet
 pa_relevance: high
-date_in_force: 2006-09-14 (loi du 18 juillet 2006 — hébergement égalitaire); current consolidated
-authoritative_url: "https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel"
 ---
 
 # Code civil belge arts. 374 + 374/2 — Autorité parentale conjointe + hébergement égalitaire (verbatim)

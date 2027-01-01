@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (First Section)
 case_name: Solarino v. Italy
-date_decided: 2017-09-09
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "child-refusal", "alienation", "supervised-contact"]
+court: European Court of Human Rights (First Section)
 application_no: 76171/13
+date_decided: 2017-09-09
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Italy
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — the "refusal protocol" weapon for alienation cases
+last_reviewed: 2026-05-15
+location_tags: [europe, italy, echr, strasbourg, article-8, child-refusal, alienation, supervised-contact]
 ---
 
 # Solarino v. Italy — ECHR (2017), App. no. 76171/13

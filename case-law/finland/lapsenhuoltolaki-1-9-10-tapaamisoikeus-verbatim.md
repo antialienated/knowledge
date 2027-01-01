@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Lapsenhuoltolaki §§ 1 + 9 + 10 — Lapsen huolto + tapaamisoikeus + mielipide (verbatim, 2019 reform)
-status: in-force
-citation: Laki lapsen huollosta ja tapaamisoikeudesta (361/1983, as amended by 190/2019) §§ 1, 9, 10
+title: "Lapsenhuoltolaki §§ 1 + 9 + 10 — Lapsen huolto + tapaamisoikeus + mielipide (verbatim, 2019 reform)"
 jurisdiction: finland
-last_amended: current consolidated
+type: statute
+citation: "Laki lapsen huollosta ja tapaamisoikeudesta (361/1983, as amended by 190/2019) §§ 1, 9, 10"
+date_in_force: "1984-01-01; major reform 2019-12-01 (HE 88/2018 vp; 190/2019)"
+last_amended: "current consolidated"
+status: in-force
+authoritative_url: https://www.finlex.fi/fi/laki/ajantasa/1983/19830361
+tags:
+  - lapsen-huolto
+  - tapaamisoikeus
+  - lapsen-mielipide
+  - lapsenhuoltolaki
+  - 2019-reform
 pa_relevance: high
-date_in_force: 1984-01-01; major reform 2019-12-01 (HE 88/2018 vp; 190/2019)
-authoritative_url: "https://www.finlex.fi/fi/laki/ajantasa/1983/19830361"
 ---
 
 # Lapsenhuoltolaki §§ 1 + 9 + 10 — Lapsen huolto + tapaamisoikeus + mielipide (verbatim, 2019 reform)

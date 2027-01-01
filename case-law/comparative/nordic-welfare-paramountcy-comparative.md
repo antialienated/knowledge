@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Nordic welfare-paramountcy comparative — SE, NO, DK, FI, IS
-status: in-force
-citation: SE Föräldrabalken 6 kap. 2a · NO barnelova § 48 · DK Forældreansvarsloven §§ 4+11+21 · FI Lapsenhuoltolaki §§ 1+9+10 · IS barnalög arts. 28+34+46
+title: "Nordic welfare-paramountcy comparative — SE, NO, DK, FI, IS"
 jurisdiction: comparative
+type: comparative
+citation: "SE Föräldrabalken 6 kap. 2a · NO barnelova § 48 · DK Forældreansvarsloven §§ 4+11+21 · FI Lapsenhuoltolaki §§ 1+9+10 · IS barnalög arts. 28+34+46"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - nordic-comparative
+  - barnets-basta
+  - lapsen-etu
+  - barnets-beste
+  - welfare-paramountcy
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Nordic welfare-paramountcy comparative — SE, NO, DK, FI, IS

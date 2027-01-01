@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: ABGB § 138 — Kindeswohl-Checklist (verbatim, 12 statutory factors)
-status: in-force
-citation: Allgemeines Bürgerliches Gesetzbuch § 138
+title: "ABGB § 138 — Kindeswohl-Checklist (verbatim, 12 statutory factors)"
 jurisdiction: austria
-last_amended: current
+type: statute
+citation: "Allgemeines Bürgerliches Gesetzbuch § 138"
+date_in_force: "2013-02-01 (KindNamRÄG 2013)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=138
+tags:
+  - kindeswohl-checklist
+  - abgb-138
+  - welfare-paramountcy
+  - loyalitatskonflikte
+  - verlassliche-kontakte
 pa_relevance: high
-date_in_force: 2013-02-01 (KindNamRÄG 2013)
-authoritative_url: "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=138"
 ---
 
 # ABGB § 138 — Kindeswohl-Checklist (verbatim, 12 statutory factors)

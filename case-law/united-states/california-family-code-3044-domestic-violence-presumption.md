@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: California Family Code Section 3044 — Domestic Violence Presumption Against Custody
-status: in-force-from-2026-01-01
-citation: California Family Code § 3044
+title: "California Family Code Section 3044 — Domestic Violence Presumption Against Custody"
 jurisdiction: united-states
-last_amended: 2024-09-23 (SB 899)
+type: statute
+citation: "California Family Code § 3044"
+date_in_force: "2026-01-01"
+last_amended: "2024-09-23 (SB 899)"
+status: in-force-from-2026-01-01
+authoritative_url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3044.&lawCode=FAM
+tags:
+  - dv-presumption
+  - rebuttable-presumption
+  - custody-against-perpetrator
+  - jaime-g-v-hl
+  - sb-899-2024
 pa_relevance: high
-date_in_force: 2026-01-01
-authoritative_url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3044.&lawCode=FAM"
 ---
 
 # California Family Code Section 3044 — Domestic Violence Presumption Against Custody

@@ -1,0 +1,358 @@
+# Case Studies — Real PA Cases, Deeply Investigated
+
+Most case-law lists in this field are citation graveyards: case name, court, date, one-line holding, no humans. These case studies are the opposite. Each one identifies the named people involved (where public), the journalism trail, the lawyers and experts and judges, and what the case actually means doctrinally and practically.
+
+If you are a parent or lawyer, these are the cases you will hear cited. Knowing the *story* behind the citation is what lets you understand which precedent applies to your situation and which doesn't.
+
+> **Editorial position:** we present each case from primary sources (judgment + reported press + practitioner commentary). Where critique exists, we report the critique. Where journalism uncovered systemic failures, we name what was uncovered and who uncovered it. CC BY 4.0. See [CONTRIBUTING.md](../CONTRIBUTING.md) for editorial standards.
+
+---
+
+## Synthesis pages — read these first
+
+- **[Global Comparison Matrix](global-comparison.md)** — single-page cross-jurisdictional matrix across all 18 jurisdictions. Apex direction of travel, statutory frameworks, reunification practice, key citations. Eight clear doctrinal groups + 2010-2025 timeline. The page lawyers and journalists should quote.
+- **[Open Question: a clean US appellate reversal](open-question-clean-us-appellate-reversal-of-pa-finding.md)** — honest gap-documentation. No clean US appellate reversal of a substantive PA finding exists in the public record at this writing. 5 structural reasons + 7 paths a contributor could take to close the gap.
+
+---
+
+## United Kingdom — the common-law doctrinal arc, 2019→2026
+
+1. **[Re A (Children) (Parental Alienation) [2019] EWFC B56](re-a-2019-ewfc-b56.md)** — HHJ Wildblood QC.
+2. **[Re S (Parental Alienation: Cult) [2020] EWCA Civ 568](re-s-2020-ewca-civ-568.md)** — Peter Jackson LJ.
+3. **[Re H-N and Others [2021] EWCA Civ 448](re-h-n-2021-ewca-civ-448.md)** — McFarlane P + Sharp PQBD + King LJ.
+4. **[Re Y (Experts and Alienating Behaviour: The Modern Approach) [2026] EWFC 38](re-y-2026-ewfc-38.md)** — McFarlane P. Melanie Gill set-aside.
+
+**Arc:** act early → act on findings → find facts properly → only with proper procedure.
+
+## Canada
+
+5. **[L.(A.G.) v D.(K.B.), 2009 — Justice McWatt, Ontario](lag-v-dkb-2009-ontario.md)**
+
+## United States
+
+6. **[Tsimhoni v Eibschitz-Tsimhoni, Michigan 2015](tsimhoni-v-eibschitz-tsimhoni-michigan-2015.md)**
+7. **[In re Marriage of Humphries, 2024 COA 92](in-re-marriage-of-humphries-2024-coa-92.md)**
+
+## Europe — the ECHR Italian cluster, chronologically
+
+8. **[Lombardo v Italy, App. 25704/11 (ECtHR Second Section, 29 January 2013)](lombardo-v-italy-echr-25704-11-2013.md)**
+9. **[Strumia v Italy, App. 53377/13 (ECtHR, 23 June 2016)](strumia-v-italy-echr-53377-13-2016.md)**
+10. **[Improta v Italy, App. 66396/14 (ECtHR First Section, 4 May 2017)](improta-v-italy-echr-66396-14-2017.md)**
+
+## Australia
+
+11. **[Green & Green [2024] FedCFamC1F 896](green-and-green-2024-fedcfamc1f-896.md)**
+
+---
+
+## Civil-law supreme courts
+
+12. **[BVerfG, 1 BvR 1076/23 (17 November 2023)](bverfg-1-bvr-1076-23-germany-2023.md)** — Germany.
+13. **[Cass. 1re civ., 26 juin 2013, n° 12-14.392](cass-1re-civ-12-14-392-2013-france.md)** — France.
+14. **[STS 519/2017, Tribunal Supremo, Sala Primera, 22 September 2017](sts-519-2017-spain.md)** — Spain.
+15. **[Cass. civ. sez. I, ord. n. 9691/2022](cassazione-9691-2022-italy.md)** — Italy.
+16. **[Cass. (ch. vac.) 16 août 2023, P.23.0945.F](cass-p-23-0945-f-2023-belgium.md)** — Cour de cassation de Belgique; youth-protection placement on an "aliénation familiale" finding quashed for want of competence.
+17. **[Cass. civ. sez. I, ord. n. 4595/2025](cassazione-4595-2025-italy.md)** — Italy (cassates Bologna CdA, applies 9691/2022 line).
+
+## Criminal-law approach
+
+18. **[Hoge Raad, 15 februari 2005, ECLI:NL:HR:2005:AR8250](hoge-raad-2005-ar8250-netherlands.md)** — Netherlands.
+
+## Statutory PA regimes
+
+19. **[STJ, REsp 1.859.228/SP (Rel. Min. Nancy Andrighi, 2024)](stj-resp-1859228-sp-2024.md)** — Brazil.
+20. **[STJ, REsp 2.108.750/GO (Terceira Turma, 2024)](stj-resp-2108750-go-2024.md)** — Brazil.
+21. **[SCJN, Acción de Inconstitucionalidad 11/2016 — Oaxaca](scjn-ai-11-2016-oaxaca-mexico.md)** — Mexico.
+
+## Latin America
+
+22. **[CSJN, P.B., E.G. c/ B., K.E. s/ Medidas Precautorias (Argentina, 2021)](csjn-p-b-e-g-c-b-k-e-2021-argentina.md)**
+
+## Eastern European doctrinal pivot
+
+23. **[Sąd Najwyższy, uchwała III CZP 20/25 (Poland, 3 October 2025)](sn-iii-czp-20-25-poland-2025.md)**
+
+## Asia
+
+24. **[Vivek Singh v Romani Singh, (2017) 3 SCC 231](vivek-singh-v-romani-singh-2017-india.md)** — [Supreme Court of India](https://main.sci.gov.in/).
+25. **[TEN v TEO and another appeal [2020] SGHCF 20](ten-v-teo-2020-sghcf-20-singapore.md)** — Singapore High Court (Family Division), Debbie Ong J.
+26. **[H v W [2021] HKCA 733](h-v-w-2021-hkca-733-hong-kong.md)** — Hong Kong Court of Appeal.
+27. **[最高裁 令和3年3月29日決定 令和2(許)4](saikosai-reiwa-2-kyo-4-2021-japan.md)** — Supreme Court of Japan, First Petty Bench; standing to seek 面会交流 under Civil Code art. 766.
+
+## Africa
+
+28. **[T.L.D v B.G [2023] ZAGPJHC 801](tld-v-bg-2023-zagpjhc-801-south-africa.md)** — Gauteng Local Division.
+29. **[EWM v VS [2024] KEMC 82 (KLR)](ewm-v-vs-2024-kemc-82-kenya.md)** — Nairobi Children's Court; denial of access "amounts to parental alienation" under Art. 53.
+
+---
+
+## How these case studies are sourced
+
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for the editorial standard. In short: primary sources only, verbatim quotation for load-bearing language, "**not publicly confirmed**" rather than guessing, working URLs on every citation.
+
+## How to use this section
+
+For a quick orientation, start with **[Global Comparison Matrix](global-comparison.md)** — one page, all 18 jurisdictions, 8 doctrinal groups. Then read the case nearest your jurisdiction. Then read the cases bracketing it (the one before, the one after) to see where your jurisdiction sits on the doctrinal arc.
+
+## Honest gaps & wanted contributions
+
+- A clean US appellate reversal of a core PA finding — see [the gap-documentation page](open-question-clean-us-appellate-reversal-of-pa-finding.md)
+- **Japan post-reform SCJ case-law** — joint-custody reform (Law No. 33/2024) takes effect April 2026; revisit in 2027
+- Joan [Meier's](https://www.tandfonline.com/doi/abs/10.1080/09649069.2020.1701941) case series follow-ups with cite-checkable case names
+- Belgian [Cour de cassation](https://www.courdecassation.fr/) / Hof van Cassatie family-law PA decisions
+- Italian first-instance and appellate cases applying 9691/2022 correctly (4595/2025 is a corrective; we need a positive-application case)
+- Hong Kong Court of First Instance family-division cases (we have the CA case)
+- Polish lower-court cases applying III CZP 20/25
+- Brazilian appellate-tribunal cases below STJ
+- Indian High Court decisions building on Vivek Singh
+- Mexican state-level cases following SCJN AI 11/2016
+- Argentine Cámaras Nacionales decisions building on the CSJN line
+- Cases that journalists are working on right now
+
+---
+
+*Open a PR. See [CONTRIBUTING.md](../CONTRIBUTING.md) for what we'll accept and reject.*
+
+— Catalogued by Alan Markson · [AntiAlienate.com](https://www.antialienate.com) · CC BY 4.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- AA-CITE-START -->
+
+---
+
+## Sources & authoritative references
+
+**Referenced in this page:**
+
+- [HUDOC search: Lombardo](https://hudoc.echr.coe.int/eng#{%22fulltext%22:[%22Lombardo%22]})
+- [HUDOC search: Strumia](https://hudoc.echr.coe.int/eng#{%22fulltext%22:[%22Strumia%22]})
+- [HUDOC search: Improta](https://hudoc.echr.coe.int/eng#{%22fulltext%22:[%22Improta%22]})
+
+**Topic baseline (independently verifiable):**
+
+- [HUDOC — ECtHR case database](https://hudoc.echr.coe.int/)
+- [BAILII — UK case law](https://www.bailii.org/)
+- [CanLII — Canadian case law](https://www.canlii.org/)
+- [Justia — US case law](https://supreme.justia.com/)
+
+<!-- AA-CITE-END -->
+
+<!-- AA-CROSSLINK-START -->
+
+---
+
+## Related on antialienate.com
+
+- [Arrested Development Single Parent Alienation](https://www.antialienate.com/blog/arrested-development-single-parent-alienation)
+- [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
+- [Parental Alienation Abuse Criminal Offense](https://www.antialienate.com/blog/parental-alienation-abuse-criminal-offense)
+- [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)
+- [People Against Parental Alienation Global Movement](https://www.antialienate.com/blog/people-against-parental-alienation-global-movement)
+
+<!-- AA-CROSSLINK-END -->

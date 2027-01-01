@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Code civil art. 373-2-11 — Critères du JAF (verbatim, 6 statutory factors)
-status: in-force
-citation: Code civil art. 373-2-11
+title: "Code civil art. 373-2-11 — Critères du JAF (verbatim, 6 statutory factors)"
 jurisdiction: france
-last_amended: current
+type: statute
+citation: "Code civil art. 373-2-11"
+date_in_force: "2002-03-04 (loi n° 2002-305); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006426849
+tags:
+  - criteres-jaf
+  - code-civil-373-2-11
+  - residence-habituelle
+  - aptitude-parentale
+  - pressions-violences
 pa_relevance: high
-date_in_force: 2002-03-04 (loi n° 2002-305); current consolidated
-authoritative_url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006426849"
 ---
 
 # Code civil art. 373-2-11 — Critères du JAF (verbatim, 6 statutory factors)

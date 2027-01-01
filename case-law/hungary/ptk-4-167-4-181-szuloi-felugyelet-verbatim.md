@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
 title: "Ptk IV. könyv §§ 4:167 + 4:171 + 4:178-181 — Szülői felügyelet + kapcsolattartás (verbatim)"
-status: in-force
-citation: "2013. évi V. törvény a Polgári Törvénykönyvről (Ptk) §§ 4:167, 4:171, 4:178, 4:181"
 jurisdiction: hungary
-last_amended: current
+type: statute
+citation: "2013. évi V. törvény a Polgári Törvénykönyvről (Ptk) §§ 4:167, 4:171, 4:178, 4:181"
+date_in_force: "2014-03-15; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://net.jogtar.hu/jogszabaly?docid=A1300005.TV
+tags:
+  - szuloi-felugyelet
+  - kapcsolattartas
+  - ptk-iv-konyv
+  - gyermek-erdeke
+  - csaladjog
 pa_relevance: high
-date_in_force: 2014-03-15; current consolidated
-authoritative_url: "https://net.jogtar.hu/jogszabaly?docid=A1300005.TV"
 ---
 
 # Ptk IV. könyv §§ 4:167 + 4:171 + 4:178-181 — Szülői felügyelet + kapcsolattartás (verbatim)

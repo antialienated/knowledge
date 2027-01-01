@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Care of Children Act 2004 ss. 4 + 5 + 6 — Welfare and best interests + principles + child's views (verbatim, post-2025 amendments)
-status: in-force
-citation: Care of Children Act 2004 (NZ) ss. 4, 5, 6 (post Family Justice Act 2025 amendments)
+title: "Care of Children Act 2004 ss. 4 + 5 + 6 — Welfare and best interests + principles + child's views (verbatim, post-2025 amendments)"
 jurisdiction: new-zealand
-last_amended: 2025 (Family Justice Reform amendments)
+type: statute
+citation: "Care of Children Act 2004 (NZ) ss. 4, 5, 6 (post Family Justice Act 2025 amendments)"
+date_in_force: "2005-07-01; current consolidated"
+last_amended: "2025 (Family Justice Reform amendments)"
+status: in-force
+authoritative_url: https://www.legislation.govt.nz/act/public/2004/0090/latest/DLM317233.html
+tags:
+  - welfare-and-best-interests
+  - care-of-children-act
+  - child-views
+  - principles
+  - family-justice-reform
 pa_relevance: high
-date_in_force: 2005-07-01; current consolidated
-authoritative_url: "https://www.legislation.govt.nz/act/public/2004/0090/latest/DLM317233.html"
 ---
 
 # Care of Children Act 2004 ss. 4 + 5 + 6 — Welfare and best interests + principles + child's views (verbatim, post-2025 amendments)

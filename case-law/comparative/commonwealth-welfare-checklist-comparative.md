@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Commonwealth welfare-checklist comparative — UK, IE, AU, NZ, CA
-status: in-force
-citation: UK Children Act 1989 s. 1 · IE Guardianship of Infants Act 1964 s. 3 + Part V · AU FLA s. 60CC · NZ COCA ss. 4+5+6 · CA Divorce Act s. 16
+title: "Commonwealth welfare-checklist comparative — UK, IE, AU, NZ, CA"
 jurisdiction: comparative
+type: comparative
+citation: "UK Children Act 1989 s. 1 · IE Guardianship of Infants Act 1964 s. 3 + Part V · AU FLA s. 60CC · NZ COCA ss. 4+5+6 · CA Divorce Act s. 16"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - commonwealth-comparative
+  - welfare-paramountcy
+  - best-interests
+  - welfare-checklist
+  - friendly-parent
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Commonwealth welfare-checklist comparative — UK, IE, AU, NZ, CA

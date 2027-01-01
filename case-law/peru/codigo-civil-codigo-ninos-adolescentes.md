@@ -1,14 +1,14 @@
 ---
-year: 1984 Codigo Civil; 2000 Codigo de los Ninos y Adolescentes (Ley 27337); 2018 amendments
-court: Corte Suprema de Justicia + Tribunal Constitucional + Juzgados de Familia
-binding_on: All Peruvian courts (national civil + child code)
-hague_1980: Signatory
-echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
-brussels_iib: N/A (non-EU)
 jurisdiction: Peru
-location_tags: ["peru", "lima", "arequipa", "trujillo", "cusco", "hispanophone", "mercosur"]
-related_cases: ["CSJR Cas. 4664-2010", "Tribunal Constitucional Exp. 01817-2009-PHC/TC", "CSJR Cas. 234-2018"]
+binding_on: All Peruvian courts (national civil + child code)
 citation_strength: Foundational statute (Codigo Civil + CNA Ley 27337)
+location_tags: [peru, lima, arequipa, trujillo, cusco, hispanophone, mercosur]
+court: Corte Suprema de Justicia + Tribunal Constitucional + Juzgados de Familia
+year: 1984 Codigo Civil; 2000 Codigo de los Ninos y Adolescentes (Ley 27337); 2018 amendments
+echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
+hague_1980: Signatory
+brussels_iib: N/A (non-EU)
+related_cases: [CSJR Cas. 4664-2010, Tribunal Constitucional Exp. 01817-2009-PHC/TC, CSJR Cas. 234-2018]
 ---
 
 # Peru Codigo Civil + Codigo de los Ninos y Adolescentes
