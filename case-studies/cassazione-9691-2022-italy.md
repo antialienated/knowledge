@@ -29,56 +29,6 @@ Procedimento de potestate ex artt. 330, 333, 336 c.c. introdotto dal padre A.G. 
 
 Il richiamo alla sindrome di alienazione parentale (PAS) e a ogni suo corollario, anche inespresso o inconsapevole, non può dirsi legittimo, costituendo fondamento pseudoscientifico di provvedimenti gravemente incisivi sulla vita dei minori (segnatamente la decadenza dalla responsabilità genitoriale ex art. 330 c.c.). Il giudice di merito non può aderire acriticamente alle conclusioni della CTU che presuppongano la PAS o categorie equipollenti ('patto di lealtà', 'condizionamento psicologico', 'abuso psicologico' come forma di alienazione parentale): è tenuto invece ad accertare la veridicità delle condotte denunciate con i comuni mezzi di prova tipici della materia (incluse le presunzioni), a verificare la correttezza applicativa dei criteri 'universalmente conosciuti ed approvati' della disciplina scientifica di riferimento — non potendo invocare costrutti 'di incerta pregnanza scientifica, insuscettibili di essere descritti secondo i parametri diagnostici della scienza medica' e privi di 'verifiche empiriche … ripetibili, falsificabili e confutabili secondo i canoni scientifici universalmente approvati' — e a operare un bilanciamento concreto tra il diritto del minore alla bigenitorialità e il rischio di trauma da brusca recisione del legame con il genitore convivente. L'ascolto del minore ultradodicenne (qui dodicenne, capace di discernimento) è adempimento previsto a pena di nullità e non sostituibile con la CTU.
 
-## Verbatim
-
-**Considerato in diritto — passaggio centrale sull'illegittimità del richiamo alla PAS** (it):
-
-> Ora, come affermato più volte da questa Corte, il richiamo alla sindrome d'alienazione parentale e ad ogni suo, più o meno evidente, anche inconsapevole, corollario, non può dirsi legittimo, costituendo il fondamento pseudoscientifico di provvedimenti gravemente incisivi sulla vita dei minori, in ordine alla decadenza dalla responsabilità genitoriale della madre (Cass., 13217/21).
-
-*Translation:* As this Court has held on several occasions, the recourse to parental alienation syndrome — and to each of its corollaries, however indirect or even unconscious — cannot be regarded as legitimate, since it constitutes the pseudoscientific foundation of measures gravely impinging on the lives of minors, in particular the loss of the mother's parental responsibility (Cass., 13217/21).
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
-**Considerato in diritto — standard di sindacato sulla CTU** (it):
-
-> Occorre sul punto evidenziare che il collegio non intende, né potrebbe, sindacare valutazioni proprie della disciplina della psicologia o delle scienze mediche, ma può certo verificarne la correttezza applicativa sulla base di criteri universalmente conosciuti ed approvati. Orbene, in questo perimetro valutativo, il concetto di abuso psicologico, di cui discorrono i c.t.u., appare indeterminato e vago, e di incerta pregnanza scientifica, insuscettibile di essere descritto secondo i parametri diagnostici della scienza medica, e di ardua definizione anche secondo le categorie della disciplina psicologica. Non può essere sottaciuto che quest'ultima, a differenza della disciplina medica, utilizza modalità e parametri che pervengono a risultati valutativi non agevolmente suscettibili di verifiche empiriche, che siano ripetibili, falsificabili e confutabili secondo i canoni scientifici universalmente approvati, e di riscontri univoci attraverso protocolli condivisi dalla comunità scientifica.
-
-*Translation:* It must be made clear that the panel neither intends, nor could, second-guess assessments proper to the disciplines of psychology or medicine, but it may certainly verify the correctness of their application against universally known and approved criteria. Within that perimeter, the concept of 'psychological abuse' invoked by the court-appointed experts (CTU) appears indeterminate and vague, of uncertain scientific significance, incapable of being described against the diagnostic parameters of medical science, and difficult to define even within psychological categories. It cannot be overlooked that psychology, unlike medicine, employs methods and parameters whose evaluative outputs are not readily susceptible to empirical verification — repeatable, falsifiable and refutable according to universally approved scientific canons — nor to univocal corroboration through protocols shared by the scientific community.
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
-**Considerato in diritto — obbligo del giudice di merito di accertamento fattuale** (it):
-
-> Al riguardo, va richiamata la giurisprudenza di questa Corte secondo la quale, in tema di affidamento di figli minori, qualora un genitore denunci comportamenti dell'altro, affidatario o collocatario, di allontanamento morale e materiale del figlio da sé, indicati come significativi di una sindrome di alienazione parentale (PAS), ai fini della modifica delle modalità di affidamento, il giudice di merito è tenuto ad accertare la veridicità del fatto dei suddetti comportamenti, utilizzando i comuni mezzi di prova, tipici e specifici della materia, incluse le presunzioni, ed a motivare adeguatamente, a prescindere dal giudizio astratto sulla validità o invalidità scientifica della suddetta patologia, tenuto conto che tra i requisiti di idoneità genitoriale rileva anche la capacità di preservare la continuità delle relazioni parentali con l'altro genitore, a tutela del diritto del figlio alla bigenitorialità e alla crescita equilibrata e serena (Cass., n. 6919/16; n. 7041/13).
-
-*Translation:* On this point, the Court's prior jurisprudence must be recalled: where a parent denounces the other custodial parent's conduct as the moral and material removal of the child from them — described as indicative of parental alienation syndrome (PAS) — for the purpose of modifying the custody arrangement, the trial judge is required to verify the truth of those alleged conducts using the ordinary means of proof typical and specific to the subject-matter, presumptions included, and to give adequate reasons, independently of any abstract judgment as to the scientific validity or invalidity of the alleged pathology, given that among the requirements of parental fitness is also the capacity to preserve the continuity of the child's parental relationship with the other parent, in protection of the child's right to bigenitoriality and to balanced and serene development (Cass. nos. 6919/16; 7041/13).
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
-**Considerato in diritto — ascolto del minore non surrogabile dalla CTU** (it):
-
-> Tale adempimento non può essere sostituito dalle risultanze di una consulenza tecnica di ufficio, la quale adempie alla diversa esigenza di fornire al giudice altri strumenti di valutazione per individuare la soluzione più confacente al suo interesse (Cass., n. 23804/21; n. 1474/21).
-
-*Translation:* That requirement [hearing the child] cannot be substituted by the findings of a court-appointed technical expert report (CTU), which serves the distinct purpose of furnishing the judge with further evaluative instruments to identify the solution best suited to the child's interest (Cass. nos. 23804/21; 1474/21).
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
-**Considerato in diritto — sul costrutto della 'condotta materialmente alienante' e sull'inconsistenza scientifica** (it):
-
-> Tale classificazione della condotta materialmente alienante che la ricorrente avrebbe esercitato sul figlio, sebbene scientificamente inconsistente, ha prodotto il risultato di correlare il supposto abuso psicologico al grave pregiudizio per il figlio, di cui all'art. 330 c.c., prospettando come conseguente - ma in realtà apodittica - la conclusione che il rifiuto del figlio d'incontrare il padre sia, quanto meno, il frutto di una condotta di mera lealtà del minore verso la madre.
-
-*Translation:* This classification of the supposed 'materially alienating' conduct attributed to the appellant towards her child, although scientifically inconsistent, produced the result of correlating an alleged psychological abuse with the 'grave prejudice to the child' standard under art. 330 of the Italian Civil Code, presenting as a consequence — but in fact apodictically — the conclusion that the child's refusal to meet the father is, at the very least, the product of a mere loyalty conduct of the minor toward the mother.
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
-**P.Q.M. (dispositivo)** (it):
-
-> La Corte accoglie i motivi terzo, quarto, sesto, settimo, ottavo e nono, rigetta il primo, dichiara inammissibili gli altri, cassa il decreto impugnato, e rinvia la causa alla Corte d'appello di Roma, sezione specializzata per i minorenni, in diversa composizione, anche in ordine alle spese del giudizio di legittimità.
-
-*Translation:* The Court grants the third, fourth, sixth, seventh, eighth and ninth grounds of appeal, dismisses the first, declares the others inadmissible, quashes the impugned decree, and remits the cause to the Court of Appeal of Rome, specialized juvenile section, in different composition, also as to the costs of the cassation proceedings.
-
-<https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf>
-
 ## Outcome
 
 Cassa con rinvio. Decreto della Corte d'Appello di Roma — sezione specializzata per i minorenni del 9 luglio 2021 cassato; causa rinviata alla Corte d'Appello di Roma, sezione specializzata per i minorenni, in diversa composizione, anche per le spese del giudizio di legittimità. Anonimizzazione disposta ex D.Lgs. 30 giugno 2003 n. 196, art. 52.
@@ -144,6 +94,7 @@ Cassa con rinvio. Decreto della Corte d'Appello di Roma — sezione specializzat
 - NON VERIFICABILE DA FONTE PRIMARIA: i nomi degli avvocati delle parti private sono omissati nel testo pubblicato (vengono indicati gli studi di Roma ma i nomi sono cancellati); preservati come 'non verificabile da fonte primaria'. Il curatore speciale R.E., che ha agito in proprio, è invece nominalmente indicato (sempre in iniziali).
 - PRECEDENTE INTERNO CHIAVE: Cass. ord. 13217/2021 (depositata 19 maggio 2021) è la pronuncia di legittimità immediatamente anteriore citata dalla 9691/2022 come fondamento del proprio impianto critico — è quindi quella la pronuncia precedente capostipite, non Cass. 9691/2022; il valore di Cass. 9691/2022 sta nell'ampliare e consolidare in modo articolato la ratio di 13217/2021 nel contesto specifico di un de potestate con ablazione totale della responsabilità genitoriale materna e collocamento coattivo in casa-famiglia.
 - Il riferimento al GREVIO Italia 2020 nelle voci comparate riflette la cornice contestuale (la baseline evaluation è di gennaio 2020, anteriore all'ordinanza), ma non risulta citato dal testo della 9691/2022.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All verbatim quotes link exclusively to a private Italian law-firm PDF (studioruffinotti.it), not an official Corte di Cassazione HTTP 200 primary source.
 
 *Author: Alan Markson.*
 

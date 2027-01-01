@@ -1,5 +1,8 @@
 ---
-jurisdiction: Council of Europe (ECHR) — binding on 46 Member States
+jurisdiction: echr
+decision_date: "2003-07-08"
+verification_status: verified_primary
+last_reviewed: "2027-01-01"
 binding_on: All Member State courts as interpretive authority; Germany as respondent
 citation_strength: Foundational Grand Chamber pair (hearing-the-child + procedural fairness in custody)
 location_tags: [echr, council-of-europe, germany, grand-chamber, hearing-the-child]
@@ -31,8 +34,8 @@ A German father (unmarried) sought contact with his daughter who was approximate
 ## Grand Chamber's Holding
 
 ### On Article 8 (Family Life)
-- **Sommerfeld**: Violation found (12-5). German courts should have heard the older child directly given her age and demonstrated capacity. Reliance on social-services report alone was procedurally inadequate for an Article 8 decision of this significance.
-- **Sahin**: Violation NOT found on Article 8 alone (no procedural duty to hear a 5-year-old where adequate other evidence available). The age threshold matters.
+- **Sommerfeld**: **No violation of Article 8** (Grand Chamber, HUDOC `001-61195`; the Grand Chamber reversed the 2001 Chamber finding on Article 8 while confirming a **violation of Article 14 taken in conjunction with Article 8** regarding access and appeal rights). The Court held that domestic courts had sufficiently established the child's wishes on the facts (the 13-year-old daughter had been heard directly by the judge) and did not need an additional psychological report, while articulating the general age-and-maturity standard for hearing children directly.
+- **Sahin**: **No violation of Article 8** (Grand Chamber, HUDOC `001-61194`; violation found under **Article 14 taken in conjunction with Article 8**). Hearing a 5-year-old directly in court was not required where the court relied on an expert assessment; direct judicial hearing depends on the child's age and maturity.
 
 ### On Article 14 (Discrimination)
 Both: Violation found (10-7). The German legal framework treated unmarried fathers more restrictively than divorced fathers regarding contact rights. This differential treatment had no objective justification.

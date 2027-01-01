@@ -140,7 +140,7 @@ The abducting parent will frequently invoke Hague Art. 13(b) — claiming return
 - [posts/58-international-custody-battles.md](./58-international-custody-battles.md)
 - [posts/59-international-authorities-involved.md](./59-international-authorities-involved.md)
 - [case-law/united-states/abbott-v-abbott-2010.md](../case-law/united-states/abbott-v-abbott-2010.md)
-- [case-law/echr/pisica-v-moldova-2024.md](../case-law/echr/pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](../case-law/echr/pisica-v-moldova-2019.md)
 - [case-law/echr/solarino-v-italy-2017.md](../case-law/echr/solarino-v-italy-2017.md)
 
 ## Citations

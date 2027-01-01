@@ -98,7 +98,7 @@ Sample EU cross-border motion framing:
 ## Related entries
 
 - [case-law/united-states/abbott-v-abbott-2010.md](../case-law/united-states/abbott-v-abbott-2010.md) — US Hague ne exeat
-- [case-law/echr/pisica-v-moldova-2024.md](../case-law/echr/pisica-v-moldova-2024.md) — Article 8 enforcement-failure (most recent)
+- [case-law/echr/pisica-v-moldova-2019.md](../case-law/echr/pisica-v-moldova-2019.md) — Article 8 enforcement-failure (most recent)
 - [posts/26-international-parental-kidnapping.md](../posts/26-international-parental-kidnapping.md)
 - [posts/58-international-custody-battles.md](../posts/58-international-custody-battles.md)
 - [posts/66-usa-parent-child-in-europe-playbook.md](../posts/66-usa-parent-child-in-europe-playbook.md)

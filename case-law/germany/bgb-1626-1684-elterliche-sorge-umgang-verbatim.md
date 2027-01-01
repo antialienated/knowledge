@@ -96,7 +96,7 @@ The German Bundesgerichtshof (BGH) and the Bundesverfassungsgericht (BVerfG) hav
 - **Companion BGB statutory cluster:** [BGB §§ 1626-1697b summary](/case-law/germany/bgb-1626-1697b-elterliche-sorge/) (broader Elterliche Sorge framework)
 - **Procedural companion:** Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit (FamFG) — § 277 governs contact-guardian remuneration
 - **Leading BGH authority:** [BGH XII ZB 565/15 (2018)](/case-law/germany/bgh-xii-zb-565-2018/) — coached child wishes
-- **ECHR positive-obligations line:** [Sahin/Sommerfeld v Germany (2003)](/case-law/european-court-of-human-rights/sahin-sommerfeld-v-germany-2003-hearing-the-child/) · [ECHR Article 8](/case-law/echr/echr-article-8-right-to-respect-for-private-and-family-life/)
+- **ECHR positive-obligations line:** [Sahin/Sommerfeld v Germany (2003)](/case-law/echr/sahin-sommerfeld-v-germany-2003-hearing-the-child/) · [ECHR Article 8](/case-law/echr/echr-article-8-right-to-respect-for-private-and-family-life/)
 - **Companion treaty:** [Hague Convention 1980 Articles](/case-law/hague-conference-on-private-international-law/hague-convention-1980-articles/) — Germany is a Contracting State
 
 ---

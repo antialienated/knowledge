@@ -25,16 +25,6 @@ Underlying family proceedings concerned Umgangsregelung (contact regulation) und
 
 A family-court order is constitutionally untenable to the extent it relies on a Sachverständigengutachten whose reasoning is grounded in the PAS construct. PAS is regarded in the scientific literature as refuted ("überkommene und fachwissenschaftlich als widerlegt geltende Konzept"), and a Gutachten resting on it is not a sufficiently sound basis ("hinreichend tragfähige Grundlage") for a Kindeswohl-oriented decision under Art. 6 Abs. 2 GG.
 
-## Verbatim
-
-**Rn. 34** (de):
-
-> Die Entscheidung stellt sich derzeit auch nicht aus anderen Gründen einfachrechtlich als zutreffend dar. Mit der vom Oberlandesgericht herangezogenen Eltern-Kind-Entfremdung wird auf das überkommene und fachwissenschaftlich als widerlegt geltende Konzept des sogenannten Parental Alienation Syndrom (kurz PAS) zurückgegriffen. Das genügt als hinreichend tragfähige Grundlage für eine am Kindeswohl orientierte Entscheidung nicht. Soweit ersichtlich besteht nach derzeitigem Stand der Fachwissenschaft kein empirischer Beleg für eine elterliche Manipulation bei kindlicher Ablehnung des anderen Elternteils oder für die Wirksamkeit einer Herausnahme des Kindes aus dem Haushalt des angeblich manipulierenden Elternteils (vgl. umfassend Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, S. 43 ff., und dies. in: ZKJ 2023, S. 83 ff.).
-
-*Translation:* The decision does not currently appear correct on other simple-statutory grounds either. The Oberlandesgericht's recourse to 'parent-child alienation' falls back on the outdated concept of so-called Parental Alienation Syndrome (PAS), which is regarded in the relevant scientific literature as refuted. That does not suffice as a sufficiently sound basis for a decision oriented to the child's welfare. So far as can be seen, there is currently no empirical evidence in the scientific literature for parental manipulation in cases of a child's rejection of the other parent, or for the effectiveness of removing the child from the household of the allegedly manipulating parent (see comprehensively Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, p. 43 ff., and same, in: ZKJ 2023, p. 83 ff.).
-
-<https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2023/11/rk20231117_1bvr107623.html>
-
 ## Outcome
 
 OLG Köln Beschlüsse vom 8.5.2023 und 17.5.2023 (II-25 UF 19/23) aufgehoben; Sache zurückverwiesen.
@@ -74,6 +64,7 @@ OLG Köln Beschlüsse vom 8.5.2023 und 17.5.2023 (II-25 UF 19/23) aufgehoben; Sa
 - Composition of the OLG Köln Beschwerdesenat that issued the impugned orders is not in the Kammerbeschluss text.
 - No discrete DGPs or BPtK press release specifically welcoming this decision by case number was located; the existing DJI/ZKJ literature pre- and post-dating the decision serves as the institutional critique register.
 - GREVIO 2022 Germany paragraph numbers on alienation framing are flagged as out of scope for this case study.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official bundesverfassungsgericht.de URL returned connection reset by peer ([Errno 104]) during audit; verbatim Rn. 34 text could not be independently re-verified via HTTP 200 in this session.
 
 *Author: Alan Markson.*
 

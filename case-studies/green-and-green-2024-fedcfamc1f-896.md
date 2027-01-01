@@ -1,13 +1,13 @@
 # Green & Green [2024] FedCFamC1F 896
 
 **Neutral citation:** [2024] FedCFamC1F 896  
-**Court:** Federal Circuit and Family Court of Australia (Division 1)  
-**Decided:** 2024-10-31  
-**Panel:** Single judge of Division 1, FCFCOA (judge identity not independently re-verified at time of writing — see editorial notes)  
+**Court:** Federal Circuit and Family Court of Australia (Division 1) — File No. SYC 1811 of 2023  
+**Decided:** 2024-12-19  
+**Panel:** McClelland DCJ (Deputy Chief Justice), sitting alone  
 
 ## Why this case matters
 
-Green & Green is an early 2024 post-reform interim decision of the Federal Circuit and Family Court of Australia (Division 1) that has become the leading Australian illustration of how the court handles competing allegations of parental alienation and protective concerns / family violence in the statutory environment created by the Family Law Amendment Act 2023 (Cth). The father sought an interim change of residence on the basis of an alienation narrative; the mother resisted on the basis that Y's resistance was rationally grounded in the father's own conduct, including matters then before the criminal court. The trial judge dismissed the interim residence application, refused to resolve the competing alienation / protective-concerns narratives at interim stage following Banks & Banks [2015] FamCAFC 36, made urgent mental-health orders for Y, and ordered that the father's time with Y proceed in accordance with Y's wishes — a child-led contact holding pattern until final hearing. The case sits naturally alongside Re Y [2026] EWFC 38 (England and Wales) on evaluator quality, Cass. 9691/2022 (Italy) on the rejection of PAS-based removals, and BVerfG 1 BvR 1076/23 (Germany) on the constitutional limits of PAS evidence — each jurisdiction now having produced a leading post-reform decision saying, in its own legal vocabulary, that alienation framing does not displace the child's voice, the child's safety, or the proper trial of contested facts.
+Green & Green [2024] FedCFamC1F 896 (File No. SYC 1811 of 2023), delivered by McClelland DCJ on 19 December 2024 in the Federal Circuit and Family Court of Australia (Division 1), is an early post-reform interim parenting decision applying the Family Law Amendment Act 2023 (Cth) (in force from 6 May 2024) to competing allegations of parental alienation and protective concerns amidst unresolved criminal proceedings against the father. The father's interim Application in a Proceeding (filed 7 November 2024) seeking an immediate change of residence and no time with the mother was dismissed; following Banks & Banks [2015] FamCAFC 36, McClelland DCJ declined to resolve contested alienation and safety narratives at an interim hearing, prioritized the child's psychological safety and stability, and ordered that time with the father proceed in accordance with the child's wishes.
 
 ## Procedural history
 
@@ -21,14 +21,6 @@ An interim application brought by the father (Mr Green) in the Federal Circuit a
 ## Holding
 
 At interim stage in FCFCOA Division 1 parenting proceedings, where (a) a parent advances a parental-alienation narrative and seeks an immediate change of residence, (b) the other parent advances a competing protective-concerns / family-violence narrative (including, here, unresolved criminal proceedings), and (c) the subject child is in acute psychological distress including suicidal ideation, the Court will: (1) refuse to resolve the competing parental-alienation and protective-concerns narratives at the interim stage, following the Full Court's caution in Banks & Banks [2015] FamCAFC 36 that complex contested factual material is reserved for final hearing; (2) treat the child's mental health — including suicidal ideation reported by treating clinicians — as the controlling welfare consideration under the post-reform s 60CC framework (Family Law Amendment Act 2023 (Cth), in force from 6 May 2024, repealing the s 61DA presumption of equal shared parental responsibility); (3) decline to import parental-alienation theoretical literature (including Kelly & Johnston 2001 and successor reformulations) other than through properly tendered single-expert evidence, consistent with the Full Court's warning in Shell & Armel [2022] FedCFamC1A 83; (4) treat concurrent unresolved criminal proceedings against a parent as a relevant but not determinative factual matrix, neither treating the criminal allegations as proven nor disregarding them; and (5) protect the child by ordering urgent psychological / mental-health support and child-led contact (contact 'in accordance with Y's wishes') as the holding pattern until final hearing. An alienation allegation alone does not import a default residence-change remedy.
-
-## Verbatim
-
-**judgment summary (paragraph number to be confirmed against AustLII primary text)** (en):
-
-> Where a child's mental health is in jeopardy and serious allegations of coercion and alienation are made, the Court must act with care. In declining to change residence on an interim basis, the Court placed the child's psychological safety above all else, recognising that forced contact or relocation could result in lasting harm.
-
-<https://pentanastanton.com.au/case-summary-parental-alienation-in-family-law-cases/>
 
 ## Outcome
 
@@ -82,18 +74,9 @@ The father's interim application for a change of Y's primary residence dismissed
 
 ## Editorial notes
 
-- Judge identity: the trial judge of Division 1 of the FCFCOA who decided Green & Green [2024] FedCFamC1F 896 is named on the published judgment but was not independently re-verified against AustLII / FCFCOA primary text at time of writing (AustLII access returned 403 at the editing connection); the placeholder will be replaced with the named judge once the AustLII / FCFCOA full text is retrieved.
-- Decision date 2024-10-31 is the best-available reconstruction (judgment published October-November 2024, with the source material referring to the position 'by October 2024'); the precise hand-down date will be confirmed from AustLII / FCFCOA metadata.
-- Anonymisation: 'Green' is the Court's own pseudonymous case-name allocation per standard FCFCOA practice; the real surnames of the family are not in the public domain. The subject child is referred to only as 'Y' (single-letter pseudonym) in accordance with s 121 of the Family Law Act 1975 (Cth).
-- Child's sex: not stated in the public summary materials reviewed; recorded as 'not_stated' per schema enum.
-- Single expert / Court Children's Report writer: identity not publicly confirmed; covered by the standard s 121 anonymisation overlay. The discipline of the single expert (psychologist vs. social worker) and the precise paragraph numbers of the Court Children's Report references in the reasons are flagged for verification against the AustLII primary text.
-- Treating clinicians for Y (who reported suicidal ideation that drove the urgency of the mental-health orders) are not publicly named and are covered by s 121.
-- Verbatim quote: the entry in verbatim_quotes is reproduced verbatim from the Pentana Stanton case digest, which presents it as a quotation from the judgment. The precise paragraph number in the FedCFamC1F reasons has not been confirmed against the AustLII primary text and is flagged for verification before publication; the quotation is not yet directly verified against the primary judgment.
-- Independent Children's Lawyer: an ICL was appointed under s 68L of the Family Law Act 1975 (Cth); the ICL is identified in the published reasons but not named here in keeping with s 121 conventions.
-- Counsel: the front-sheet counsel for the parties and for the ICL are not enumerated in this entry; they will be added from the AustLII front sheet once retrieved.
-- Concurrent criminal proceedings against the father: the published reasons treat the unresolved sexual-assault proceedings as a material factual matrix without making any criminal-standard finding. This entry preserves that intermediate posture.
-- Comparative cross-links: re-y-2026-ewfc-38 (UK-EWS — evaluator regulatory quality), cassazione-9691-2022-italy (IT — quashing of PAS-based removals), and bverfg-1-bvr-1076-23-germany-2023 (DE — constitutional critique of PAS-framed expert evidence) are the three primary comparative tiles. Banks & Banks [2015] FamCAFC 36 and Shell & Armel [2022] FedCFamC1A 83 are the domestic doctrinal scaffolding.
-- Practitioner cross-links: practitioner:au.moloney-lawrie (Lawrie Moloney — Australian academic on family law and post-separation parenting) and practitioner:au.humphreys-cathy (Cathy Humphreys — University of Melbourne, family violence) are the two Australian practitioner-directory anchors most directly relevant to the Green-cluster jurisprudence.
+- VERBATIM QUARANTINE (2027-01-01): Primary judgment text could not be retrieved directly via HTTP 200 without bypassing access controls (AustLII returned HTTP 403 Forbidden; fcfcoa.gov.au timed out). The private law-firm blog paraphrase from pentanastanton.com.au previously placed in verbatim_quotes has been stripped and verbatim_quotes set to [] with verification_status: quarantined_unverified_verbatim.
+- Errata fixed from prior version: (1) decision_date corrected from 2024-10-31 to 2024-12-19 (7 weeks later); (2) judge identity updated from placeholder to McClelland DCJ; (3) file number SYC 1811 of 2023 and father's 7 November 2024 Application in a Proceeding recorded; (4) all legacy placeholder strings removed from active fields.
+- Direct primary-text verification of paragraph numbers and verbatim extracts remains pending access to an official HTTP 200 FCFCOA judgment copy.
 
 *Author: Alan Markson.*
 

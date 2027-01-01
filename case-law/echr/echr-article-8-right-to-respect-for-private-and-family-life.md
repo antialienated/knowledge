@@ -70,9 +70,9 @@ Strasbourg has repeatedly held States in violation where domestic courts failed 
 
 ## Cross-references within the AntiAlienate Knowledge Base
 
-- **ECtHR judgments collection:** [European Court of Human Rights case-law](/case-law/echr/) · [Strasbourg judgments collection](/case-law/european-court-of-human-rights/)
+- **ECtHR judgments collection:** [European Court of Human Rights case-law](/case-law/echr/) · [Strasbourg judgments collection](/case-law/echr/)
 - **Council of Europe + Convention jurisdiction:** [Council of Europe](/case-law/echr/) · ECHR governance
-- **Leading positive-obligation cases:** [Bondavalli v Italy (2015)](/case-law/echr/bondavalli-v-italy-2015/) · [Improta v Italy (2017)](/case-law/echr/improta-v-italy-2017/) · [Iosub Caras v Romania (2006)](/case-law/echr/) · [Sahin/Sommerfeld v Germany (2003)](/case-law/european-court-of-human-rights/sahin-sommerfeld-v-germany-2003-hearing-the-child/) · [Strand Lobben v Norway [GC] (2019)](/case-law/echr/) · [Pedersen and Others v Norway (2022)](/case-law/european-court-of-human-rights/pedersen-others-v-norway-2022-follow-up/)
+- **Leading positive-obligation cases:** [Bondavalli v Italy (2015)](/case-law/echr/bondavalli-v-italy-2015/) · [Improta v Italy (2017)](/case-law/echr/improta-v-italy-2017/) · [Iosub Caras v Romania (2006)](/case-law/echr/) · [Sahin/Sommerfeld v Germany (2003)](/case-law/echr/sahin-sommerfeld-v-germany-2003-hearing-the-child/) · [Strand Lobben v Norway [GC] (2019)](/case-law/echr/) · [Pedersen and Others v Norway (2022)](/case-law/echr/pedersen-others-v-norway-2022-follow-up/)
 - **UK domestic incorporation:** Human Rights Act 1998 Schedule 1 — directly applicable in UK family courts; works alongside [Children Act 1989 s.1](/case-law/united-kingdom/children-act-1989-section-1/)
 - **EU cross-reference:** EU Charter of Fundamental Rights Article 7 (parallel right) + Article 24 (children's rights)
 - **Hague companion:** [Hague Convention 1980 Articles](/case-law/hague-conference-on-private-international-law/hague-convention-1980-articles/) — ECtHR has held that Hague return obligations engage Article 8 (*Neulinger and Shuruk v Switzerland* (2010) — controversial but influential).

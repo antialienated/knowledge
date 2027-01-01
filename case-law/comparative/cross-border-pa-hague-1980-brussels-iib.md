@@ -27,7 +27,7 @@ Primary-source and case-law entries grounding this analysis:
 - Hague Conference on Private International Law — overview
 - [Brussels IIb (EU) 2019/1111 — Arts. 1, 7, 9, 21, 27](../european-union/brussels-iib-regulation-2019-1111-articles-1-7-9-21-27.md)
 - ECHR cumulative: [*X v Latvia* (2013, GC)](../echr/README.md) line on Hague return and Art. 8 ECHR
-- [Pisica v Moldova (2024)](../echr/pisica-v-moldova-2024.md) — recent ECtHR enforcement-failure judgment
+- [Pisica v Moldova (2024)](../echr/pisica-v-moldova-2019.md) — recent ECtHR enforcement-failure judgment
 
 ## Structural overview
 
@@ -131,7 +131,7 @@ The verbatim Hague 1980 Art. 13 text is reproduced above. Primary citations for 
 
 - [Brussels IIb Reg 2019/1111](../european-union/brussels-iib-regulation-2019-1111-articles-1-7-9-21-27.md)
 - [ECHR Article 8](../echr/echr-article-8-right-to-respect-for-private-and-family-life.md)
-- [Pisica v Moldova (2024)](../echr/pisica-v-moldova-2024.md)
+- [Pisica v Moldova (2024)](../echr/pisica-v-moldova-2019.md)
 
 
 

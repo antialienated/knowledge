@@ -34,11 +34,8 @@ jobs:
             exit 1
           fi
 
-      - name: Placeholder verbatim quotes check (Step 2 report-only; Step 3 flips to --strict)
-        run: python bin/aa-build check-placeholders
-        # Once Step 3 clears all remaining 'to be confirmed' / 'TBD' verbatim placeholders,
-        # replace the line above with:
-        # run: python bin/aa-build check-placeholders --strict
+      - name: Placeholder verbatim quotes check (strict)
+        run: python bin/aa-build check-placeholders --strict
 
       - name: Run build & exclusion unit tests
         run: python -m unittest discover -s tests -v
@@ -84,7 +81,7 @@ jobs:
           assert os.path.isdir("_site/infographics"), "MISSING: _site/infographics"
           m = json.load(open("_site/manifest.json", encoding="utf-8"))
           assert m["repository"] == "antialienated/knowledge"
-          assert m["counts"]["case_studies"] >= 38
+          assert m["counts"]["case_studies"] >= 37
           assert m["counts"]["case_law"] >= 290
           assert m["counts"]["playbooks"] >= 13
           assert m["counts"]["evidence_pages"] >= 29

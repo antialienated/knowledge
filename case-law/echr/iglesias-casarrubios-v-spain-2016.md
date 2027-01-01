@@ -7,7 +7,7 @@ jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
   origin_country: Spain
-  legal_basis: European Convention on Human Rights, Article 6 + Article 8
+  legal_basis: European Convention on Human Rights, Article 6 § 1 (fair hearing)
 citation_strength: significant — Spanish-line ECHR ruling on child's hearing right + procedural fairness
 last_reviewed: 2026-05-16
 location_tags: [europe, spain, echr, strasbourg, article-6, article-8, child-hearing-right, spanish-line]
@@ -27,7 +27,7 @@ location_tags: [europe, spain, echr, strasbourg, article-6, article-8, child-hea
 
 ## Holding
 
-Spain violated Article 8 (and Article 6 — fair trial) by failing in custody proceedings to:
+Spain violated **Article 6 § 1** (right to a fair hearing; the Court did **not** find a separate violation of Article 8, per HUDOC `001-167749`) by failing in custody proceedings to:
 
 1. **Hear the child** in a procedurally adequate way
 2. **Investigate the alienation context** before drawing conclusions from the child's stated position
@@ -53,11 +53,11 @@ Combined with:
 
 Sample motion language (Spanish/EU context):
 
-> *Per Iglesias Casarrubios y Cantalapiedra Iglesias c. España (CEDH 2016, n° 23298/12), el tribunal tiene la obligación procesal de garantizar que la voz del menor sea escuchada en condiciones que permitan al niño expresarse libremente, sin influencia inadecuada. La aceptación de las manifestaciones del menor sin investigación del contexto vulnera el artículo 8 + 6 del CEDH.*
+> *Per Iglesias Casarrubios y Cantalapiedra Iglesias c. España (CEDH 2016, n° 23298/12), el tribunal tiene la obligación procesal de garantizar que la voz del menor sea escuchada en condiciones que permitan al niño expresarse libremente, sin influencia inadecuada. La aceptación de las manifestaciones del menor sin investigación del contexto vulnera el artículo 6 § 1 del CEDH.*
 
 In English contexts:
 
-> *Per Iglesias Casarrubios v Spain (ECHR 2016, App. no. 23298/12), the domestic court has an Article 8 procedural obligation to ensure the child's voice is heard in conditions free from inappropriate influence. Accepting the child's stated position without investigating the alienation context violates Articles 6 and 8 of the Convention.*
+> *Per Iglesias Casarrubios v Spain (ECHR 2016, App. no. 23298/12), the domestic court has a procedural obligation under Article 6 § 1 (right to a fair hearing) to ensure that children of sufficient maturity are heard properly in custody proceedings.*
 
 ## The procedural-fairness arc
 
@@ -93,13 +93,13 @@ Iglesias Casarrubios adds the ECHR-binding procedural-fairness layer. Spanish PA
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-167031
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-167749
 
 ## Related entries
 
 - [case-law/echr/solarino-v-italy-2017.md](./solarino-v-italy-2017.md)
 - [case-law/echr/bondavalli-v-italy-2015.md](./bondavalli-v-italy-2015.md)
-- [case-law/echr/pisica-v-moldova-2024.md](./pisica-v-moldova-2024.md)
+- [case-law/echr/pisica-v-moldova-2019.md](./pisica-v-moldova-2019.md)
 - [case-law/spain/tribunal-supremo-sap-pa-doctrine.md](../spain/tribunal-supremo-sap-pa-doctrine.md)
 - [case-law/germany/bgh-xii-zb-565-2018.md](../germany/bgh-xii-zb-565-2018.md)
 - [case-law/france/cass-civ-1ere-22-mars-2023.md](../france/cass-civ-1ere-22-mars-2023.md)

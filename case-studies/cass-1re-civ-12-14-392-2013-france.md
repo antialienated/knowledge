@@ -27,40 +27,6 @@ Cass. 1re civ., 26 juin 2013, n° 12-14.392 (publié au Bulletin) est la premiè
 
 (1) Aux termes de l'article 373-2-13 du Code civil, les dispositions relatives à l'exercice de l'autorité parentale peuvent être modifiées ou complétées à tout moment par le juge, à la demande des parents ou de l'un d'eux : la cour d'appel n'est donc pas dessaisie de la question de la résidence par ses propres mesures provisoires antérieures. (2) Le rapport d'enquête sociale ordonné en application de l'article 373-2-12 du Code civil constitue un fait nouveau au sens de l'article 373-2-13, autorisant la cour d'appel à revisiter la résidence habituelle de l'enfant. (3) En relevant qu'« un syndrome d'aliénation parentale s'était instauré dans la vie de l'enfant » et que cet état justifiait le transfert de la résidence habituelle chez le père, la cour d'appel de Rennes a procédé à une appréciation souveraine des éléments de fait qui lui étaient soumis. La Cour de cassation ne contrôle pas la validité scientifique du concept de SAP : son contrôle se limite à vérifier l'absence de violation de la loi et la suffisance de motivation. Le pourvoi est rejeté. PORTÉE : l'arrêt ne consacre PAS le SAP comme catégorie juridique ; il consacre le pouvoir souverain des juges du fond d'apprécier les éléments factuels que la dénomination « SAP » recouvre dans un dossier donné.
 
-## Verbatim
-
-**Motifs — réponse au premier moyen, attendu de principe sur l'article 373-2-13 C. civ.** (fr):
-
-> Mais attendu qu'aux termes de l'article 373-2-13 du code civil, les dispositions contenues dans la convention homologuée ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être modifiées ou complétées à tout moment par le juge, à la demande des ou d'un des parents ou du ministère public, qui peut lui-même être saisi par un tiers, parent ou non ;
-
-*Translation:* However, whereas under Article 373-2-13 of the Civil Code, the provisions contained in a court-approved agreement and the decisions relating to the exercise of parental authority may be modified or supplemented at any time by the judge, at the request of the parents or one of them or of the public prosecutor, who may himself be seized by a third party, whether a relative or not;
-
-<https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/>
-
-**Motifs — passage central reprenant l'expression « syndrome d'aliénation parentale » dans les motifs de la Cour de cassation elle-même** (fr):
-
-> Et attendu que l'arrêt relève qu'un syndrome d'aliénation parentale s'était instauré dans la vie de l'enfant ; que, dans l'exercice de son pouvoir souverain d'appréciation des éléments qui lui étaient soumis, la cour d'appel, qui a souverainement estimé que l'intérêt de l'enfant commandait que sa résidence habituelle soit transférée chez le père, a légalement justifié sa décision ;
-
-*Translation:* And whereas the judgment notes that a parental alienation syndrome had become established in the child's life; that, in the exercise of its sovereign power of assessment of the matters submitted to it, the Court of Appeal, which sovereignly considered that the child's interest required that her habitual residence be transferred to the father, legally justified its decision;
-
-<https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/>
-
-**Motifs — qualification du rapport d'enquête sociale (art. 373-2-12 C. civ.) comme « fait nouveau » au sens de l'art. 373-2-13** (fr):
-
-> Attendu que, pour transférer la résidence habituelle de l'enfant chez le père, l'arrêt retient, par motifs propres et adoptés, que les conclusions du rapport d'enquête sociale, déposé en cause d'appel, font apparaître un fait nouveau au sens de l'article 373-2-13 du code civil ;
-
-*Translation:* Whereas, in order to transfer the child's habitual residence to the father, the judgment holds, on its own grounds and on grounds adopted from the lower court, that the conclusions of the social inquiry report filed at the appellate stage reveal a new fact within the meaning of Article 373-2-13 of the Civil Code;
-
-<https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/>
-
-**Dispositif (PAR CES MOTIFS)** (fr):
-
-> PAR CES MOTIFS : REJETTE le pourvoi ; Condamne Mme Y... aux dépens ; Vu l'article 700 du code de procédure civile, rejette les demandes ;
-
-*Translation:* FOR THESE REASONS: DISMISSES the appeal; Orders Mme Y... to pay the costs; Having regard to Article 700 of the Code of Civil Procedure, dismisses the claims [for legal-costs indemnity];
-
-<https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/>
-
 ## Outcome
 
 REJET du pourvoi (et non cassation). La Cour de cassation, Première Chambre civile, rejette le pourvoi formé par Mme Y... contre l'arrêt de la Cour d'appel de Rennes du 29 novembre 2011 ; condamne Mme Y... aux dépens ; rejette les demandes formées au titre de l'article 700 du Code de procédure civile. L'arrêt de Rennes — qui avait transféré la résidence habituelle de l'enfant chez le père au motif qu'« un syndrome d'aliénation parentale s'était instauré dans la vie de l'enfant » — est donc définitivement confirmé. Publication : Bulletin des arrêts des chambres civiles (Bull. civ. I), ce qui signale que la Cour de cassation a entendu donner à la décision une portée précédentielle dépassant l'espèce.
@@ -125,6 +91,7 @@ REJET du pourvoi (et non cassation). La Cour de cassation, Première Chambre civ
 - PORTÉE STRATÉGIQUE — usage de l'arrêt aujourd'hui : Cass. 1re civ. 26 juin 2013 n'a JAMAIS été expressément revirée par la Cour de cassation. Le déplacement de la position française entre 2013 et 2026 s'est opéré par voie ministérielle (circulaire 2018) et législative (loi du 30 juillet 2020), non par revirement jurisprudentiel. Pour un avocat plaidant en 2026, l'arrêt reste donc invocable devant un JAF ou une cour d'appel comme autorité de la Cour de cassation française sur le pouvoir souverain d'appréciation des juges du fond en matière de constatations factuelles d'« aliénation parentale » ; il doit en revanche être manié avec prudence en présence d'allégations crédibles de violences intrafamiliales, depuis la loi de 2020 et la critique sociologique structurée par Andreea Gruev-Vintila.
 - ECLI : le format ECLI:FR:CCASS:2013:C100725 est reconstruit conformément à la convention française de codification ECLI pour les arrêts de la 1re Chambre civile (CCASS / C1 / numéro d'arrêt interne 00725 pour le 26 juin 2013). L'ECLI exact n'est pas systématiquement reproduit sur la version Légifrance JURITEXT antérieure à 2016 ; à vérifier contre le portail Judilibre (https://www.courdecassation.fr/acces-rapide-judilibre).
 - ANCRAGES STATUTAIRES : la base juridique mobilisée dans la motivation est l'article 373-2-13 du Code civil (modification à tout moment des mesures relatives à l'exercice de l'autorité parentale) lu en combinaison avec l'article 373-2-12 (enquête sociale). L'article 373-2-11 (critères d'appréciation par le JAF lorsqu'il statue sur l'exercice de l'autorité parentale) n'est PAS expressément visé par l'arrêt de cassation, mais constitue l'arrière-plan substantiel sur lequel la cour d'appel de Rennes a opéré son appréciation souveraine. La mention de 373-2-11 dans cette fiche est doctrinale, pas verbatim.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official Légifrance URL returned HTTP 403 Forbidden (access gate not bypassed); verbatim section also contains portal-root-only URL https://www.courdecassation.fr/.
 
 *Author: Alan Markson.*
 

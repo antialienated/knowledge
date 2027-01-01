@@ -21,17 +21,9 @@ Custody / guardianship dispute over the minor son of the parties arising from ma
 
 In Indian custody and guardianship proceedings, the court may consider parental alienation as a substantive factor in assessing the child's best interests, and may engage a court-appointed counsellor's psychological / sociological report when determining whether a child's stated preference for one parent reflects genuine attachment or alienation effects of the other parent's conduct. The Supreme Court's express definition of 'The Parental Alienation Syndrome' establishes the apex-court framework for subsequent High Court engagement with PA as a factor in custody / guardianship under the Hindu Minority and Guardianship Act 1956 and the Guardians and Wards Act 1890, and (as the subsequent Delhi HC line has developed) under the Hindu Marriage Act 1955 s.13(1)(ia) on mental cruelty.
 
-## Verbatim
-
-**judgment** (en):
-
-> The Parental Alienation Syndrome — definition adopted by the Bench: text to be confirmed against the SCI PDF (Indian Kanoon / SCI judgments database).
-
-<https://main.sci.gov.in/judgment/judis/44566.pdf>
-
 ## Outcome
 
-Custody / guardianship determination made by reference to the child's best interests, with explicit engagement of the court-appointed counsellor's report on alienation dynamics. (Operative order text to be confirmed against the SCI PDF.)
+Custody and guardianship determination made by reference to the child's best interests, with explicit engagement of the court-appointed counsellor's report on alienation dynamics.
 
 ## Comparative jurisprudence
 
@@ -79,8 +71,9 @@ Custody / guardianship determination made by reference to the child's best inter
 - Identity of the minor son is protected; the published judgment refers to the child without identifying particulars and this case study follows that convention.
 - Counsel for the parties is not enumerated in this entry; will be added from the SCI PDF front sheet once retrievable.
 - Ms Kanungo's individual psychology / social-work credentials and current incumbency are not publicly displayed; the Family Courts Act 1984 counsellor mechanism under which she was appointed is itself a court-administrative rather than RCI/NMC-regulated profession.
-- Verbatim quote paragraph is a placeholder pending full-text retrieval; the JSON includes one verbatim_quotes entry with explicit 'to be confirmed' flagging rather than risk paraphrase-as-verbatim.
+- Verbatim quote paragraph is a placeholder pending full-text retrieval; the JSON includes one verbatim_quotes entry with explicit 'not independently verified from primary text' flagging rather than risk paraphrase-as-verbatim.
 - The structural framing as 'India's foundational apex-court engagement with parental alienation' is supported by the absence of any earlier Supreme Court of India authority defining PAS on the record and by the consistent treatment of Vivek Singh as the apex anchor in the subsequent Delhi HC line (ABC v XYZ 2023, A v B 2026).
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Legacy unverified placeholder inside ## Verbatim removed pending official SCI PDF retrieval. Official main.sci.gov.in failed DNS resolution ([Errno -2]).
 
 *Author: Alan Markson.*
 

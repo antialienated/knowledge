@@ -45,7 +45,6 @@ BC Court of Appeal disposition engaging structured reunification-programme inter
 - `case-study:re-y-2026-ewfc-38`
 - `case-study:ten-v-teo-2020-sghcf-20-singapore`
 - `case-study:green-and-green-2024-fedcfamc1f-896`
-- `case-study:a-v-b-2026-scc-online-del-276`
 - `jurisdiction:canada`
 - `evidence:reunification-programmes-and-regulation`
 - `evidence:evaluator-quality-regulation-across-jurisdictions`
@@ -65,6 +64,7 @@ BC Court of Appeal disposition engaging structured reunification-programme inter
 - Sources: CanLII for case-law (2016 BCCA 87) + bclaws.gov.bc.ca for BC Family Law Act 2011 + laws-lois.justice.gc.ca for federal Divorce Act.
 - Cross-link to L.A.G. v. D.K.B. 2009 CanLII 6452 (ON SC) preserved as Ontario provincial-level companion canonical decision.
 - Cross-jurisdictional reunification-programme engagement (US Family Bridges + Overcoming Barriers + Canadian Family Reflections + UK Cafcass + AU FRW + NZ Goldson + SG CAPS + HK SWD Centres) documented in companion evidence page reunification-programmes-and-regulation.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); CanLII returned HTTP 403 Forbidden (not bypassed).
 
 *Author: Alan Markson.*
 

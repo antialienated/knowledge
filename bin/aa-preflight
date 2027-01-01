@@ -29,9 +29,14 @@ else say "schema validation" FAIL; tail -10 /tmp/aa-preflight-validate.log; fail
 if "$PYTHON" bin/aa-build refs --strict >/tmp/aa-preflight-refs.log 2>&1; then say "cross-link refs" ok
 else say "cross-link refs" FAIL; tail -10 /tmp/aa-preflight-refs.log; fail=1; fi
 
-# 3. Placeholder quote report (warning-only until Step 3 enables --strict).
-ph_summary=$("$PYTHON" bin/aa-build check-placeholders 2>&1 | tail -1)
-say "placeholder quotes (Step 3 gate)" "$ph_summary"
+# 3. Placeholder quote gate (strict — zero unverified 'to be confirmed' / 'TBD' placeholders allowed).
+if "$PYTHON" bin/aa-build check-placeholders --strict >/tmp/aa-preflight-placeholders.log 2>&1; then
+  say "placeholder quotes (strict)" ok
+else
+  say "placeholder quotes (strict)" FAIL
+  tail -10 /tmp/aa-preflight-placeholders.log
+  fail=1
+fi
 
 # 4. Forbidden bloat & file-size guard.
 bloat=$(git ls-files | grep -E '^(videos/|infographics/heros/|_site/|bin/aa-sync$)' || true)

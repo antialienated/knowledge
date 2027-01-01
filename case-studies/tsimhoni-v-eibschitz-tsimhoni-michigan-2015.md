@@ -25,28 +25,6 @@ Three parallel tracks. (1) Underlying custody case in Oakland County Circuit Cou
 
 On the trial-court record of 24 June 2015, Judge Gorcyca purported to act under Michigan's civil-contempt power for the children's refusal to obey her parenting-time order; she characterised the children's behaviour as the product of brainwashing by their mother and described the situation as parental alienation on a scale she had not previously encountered in her caseload. The Michigan Supreme Court, on the JTC Formal Complaint No. 98, did NOT hold that no alienation existed; it held that Judge Gorcyca's HANDLING of the alleged alienation — the contempt sanction against children, the demeaning Manson-cult and IQ remarks, and false representations made in writing to the Commission about her own conduct — was judicial misconduct warranting public censure. The 2016 and 2018 unpublished Michigan Court of Appeals opinions addressed downstream custody-order appeals without disturbing the basic reunification-reversal framework. The doctrinal ratio for AntiAlienate purposes: even where a trial court finds parental alienation, juvenile-detention contempt against the children themselves is sanctionable judicial conduct, and the remedies of forced reunification must be lawful, child-respecting and grounded in proper findings — not coercion through the contempt power directed at minors.
 
-## Verbatim
-
-**24 June 2015 contempt hearing transcript (Oakland County Circuit Court, Family Division), reproduced in contemporaneous press** (en):
-
-> Your children — you need to do a research program on Charlie Manson and the cult that he has. Your behavior in the hall with me months ago, your behavior in this courtroom, your behavior back there is unlike any I've seen in 46,000 cases.
-
-<https://jezebel.com/judge-jails-kids-compares-them-to-manson-cult-for-refu-1716809001>
-
-**24 June 2015 contempt hearing transcript, address to L. Tsimhoni (eldest child), reproduced in Forward / Paul Berger** (en):
-
-> You're supposed to have a high IQ, which I'm doubting right now because of the way you act, you're very defiant, you have no manners.
-
-<https://forward.com/news/311751/tshimoni-israeli-detroit-divorce-custody/>
-
-**Michigan Supreme Court order on JTC Formal Complaint No. 98 (2017), public-censure operative wording as reported in Detroit News** (en):
-
-> demeaning and disparaging remarks
-
-*Translation:* Operative characterisation used by the Michigan Supreme Court to describe the substance of Judge Gorcyca's on-the-record conduct toward the three children at the 24 June 2015 hearing; ground of public censure together with the finding that she had made false representations in writing to the Judicial Tenure Commission about her own conduct.
-
-<https://www.detroitnews.com/story/news/local/oakland-county/2016/07/01/judge-lisa-gorcyca-guilty-hearing/86609062/>
-
 ## Outcome
 
 At trial level: on 24 June 2015 the three children were held in civil contempt and committed to Mandy's Place / Children's Village juvenile facility; emergency release ordered on or about 9 July 2015 (children released to a summer camp where both parents could visit); in August 2015 the children's principal residence was switched to the father in Israel under a parental-alienation reunification framework, with the mother's contact sharply curtailed (later partially restored to approximately 68% of pre-order time per 2016 mother-side public statements). Judge Gorcyca subsequently removed from the case after Chief Judge Nanci Grant heard the recusal escalation. At appellate level: Mich. Ct. App. Docket No. 329406 (2016) and Docket No. 336868 (2018), both unpublished and non-precedential, addressed downstream custody orders without disturbing the underlying reversal framework. At judicial-conduct level: Michigan Supreme Court 2017 order of public censure on JTC Formal Complaint No. 98 (lifting an earlier brief suspension); findings of demeaning-and-disparaging remarks to the children and of false representations in writing to the Commission. 2018 federal civil suit by Dr Eibschitz-Tsimhoni seeking damages arising out of the detention; outcome of the federal civil suit not publicly fully confirmed in the open-press record assembled for this case study.
@@ -136,6 +114,7 @@ At trial level: on 24 June 2015 the three children were held in civil contempt a
 - Comparative cross-links: lag-v-dkb-2009-ontario (CA — Anglo PA recognition-template parent case), re-y-2026-ewfc-38 (UK-EWS — modern English correction of the unregulated-expert / coercive-remedy pattern) and bverfg-1-bvr-1076-23-germany-2023 (DE — constitutional critique of PAS-based reasoning) form the AntiAlienate triangulation that situates Tsimhoni as the worked US-state-court example of the very remedy-pattern those three jurisdictions are now reining in.
 - Practitioner cross-links: us.lorandos-demosthenes and us.warshak-richard are the principal US PA-recognition-aligned practitioner commentators; the case-study includes them as recognition-side reference points without endorsing any particular doctrinal characterisation of Tsimhoni as either a 'PA success story' or a 'PA litigation failure' — that contested framing is itself part of the Tsimhoni reception.
 - Author: Alan Markson; license: CC-BY-4.0; schema_version 1.0.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All ## Verbatim excerpts link exclusively to secondary media/blog articles (jezebel.com, forward.com, detroitnews.com) rather than official Oakland County Circuit Court transcript or Michigan Judicial Tenure Commission / Michigan Supreme Court official opinion.
 
 *Author: Alan Markson.*
 

@@ -22,24 +22,6 @@ STS 519/2017 es la primera sentencia en la que la Sala Primera del Tribunal Supr
 
 La oposición de un menor a un régimen de guarda y custodia no es por sí sola obstáculo a su establecimiento cuando los informes técnicos y la exploración judicial revelan que dicha oposición es producto de la influencia negativa del progenitor custodio. Son los progenitores quienes han de velar por no influir negativamente en las opiniones del menor; la custodia compartida sirve aquí, además, como mecanismo de equilibrio frente a esa influencia. La Sala desestima el recurso de casación y confirma la custodia compartida acordada en la instancia. La sentencia recoge expresamente el lenguaje de «manipulación» pero NO adopta el «síndrome de alienación parental» (SAP) como categoría diagnóstica, situándose en una posición metodológica intermedia: reconocimiento del fenómeno relacional, sin endoso del constructo nosológico.
 
-## Verbatim
-
-**FJ 3 (Fundamentos de Derecho, Tercero) — pasaje doctrinal nuclear de la sentencia, citado de forma uniforme en la literatura secundaria española y reproducido por la prensa jurídica (Confilegal, Iustel, vLex).** (es):
-
-> Son los progenitores los que han de velar por no influir negativamente en las opiniones de su hija permitiéndole un armónico desarrollo de su personalidad, evitando las dependencias afectivas insanas y las manifestaciones verbales injuriosas contra el otro progenitor o su familia.
-
-*Translation:* It is the parents who must take care not to negatively influence their daughter's opinions, allowing her a harmonious development of her personality, avoiding unhealthy emotional dependencies and injurious verbal manifestations against the other parent or his/her family.
-
-<https://vlex.es/vid/694392777>
-
-**FJ 3 — reconstruido a partir de la cita de vLex; bracketed ellipsis [...] señala fragmento no verificado palabra-a-palabra desde el texto integral CENDOJ.** (es):
-
-> La influencia que la opinión de la madre tiene sobre la menor [...] aconseja el establecimiento de un régimen de custodia compartida que permita un mayor contacto con el padre como contrapeso.
-
-*Translation:* The influence that the mother's opinion has over the minor [...] advises the establishment of a shared custody regime allowing greater contact with the father as a counterweight.
-
-<https://vlex.es/vid/694392777>
-
 ## Outcome
 
 Desestima el recurso de casación interpuesto por la madre. Confirma la sentencia de la Audiencia Provincial de Alicante (Sección 9ª) de 25 de abril de 2016, que mantenía la guarda y custodia compartida acordada en primera instancia. Impone las costas a la recurrente con pérdida del depósito constituido para recurrir.
@@ -97,6 +79,7 @@ Desestima el recurso de casación interpuesto por la madre. Confirma la sentenci
 - Anonimización: los nombres «Juana», «Juan Ignacio» y «Tomasa» son los nombres figurados usados por la propia sentencia conforme al estándar LOPJ art. 232 y al Acuerdo no jurisdiccional del Pleno Sala Primera sobre anonimización de resoluciones. No se trata de identidades reales.
 - Pregunta comparada crítica — ALINEACIÓN vs DIVERGENCIA con LOPIVI 2021: STS 519/2017 y la LOPIVI 2021 NO son estrictamente compatibles. La sentencia (a) NO emplea «síndrome de alienación parental» como categoría diagnóstica (alineación parcial con LOPIVI), pero (b) SÍ trata la «manipulación» y la «influencia negativa» de un progenitor como factor jurídicamente decisivo, sin exigir el umbral de validación científica posterior que la LOPIVI presupone (divergencia). La sentencia es por tanto «recognition-leaning» en sustancia, aunque verbalmente prudente sobre el constructo Gardneriano. La LOPIVI de 2021 y su reforma de 2026 desplazan implícitamente esta posición sin citarla expresamente.
 - STANCE final: METODOLÓGICAMENTE INTERMEDIA CON SESGO DE RECONOCIMIENTO. STS 519/2017 confirma la custodia compartida apoyándose en la constatación de manipulación materna, sin abrazar el lenguaje sindrómico. La Sala desestima el recurso de la madre y CONFIRMA la AP — outcome favorable al padre y al campo de reconocimiento. La ausencia deliberada del término «SAP» y la apoyo a informes psicosociales (no a diagnóstico nosológico) la sitúa estructuralmente entre la línea italiana crítica (Cass. 13217/2021, 9691/2022) y la línea anglo-escocesa de reconocimiento metodológico (NF v AF 2025; Re Y 2026).
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All verbatim entries link to commercial paywalled database vlex.es and state 'citado de forma uniforme en la literatura secundaria española y reproducido por la prensa jurídica' rather than official CENDOJ primary judgment text.
 
 *Author: Alan Markson.*
 

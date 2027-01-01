@@ -1,8 +1,8 @@
 {
   "type": "case-law",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-01T17:49:31Z",
-  "count": 299,
+  "generated": "2027-01-01T18:00:33Z",
+  "count": 295,
   "jurisdictions": {
     "algeria": [
       {
@@ -461,6 +461,12 @@
       },
       {
         "jurisdiction": "echr",
+        "slug": "ignaccolo-zenide-v-romania-2000",
+        "title": "Ignaccolo-Zenide v. Romania, no. 31679/96 (25 January 2000)",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/ignaccolo-zenide-v-romania-2000/"
+      },
+      {
+        "jurisdiction": "echr",
         "slug": "improta-v-italy-2017",
         "title": "Improta v. Italy — ECHR (2017), App. no. 66396/14",
         "html_url": "https://knowledge.antialienate.com/case-law/echr/improta-v-italy-2017/"
@@ -479,9 +485,21 @@
       },
       {
         "jurisdiction": "echr",
-        "slug": "pisica-v-moldova-2024",
-        "title": "Pisică v. Republic of Moldova — ECHR (2024), App. no. 23641/17",
-        "html_url": "https://knowledge.antialienate.com/case-law/echr/pisica-v-moldova-2024/"
+        "slug": "pedersen-and-others-v-norway-2020",
+        "title": "Pedersen and Others v. Norway — ECHR (2020), App. no. 39710/15",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/pedersen-and-others-v-norway-2020/"
+      },
+      {
+        "jurisdiction": "echr",
+        "slug": "pisica-v-moldova-2019",
+        "title": "Pisică v. the Republic of Moldova — ECHR (2019), App. no. 23641/17",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/pisica-v-moldova-2019/"
+      },
+      {
+        "jurisdiction": "echr",
+        "slug": "sahin-sommerfeld-v-germany-2003",
+        "title": "Sahin v Germany [GC] + Sommerfeld v Germany [GC] (8 July 2003) — The Hearing-the-Child Pair",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/sahin-sommerfeld-v-germany-2003/"
       },
       {
         "jurisdiction": "echr",
@@ -509,9 +527,9 @@
       },
       {
         "jurisdiction": "echr",
-        "slug": "zj-v-lithuania-2022",
-        "title": "Z.J. v. Lithuania — ECHR (2022), App. no. 60092/12",
-        "html_url": "https://knowledge.antialienate.com/case-law/echr/zj-v-lithuania-2022/"
+        "slug": "zj-v-lithuania-2014",
+        "title": "Z.J. v. Lithuania — ECHR (2014), App. no. 60092/12",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/zj-v-lithuania-2014/"
       }
     ],
     "egypt": [
@@ -542,50 +560,6 @@
         "slug": "revised-family-code-2000-fdre-framework",
         "title": "Ethiopia Revised Family Code 2000 — Federal + Regional Framework",
         "html_url": "https://knowledge.antialienate.com/case-law/ethiopia/revised-family-code-2000-fdre-framework/"
-      }
-    ],
-    "european-court-of-human-rights": [
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "bondavalli-v-italy-2015-expert-mismanagement",
-        "title": "Bondavalli v. Italy (2015)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/bondavalli-v-italy-2015-expert-mismanagement/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "ignaccolo-zenide-v-romania-2000-foundational",
-        "title": "Ignaccolo-Zenide v. Romania, no. 31679/96 (25 January 2000)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/ignaccolo-zenide-v-romania-2000-foundational/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "improta-v-italy-2017-positive-obligation",
-        "title": "Improta v. Italy, no. 66396/14 (4 May 2017)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/improta-v-italy-2017-positive-obligation/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "pedersen-others-v-norway-2022-follow-up",
-        "title": "Pedersen and Others v. Norway, no. 39710/15 (10 March 2022)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/pedersen-others-v-norway-2022-follow-up/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "sahin-sommerfeld-v-germany-2003-hearing-the-child",
-        "title": "Sahin v Germany [GC] + Sommerfeld v Germany [GC] (8 July 2003) — The Hearing-the-Child Pair",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/sahin-sommerfeld-v-germany-2003-hearing-the-child/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "solarino-v-italy-2017-protracted-inaction",
-        "title": "Solarino v. Italy (2017)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/solarino-v-italy-2017-protracted-inaction/"
-      },
-      {
-        "jurisdiction": "european-court-of-human-rights",
-        "slug": "strand-lobben-v-norway-grand-chamber-2019",
-        "title": "Strand Lobben and Others v. Norway [GC], no. 37283/13 (10 September 2019)",
-        "html_url": "https://knowledge.antialienate.com/case-law/european-court-of-human-rights/strand-lobben-v-norway-grand-chamber-2019/"
       }
     ],
     "european-union": [
@@ -1754,7 +1728,7 @@
       {
         "jurisdiction": "united-kingdom",
         "slug": "children-and-families-act-2014-section-11-parental-involvement",
-        "title": "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement",
+        "title": "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement (Repeal Pending)",
         "html_url": "https://knowledge.antialienate.com/case-law/united-kingdom/children-and-families-act-2014-section-11-parental-involvement/"
       },
       {

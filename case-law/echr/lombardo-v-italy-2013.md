@@ -51,7 +51,7 @@ When citing the ECHR Article 8 enforcement line, *Lombardo* establishes the time
 
 ## Primary source
 
-- HUDOC: https://hudoc.echr.coe.int/eng?i=001-116126
+- HUDOC: https://hudoc.echr.coe.int/eng?i=001-116125
 
 ## Related entries
 

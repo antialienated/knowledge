@@ -26,49 +26,15 @@ Cassatieberoep in strafzaken voor de Strafkamer van de Hoge Raad. Eerste aanleg:
 
 Onder artikel 279 lid 1 Wetboek van Strafrecht kan degene die mede het gezag over een minderjarig kind uitoefent, dit kind desondanks aan het gezag en/of het opzicht van een ander onttrekken. Het gezamenlijk uitoefenen van het ouderlijk gezag staat derhalve niet in de weg aan strafrechtelijke aansprakelijkheid wegens het niet naleven van een door de rechter vastgestelde omgangsregeling. Het beschermde rechtsbelang is het wettige gezag- of opzichtsverhouding van de andere ouder ten opzichte van het kind, niet de subjectieve voorkeur of het belang van die andere ouder als zodanig. (English: under Art. 279(1) Wetboek van Strafrecht, a person who jointly exercises parental authority over a minor child can nonetheless withdraw that child from the authority and/or supervision of another. Joint exercise of parental authority is therefore not a bar to criminal liability for non-compliance with a court-ordered contact arrangement. The protected interest is the other co-holder's lawful authority/supervision relationship over the child, not the other parent's subjective preference.)
 
-## Verbatim
-
-**rov. 3 (decisive holding, as consistently quoted in the Dutch practitioner literature on the arrest)** (nl):
-
-> degene die mede het gezag over een minderjarig kind uitoefent, [kan] dit kind desondanks aan het gezag en/of het opzicht van een ander [...] onttrekken
-
-*Translation:* a person who jointly exercises authority over a minor child can nonetheless withdraw that child from the authority and/or supervision of another
-
-<https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2005%3AAR8250>
-
-**Art. 279 lid 1 Wetboek van Strafrecht (the statutory text the Hoge Raad construed)** (nl):
-
-> Hij die opzettelijk een minderjarige onttrekt aan het wettig over hem gesteld gezag of aan het opzicht van degene die dit desbevoegd over hem uitoefent, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vierde categorie.
-
-*Translation:* He who wilfully withdraws a minor from the lawful authority placed over him or from the supervision of the person who duly exercises it shall be punished with imprisonment of up to six years or a fourth-category fine.
-
-<http://www.wetboek-online.nl/wet/sr/279.html>
-
-**Stichting KOG summary of the symmetrical operation of the arrest** (nl):
-
-> ingevolge het arrest van de Hoge Raad [van 15 februari 2005] kan de zorg- of omgangsouder, net zoals de verzorgende ouder, in strijd met die omgangs- of zorgregeling handelen
-
-*Translation:* pursuant to the Hoge Raad's arrest [of 15 February 2005], the contact or care parent, just as much as the resident parent, can act in breach of that contact or care arrangement
-
-<https://www.stichtingkog.info/posts/omgangsbeschikking-niet-uitvoeren-strafbaar-feit-138/>
-
-**Pieter Dorhout, FJR 2010-24 — titular framing of the practitioner case-note on the arrest** (nl):
-
-> Het niet afgeven van een kind voor de omgangsregeling levert een misdrijf op: onttrekking aan het gezag.
-
-*Translation:* Failing to deliver a child for the contact arrangement amounts to a criminal offence: withdrawal from parental authority.
-
-<https://www.pieterdorhout.nl/noten/strafrecht-het-niet-afgeven-van-een-kind-voor-de-omgangsregeling-levert-een-misdrijf-op-onttrekking-aan-het-gezag-fjr-2010-24>
-
 ## Outcome
 
 Cassatieberoep verworpen; de veroordeling van het Gerechtshof Amsterdam (werkstraf 30 uren, subsidiair 15 dagen hechtenis, voorwaardelijk met een proeftijd van twee jaar) blijft in stand. De Hoge Raad bevestigt dat de gezamenlijke gezagsuitoefening niet in de weg staat aan strafbaarheid onder art. 279 Sr. (English: cassation appeal dismissed; the Gerechtshof Amsterdam's conviction and 30-hour suspended community service sentence stand. Joint parental authority is not a bar to Article 279 Sr liability.)
 
 ## Comparative jurisprudence
 
-- **BVerfG 17.11.2023 – 1 BvR 1076/23** (DE) — [`case-study:bverfg-1-bvr-1076-23-germany-2023`](./case-study:bverfg-1-bvr-1076-23-germany-2023.md) — German Federal Constitutional Court — operates on the opposite end of the civil-law toolbox: where the Hoge Raad extends the criminal law to wilful obstruction of contact between co-custodians, the BVerfG limits civil family-court use of PAS-based expert evidence. Together they show two different civil-law systems calibrating enforcement against alienation along very different vectors (NL: art. 279 Sr criminalisation; DE: constitutional limits on diagnostic constructs).
-- **Cassazione civile sez. I, ord. 24 marzo 2022, n. 9691** (IT) — [`case-study:cassazione-9691-2022-italy`](./case-study:cassazione-9691-2022-italy.md) — Italian Court of Cassation — leading civil-law authority cautioning against using parental-alienation diagnostic constructs as the basis for residence transfer. The Hoge Raad arrest sits comfortably alongside it because its analysis is strictly criminal-law statutory construction of art. 279 Sr and is silent on PAS; the two arrests jointly illustrate that civil-law enforcement of contact can rest on statutory text without endorsing any clinical syndrome.
-- **Re Y [2026] EWFC 38** (UK-EWS) — [`case-study:re-y-2026-ewfc-38`](./case-study:re-y-2026-ewfc-38.md) — England & Wales — Sir Andrew McFarlane P on the limits of unregulated PA-evaluator evidence in civil family proceedings. Comparative interest: where England keeps the entire enforcement architecture inside civil family-court machinery, the Hoge Raad arrest demonstrates the civil-law alternative of layering criminal liability under art. 279 Sr on top of civil omgangsregeling enforcement. The Dutch practitioner consensus (VBS Advocaten, Rutten x Welling) is nevertheless that art. 279 Sr should be a last resort after civil routes.
+- **BVerfG 17.11.2023 – 1 BvR 1076/23** (DE) — [`bverfg-1-bvr-1076-23-germany-2023`](./bverfg-1-bvr-1076-23-germany-2023.md) — German Federal Constitutional Court — operates on the opposite end of the civil-law toolbox: where the Hoge Raad extends the criminal law to wilful obstruction of contact between co-custodians, the BVerfG limits civil family-court use of PAS-based expert evidence. Together they show two different civil-law systems calibrating enforcement against alienation along very different vectors (NL: art. 279 Sr criminalisation; DE: constitutional limits on diagnostic constructs).
+- **Cassazione civile sez. I, ord. 24 marzo 2022, n. 9691** (IT) — [`cassazione-9691-2022-italy`](./cassazione-9691-2022-italy.md) — Italian Court of Cassation — leading civil-law authority cautioning against using parental-alienation diagnostic constructs as the basis for residence transfer. The Hoge Raad arrest sits comfortably alongside it because its analysis is strictly criminal-law statutory construction of art. 279 Sr and is silent on PAS; the two arrests jointly illustrate that civil-law enforcement of contact can rest on statutory text without endorsing any clinical syndrome.
+- **Re Y [2026] EWFC 38** (UK-EWS) — [`re-y-2026-ewfc-38`](./re-y-2026-ewfc-38.md) — England & Wales — Sir Andrew McFarlane P on the limits of unregulated PA-evaluator evidence in civil family proceedings. Comparative interest: where England keeps the entire enforcement architecture inside civil family-court machinery, the Hoge Raad arrest demonstrates the civil-law alternative of layering criminal liability under art. 279 Sr on top of civil omgangsregeling enforcement. The Dutch practitioner consensus (VBS Advocaten, Rutten x Welling) is nevertheless that art. 279 Sr should be a last resort after civil routes.
 
 ## Subsequent reception
 
@@ -126,6 +92,7 @@ Cassatieberoep verworpen; de veroordeling van het Gerechtshof Amsterdam (werkstr
 - The arrest is silent on the clinical or doctrinal vocabulary of ouderverstoting / parental alienation. Comparative cross-links to BVerfG 1 BvR 1076/23, Cassazione 9691/2022, and Re Y [2026] EWFC 38 are made on the basis of comparable underlying conduct (court-ordered contact obstruction by a co-custodial parent), not on shared diagnostic vocabulary.
 - Dutch practitioner consensus, including VBS Advocaten and Rutten x Welling, is that art. 279 Sr should be treated as a last-resort remedy, with civil family-court enforcement of the omgangsregeling normally exhausted first.
 - The arrest operates gender-neutrally and symmetrically: both resident parents who deny contact and contact parents who fail to return the child can be prosecuted under art. 279 Sr (see Stichting KOG and the subsequent Rb Maastricht 2009 / Rb Haarlem 2009 applications).
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official uitspraken.rechtspraak.nl returned HTTP 403 Forbidden (not bypassed); verbatim section also mixes third-party blog/foundation links (pieterdorhout.nl, stichtingkog.info) and 'as consistently quoted in Dutch practitioner literature'.
 
 *Author: Alan Markson.*
 

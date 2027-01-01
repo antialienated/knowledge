@@ -68,6 +68,7 @@ Adviesrapport aangeboden januari 2021; beleidsreactie minister Dekker (VVD) voor
 - Aanbeveling Methode Scheidings Advies Team (SAT) + RvdK feitenonderzoek-versterking overgenomen door minister Dekker beleidsreactie februari 2021.
 - Methodologische middle-stance: erkenning van het fenomeen 'ouderverstoting' met voorbehouden — niet recognition-leaning, niet kritisch-afwijzend.
 - Cross-link naar Lorentzhuis Kinderen uit de Knel-team (Van Lawick + Visser) preserved — hun consistente keuze voor 'contactverlies' / 'geblokkeerde ouder-kindrelaties' terminologie is een methodologisch onderscheid van de Expertteam-middle-stance.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); non-judicial expert-team government report requiring primary Rijksoverheid/Tweede Kamer PDF verification before verbatim publication.
 
 *Author: Alan Markson.*
 

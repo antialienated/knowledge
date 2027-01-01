@@ -42,67 +42,67 @@ Appeal under FPR 2010 against the order of HH Judge Lindsay Davies (Family Court
 
 > Although the substance of the appeal relates to the fact finding undertaken in this particular case, the central issue raised is of more general importance and relates to the instruction of experts in proceedings where there is an allegation of parental alienation. The primary assertion being made in support of the appeal is that, if the case had been approached properly, the expert who was instructed in these proceedings should never have been instructed as they were unqualified to give expert evidence on the issues raised in their instructions.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[23]** (en):
 
 > Permission to appeal was granted by Peel J on 15 July 2022, not because the proposed appeal had a real prospect of success, but 'for some other compelling reason', namely that it was in the public interest for the court to consider the instruction of unregulated psychologists as experts in the Family Court, in general, and Ms A's instruction and role in this case, in particular.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[77]** (en):
 
 > The single issue upon which the appeal is based is that relating to Ms A's qualification to undertake the role of expert assigned to her in this case. It is correct that, since June 2021, when the fact finding judgment was given, there have been developments in terms of guidance which focus upon the need for caution when instructing experts in Family proceedings. Reference has been made to the ACP guidance, and the FJC/BPS guidance, and to the President's Memorandum, to which reference was made in a speech in Jersey. This new material is important and should be read and understood by professionals and judiciary in the Family Court, but it is no more than guidance or advice. It is neither black-letter law nor regulation, and it does not, of itself, render unlawful that which was previously accepted, or, more particularly, render 'unqualified' an individual who was previously thought to be qualified to act as an expert.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[87]** (en):
 
 > I start with basic concepts and labels. There is no definition of an 'expert' in Family proceedings, save for the circular procedural definition at FPR 2010, r 23.2(c): "'expert' means a person who provides expert evidence for use in proceedings".
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[91]** (en):
 
 > Save for those individuals who are excluded from giving expert evidence by C+FA 2014, s 13(8), the question of whether an expert is 'qualified to give expert evidence' [CEA 1972, s 3] is a matter for the court in each individual case.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[93]** (en):
 
 > Certain categories of psychologist, for example 'clinical psychologist,', have a 'protected title', which may only be used by those who are validly registered under the regulations [see paragraph 66]. The generic label 'psychologist' is not protected and may be used by any individual, whether registered or not. A report by an unregistered person calling themselves a psychologist may be called a 'psychological report'.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[94]** (en):
 
 > From the perspective of the court, and it may be from a wider public perspective, the open-house nature of the term 'psychologist' is unhelpful and potentially confusing. In other fields, particularly medicine, the court is used to a stricter regulatory scheme in which an individual can only call themselves by a professional title, for example paediatrician, or pathologist, if recognition of their expert status is confirmed and monitored through formal regulation and registration. It is, however, a matter for the psychological profession and, ultimately, Parliament, whether a tighter regime should be imposed.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[97]** (en):
 
 > Courts faced with a potential expert who presents a voluble, unstructured CV should at all times bear in mind that there is clear and solid ground to be found in the registration scheme. A lesson plainly to be drawn from the present case is the need for clarity as to an expert's qualification and/or experience. The more diffuse and unstructured a CV, the less effective it is likely to be in transmitting information crisply and clearly. In this regard, lawyers, magistrates and judges are lay readers. They need to be able to see with clarity, and in short form, the underlying basis for an individual's expertise. HCPC registration, or chartered status in the BPS, provide a reliable, one-stop, method of authentication. Where a potential expert is registered with the HCPC as entitled to hold themselves out as an expert under one of the protected titles, this can be taken as sufficient qualification to offer an opinion within that field of practice. Further detail in the CV may assist with the choice of one particular expert over another, but it is the kitemark of HCPC registration which should resolve the question of qualification without more. A psychologist's CV should, therefore, prominently highlight whether they are HCPC registered or not. It is incumbent on an un-registered psychologist to assist the court by providing a short and clear statement of their expertise.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[98]** (en):
 
 > It is not, however, for this court to prohibit the instruction of any unregulated psychologist. The current rules and guidance are clear and contain an element of flexibility. The question of whether a proposed expert is entitled to be regarded as an expert remains one for the individual court, applying, as it must, the principles reiterated by the Supreme Court in Kennedy v Cordia (Services) LLP (Scotland) [2016] UKSC 6 (adopting the approach in Daubert v Merrell Dow Pharmaceuticals Inc (1993) 509 US 579) that 'if scientific, technical or other specialized knowledge will assist the trier of fact to understand the evidence or to determine a fact in issue, a witness qualified as an expert by knowledge, skill, experience, training, or education, may testify thereto in the form of an opinion or otherwise.' This is not, however, an open house and there is a need for caution. In every case the court should identify whether a proposed expert is HCPC registered. A sensible practice, where the expert is un-registered, is for the court to indicate in a short judgment why it is, nevertheless, appropriate to instruct them.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[103]** (en):
 
 > Before leaving this part of the appeal, one particular paragraph in the ACP skeleton argument deserves to be widely understood and, I would strongly urge, accepted: 'Much like an allegation of domestic abuse; the decision about whether or not a parent has alienated a child is a question of fact for the Court to resolve and not a diagnosis that can or should be offered by a psychologist. For these purposes, the ACP-UK wishes to emphasise that "parental alienation" is not a syndrome capable of being diagnosed, but a process of manipulation of children perpetrated by one parent against the other through, what are termed as, "alienating behaviours". It is, fundamentally, a question of fact.' It is not the purpose of this judgment to go further into the topic of alienation. Most Family judges have, for some time, regarded the label of 'parental alienation', and the suggestion that there may be a diagnosable syndrome of that name, as being unhelpful. What is important, as with domestic abuse, is the particular behaviour that is found to have taken place within the individual family before the court, and the impact that that behaviour may have had on the relationship of a child with either or both of his/her parents. In this regard, the identification of 'alienating behaviour' should be the court's focus, rather than any quest to determine whether the label 'parental alienation' can be applied.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 **[102]** (en):
 
 > The difficulties that have arisen in these proceedings, where much time has been taken up at first instance and on appeal in attempting to evaluate Ms A's qualifications to discharge her instructions, indicate that work should be done to assist parties and the court at the initial stage of choosing an expert by establishing a template into which the basic qualifications of any 'psychologist' should be entered. The aim of the template will be for readers to see at a glance whether an individual is currently registered with the HCPC (and if so in what category), or a Chartered Psychologist, or not. Further information, displayed shortly and clearly, should identify any formal qualifications, posts held and published work. If, on investigation by the FJC, the three-tier structure controlled by the publishers of assessment tools is seen as a valid indicator, that too should be included. Such a template might include some easily understood 'traffic-light' indication of expertise. A template of this nature would, I believe, greatly assist courts in divining the basic level of expertise of a potential expert witness. It would remain open to the court to instruct any person who it considers is capable of discharging the expert role in each case, but, particularly where a proposed psychological expert is un-registered, the court should be on notice to the need to look more carefully at the underlying evidence of appropriate expertise.
 
-<https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html>
+<https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345>
 
 ## Outcome
 
@@ -160,7 +160,7 @@ All three limbs of the appeal dismissed (substantive appeal against refusal to r
 
 ## Sources
 
-1. **Re C ('parental Alienation'; Instruction of Expert) [2023] EWHC 345 (Fam) (21 February 2023) — BAILII listing** — <https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
+1. **Re C ('parental Alienation'; Instruction of Expert) [2023] EWHC 345 (Fam) (21 February 2023) — BAILII listing** — <https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345> (BAILII (British and Irish Legal Information Institute)) [en] — accessed 2026-05-30
 2. **Re C ('Parental Alienation'; Instruction of Expert) Ms A — Approved Judgment PDF (21 February 2023)** — <https://www.judiciary.uk/wp-content/uploads/2023/02/Re-C-Parental-Alienation-judgment-220323.pdf> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 3. **Judiciary case page — Re C ('Parental Alienation')** — <https://www.judiciary.uk/judgments/re-c-parental-alienation/> (Courts and Tribunals Judiciary) [en] — accessed 2026-05-30
 4. **Family Procedure Rules 2010 — Part 25 (Experts and Assessors) and Practice Directions 25A-25D (including PD25B Annex)** — <https://www.justice.gov.uk/courts/procedure-rules/family/parts/part_25> (Ministry of Justice) [en] — accessed 2026-05-30
@@ -189,7 +189,7 @@ All three limbs of the appeal dismissed (substantive appeal against refusal to r
 ## Editorial notes
 
 - CITATION CORRECTION (load-bearing): the user's commissioning brief cited this case as '[2023] EWCA Civ 8'. That citation is incorrect. The case is Re C ('Parental Alienation'; Instruction of Expert) [2023] EWHC 345 (Fam), a decision of the High Court of Justice, Family Division, sitting on appeal from the Family Court (HH Judge Lindsay Davies), heard on 6 December 2022 and handed down remotely at 10:30am on 21 February 2023 by Sir Andrew McFarlane P sitting alone as President of the Family Division. The case was NOT a Court of Appeal (Civil Division) decision and bears no [2023] EWCA Civ 8 neutral citation. The neutral_citation, caption and court fields therefore record the correct citation [2023] EWHC 345 (Fam) per the primary text. The user-requested slug 're-c-2023-ewca-civ-8' has been preserved as the filename only, in keeping with the user's express filename requirement, but is itself a citation error that should be corrected on next-pass rename to 're-c-2023-ewhc-345-fam'.
-- Primary verification done against the Approved Judgment PDF served from judiciary.uk (filename 'Re-C-Parental-Alienation-judgment-220323.pdf', 32 pages, [2023] EWHC 345 (Fam), Case No FA-2022-00227). BAILII (https://www.bailii.org/ew/cases/EWHC/Fam/2023/345.html) returned a 403 bot-protection wall at retrieval time on 2026-05-30 and could not be read directly; the judgment text used for the verbatim_quotes block therefore comes from the judiciary.uk Approved Judgment PDF, which is the same Approved Judgment as the BAILII version. The source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per AntiAlienate house style.
+- Primary verification done against the Approved Judgment PDF served from judiciary.uk (filename 'Re-C-Parental-Alienation-judgment-220323.pdf', 32 pages, [2023] EWHC 345 (Fam), Case No FA-2022-00227). BAILII (https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345) returned a 403 bot-protection wall at retrieval time on 2026-05-30 and could not be read directly; the judgment text used for the verbatim_quotes block therefore comes from the judiciary.uk Approved Judgment PDF, which is the same Approved Judgment as the BAILII version. The source_url on each verbatim quote nevertheless points at BAILII as the canonical citation venue per AntiAlienate house style.
 - Bench composition verified from the judgment cover sheet: Sir Andrew McFarlane (President of the Family Division), sitting alone. The PFD did NOT sit as part of a three-judge appellate panel; he sat as a single Family Division judge on a second-tier appeal under FPR. The 'panel' field reflects this single-judge composition.
 - Anonymisation: the Court anonymised the children (referred to throughout as 'the older child' / 'the younger child' or 'the eldest child' / 'her younger sibling'); the parents (mother / father); the instructed expert as 'Ms A'; and (in an unusual twist) the proposed second expert and Chair of the ACP-UK as 'Prof Wang'. The named-counsel block is taken from the front sheet of the Approved Judgment.
 - Children entries: sex is recorded as 'not_stated' for both children because the published judgment uses neutral pronouns for the children in most places. Paragraph 7(26) (reproducing the recorder's order) refers to '[the older child's] unwillingness to see or speak to her father', which on a literal reading would indicate the older child as female; the conservative position in the schema is to record 'not_stated' rather than rest a demographic field on a single pronominal occurrence in a court order reproduced within a judgment. Ages 13 and 11 are stated on the face of the judgment at paragraph 5.
@@ -203,6 +203,7 @@ All three limbs of the appeal dismissed (substantive appeal against refusal to r
 - Subsequent reception: the principal FJC follow-on is the December 2024 finalised FJC guidance on responding to allegations of alienating behaviour, which the PFD's referral at paragraphs 99, 102 and 107 effectively commissioned. The Cafcass operational update and the practitioner-chambers analyses (1 Garden Court / Mishcon / Trinity / Becket / Expert Witness Journal / iFLG) round out the reception layer.
 - Sources: the Law Society Gazette / Family Law Journal entry is included per the brief but supplied as the LexisNexis Family Law landing page because no stable Gazette URL specifically devoted to Re C [2023] EWHC 345 (Fam) has been catalogued by the AntiAlienate KB at time of writing.
 - ECLI not assigned: the [2023] EWHC 345 (Fam) neutral citation is the canonical identifier; no ECLI is recorded on the face of the judgment.
+- Primary-source verified on 2027-01-01 directly against official UK National Archives XML (https://caselaw.nationalarchives.gov.uk/ewhc/fam/2023/345/data.xml, HTTP 200); verbatim quotes verified and primary URLs updated from BAILII to UK National Archives.
 
 *Author: Alan Markson.*
 

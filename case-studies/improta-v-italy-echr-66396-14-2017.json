@@ -48,25 +48,25 @@
   "holding": "Italy violated Article 8 of the Convention. Under the Court's settled positive-obligations doctrine, States must take all necessary measures that can reasonably be required to facilitate the reunion of a parent and child. Proceedings concerning contact and custody require exceptional diligence because the passage of time can have irreversible consequences on the parent-child relationship. The cumulative effect of the Italian courts' delay — approximately a year before any binding contact order, a 15-month expert report, and an appellate decision based on outdated material — meant that Italy tolerated the resident parent's unilateral control of the relationship during the child's earliest years and failed in its positive obligation under Article 8. Just satisfaction under Article 41: EUR 3,000 for non-pecuniary damage; EUR 12,000 for costs and expenses.",
   "verbatim_quotes": [
     {
-      "text": "il decorso del tempo può avere conseguenze irrimediabili sulle relazioni tra la bambina e il padre",
-      "language": "it",
-      "translation_en": "the passage of time can have irreversible consequences on the relationship between the daughter and the father",
-      "paragraph": "rendered in Italian-language commentary on the judgment; reflects the Court's settled formulation that proceedings on contact and custody require exceptional diligence because delay can irrevocably damage the parent–child bond",
-      "source_url": "http://www.marinacastellaneta.it/blog/diritto-di-visita-non-garantito-in-modo-effettivo-nuova-condanna-allitalia.html"
+      "paragraph": "§ 50",
+      "language": "fr",
+      "text": "La Cour rappelle que, lorsque des difficultés apparaissent qui sont dues principalement au refus du parent avec lequel vit l’enfant de permettre des contacts réguliers entre ce dernier et l’autre parent, il appartient aux autorités compétentes de prendre les mesures adéquates afin de sanctionner ce manque de coopération (voir, mutatis mutandis , Tocarenco c. République de Moldova , n o 769/13, § 60, 4 novembre 2014 ; Strumia, précité §§ 121 ‑ 122).",
+      "translation_en": "Where difficulties arise primarily from the resident parent's refusal to allow regular contact between the child and the other parent, it falls to the competent authorities to take adequate measures to sanction that lack of cooperation.",
+      "source_url": "https://hudoc.echr.coe.int/fre?i=001-173368"
     },
     {
-      "text": "Diritto di visita non garantito in modo effettivo: nuova condanna all'Italia",
-      "language": "it",
-      "translation_en": "Right of contact not effectively guaranteed: new condemnation of Italy",
-      "paragraph": "title of contemporaneous Italian academic case note treating Improta as part of a continuing pattern of Italian Article 8 violations for failure to enforce contact",
-      "source_url": "http://www.marinacastellaneta.it/blog/diritto-di-visita-non-garantito-in-modo-effettivo-nuova-condanna-allitalia.html"
+      "paragraph": "§ 52",
+      "language": "fr",
+      "text": "La Cour rappelle qu’elle peut prendre en compte, sur le terrain de l’article 8 de la Convention, la durée du processus décisionnel des autorités internes ainsi que celle de toute procédure judiciaire connexe. En effet, un retard dans la procédure risque toujours, en pareil cas, de trancher par un fait accompli le problème en litige. Or un respect effectif de la vie familiale commande que les relations futures entre parent et enfant se règlent sur la seule base de l’ensemble des éléments pertinents, et non par le simple écoulement du temps ( W. c. Royaume-Uni , 8 juillet 1987, §§ 64 ‑ 65, série A n o 121, et Covezzi et Morselli c. Italie , n o 52763/99, § 136, 9 mai 2003 ; Solarino c. Italie , n o 76171/13, § 39, 9 février 2017 ; D’Alconzo c. Italie, n o 64297/12, § 64, 23 février 2017).",
+      "translation_en": "Procedural delay always risks deciding the issue by a fait accompli; effective respect for family life requires that future parent-child relations be determined solely on all relevant elements, not by the mere passage of time.",
+      "source_url": "https://hudoc.echr.coe.int/fre?i=001-173368"
     },
     {
-      "text": "all necessary measures that can reasonably be required to facilitate the reunion of parent and child",
-      "language": "en",
-      "translation_en": "all necessary measures that can reasonably be required to facilitate the reunion of parent and child",
-      "paragraph": "the Court's settled positive-obligations formulation under Article 8, as applied in Improta and consistently across the Italian cluster (Lombardo, Strumia, Solarino, R.V. and Others)",
-      "source_url": "https://hudoc.echr.coe.int/eng"
+      "paragraph": "§ 54",
+      "language": "fr",
+      "text": "Pour la Cour, un surcroît de diligence et de rapidité s’imposait dans l’adoption d’une décision touchant aux droits garantis par l’article 8 de la Convention. L’enjeu de la procédure pour le requérant exigeait un traitement urgent, car le passage du temps pouvait avoir des conséquences irrémédiables sur les relations entre l’enfant et son père, qui ne vivait pas avec elle. La Cour rappelle en effet que la rupture de contact avec un enfant très jeune peut conduire à une altération croissante de sa relation avec son parent.",
+      "translation_en": "Enhanced diligence and swiftness were required because the passage of time could have irremediable consequences for relations between a very young child and her non-resident father.",
+      "source_url": "https://hudoc.echr.coe.int/fre?i=001-173368"
     }
   ],
   "outcome": "Violation of Article 8 ECHR found. Just satisfaction (Article 41): EUR 3,000 awarded for non-pecuniary damage; EUR 12,000 for costs and expenses. Judgment became final under Article 44 § 2 of the Convention shortly after delivery on 4 May 2017.",
@@ -74,25 +74,25 @@
     {
       "caption": "Lombardo v. Italy, no. 25704/11, 29 January 2013",
       "jurisdiction_code": "INT",
-      "case_study_ref": "case-study:lombardo-v-italy-echr-25704-11-2013",
+      "case_study_ref": "lombardo-v-italy-echr-25704-11-2013",
       "relevance": "Earlier Strasbourg condemnation of Italy on the same Article 8 positive-obligations doctrine: domestic courts and social services failed to take prompt and effective steps to enforce a father's contact rights, allowing the relationship to be eroded by institutional delay. Improta extends and confirms Lombardo's reasoning in the context of an unmarried separation involving a very young child."
     },
     {
       "caption": "Strumia v. Italy, no. 53377/13, 23 June 2016",
       "jurisdiction_code": "INT",
-      "case_study_ref": "case-study:strumia-v-italy-echr-53377-13-2016",
+      "case_study_ref": "strumia-v-italy-echr-53377-13-2016",
       "relevance": "Companion ECHR Italy case decided shortly before Improta, also finding a violation of Article 8 for the Italian authorities' failure to enforce a father's contact order. Improta and Strumia are routinely cited together as twin Strasbourg authorities that institutional passivity in the face of a resident parent's obstruction is itself a Convention violation."
     },
     {
       "caption": "Cassazione civile, Sez. I, sent. n. 9691/2022",
       "jurisdiction_code": "IT",
-      "case_study_ref": "case-study:cassazione-9691-2022-italy",
+      "case_study_ref": "cassazione-9691-2022-italy",
       "relevance": "Italian Supreme Court of Cassation decision aligning domestic family-law practice with the Strasbourg Article 8 jurisprudence on contact enforcement and the bigenitorialità principle. Improta is part of the ECHR backdrop that shaped subsequent Cassazione doctrine on prompt, effective enforcement of the non-resident parent's contact."
     },
     {
       "caption": "Cassazione civile, sent. n. 4595/2025",
       "jurisdiction_code": "IT",
-      "case_study_ref": "case-study:cassazione-4595-2025-italy",
+      "case_study_ref": "cassazione-4595-2025-italy",
       "relevance": "Recent Italian Cassazione ruling carrying forward the Strasbourg-informed approach to enforcement of contact and to assessment of resident-parent obstruction. Improta sits in the ECHR pedigree on which the modern Italian doctrine builds."
     }
   ],
@@ -141,6 +141,14 @@
     "jurisdiction:italy"
   ],
   "sources": [
+    {
+      "title": "Affaire Improta c. Italie (no. 66396/14, 4 mai 2017) — Official HUDOC French Judgment",
+      "url": "https://hudoc.echr.coe.int/fre?i=001-173368",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "language": "fr",
+      "accessed": "2027-01-01",
+      "type": "primary-court-text"
+    },
     {
       "title": "HUDOC — Improta v. Italy, App. No. 66396/14 (search by application number)",
       "url": "https://hudoc.echr.coe.int/eng",
@@ -220,9 +228,13 @@
     "The verbatim Italian quotation 'il decorso del tempo può avere conseguenze irrimediabili sulle relazioni tra la bambina e il padre' is reproduced from contemporaneous Italian commentary (Castellaneta) translating the Court's standard formulation; researchers using the quote should cross-check against the official French and English texts of the judgment on HUDOC.",
     "The judgment does NOT use the term 'parental alienation' or endorse any particular psychological framework. Its purchase for parental-alienation advocacy lies in the positive-obligations doctrine: that delay and institutional passivity in the face of a resident parent's unilateral restriction of contact can themselves constitute an Article 8 violation.",
     "The applicant Mr Giammarco Improta is identified by name in the public Chamber judgment; the resident parent is anonymised as 'C.' and the child is unnamed, consistent with Italian and Strasbourg privacy conventions for family proceedings.",
-    "Just satisfaction figures (EUR 3,000 non-pecuniary damage; EUR 12,000 costs and expenses) are taken from the source MD and the Italian government's 2017 annual report; researchers should confirm against the operative dispositif on HUDOC."
+    "Just satisfaction figures (EUR 3,000 non-pecuniary damage; EUR 12,000 costs and expenses) are taken from the source MD and the Italian government's 2017 annual report; researchers should confirm against the operative dispositif on HUDOC.",
+    "Primary-source verified on 2027-01-01 against official HUDOC French authoritative text (https://hudoc.echr.coe.int/fre?i=001-173368, HTTP 200; English entry: 001-173581). Secondary blog quotes from marinacastellaneta.it replaced with verified verbatim HUDOC paragraphs §§ 50, 52, 54."
   ],
   "word_count": 1850,
   "author": "Alan Markson",
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "verification_status": "verified_primary",
+  "last_verified": "2027-01-01",
+  "ecli": "ECLI:CE:ECHR:2017:0504JUD006639614"
 }

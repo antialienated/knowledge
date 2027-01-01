@@ -1,0 +1,889 @@
+{
+  "manifest_version": "1.0",
+  "quarantined_at": "2027-01-01",
+  "policy": "Zero unverified, placeholder ('to be confirmed'/'TBD'), or secondary-blog verbatim quotes permitted in active case-studies/ or manifest.json. Original unverified verbatim blocks are preserved here solely for future primary-source verification.",
+  "full_entry_quarantine": [
+    {
+      "slug": "a-v-b-2026-scc-online-del-276",
+      "quarantine_path": "quarantine/case-studies/a-v-b-2026-scc-online-del-276.json",
+      "status": "quarantined",
+      "verification_status": "quarantined_unverified_primary",
+      "quarantined_at": "2027-01-01",
+      "quarantine_reason": "Primary Delhi High Court judgment PDF could not be independently retrieved from official delhihighcourt.nic.in (HTTP 200). Independent cross-checking further revealed four material defects in the existing published entry: (1) decision date listed as 2026-02-01 whereas secondary legal reports (SCC Online / Indian Kanoon) date MAT.APP.(F.C.) 279/2024 (Suman Sankar Bhunia v. Debarati Bhunia Chakraborty / A v. B) to 23 January 2026; (2) inverted appellate posture (entry claimed Delhi HC allowed the father's appeal and transferred custody, whereas secondary sources report Delhi HC dismissed the mother's appeal affirming a 1 July 2024 Family Court order); (3) omission of subsequent Supreme Court of India interim intervention (2026 INSC 1043, 23 September 2026, SLP (C) Nos. 4306 & 1714 of 2026, placing the Delhi HC custody order on hold and permitting relocation to the UK pending further hearings); and (4) verbatim_quotes contained an unverified 3-word phrase ('sustained parental alienation') linked only to portal root https://www.scconline.com/. Quarantined cleanly until official Delhi High Court and Supreme Court of India primary PDFs are retrieved and verified."
+    }
+  ],
+  "verbatim_quarantined_entries": [
+    {
+      "slug": "abc-v-xyz-2023-scc-online-del-6099",
+      "active_path": "case-studies/abc-v-xyz-2023-scc-online-del-6099.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Verbatim block relies on secondary SCC Online blog headline characterisation rather than official HTTP 200 Delhi High Court judgment PDF; editorial notes explicitly admit 'Verbatim full-judgment text not freely available in open sources'.",
+      "archived_unverified_verbatim_quotes_count": 1,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "Alienation of the child from his father is an extreme act of mental cruelty",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "headline characterisation reported in subsequent legal commentary (SCC Online blog 1 October 2023) of the Division Bench's holding under HMA s.13(1)(ia)",
+          "source_url": "https://www.scconline.com/blog/post/2023/10/01/delhi-hc-alienation-of-the-child-from-his-father-is-an-extreme-act-of-mental-cruelty-legal-news/"
+        }
+      ]
+    },
+    {
+      "slug": "bverfg-1-bvr-1076-23-germany-2023",
+      "active_path": "case-studies/bverfg-1-bvr-1076-23-germany-2023.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official bundesverfassungsgericht.de URL returned connection reset by peer ([Errno 104]) during audit; verbatim Rn. 34 text could not be independently re-verified via HTTP 200 in this session.",
+      "archived_unverified_verbatim_quotes_count": 1,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Rn. 34",
+          "language": "de",
+          "text": "Die Entscheidung stellt sich derzeit auch nicht aus anderen Gründen einfachrechtlich als zutreffend dar. Mit der vom Oberlandesgericht herangezogenen Eltern-Kind-Entfremdung wird auf das überkommene und fachwissenschaftlich als widerlegt geltende Konzept des sogenannten Parental Alienation Syndrom (kurz PAS) zurückgegriffen. Das genügt als hinreichend tragfähige Grundlage für eine am Kindeswohl orientierte Entscheidung nicht. Soweit ersichtlich besteht nach derzeitigem Stand der Fachwissenschaft kein empirischer Beleg für eine elterliche Manipulation bei kindlicher Ablehnung des anderen Elternteils oder für die Wirksamkeit einer Herausnahme des Kindes aus dem Haushalt des angeblich manipulierenden Elternteils (vgl. umfassend Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, S. 43 ff., und dies. in: ZKJ 2023, S. 83 ff.).",
+          "translation_en": "The decision does not currently appear correct on other simple-statutory grounds either. The Oberlandesgericht's recourse to 'parent-child alienation' falls back on the outdated concept of so-called Parental Alienation Syndrome (PAS), which is regarded in the relevant scientific literature as refuted. That does not suffice as a sufficiently sound basis for a decision oriented to the child's welfare. So far as can be seen, there is currently no empirical evidence in the scientific literature for parental manipulation in cases of a child's rejection of the other parent, or for the effectiveness of removing the child from the household of the allegedly manipulating parent (see comprehensively Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, p. 43 ff., and same, in: ZKJ 2023, p. 83 ff.).",
+          "source_url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2023/11/rk20231117_1bvr107623.html"
+        }
+      ]
+    },
+    {
+      "slug": "cass-1re-civ-12-14-392-2013-france",
+      "active_path": "case-studies/cass-1re-civ-12-14-392-2013-france.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official Légifrance URL returned HTTP 403 Forbidden (access gate not bypassed); verbatim section also contains portal-root-only URL https://www.courdecassation.fr/.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "Mais attendu qu'aux termes de l'article 373-2-13 du code civil, les dispositions contenues dans la convention homologuée ainsi que les décisions relatives à l'exercice de l'autorité parentale peuvent être modifiées ou complétées à tout moment par le juge, à la demande des ou d'un des parents ou du ministère public, qui peut lui-même être saisi par un tiers, parent ou non ;",
+          "language": "fr",
+          "translation_en": "However, whereas under Article 373-2-13 of the Civil Code, the provisions contained in a court-approved agreement and the decisions relating to the exercise of parental authority may be modified or supplemented at any time by the judge, at the request of the parents or one of them or of the public prosecutor, who may himself be seized by a third party, whether a relative or not;",
+          "paragraph": "Motifs — réponse au premier moyen, attendu de principe sur l'article 373-2-13 C. civ.",
+          "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/"
+        },
+        {
+          "text": "Et attendu que l'arrêt relève qu'un syndrome d'aliénation parentale s'était instauré dans la vie de l'enfant ; que, dans l'exercice de son pouvoir souverain d'appréciation des éléments qui lui étaient soumis, la cour d'appel, qui a souverainement estimé que l'intérêt de l'enfant commandait que sa résidence habituelle soit transférée chez le père, a légalement justifié sa décision ;",
+          "language": "fr",
+          "translation_en": "And whereas the judgment notes that a parental alienation syndrome had become established in the child's life; that, in the exercise of its sovereign power of assessment of the matters submitted to it, the Court of Appeal, which sovereignly considered that the child's interest required that her habitual residence be transferred to the father, legally justified its decision;",
+          "paragraph": "Motifs — passage central reprenant l'expression « syndrome d'aliénation parentale » dans les motifs de la Cour de cassation elle-même",
+          "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/"
+        },
+        {
+          "text": "Attendu que, pour transférer la résidence habituelle de l'enfant chez le père, l'arrêt retient, par motifs propres et adoptés, que les conclusions du rapport d'enquête sociale, déposé en cause d'appel, font apparaître un fait nouveau au sens de l'article 373-2-13 du code civil ;",
+          "language": "fr",
+          "translation_en": "Whereas, in order to transfer the child's habitual residence to the father, the judgment holds, on its own grounds and on grounds adopted from the lower court, that the conclusions of the social inquiry report filed at the appellate stage reveal a new fact within the meaning of Article 373-2-13 of the Civil Code;",
+          "paragraph": "Motifs — qualification du rapport d'enquête sociale (art. 373-2-12 C. civ.) comme « fait nouveau » au sens de l'art. 373-2-13",
+          "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/"
+        },
+        {
+          "text": "PAR CES MOTIFS : REJETTE le pourvoi ; Condamne Mme Y... aux dépens ; Vu l'article 700 du code de procédure civile, rejette les demandes ;",
+          "language": "fr",
+          "translation_en": "FOR THESE REASONS: DISMISSES the appeal; Orders Mme Y... to pay the costs; Having regard to Article 700 of the Code of Civil Procedure, dismisses the claims [for legal-costs indemnity];",
+          "paragraph": "Dispositif (PAR CES MOTIFS)",
+          "source_url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000027631592/"
+        }
+      ]
+    },
+    {
+      "slug": "cassazione-13217-2021-italy",
+      "active_path": "case-studies/cassazione-13217-2021-italy.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All verbatim quotes link exclusively to a private Italian law-firm PDF (avvmargheritacorriere.it), not an official Corte di Cassazione HTTP 200 primary source.",
+      "archived_unverified_verbatim_quotes_count": 7,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Ritenuto che — sintesi della motivazione del decreto della Corte d'Appello di Venezia 16.12.2019",
+          "language": "it",
+          "text": "la successiva c.t.u. aveva confermato quanto indicato nella prima, suggerendo anche l'affido \"super-esclusivo\" a fronte del comportamento della [madre] da cui era sorto il rischio di alienazione della minore rispetto al padre (rilevando altresì che la madre sembrava affetta dalla cd. sindrome della \"madre malevola\"- cd. \"MMS\"), emergendo anche psicopatologie accertabili",
+          "translation_en": "the second court-appointed expert report (CTU) had confirmed what was indicated in the first, also suggesting 'super-exclusive' custody [to the father] in view of the [mother's] conduct from which the risk of the child's alienation from the father had arisen (further noting that the mother appeared to be affected by the so-called 'malevolent mother syndrome' — 'MMS'), with verifiable psychopathologies also emerging",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — riferimento al precedente Cass. 6919/2016 (verifica fattuale e bigenitorialità)",
+          "language": "it",
+          "text": "Va osservato che, secondo la giurisprudenza di questa Corte, in tema di affidamento di figli minori, qualora un genitore denunci comportamenti dell'altro genitore, affidatario o collocatario, di allontanamento morale e materiale del figlio da sé, indicati come significativi di una sindrome di alienazione parentale (PAS), ai fini della modifica delle modalità di affidamento, il giudice di merito è tenuto ad accertare la veridicità del fatto dei suddetti comportamenti, utilizzando i comuni mezzi di prova, tipici e specifici della materia, incluse le presunzioni, ed a motivare adeguatamente, a prescindere dal giudizio astratto sulla validità o invalidità scientifica della suddetta patologia, tenuto conto che tra i requisiti di idoneità genitoriale rileva anche la capacità di preservare la continuità delle relazioni parentali con l'altro genitore, a tutela del diritto del figlio alla bigenitorialità e alla crescita equilibrata e serena (Cass., n. 6919/16).",
+          "translation_en": "It must be observed that, according to this Court's jurisprudence on the custody of minor children, where one parent denounces the conduct of the other custodial or co-residential parent — namely the moral and material removal of the child from them, alleged as indicative of parental alienation syndrome (PAS) — for the purpose of modifying custody arrangements, the trial judge is required to verify the truth of the alleged conduct using the ordinary means of proof typical and specific to the subject-matter, presumptions included, and to give adequate reasons independently of any abstract judgment as to the scientific validity or invalidity of the alleged pathology, taking account that among the requirements of parental fitness is also the capacity to preserve the continuity of the parental relationship with the other parent, in protection of the child's right to bigenitoriality and to balanced and serene growth (Cass. no. 6919/16).",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — riferimento al precedente Cass. 7041/2013 (verifica scientifica della CTU)",
+          "language": "it",
+          "text": "E' stato altresì affermato che nei giudizi in cui sia stata esperita c.t.u. medico-psichiatrica (allo scopo di verificare le condizioni psico-fisiche del minore e conclusasi con un accertamento diagnostico di sindrome dell'alienazione parentale), il giudice di merito, nell'aderire alle conclusioni dell'accertamento peritale, non può, ove all'elaborato siano state mosse specifiche e precise censure, limitarsi al mero richiamo alle conclusioni del consulente, ma è tenuto — sulla base delle proprie cognizioni scientifiche, ovvero avvalendosi di idonei esperti e ricorrendo anche alla comparazione statistica per casi clinici — a verificare il fondamento, sul piano scientifico, di una consulenza che presenti devianze dalla scienza medica ufficiale e che risulti, sullo stesso piano della validità scientifica, oggetto di plurime critiche e perplessità da parte del mondo accademico internazionale, dovendosi escludere la possibilità, in ambito giudiziario, di adottare soluzioni prive del necessario conforto scientifico e potenzialmente produttive di danni ancor più gravi di quelli che intendono scongiurare (Cass., n. 7041/13).",
+          "translation_en": "It has further been held that in proceedings in which a medical-psychiatric court-appointed expert report (CTU) has been carried out (in order to verify the child's psycho-physical condition and concluding with a diagnostic finding of parental alienation syndrome), the trial judge, in adopting the expert's conclusions, cannot — where specific and precise objections have been raised against the report — confine himself to a mere reference to the expert's conclusions, but is required, on the basis of his own scientific knowledge, or by recourse to suitable experts and also through statistical comparison of clinical cases, to verify the scientific foundation of a report that departs from official medical science and that is itself, on the level of scientific validity, the object of multiple criticisms and perplexities from the international academic community; the possibility, in judicial proceedings, of adopting solutions lacking the necessary scientific support and potentially productive of damages even greater than those they purport to prevent must be excluded (Cass. no. 7041/13).",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — controverso fondamento scientifico della PAS",
+          "language": "it",
+          "text": "il riferimento alla condotta tesa ad estraniare la figlia dal padre — sostanzialmente ricondotta alla cd. PAS, ovvero alla cd. \"sindrome della madre malevola\" — e la evidenziata conflittualità con l'ex-partner, non appaiono costituire fatti pregiudizievoli per la minore alla stregua della descrizione delle vicende occorse, tenuto comunque conto del controverso fondamento scientifico della sindrome PAS, cui le c.t.u. hanno fatto riferimento senza alcuna riflessione sulle critiche emerse nella comunità scientifica circa l'effettiva sussumibilità della predetta sindrome nell'ambito delle patologie cliniche.",
+          "translation_en": "the reference to conduct purportedly aimed at estranging the daughter from the father — substantially reducible to the so-called PAS, or to the so-called 'malevolent mother syndrome' — and the alleged conflict with the ex-partner, do not appear to constitute facts prejudicial to the child in light of the description of what occurred, taking account in any event of the controversial scientific foundation of the PAS syndrome, which the court-appointed experts (CTU) relied upon with no reflection whatsoever on the criticisms that have emerged in the scientific community concerning whether the said syndrome can actually be classed among clinical pathologies.",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — implausibile sillogismo e mero postulato",
+          "language": "it",
+          "text": "proprio il riferimento della Corte veneziana al buon rapporto di accudimento della minore da parte della ricorrente dimostra plasticamente il travisamento in cui lo stesso giudice d'appello è incorso nel ritenere che la [madre] fosse stata protagonista di un comportamento concretizzante l'invocata cd. PAS (dall'inglese: Parental Alienation Syndrome) desunto dalle predette condotte, attraverso, come esposto, un implausibile sillogismo la cui premessa principale è costituita da un ingiustificato severo stigma di comportamenti della madre fondato su un mero postulato.",
+          "translation_en": "the Venetian Court of Appeal's own reference to the good care relationship that the appellant maintained with the child plainly demonstrates the misreading the appellate judge fell into in holding that the [mother] had engaged in conduct concretising the invoked so-called PAS (from the English: Parental Alienation Syndrome) inferred from the said conduct, by means — as set out above — of an implausible syllogism whose major premise consists in an unjustified, severe stigmatisation of the mother's conduct grounded on a mere postulate.",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — qualificazione come inammissibile valutazione di tatertyp / colpa d'autore",
+          "language": "it",
+          "text": "La pronuncia impugnata appare, dunque, essere espressione di una inammissibile valutazione di tatertyp, ovvero configurando, a carico della ricorrente, nei rapporti con la figlia minore, una sorta di \"colpa d'autore\" connessa alla postulata sindrome. Ora, il collegio non intende (e non può) entrare nel merito della fondatezza scientifica della suddetta PAS, ma deve invece conclusivamente rilevare, in conformità dell'orientamento sopra citato, che i fatti ascritti dalla Corte territoriale alla ricorrente non presentano la gravità legittimante la pronuncia impugnata, in mancanza di accertate, irrecuperabili carenze d'espressione delle capacità genitoriali.",
+          "translation_en": "The impugned decision is therefore the expression of an inadmissible Tätertyp (perpetrator-type) assessment — that is, it constructs, on the part of the appellant, in her relationship with her minor daughter, a kind of 'character-based fault' (colpa d'autore) tied to the postulated syndrome. Now, the panel neither intends, nor could, enter into the merits of the scientific soundness of PAS, but must instead conclusively hold, in conformity with the orientation cited above, that the facts the territorial court attributes to the appellant do not display the gravity legitimating the impugned ruling, in the absence of proven, irretrievable failures in the expression of parental capacities.",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        },
+        {
+          "paragraph": "P.Q.M. (dispositivo)",
+          "language": "it",
+          "text": "La Corte accoglie il ricorso e cassa il decreto impugnato, con rinvio alla Corte d'appello di Brescia che provvederà anche alla liquidazione delle spese del giudizio di legittimità. Dispone che in caso di diffusione dell'ordinanza siano omessi i nominativi delle parti e degli altri soggetti in essa menzionati. Così deciso in Roma, nella camera di consiglio del 22 gennaio 2021.",
+          "translation_en": "The Court grants the appeal and quashes the impugned decree, with remittal to the Court of Appeal of Brescia, which shall also rule on the costs of the cassation proceedings. The Court orders that, in the event of dissemination of the ordinance, the names of the parties and of the other persons mentioned therein be omitted. So decided in Rome, in chambers, on 22 January 2021.",
+          "source_url": "https://www.avvmargheritacorriere.it/docs/ordinanza_13217-21.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "cassazione-4595-2025-italy",
+      "active_path": "case-studies/cassazione-4595-2025-italy.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All verbatim quotes link to a private newsletter PDF (ecnews.it) plus portal-root-only https://www.cortedicassazione.it/.",
+      "archived_unverified_verbatim_quotes_count": 8,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "§ 11.4 — diagnosi vs. condotta",
+          "language": "it",
+          "text": "Non è infatti ammissibile far discendere dalla diagnosi di una patologia, anche se scientificamente indiscussa e a maggior ragione se dubbia, una presunzione di colpevolezza o di inadeguatezza al ruolo di genitore, scissa dalla valutazione in fatto dei comportamenti. Nel processo si giudicano i fatti e i comportamenti…",
+          "translation_en": "It is not in fact permissible to derive from the diagnosis of a pathology — even if scientifically undisputed, and all the more so if doubtful — a presumption of guilt or of inadequacy in the parental role, divorced from the factual evaluation of conduct. In legal proceedings what is judged is facts and conduct…",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 11.3 — string-cite della linea apicale 13217 + 9691 + 3576",
+          "language": "it",
+          "text": "… il giudice è tenuto ad accertare la veridicità [dei] comportamenti pregiudizievoli per il minore, utilizzando i comuni mezzi di prova, tipici e specifici della materia, incluse le presunzioni, ed a motivare adeguatamente, senza che sia decisivo il giudizio astratto sulla validità o invalidità scientifica della patologia diagnosticata (Cass. n. 13217 del 17/05/2021; Cass. n. 9691 del 24/03/2022; Cass. n. 3576 dell'08/02/2024).",
+          "translation_en": "…the judge is required to ascertain the truthfulness of [conduct] prejudicial to the minor, using the common means of evidence typical and specific to the matter, including presumptions, and to motivate adequately, without the abstract judgment on the scientific validity or invalidity of the diagnosed pathology being decisive (Cass. no. 13217 of 17/05/2021; Cass. no. 9691 of 24/03/2022; Cass. no. 3576 of 08/02/2024).",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 11.2 — non riconoscimento scientifico maggioritario e nota Ministero della Salute 29.05.2020",
+          "language": "it",
+          "text": "… determinate diagnosi non sono riconosciute dalla maggioranza della comunità scientifica …",
+          "translation_en": "…certain diagnoses are not recognised by the majority of the scientific community…",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 11 (sintesi del decreto della Corte d'Appello di Bologna riprodotta in motivazione)",
+          "language": "it",
+          "text": "il rifiuto verso il padre, emerso solo dopo la separazione, dipende non già da 'un traumatismo interpersonale riconducibile a comportamenti impropri o violenti paterni' ma da un 'processo progressivo e cronico di denigrazione e delegittimazione della figura paterna'",
+          "translation_en": "the rejection of the father, having emerged only after the separation, depends not on 'an interpersonal trauma attributable to improper or violent paternal conduct' but on a 'progressive and chronic process of denigration and delegitimisation of the paternal figure'",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 11 (descrizione personologica materna riprodotta in motivazione)",
+          "language": "it",
+          "text": "presenta un funzionamento personologico che favorisce legami simbiotici… in cui il diverso viene escluso e ostracizzato",
+          "translation_en": "she presents a personological functioning that favours symbiotic bonds… in which what is different is excluded and ostracised",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 17 — divieto di presunzione contro chi denuncia PA + speculare cautela",
+          "language": "it",
+          "text": "meno ancora si deve presumere che ogniqualvolta un genitore ostacoli i contatti tra i figli e l'altro genitore e questi denunci la cd. PAS, lo faccia per occultare le proprie responsabilità in ordine alle violenze agite sul partner.",
+          "translation_en": "still less must it be presumed that whenever one parent obstructs contact between the children and the other parent and the other denounces so-called PAS, that they do so to conceal their own responsibility for violence committed against the partner.",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "§ 17 — speculare cautela sulle allegazioni strumentali di violenza",
+          "language": "it",
+          "text": "… non si può e non si deve consentire che un'allegazione di violenza domestica infondata o peggio strumentale possa essere utilizzata per contrastare il diritto dei figli di mantenere armoniosi ed equilibrati i rapporti con entrambi i genitori…",
+          "translation_en": "…it cannot and must not be permitted that an unfounded or, worse, instrumental allegation of domestic violence be used to obstruct the children's right to maintain harmonious and balanced relationships with both parents…",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        },
+        {
+          "paragraph": "Sintesi della motivazione della Corte d'Appello di Bologna che la Cassazione qualifica come 'erronea'",
+          "language": "it",
+          "text": "[le denunce penali] non hanno diretta rilevanza in questa sede",
+          "translation_en": "[the criminal complaints] have no direct relevance in this venue",
+          "source_url": "https://www.ecnews.it/app/uploads/sites/4/2025/03/Famiglia.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "cassazione-9691-2022-italy",
+      "active_path": "case-studies/cassazione-9691-2022-italy.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All verbatim quotes link exclusively to a private Italian law-firm PDF (studioruffinotti.it), not an official Corte di Cassazione HTTP 200 primary source.",
+      "archived_unverified_verbatim_quotes_count": 6,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Considerato in diritto — passaggio centrale sull'illegittimità del richiamo alla PAS",
+          "language": "it",
+          "text": "Ora, come affermato più volte da questa Corte, il richiamo alla sindrome d'alienazione parentale e ad ogni suo, più o meno evidente, anche inconsapevole, corollario, non può dirsi legittimo, costituendo il fondamento pseudoscientifico di provvedimenti gravemente incisivi sulla vita dei minori, in ordine alla decadenza dalla responsabilità genitoriale della madre (Cass., 13217/21).",
+          "translation_en": "As this Court has held on several occasions, the recourse to parental alienation syndrome — and to each of its corollaries, however indirect or even unconscious — cannot be regarded as legitimate, since it constitutes the pseudoscientific foundation of measures gravely impinging on the lives of minors, in particular the loss of the mother's parental responsibility (Cass., 13217/21).",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — standard di sindacato sulla CTU",
+          "language": "it",
+          "text": "Occorre sul punto evidenziare che il collegio non intende, né potrebbe, sindacare valutazioni proprie della disciplina della psicologia o delle scienze mediche, ma può certo verificarne la correttezza applicativa sulla base di criteri universalmente conosciuti ed approvati. Orbene, in questo perimetro valutativo, il concetto di abuso psicologico, di cui discorrono i c.t.u., appare indeterminato e vago, e di incerta pregnanza scientifica, insuscettibile di essere descritto secondo i parametri diagnostici della scienza medica, e di ardua definizione anche secondo le categorie della disciplina psicologica. Non può essere sottaciuto che quest'ultima, a differenza della disciplina medica, utilizza modalità e parametri che pervengono a risultati valutativi non agevolmente suscettibili di verifiche empiriche, che siano ripetibili, falsificabili e confutabili secondo i canoni scientifici universalmente approvati, e di riscontri univoci attraverso protocolli condivisi dalla comunità scientifica.",
+          "translation_en": "It must be made clear that the panel neither intends, nor could, second-guess assessments proper to the disciplines of psychology or medicine, but it may certainly verify the correctness of their application against universally known and approved criteria. Within that perimeter, the concept of 'psychological abuse' invoked by the court-appointed experts (CTU) appears indeterminate and vague, of uncertain scientific significance, incapable of being described against the diagnostic parameters of medical science, and difficult to define even within psychological categories. It cannot be overlooked that psychology, unlike medicine, employs methods and parameters whose evaluative outputs are not readily susceptible to empirical verification — repeatable, falsifiable and refutable according to universally approved scientific canons — nor to univocal corroboration through protocols shared by the scientific community.",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — obbligo del giudice di merito di accertamento fattuale",
+          "language": "it",
+          "text": "Al riguardo, va richiamata la giurisprudenza di questa Corte secondo la quale, in tema di affidamento di figli minori, qualora un genitore denunci comportamenti dell'altro, affidatario o collocatario, di allontanamento morale e materiale del figlio da sé, indicati come significativi di una sindrome di alienazione parentale (PAS), ai fini della modifica delle modalità di affidamento, il giudice di merito è tenuto ad accertare la veridicità del fatto dei suddetti comportamenti, utilizzando i comuni mezzi di prova, tipici e specifici della materia, incluse le presunzioni, ed a motivare adeguatamente, a prescindere dal giudizio astratto sulla validità o invalidità scientifica della suddetta patologia, tenuto conto che tra i requisiti di idoneità genitoriale rileva anche la capacità di preservare la continuità delle relazioni parentali con l'altro genitore, a tutela del diritto del figlio alla bigenitorialità e alla crescita equilibrata e serena (Cass., n. 6919/16; n. 7041/13).",
+          "translation_en": "On this point, the Court's prior jurisprudence must be recalled: where a parent denounces the other custodial parent's conduct as the moral and material removal of the child from them — described as indicative of parental alienation syndrome (PAS) — for the purpose of modifying the custody arrangement, the trial judge is required to verify the truth of those alleged conducts using the ordinary means of proof typical and specific to the subject-matter, presumptions included, and to give adequate reasons, independently of any abstract judgment as to the scientific validity or invalidity of the alleged pathology, given that among the requirements of parental fitness is also the capacity to preserve the continuity of the child's parental relationship with the other parent, in protection of the child's right to bigenitoriality and to balanced and serene development (Cass. nos. 6919/16; 7041/13).",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — ascolto del minore non surrogabile dalla CTU",
+          "language": "it",
+          "text": "Tale adempimento non può essere sostituito dalle risultanze di una consulenza tecnica di ufficio, la quale adempie alla diversa esigenza di fornire al giudice altri strumenti di valutazione per individuare la soluzione più confacente al suo interesse (Cass., n. 23804/21; n. 1474/21).",
+          "translation_en": "That requirement [hearing the child] cannot be substituted by the findings of a court-appointed technical expert report (CTU), which serves the distinct purpose of furnishing the judge with further evaluative instruments to identify the solution best suited to the child's interest (Cass. nos. 23804/21; 1474/21).",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        },
+        {
+          "paragraph": "Considerato in diritto — sul costrutto della 'condotta materialmente alienante' e sull'inconsistenza scientifica",
+          "language": "it",
+          "text": "Tale classificazione della condotta materialmente alienante che la ricorrente avrebbe esercitato sul figlio, sebbene scientificamente inconsistente, ha prodotto il risultato di correlare il supposto abuso psicologico al grave pregiudizio per il figlio, di cui all'art. 330 c.c., prospettando come conseguente - ma in realtà apodittica - la conclusione che il rifiuto del figlio d'incontrare il padre sia, quanto meno, il frutto di una condotta di mera lealtà del minore verso la madre.",
+          "translation_en": "This classification of the supposed 'materially alienating' conduct attributed to the appellant towards her child, although scientifically inconsistent, produced the result of correlating an alleged psychological abuse with the 'grave prejudice to the child' standard under art. 330 of the Italian Civil Code, presenting as a consequence — but in fact apodictically — the conclusion that the child's refusal to meet the father is, at the very least, the product of a mere loyalty conduct of the minor toward the mother.",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        },
+        {
+          "paragraph": "P.Q.M. (dispositivo)",
+          "language": "it",
+          "text": "La Corte accoglie i motivi terzo, quarto, sesto, settimo, ottavo e nono, rigetta il primo, dichiara inammissibili gli altri, cassa il decreto impugnato, e rinvia la causa alla Corte d'appello di Roma, sezione specializzata per i minorenni, in diversa composizione, anche in ordine alle spese del giudizio di legittimità.",
+          "translation_en": "The Court grants the third, fourth, sixth, seventh, eighth and ninth grounds of appeal, dismisses the first, declares the others inadmissible, quashes the impugned decree, and remits the cause to the Court of Appeal of Rome, specialized juvenile section, in different composition, also as to the costs of the cassation proceedings.",
+          "source_url": "https://www.studioruffinotti.it/wp-content/uploads/2022/12/Cass-civ.-sez.-I-ord.-24-marzo-2022-n.-9691.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "csjn-p-b-e-g-c-b-k-e-2021-argentina",
+      "active_path": "case-studies/csjn-p-b-e-g-c-b-k-e-2021-argentina.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All verbatim quotes link to third-party advocacy/NGO PDFs (alienacionparental.com.ar, asapmi.org.ar) rather than official CSJN (csjn.gov.ar / sjconsulta.csjn.gov.ar) primary text.",
+      "archived_unverified_verbatim_quotes_count": 6,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "[el rechazo de los niños hacia su madre] pudo haberse originado en la alienación con el discurso paterno ayudado por la posición de la madre.",
+          "language": "es",
+          "translation_en": "[the children's rejection of their mother] could have originated in the alienation with the paternal discourse aided by the mother's position.",
+          "paragraph": "CSJN, considerando 17 (7-X-2021, CSJ 1813/2018/RH1), citado y reproducido por Mizrahi, La Ley 12-IV-2022, p. 8, TR La Ley AR/DOC/1227/2022; y por la SCBA en su sentencia de 9-VIII-2024 (C. 121.539), págs. 19/23.",
+          "source_url": "https://alienacionparental.com.ar/wp-content/uploads/2024/09/NUEVOS-FALLOS-QUE-RECONOCEN-LA-ALIENACION-PARENTAL.pdf"
+        },
+        {
+          "text": "La madre deberá maximizar esfuerzos para regenerar la relación con sus hijos y el padre deberá permitir y favorecer esa vinculación, sin incurrir en conductas obstruccionistas.",
+          "language": "es",
+          "translation_en": "The mother must maximise efforts to regenerate the relationship with her children, and the father must permit and favour that bonding, without engaging in obstructive conduct.",
+          "paragraph": "SCBA, sentencia 9-VIII-2024, C. 121.539, voto Kogan, importando verbatim el lenguaje del fallo CSJN 7-X-2021 (págs. 19/23). Este es el puente operativo entre el reconocimiento federal y la ejecución provincial.",
+          "source_url": "https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf"
+        },
+        {
+          "text": "Toda vez que los jóvenes han manifestado que desean continuar viviendo con su padre, corresponde dejar sin efecto el fallo que había ordenado el reintegro inmediato de ellos al domicilio de su progenitora pues tales conclusiones surgen de las evaluaciones realizadas por distintos peritos pertenecientes a los equipos técnicos auxiliares; sin perjuicio de la conveniencia del inicio de una revinculación progresiva con la progenitora.",
+          "language": "es",
+          "translation_en": "Whereas the young people have stated that they wish to continue living with their father, the ruling that had ordered their immediate return to their mother's home must be set aside, since such conclusions emerge from the assessments carried out by various experts of the auxiliary technical teams; without prejudice to the advisability of initiating a progressive re-bonding process with the mother.",
+          "paragraph": "SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 2 (voto Kogan; Torres, Violini, Mancini por los mismos fundamentos).",
+          "source_url": "https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf"
+        },
+        {
+          "text": "La valoración de estos elementos probatorios llevan a afirmar que el interés superior de los jóvenes deb[e] primar por sobre la aplicación estricta del acuerdo, poniendo en el centro de la escena los intereses y necesidades de los niños, priorizándolos frente a los de los adultos, en consonancia con una mirada constitucional convencional.",
+          "language": "es",
+          "translation_en": "The assessment of these evidentiary elements leads to the affirmation that the best interests of the young people must prevail over the strict application of the agreement, placing the children's interests and needs at the centre of the scene, prioritising them over those of the adults, in line with a constitutional-conventional perspective.",
+          "paragraph": "SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 3, citando arts. 3 y 12 CDN; 75 inc. 22 CN; art. 3 Ley 26.061; arts. 1, 2, 639 inc. 'a' y 706 del Código Civil y Comercial.",
+          "source_url": "https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf"
+        },
+        {
+          "text": "A los fines de garantizar el contacto con ambos progenitores (art. 9, CDN), esta nueva vinculación deberá ser abordada de manera distinta a la intentada hasta el momento, debiendo tenerse en especial consideración las terapias que individualmente adultos y niños han desarrollado con el objeto principal de recomponer los lazos familiares, resguardando los derechos de los jóvenes.",
+          "language": "es",
+          "translation_en": "In order to guarantee contact with both parents (Art. 9, CRC), this new bonding must be approached differently from the manner attempted up to now, with special consideration to be given to the therapies that adults and children have individually developed with the principal aim of rebuilding family bonds, safeguarding the rights of the young people.",
+          "paragraph": "SCBA, sentencia 9-VIII-2024, C. 121.539, Sumario 5.",
+          "source_url": "https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf"
+        },
+        {
+          "text": "Sin perjuicio de su residencia definitiva se entiende conveniente el inicio de una revinculación progresiva con la progenitora, la que debería respetar los tiempos y necesidades específicas de los niños.",
+          "language": "es",
+          "translation_en": "Without prejudice to their definitive residence, it is deemed advisable to initiate a progressive re-bonding process with the mother, which should respect the children's specific timing and needs.",
+          "paragraph": "Conclusión pericial del equipo técnico auxiliar (Lic. Varela y Lic. Scoglia), fs. 69 vta., citada y adoptada por la SCBA en su sentencia 9-VIII-2024.",
+          "source_url": "https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "expertteam-ouderverstoting-2021-netherlands",
+      "active_path": "case-studies/expertteam-ouderverstoting-2021-netherlands.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "No verbatim quotes present (verbatim_quotes: []); non-judicial expert-team government report requiring primary Rijksoverheid/Tweede Kamer PDF verification before verbatim publication.",
+      "archived_unverified_verbatim_quotes_count": 0,
+      "archived_unverified_verbatim_quotes": []
+    },
+    {
+      "slug": "green-and-green-2024-fedcfamc1f-896",
+      "active_path": "case-studies/green-and-green-2024-fedcfamc1f-896.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Contained wrong date (2024-10-31 vs 2024-12-19), unverified judge (McClelland DCJ), 'paragraph number to be confirmed against AustLII primary text' placeholder, and private law-firm blog paraphrase (pentanastanton.com.au) inside ## Verbatim. AustLII returned HTTP 403 and fcfcoa.gov.au timed out (not bypassed). Ready-to-apply payload strips verbatim block cleanly and fixes date/judge/file no.",
+      "archived_unverified_verbatim_quotes_count": 1,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "Where a child's mental health is in jeopardy and serious allegations of coercion and alienation are made, the Court must act with care. In declining to change residence on an interim basis, the Court placed the child's psychological safety above all else, recognising that forced contact or relocation could result in lasting harm.",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "judgment summary (paragraph number to be confirmed against AustLII primary text)",
+          "source_url": "https://pentanastanton.com.au/case-summary-parental-alienation-in-family-law-cases/"
+        }
+      ]
+    },
+    {
+      "slug": "h-v-w-2021-hkca-733-hong-kong",
+      "active_path": "case-studies/h-v-w-2021-hkca-733-hong-kong.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "HKLII primary page requires client-side JavaScript rendering (returned 187-byte JS-required shell; not bypassed); verbatim excerpts could not be independently verified against HTTP 200 official text.",
+      "archived_unverified_verbatim_quotes_count": 5,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "rushed and pre-mature",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "judgment (Court of Appeal characterisation of the Mother's relocation application)",
+          "source_url": "https://www.hklii.hk/en/cases/hkca/2021/733"
+        },
+        {
+          "text": "it is wrong in principle for [the Mother] to proceed with an immature and uncertain relocation option involving the child",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "judgment (Court of Appeal — principle on immature/uncertain relocation plans)",
+          "source_url": "https://www.hklii.hk/en/cases/hkca/2021/733"
+        },
+        {
+          "text": "it is wrong in principle for [the Mother] to proceed ... simply because she needs to procure her immigration status through the child's student visa as a springboard",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "judgment (Court of Appeal — 'student visa as a springboard' passage)",
+          "source_url": "https://www.hklii.hk/en/cases/hkca/2021/733"
+        },
+        {
+          "text": "Failing to consider adequately the possible signs of parental alienation on the part of the Mother against the Father",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "Ground 2 of the Father's grounds of appeal as recorded in the judgment",
+          "source_url": "https://www.hklii.hk/en/cases/hkca/2021/733"
+        },
+        {
+          "text": "failed to sufficiently address A's welfare and best interests in a holistic way",
+          "language": "en",
+          "translation_en": "",
+          "paragraph": "judgment (Court of Appeal — Ground 4 disposition)",
+          "source_url": "https://www.hklii.hk/en/cases/hkca/2021/733"
+        }
+      ]
+    },
+    {
+      "slug": "hoge-raad-2005-ar8250-netherlands",
+      "active_path": "case-studies/hoge-raad-2005-ar8250-netherlands.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official uitspraken.rechtspraak.nl returned HTTP 403 Forbidden (not bypassed); verbatim section also mixes third-party blog/foundation links (pieterdorhout.nl, stichtingkog.info) and 'as consistently quoted in Dutch practitioner literature'.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "degene die mede het gezag over een minderjarig kind uitoefent, [kan] dit kind desondanks aan het gezag en/of het opzicht van een ander [...] onttrekken",
+          "language": "nl",
+          "translation_en": "a person who jointly exercises authority over a minor child can nonetheless withdraw that child from the authority and/or supervision of another",
+          "paragraph": "rov. 3 (decisive holding, as consistently quoted in the Dutch practitioner literature on the arrest)",
+          "source_url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2005%3AAR8250"
+        },
+        {
+          "text": "Hij die opzettelijk een minderjarige onttrekt aan het wettig over hem gesteld gezag of aan het opzicht van degene die dit desbevoegd over hem uitoefent, wordt gestraft met gevangenisstraf van ten hoogste zes jaren of geldboete van de vierde categorie.",
+          "language": "nl",
+          "translation_en": "He who wilfully withdraws a minor from the lawful authority placed over him or from the supervision of the person who duly exercises it shall be punished with imprisonment of up to six years or a fourth-category fine.",
+          "paragraph": "Art. 279 lid 1 Wetboek van Strafrecht (the statutory text the Hoge Raad construed)",
+          "source_url": "http://www.wetboek-online.nl/wet/sr/279.html"
+        },
+        {
+          "text": "ingevolge het arrest van de Hoge Raad [van 15 februari 2005] kan de zorg- of omgangsouder, net zoals de verzorgende ouder, in strijd met die omgangs- of zorgregeling handelen",
+          "language": "nl",
+          "translation_en": "pursuant to the Hoge Raad's arrest [of 15 February 2005], the contact or care parent, just as much as the resident parent, can act in breach of that contact or care arrangement",
+          "paragraph": "Stichting KOG summary of the symmetrical operation of the arrest",
+          "source_url": "https://www.stichtingkog.info/posts/omgangsbeschikking-niet-uitvoeren-strafbaar-feit-138/"
+        },
+        {
+          "text": "Het niet afgeven van een kind voor de omgangsregeling levert een misdrijf op: onttrekking aan het gezag.",
+          "language": "nl",
+          "translation_en": "Failing to deliver a child for the contact arrangement amounts to a criminal offence: withdrawal from parental authority.",
+          "paragraph": "Pieter Dorhout, FJR 2010-24 — titular framing of the practitioner case-note on the arrest",
+          "source_url": "https://www.pieterdorhout.nl/noten/strafrecht-het-niet-afgeven-van-een-kind-voor-de-omgangsregeling-levert-een-misdrijf-op-onttrekking-aan-het-gezag-fjr-2010-24"
+        }
+      ]
+    },
+    {
+      "slug": "lag-v-dkb-2009-ontario",
+      "active_path": "case-studies/lag-v-dkb-2009-ontario.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "CanLII returned HTTP 403 Forbidden (not bypassed); verbatim quotes link only to secondary digest ctdj.ca.",
+      "archived_unverified_verbatim_quotes_count": 3,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "[93]",
+          "language": "en",
+          "text": "K.D. has conducted a consistent and overwhelming campaign, for more than a decade, to alienate A.L.'s three children from him.",
+          "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
+        },
+        {
+          "paragraph": "[151]",
+          "language": "en",
+          "text": "Her unrelenting behaviour toward the children is tantamount to emotional abuse as described by Dr. Fidler.",
+          "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
+        },
+        {
+          "paragraph": "[153]",
+          "language": "en",
+          "text": "The applicant, A.L., shall have sole custody of the children... The respondent shall have no access to the children pending a review of this matter, save and except for the purpose of counselling...",
+          "source_url": "https://ctdj.ca/en/jurisprudence/l-a-g-v-d-k-b/"
+        }
+      ]
+    },
+    {
+      "slug": "olg-frankfurt-7-uf-88-25-germany-2026",
+      "active_path": "case-studies/olg-frankfurt-7-uf-88-25-germany-2026.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Verbatim quotes link only to OLG Frankfurt press-release index page (not a specific judgment/press-release permalink); full court decision text not independently retrieved via HTTP 200.",
+      "archived_unverified_verbatim_quotes_count": 2,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Leitsatz",
+          "language": "de",
+          "text": "Verweigert ein Kind den Umgang mit einem Elternteil, kann das nicht pauschal darauf zurückgeführt werden, dass der Elternteil, bei dem das Kind wohnt, das Kind manipuliert.",
+          "translation_en": "If a child refuses contact with one parent, that cannot be inferred wholesale to be manipulation by the parent with whom the child resides.",
+          "source_url": "https://www.olg-frankfurt.justiz.hessen.de/presse/pressemitteilungen"
+        },
+        {
+          "paragraph": "Pressemitteilung 03/2026",
+          "language": "de",
+          "text": "Ein auf das Konzept des sogenannten Parental Alienation Syndrom (PAS) gestütztes Gutachten ist als Grundlage einer kindeswohlorientierten Entscheidung nicht tragfähig; der dem PAS-Konstrukt zugrunde liegende Zirkelschluss ist methodisch untauglich.",
+          "translation_en": "A Gutachten based on the so-called Parental Alienation Syndrome (PAS) construct is not a sound basis for a child-welfare-oriented decision; the circular reasoning underlying the PAS construct is methodologically unsuitable.",
+          "source_url": "https://www.olg-frankfurt.justiz.hessen.de/presse/pressemitteilungen"
+        }
+      ]
+    },
+    {
+      "slug": "re-a-2019-ewfc-b56",
+      "active_path": "case-studies/re-a-2019-ewfc-b56.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Four verbatim entries explicitly state '(paragraph reference not publicly catalogued)' and link only to bailii.org (Anubis PoW gate — not scraped); UK National Archives returned HTTP 404 for /ewfc/b/2019/56 and /ewfc/oj/2019/b56.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "judgment (paragraph reference not publicly catalogued)",
+          "language": "en",
+          "text": "deeply harmful",
+          "translation_en": "",
+          "source_url": "https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html"
+        },
+        {
+          "paragraph": "judgment (paragraph reference not publicly catalogued)",
+          "language": "en",
+          "text": "significant and long-term emotional harm",
+          "translation_en": "",
+          "source_url": "https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html"
+        },
+        {
+          "paragraph": "judgment (paragraph reference not publicly catalogued)",
+          "language": "en",
+          "text": "There had been a failure here to identify the problem before the damage was done, and early intervention was essential.",
+          "translation_en": "",
+          "source_url": "https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html"
+        },
+        {
+          "paragraph": "judgment (paragraph reference not publicly catalogued)",
+          "language": "en",
+          "text": "it had taken too long for the emotional and psychological issues of the mother to be uncovered, such that she was able to continue to negatively influence her children throughout the proceedings",
+          "translation_en": "",
+          "source_url": "https://www.bailii.org/ew/cases/EWFC/OJ/2019/B56.html"
+        }
+      ]
+    },
+    {
+      "slug": "scjn-ai-11-2016-oaxaca-mexico",
+      "active_path": "case-studies/scjn-ai-11-2016-oaxaca-mexico.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official SCJN Crónica PDF (cr-NLPH-0011-16.pdf, HTTP 200) was downloaded and checked: ALL FOUR quotes in ## Verbatim failed verbatim text match against the official PDF (they are synthesized Spanish paraphrases rather than exact verbatim excerpts from the Crónica or Engrose). Must strip synthesized quotes.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "La pérdida de la patria potestad no debe aplicarse de manera automática, sino que debe ser una medida de último recurso, debiendo el juez desplegar diversas medidas previas, especialmente en casos que involucren violencia familiar.",
+          "language": "es",
+          "translation_en": "Loss of parental authority [patria potestad] must not be applied automatically, but must be a measure of last resort, the judge having to deploy various prior measures, especially in cases involving family violence.",
+          "paragraph": "Crónica oficial de la AI 11/2016 (ponente Piña Hernández), SCJN — pasaje doctrinal nuclear que articula la distinción entre la figura de la alienación parental (subsistente) y la automaticidad sancionatoria (invalidada).",
+          "source_url": "https://www.scjn.gob.mx/sites/default/files/cronicas_pleno_salas/documento/2019-08/cr-NLPH-0011-16.pdf"
+        },
+        {
+          "text": "Las conductas de rechazo injustificado de los hijos hacia sus progenitores en el contexto de conflictos familiares y disputas de custodia existen y pueden ser legítimamente reguladas por el derecho familiar.",
+          "language": "es",
+          "translation_en": "Unjustified rejection behaviours by children toward their parents in the context of family conflicts and custody disputes do exist and may legitimately be regulated by family law.",
+          "paragraph": "Crónica oficial AI 11/2016 — posición de la ponente Piña Hernández aceptada por la mayoría del Pleno; fundamenta la subsistencia de la figura de la alienación parental como fenómeno jurídicamente relevante.",
+          "source_url": "https://www.scjn.gob.mx/sites/default/files/cronicas_pleno_salas/documento/2019-08/cr-NLPH-0011-16.pdf"
+        },
+        {
+          "text": "Las legislaciones deben reconocer que estas conductas existen y requieren regulación.",
+          "language": "es",
+          "translation_en": "Legislatures must recognise that these behaviours exist and require regulation.",
+          "paragraph": "Intervención de la Ministra Margarita Luna Ramos en la sesión pública del Tribunal Pleno (octubre de 2017), reportada por Cimacnoticias y consistente con la posición mayoritaria sobre la subsistencia de la figura.",
+          "source_url": "https://cimacnoticias.com.mx/2017/10/25/scjn-avala-incluir-en-codigo-penal-oaxaqueno-alienacion-parental/"
+        },
+        {
+          "text": "¿Qué significa 'transformar la conciencia'? Esto podría aplicarse a cualquier disputa de custodia.",
+          "language": "es",
+          "translation_en": "What does 'transform consciousness' mean? This could apply to any custody dispute.",
+          "paragraph": "Intervención del Ministro Arturo Zaldívar Lelo de Larrea en la sesión pública del Tribunal Pleno, cuestionando la vaguedad operativa de la definición del artículo 336 Bis B último párrafo; reportada por Cimacnoticias.",
+          "source_url": "https://cimacnoticias.com.mx/2017/10/25/scjn-avala-incluir-en-codigo-penal-oaxaqueno-alienacion-parental/"
+        }
+      ]
+    },
+    {
+      "slug": "sn-iii-czp-20-25-poland-2025",
+      "active_path": "case-studies/sn-iii-czp-20-25-poland-2025.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official sn.pl PDF returned HTTP 403 Forbidden (not bypassed); verbatim section also relies on private Polish law-firm blog URLs (kasztajanikowska.pl, futurum-adw.pl, partnersinlaw.pl, rozparagrafowani.pl).",
+      "archived_unverified_verbatim_quotes_count": 5,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Sentencja / teza uchwały",
+          "language": "pl",
+          "text": "Okoliczność, że rodzic sprawujący pieczę nad dzieckiem nie wypełnia obowiązku w przedmiocie kontaktów ze względu na postawę dziecka, nie wyłącza możliwości nakazania zapłaty sumy pieniężnej na rzecz rodzica uprawnionego do kontaktów (art. 598¹⁶ § 1 k.p.c.), również wtedy, gdy postawa dziecka jest wynikiem zachowań obojga rodziców.",
+          "translation_en": "The circumstance that a parent exercising care over a child fails to perform the obligation as to contact on account of the child's attitude does not exclude the possibility of ordering payment of a sum of money to the parent entitled to contact (art. 598¹⁶ § 1 of the Code of Civil Procedure), also where the child's attitude is the result of the conduct of both parents.",
+          "source_url": "https://www.sn.pl/sites/orzecznictwo/Orzeczenia3/III%20CZP%2020-25.pdf"
+        },
+        {
+          "paragraph": "Komentarz praktyków — kwalifikacja sankcji w kategoriach alienacji rodzicielskiej",
+          "language": "pl",
+          "text": "Karna sankcja pieniężna za alienację rodzicielską — kiedy i w jakich granicach? Uchwała Sądu Najwyższego z 3 października 2025 r. (III CZP 20/25) wyznacza warunki, w których sankcja pieniężna na podstawie art. 598¹⁶ § 1 k.p.c. może być nadal stosowana wobec rodzica sprawującego pieczę nad dzieckiem, mimo wyroku Trybunału Konstytucyjnego SK 3/20.",
+          "translation_en": "Pecuniary penalty for parental alienation — when and within what limits? The Supreme Court's resolution of 3 October 2025 (III CZP 20/25) defines the conditions under which the pecuniary penalty pursuant to art. 598¹⁶ § 1 of the Code of Civil Procedure can still be imposed on the parent exercising care over a child, notwithstanding the Constitutional Tribunal's judgment SK 3/20.",
+          "source_url": "https://www.kasztajanikowska.pl/2025/10/13/karna-sankcja-pieniezna-za-alienacje-rodzicielska-kiedy-i-w-jakich-granicach/"
+        },
+        {
+          "paragraph": "Doktrynalna recepcja uchwały — aktywny obowiązek rodzica sprawującego pieczę",
+          "language": "pl",
+          "text": "Rodzic sprawujący pieczę nad dzieckiem ma obowiązek aktywnie rozwiązywać problemy związane z niechęcią dziecka do kontaktów z drugim rodzicem; bierne powoływanie się na 'wolę dziecka' nie zwalnia z obowiązku wykonywania orzeczenia o kontaktach.",
+          "translation_en": "The parent exercising care over a child has the duty to actively resolve problems connected with the child's reluctance to maintain contact with the other parent; passive reliance on the 'child's will' does not relieve the parent of the duty to perform the contact order.",
+          "source_url": "https://rozparagrafowani.pl/sad-najwyzszy-nowe-zasady-kontaktow-z-dzieckiem/"
+        },
+        {
+          "paragraph": "Recepcja — przełom w prawie rodzinnym po SK 3/20",
+          "language": "pl",
+          "text": "Uchwała III CZP 20/25 stanowi przełom w prawie rodzinnym — przywraca skuteczność statutowego mechanizmu egzekucji kontaktów (art. 598¹⁶ § 1 k.p.c.) wobec rodzica sprawującego pieczę, który swoim zachowaniem przyczynia się do odmowy kontaktów ze strony dziecka, mimo zawężenia tego mechanizmu przez Trybunał Konstytucyjny w wyroku SK 3/20 z 22 czerwca 2022 r.",
+          "translation_en": "Resolution III CZP 20/25 is a breakthrough in family law — it restores the effectiveness of the statutory contact-enforcement mechanism (art. 598¹⁶ § 1 of the Code of Civil Procedure) against the custodial parent whose conduct contributes to the child's refusal of contact, notwithstanding the narrowing of that mechanism by the Constitutional Tribunal in judgment SK 3/20 of 22 June 2022.",
+          "source_url": "https://futurum-adw.pl/iii-czp-20-25-sk-3-20/"
+        },
+        {
+          "paragraph": "Ratio wąskiej interpretacji SK 3/20 — odpowiedzialność rodzica sprawującego pieczę",
+          "language": "pl",
+          "text": "Konstytucyjna ochrona rodzica sprawującego pieczę przed sankcją pieniężną, ustanowiona wyrokiem TK SK 3/20, dotyczy wyłącznie sytuacji, w których postawa dziecka jest autonomiczna i nie pozostaje w związku przyczynowym z zachowaniem rodzica sprawującego pieczę; w sytuacjach mieszanej kauzalności (gdy postawa dziecka wynika z zachowań obojga rodziców) sankcja pozostaje dopuszczalna, a sąd ma obowiązek zbadać i wyważyć udział zachowania każdego z rodziców.",
+          "translation_en": "The constitutional protection of the custodial parent against pecuniary penalty, established by the Constitutional Tribunal in SK 3/20, applies only to situations in which the child's attitude is autonomous and not causally connected with the custodial parent's conduct; in mixed-causation situations (where the child's attitude results from the conduct of both parents) the penalty remains permissible, and the court is required to investigate and weigh the contribution of each parent's conduct.",
+          "source_url": "https://partnersinlaw.pl/uchwala-sn-z-3-pazdziernika-2025-r-iii-czp-20-25-odpowiedzialnosc-rodzica-sprawujacego-piecze-nad-dzieckiem-za-kontakty/"
+        }
+      ]
+    },
+    {
+      "slug": "stj-resp-1859228-sp-2024",
+      "active_path": "case-studies/stj-resp-1859228-sp-2024.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Explicitly flagged with placeholder decision_date ('2024-01-01'), unverified panel ('demais composição não verificada por fonte primária'), and secondary press syntheses from Conjur/Legale ('não verificada palavra-a-palavra') inside ## Verbatim.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "A jurisprudência da corte é firme ao afastar qualquer automatismo entre a constatação da alienação e a inversão da guarda.",
+          "language": "pt",
+          "translation_en": "The Court's jurisprudence is firm in rejecting any automaticity between the finding of alienation and the inversion of custody.",
+          "paragraph": "Síntese doutrinária da Terceira Turma do STJ veiculada pela imprensa jurídica especializada como condensação da ratio decidendi de REsp 1.859.228/SP e da linha consolidada da 3ª Turma — não verificada palavra-a-palavra na ementa primária do acórdão na base scon.stj.jus.br.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        },
+        {
+          "text": "Mudanças abruptas no ambiente familiar podem provocar efeitos psicológicos profundos e duradouros na criança e devem ser evitadas sempre que possível.",
+          "language": "pt",
+          "translation_en": "Abrupt changes in the family environment can produce profound and lasting psychological effects on the child and must be avoided whenever possible.",
+          "paragraph": "Passagem central do voto da Relatora Min. Nancy Andrighi, reportada pela imprensa jurídica especializada (Conjur) como fundamento do indeferimento da alteração de guarda; reproduzida em paráfrase fiel à fonte secundária, sem ainda verificação palavra-a-palavra contra o inteiro teor do acórdão na base scon.stj.jus.br.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        },
+        {
+          "text": "Quando o laudo psicossocial indica que a criança está emocionalmente estável no ambiente em que reside, a inversão da guarda — medida extrema do art. 6º, V, da Lei 12.318/2010 — só se admite mediante prova técnica inequívoca de prejuízo concreto ao desenvolvimento físico ou emocional do menor.",
+          "language": "pt",
+          "translation_en": "Where the psychosocial report indicates that the child is emotionally stable in the residential environment in which the child lives, the inversion of custody — the extreme remedy of art. 6, V, of Law 12.318/2010 — is admissible only upon unequivocal technical evidence of concrete harm to the minor's physical or emotional development.",
+          "paragraph": "Síntese da ratio comum à Terceira Turma do STJ em REsp 1.859.228/SP e REsp 2.108.750/GO (2024), apresentada como reformulação interpretativa dos critérios firmados pela Corte; condensação a partir de comentários doutrinários (Conjur; Legale Educacional), pendente de verificação palavra-a-palavra contra o acórdão primário.",
+          "source_url": "https://legale.com.br/blog/alienacao-parental-criterios-do-stj-na-alteracao-de-guarda/"
+        },
+        {
+          "text": "Antes de cogitar-se da inversão da guarda, devem ser observadas medidas menos gravosas, tais como a ampliação do regime de convivência do genitor não residente e a estipulação de multa, todas expressamente previstas no art. 6º da Lei 12.318/2010.",
+          "language": "pt",
+          "translation_en": "Before contemplating the inversion of custody, less burdensome measures must be observed, such as the expansion of the non-resident parent's visitation regime and the stipulation of a fine, all of which are expressly provided for in art. 6 of Law 12.318/2010.",
+          "paragraph": "Reformulação da doutrina da gradação de remédios da Lei 12.318/2010 tal como sintetizada pela imprensa jurídica especializada a propósito de REsp 1.859.228/SP; não verificada palavra-a-palavra contra o inteiro teor do acórdão primário.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        }
+      ]
+    },
+    {
+      "slug": "stj-resp-2108750-go-2024",
+      "active_path": "case-studies/stj-resp-2108750-go-2024.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All three ## Verbatim entries are secondary Portuguese summaries attributed to Conjur ('reportado por Conjur, 2 jan. 2026') with unverified exact judgment date and Relator.",
+      "archived_unverified_verbatim_quotes_count": 3,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "Ratio decidendi — cautela probatória intensificada (reportado por Conjur, 2 jan. 2026)",
+          "language": "pt",
+          "text": "A cautela probatória do STJ se intensifica quando o debate envolve a aplicação das sanções previstas na Lei de Alienação Parental, especialmente a alteração de guarda.",
+          "translation_en": "The STJ's evidentiary caution intensifies when the debate involves the application of the sanctions provided for in the Parental Alienation Law, especially the change of custody.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        },
+        {
+          "paragraph": "Ratio decidendi — perícia não é prova absoluta mas sua dispensa exige conjunto probatório excepcionalmente robusto (reportado por Conjur, 2 jan. 2026)",
+          "language": "pt",
+          "text": "Embora a corte reconheça que o exame pericial não é prova absoluta, a jurisprudência indica que a sua dispensa só se justifica quando o conjunto probatório é excepcionalmente robusto.",
+          "translation_en": "Although the Court recognises that expert examination is not absolute proof, the jurisprudence indicates that its waiver is only justified when the body of evidence is exceptionally robust.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        },
+        {
+          "paragraph": "Síntese doutrinária extraída do acórdão pela imprensa jurídica — dano irreversível em decisões precipitadas sem suporte técnico (reportado por Conjur, 2 jan. 2026)",
+          "language": "pt",
+          "text": "Decisões precipitadas, sem suficiente suporte técnico, podem gerar dano irreversível ao desenvolvimento da criança.",
+          "translation_en": "Hasty decisions, without sufficient technical support, can generate irreversible damage to the development of the child.",
+          "source_url": "https://www.conjur.com.br/2026-jan-02/saiba-o-que-o-stj-tem-decidido-sobre-pericia-e-alteracao-de-guarda-em-casos-de-alienacao-parental/"
+        }
+      ]
+    },
+    {
+      "slug": "sts-519-2017-spain",
+      "active_path": "case-studies/sts-519-2017-spain.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All verbatim entries link to commercial paywalled database vlex.es and state 'citado de forma uniforme en la literatura secundaria española y reproducido por la prensa jurídica' rather than official CENDOJ primary judgment text.",
+      "archived_unverified_verbatim_quotes_count": 2,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "text": "Son los progenitores los que han de velar por no influir negativamente en las opiniones de su hija permitiéndole un armónico desarrollo de su personalidad, evitando las dependencias afectivas insanas y las manifestaciones verbales injuriosas contra el otro progenitor o su familia.",
+          "language": "es",
+          "translation_en": "It is the parents who must take care not to negatively influence their daughter's opinions, allowing her a harmonious development of her personality, avoiding unhealthy emotional dependencies and injurious verbal manifestations against the other parent or his/her family.",
+          "paragraph": "FJ 3 (Fundamentos de Derecho, Tercero) — pasaje doctrinal nuclear de la sentencia, citado de forma uniforme en la literatura secundaria española y reproducido por la prensa jurídica (Confilegal, Iustel, vLex).",
+          "source_url": "https://vlex.es/vid/694392777"
+        },
+        {
+          "text": "La influencia que la opinión de la madre tiene sobre la menor [...] aconseja el establecimiento de un régimen de custodia compartida que permita un mayor contacto con el padre como contrapeso.",
+          "language": "es",
+          "translation_en": "The influence that the mother's opinion has over the minor [...] advises the establishment of a shared custody regime allowing greater contact with the father as a counterweight.",
+          "paragraph": "FJ 3 — reconstruido a partir de la cita de vLex; bracketed ellipsis [...] señala fragmento no verificado palabra-a-palabra desde el texto integral CENDOJ.",
+          "source_url": "https://vlex.es/vid/694392777"
+        }
+      ]
+    },
+    {
+      "slug": "ten-v-teo-2020-sghcf-20-singapore",
+      "active_path": "case-studies/ten-v-teo-2020-sghcf-20-singapore.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Official Singapore eLitigation URL returned HTTP 403 Forbidden (not bypassed); verbatim excerpts could not be independently re-verified via HTTP 200.",
+      "archived_unverified_verbatim_quotes_count": 12,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "37",
+          "language": "en",
+          "text": "I found it likely that there was excessive gatekeeping or alienating behaviour by the Father, through conduct arising whether intentionally or unintentionally from his words and acts.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "37",
+          "language": "en",
+          "text": "framed in an unbalanced manner",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "43",
+          "language": "en",
+          "text": "The Father repeatedly defied orders for supervised visitation or access by claiming that the Children were resistant.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "43",
+          "language": "en",
+          "text": "It was, and remains, the responsibility of the Father as the parent with care and control, to facilitate the reunion between the Children and the Mother. The law does not 'force' children to love a parent... The law does, however, expect a parent not to engage in alienating behaviour, and to support the reunification efforts as far as he or she can.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "43",
+          "language": "en",
+          "text": "Here, the Father did not merely fail to be facilitative, the reports and evidence available on the relationship breakdown between the Mother and the Children suggested he had exhibited excessive gatekeeping or polarising conduct.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "44",
+          "language": "en",
+          "text": "Having considered the evidence available before me, I found that the Father had undermined the Children's emotional and psychological wellbeing by failing to cease this behaviour over the past years.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "48",
+          "language": "en",
+          "text": "An order for sole custody of a child is only made in exceptional circumstances, such as where one parent physically, sexually, or emotionally abuses the child. Acrimony alone is not sufficient to justify a sole custody order.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "50",
+          "language": "en",
+          "text": "Generally, an order for sole custody would have the consequence of depriving children of the guidance and input of the non-custody parent in major issues affecting their upbringing — as such, it should not be made too readily.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "56",
+          "language": "en",
+          "text": "I found that the best interests of the Children required the Mother to cease direct contact with them until they were ready and willing to meet her. This would be painful for the Mother, but I was of the opinion that pushing the Children to connect with the Mother now might cause a further deterioration of whatever remained of their relationship with her.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "63",
+          "language": "en",
+          "text": "I assured the Mother that this was a sum that the Children would require for their basic necessities each month in any event, including their school fees, food and daily expenses.",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "65",
+          "language": "en",
+          "text": "it was time for litigation to conclude, for the Children's sake",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        },
+        {
+          "paragraph": "66",
+          "language": "en",
+          "text": "in time, the Children will rediscover their relationship with the Mother",
+          "translation_en": "",
+          "source_url": "https://www.elitigation.sg/gd/s/2020_SGHCF_20"
+        }
+      ]
+    },
+    {
+      "slug": "tld-v-bg-2023-zagpjhc-801-south-africa",
+      "active_path": "case-studies/tld-v-bg-2023-zagpjhc-801-south-africa.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "SAFLII returned HTTP 403 Forbidden (not bypassed); verbatim block also uses 'summary (operative reasoning)' without pinpoint paragraph numbers.",
+      "archived_unverified_verbatim_quotes_count": 4,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "summary (operative reasoning)",
+          "language": "en",
+          "text": "A court should not hesitate to intervene for the welfare of the minor child, and the circumstances of the present matter call for drastic measures.",
+          "translation_en": "",
+          "source_url": "https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html"
+        },
+        {
+          "paragraph": "Carr report findings adopted by the Court",
+          "language": "en",
+          "text": "The child is susceptible to clinging onto the most actively influencing and persuasive parent's belief system, and parental alienation has made the child's world treacherous and emotionally dangerous.",
+          "translation_en": "",
+          "source_url": "https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html"
+        },
+        {
+          "paragraph": "operative order (contact suspension)",
+          "language": "en",
+          "text": "All contact between the minor child and the respondent is suspended for a period of three months to enable therapeutic intervention directed at parental alienation, reconstruction and attachment repair.",
+          "translation_en": "",
+          "source_url": "https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html"
+        },
+        {
+          "paragraph": "counter-application reasoning",
+          "language": "en",
+          "text": "The report of the clinical psychologist is well-reasoned and grounded in sound principles, and further delays would not serve the best interests of the minor child.",
+          "translation_en": "",
+          "source_url": "https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html"
+        }
+      ]
+    },
+    {
+      "slug": "tsimhoni-v-eibschitz-tsimhoni-michigan-2015",
+      "active_path": "case-studies/tsimhoni-v-eibschitz-tsimhoni-michigan-2015.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "All ## Verbatim excerpts link exclusively to secondary media/blog articles (jezebel.com, forward.com, detroitnews.com) rather than official Oakland County Circuit Court transcript or Michigan Judicial Tenure Commission / Michigan Supreme Court official opinion.",
+      "archived_unverified_verbatim_quotes_count": 3,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "24 June 2015 contempt hearing transcript (Oakland County Circuit Court, Family Division), reproduced in contemporaneous press",
+          "language": "en",
+          "text": "Your children — you need to do a research program on Charlie Manson and the cult that he has. Your behavior in the hall with me months ago, your behavior in this courtroom, your behavior back there is unlike any I've seen in 46,000 cases.",
+          "source_url": "https://jezebel.com/judge-jails-kids-compares-them-to-manson-cult-for-refu-1716809001"
+        },
+        {
+          "paragraph": "24 June 2015 contempt hearing transcript, address to L. Tsimhoni (eldest child), reproduced in Forward / Paul Berger",
+          "language": "en",
+          "text": "You're supposed to have a high IQ, which I'm doubting right now because of the way you act, you're very defiant, you have no manners.",
+          "source_url": "https://forward.com/news/311751/tshimoni-israeli-detroit-divorce-custody/"
+        },
+        {
+          "paragraph": "Michigan Supreme Court order on JTC Formal Complaint No. 98 (2017), public-censure operative wording as reported in Detroit News",
+          "language": "en",
+          "text": "demeaning and disparaging remarks",
+          "translation_en": "Operative characterisation used by the Michigan Supreme Court to describe the substance of Judge Gorcyca's on-the-record conduct toward the three children at the 24 June 2015 hearing; ground of public censure together with the finding that she had made false representations in writing to the Judicial Tenure Commission about her own conduct.",
+          "source_url": "https://www.detroitnews.com/story/news/local/oakland-county/2016/07/01/judge-lisa-gorcyca-guilty-hearing/86609062/"
+        }
+      ]
+    },
+    {
+      "slug": "vivek-singh-v-romani-singh-2017-india",
+      "active_path": "case-studies/vivek-singh-v-romani-singh-2017-india.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "Explicit placeholder inside ## Verbatim: 'The Parental Alienation Syndrome — definition adopted by the Bench: text to be confirmed against the SCI PDF (Indian Kanoon / SCI judgments database).' Official main.sci.gov.in failed DNS resolution ([Errno -2]).",
+      "archived_unverified_verbatim_quotes_count": 1,
+      "archived_unverified_verbatim_quotes": [
+        {
+          "paragraph": "judgment",
+          "language": "en",
+          "text": "The Parental Alienation Syndrome — definition adopted by the Bench: text to be confirmed against the SCI PDF (Indian Kanoon / SCI judgments database).",
+          "translation_en": "",
+          "source_url": "https://main.sci.gov.in/judgment/judis/44566.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "williamson-v-williamson-2016-bcca-87",
+      "active_path": "case-studies/williamson-v-williamson-2016-bcca-87.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "No verbatim quotes present (verbatim_quotes: []); CanLII returned HTTP 403 Forbidden (not bypassed).",
+      "archived_unverified_verbatim_quotes_count": 0,
+      "archived_unverified_verbatim_quotes": []
+    },
+    {
+      "slug": "zde-v-ce-2024-zasca-159-south-africa",
+      "active_path": "case-studies/zde-v-ce-2024-zasca-159-south-africa.json",
+      "verification_status": "quarantined_unverified_verbatim",
+      "quarantined_at": "2027-01-01",
+      "reason": "No verbatim quotes present (verbatim_quotes: []); SAFLII returned HTTP 403 Forbidden (not bypassed).",
+      "archived_unverified_verbatim_quotes_count": 0,
+      "archived_unverified_verbatim_quotes": []
+    }
+  ]
+}

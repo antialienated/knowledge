@@ -22,38 +22,6 @@ CACV (Civil Appeal) before the Court of Appeal of the High Court of the Hong Kon
 
 On a relocation application under the welfare/best-interests-paramount principle of Hong Kong family law (Matrimonial Proceedings and Property Ordinance, Cap. 192; Guardianship of Minors Ordinance, Cap. 13), an appellate court is entitled to interfere with the first-instance exercise of discretion where the trial judge has failed adequately to grapple with the recommendations of the Social Investigation Report and the Single Joint Expert and has not addressed the child's welfare in a holistic way. It is wrong in principle for a primary carer to proceed with an immature and uncertain relocation plan that depends on using the child's student visa as a springboard for the primary carer's own immigration; the welfare of the child, not the immigration logistics of the relocating parent, must drive the analysis. Where the relocation plan is rushed and pre-mature, accommodation, employment-visa status, schooling and the practicalities of cross-border contact with the non-relocating parent under pandemic-era travel restrictions are not adequately worked out, the appellate court will set the order aside, without prejudice to a future relocation application supported by a properly worked-out, realistic and practical plan. Parental-alienation allegations are properly engaged at appellate level in Hong Kong as a welfare-factor ground of appeal, alongside SIR and SJE evidence, without the need for the Court to adopt or endorse 'parental alienation syndrome' as a clinical construct.
 
-## Verbatim
-
-**judgment (Court of Appeal characterisation of the Mother's relocation application)** (en):
-
-> rushed and pre-mature
-
-<https://www.hklii.hk/en/cases/hkca/2021/733>
-
-**judgment (Court of Appeal — principle on immature/uncertain relocation plans)** (en):
-
-> it is wrong in principle for [the Mother] to proceed with an immature and uncertain relocation option involving the child
-
-<https://www.hklii.hk/en/cases/hkca/2021/733>
-
-**judgment (Court of Appeal — 'student visa as a springboard' passage)** (en):
-
-> it is wrong in principle for [the Mother] to proceed ... simply because she needs to procure her immigration status through the child's student visa as a springboard
-
-<https://www.hklii.hk/en/cases/hkca/2021/733>
-
-**Ground 2 of the Father's grounds of appeal as recorded in the judgment** (en):
-
-> Failing to consider adequately the possible signs of parental alienation on the part of the Mother against the Father
-
-<https://www.hklii.hk/en/cases/hkca/2021/733>
-
-**judgment (Court of Appeal — Ground 4 disposition)** (en):
-
-> failed to sufficiently address A's welfare and best interests in a holistic way
-
-<https://www.hklii.hk/en/cases/hkca/2021/733>
-
 ## Outcome
 
 Appeal allowed on grounds 1, 3 and 4 (the parental-alienation ground 2 was not separately decided as it became unnecessary). The first-instance Family Court relocation order of 10 November 2020 was set aside. The Mother was not, on the materials as they then stood, to relocate the child A from Hong Kong to Singapore. The order was made without prejudice to a future relocation application by the Mother supported by a properly worked-out, realistic and practical relocation plan.
@@ -114,6 +82,7 @@ Appeal allowed on grounds 1, 3 and 4 (the parental-alienation ground 2 was not s
 - Parental-alienation ground (Ground 2) was pleaded but was not separately disposed of by the Court of Appeal because the appeal succeeded on Grounds 1, 3 and 4; H v W is accordingly recorded in the AntiAlienate corpus as an appellate-pleading record for parental alienation in Hong Kong rather than as a free-standing appellate ruling on parental alienation.
 - Cross-links: comparative_jurisprudence runs Re Y (England, modern recognition-with-expert-quality line) → Cassazione 9691/2022 (Italy, critique line) → BVerfG 1 BvR 1076/23 (Germany, constitutional critique line) → NF v AF (Scotland, recognition-with-Chartered-Clinical-Psychologist line). references run to practitioner:hk.wong-raphael (HK family-law solicitor in the AntiAlienate Asia lawyers v2 file) and practitioner:hk.acsvaw (HK women's-rights NGO in the AntiAlienate Asia therapists v2 file) and jurisdiction:hong-kong.
 - Schema v1.0 PASS: all required fields present (schema_version, slug, caption, jurisdiction_code, decision_date, court, license, author, summary, holding, sources); judges have name; experts have name; children.sex uses enum value 'female'; references use the canonical pattern ^(case-study|practitioner|jurisdiction|evidence):[a-z0-9.-]+$; sources have title and url; author 'Alan Markson'; license 'CC-BY-4.0'.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: HKLII primary page requires client-side JavaScript rendering (returned 187-byte JS-required shell; not bypassed); verbatim excerpts could not be independently verified against HTTP 200 official text.
 
 *Author: Alan Markson.*
 

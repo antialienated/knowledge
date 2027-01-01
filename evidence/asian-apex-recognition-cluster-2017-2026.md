@@ -22,7 +22,7 @@ Between February 2017 and February 2026, four Asian common-law jurisdictions iss
 **Civil Code (民法) Amendment Act.** Amends Civil Code Art. 819 introducing JOINT PARENTAL AUTHORITY (共同親権 / kyōdō shinken) effective 1.4.2026 — ending the 1947 mandatory sole post-divorce parental authority regime that generated the 子の連れ去り (kō no tsuresari — child abduction by a parent) and 引き離し (hikihanashi — forced separation from a parent) discourse. DV/abuse carve-outs retain sole-custody pathways. Directionally OPPOSITE to Australia 2023 s.61DA repeal — Japan ADDS joint custody as option; Australia REMOVED joint-custody presumption. Cross-link: jurisdiction:japan.
 
 ### 6. India — A v B, 2026 SCC OnLine Del 276 (February 2026)
-**High Court of Delhi (Division Bench), Anil Kshetarpal J. and Harish Vaidyanathan Shankar J.** FIRST REPORTED INDIAN CUSTODY-TRANSFER decision on PA grounds in post-Vivek Singh High Court line. Custody transferred to father on findings of 'sustained parental alienation' by the mother under GWA 1890 + HMGA 1956 welfare framework. Together with ABC v XYZ 2023 SCC OnLine Del 6099 constitutes the **Delhi HC doctrinal binomial** — matrimonial-cruelty (ABC v XYZ) + custody-transfer (A v B). Cross-link: case-study:a-v-b-2026-scc-online-del-276.
+**High Court of Delhi (Division Bench), Anil Kshetarpal J. and Harish Vaidyanathan Shankar J.** FIRST REPORTED INDIAN CUSTODY-TRANSFER decision on PA grounds in post-Vivek Singh High Court line. Custody transferred to father on findings of 'sustained parental alienation' by the mother under GWA 1890 + HMGA 1956 welfare framework. Together with ABC v XYZ 2023 SCC OnLine Del 6099 constitutes the **Delhi HC doctrinal binomial** — matrimonial-cruelty (ABC v XYZ) + custody-transfer (A v B). Cross-link: quarantined entry `a-v-b-2026-scc-online-del-276` (pending primary Delhi HC / Supreme Court of India `2026 INSC 1043` verification).
 
 ## Structural observations
 
@@ -66,7 +66,7 @@ Beyond the four primary Asian common-law jurisdictions, the trans-Tasman AU+NZ r
 
 ## Cross-references
 - Per-jurisdiction sidecars: jurisdiction:india + jurisdiction:singapore + jurisdiction:hong-kong + jurisdiction:japan + jurisdiction:australia + jurisdiction:new-zealand + jurisdiction:asia.
-- Per-case-study files: case-study:vivek-singh-v-romani-singh-2017-india + case-study:ten-v-teo-2020-sghcf-20-singapore + case-study:h-v-w-2021-hkca-733-hong-kong + case-study:abc-v-xyz-2023-scc-online-del-6099 + case-study:a-v-b-2026-scc-online-del-276 + case-study:green-and-green-2024-fedcfamc1f-896 + case-study:nf-v-af-2025-csoh-13-scotland.
+- Per-case-study files: case-study:vivek-singh-v-romani-singh-2017-india + case-study:ten-v-teo-2020-sghcf-20-singapore + case-study:h-v-w-2021-hkca-733-hong-kong + case-study:abc-v-xyz-2023-scc-online-del-6099 + quarantined entry `a-v-b-2026-scc-online-del-276` (pending primary Delhi HC / Supreme Court of India `2026 INSC 1043` verification) + case-study:green-and-green-2024-fedcfamc1f-896 + case-study:nf-v-af-2025-csoh-13-scotland.
 - Companion evidence pages: evidence:international-institutional-positions + evidence:alienating-tactics-as-child-abuse + evidence:eu-apex-sequence-2017-2025.
 
 ---

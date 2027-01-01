@@ -65,6 +65,7 @@ Supreme Court of Appeal apex-appellate disposition consolidating South African P
 - SA convention preserves NAMED HPCSA-registered forensic-psychology expert accountability while protecting child identity — distinctive SA pattern within the corpus (see evidence:anonymisation-conventions-across-jurisdictions structural_finding 3).
 - Sources: SAFLII for SCA case-law + gov.za for Children's Act 38/2005 + Constitution s.28(2) + HPCSA for psychology regulator.
 - Cross-link to T.L.D v B.G case study preserved in comparative_jurisprudence as foundational provincial-division authority.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); SAFLII returned HTTP 403 Forbidden (not bypassed).
 
 *Author: Alan Markson.*
 

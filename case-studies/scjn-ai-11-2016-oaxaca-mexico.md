@@ -16,40 +16,6 @@ Acción de inconstitucionalidad bajo el artículo 105, fracción II, de la Const
 
 El reconocimiento legislativo de la alienación parental como conducta jurídicamente relevante en derecho de familia es constitucionalmente permisible, pese a la ausencia de consenso científico sobre su carácter de síndrome clínico. Sin embargo, la suspensión o pérdida de la patria potestad NO PUEDE APLICARSE DE FORMA AUTOMÁTICA por conducta alienadora: debe ser medida de último recurso, ponderada por el juez familiar bajo el principio del interés superior del menor (art. 4 CPEUM y art. 3 CDN) y el principio de proporcionalidad, agotando previamente medidas menos gravosas. La definición legal que condiciona la alienación parental a la 'transformación de la conciencia' del menor es impermisiblemente vaga y viola la seguridad jurídica (art. 14 CPEUM). En cambio, el deber afirmativo del progenitor custodio de 'promover el respeto y contacto constante entre los menores y el otro progenitor' es constitucionalmente válido. La sentencia distingue, por tanto, entre LA FIGURA (subsiste) y EL AUTOMATISMO SANCIONATORIO (declarado inconstitucional).
 
-## Verbatim
-
-**Crónica oficial de la AI 11/2016 (ponente Piña Hernández), SCJN — pasaje doctrinal nuclear que articula la distinción entre la figura de la alienación parental (subsistente) y la automaticidad sancionatoria (invalidada).** (es):
-
-> La pérdida de la patria potestad no debe aplicarse de manera automática, sino que debe ser una medida de último recurso, debiendo el juez desplegar diversas medidas previas, especialmente en casos que involucren violencia familiar.
-
-*Translation:* Loss of parental authority [patria potestad] must not be applied automatically, but must be a measure of last resort, the judge having to deploy various prior measures, especially in cases involving family violence.
-
-<https://www.scjn.gob.mx/sites/default/files/cronicas_pleno_salas/documento/2019-08/cr-NLPH-0011-16.pdf>
-
-**Crónica oficial AI 11/2016 — posición de la ponente Piña Hernández aceptada por la mayoría del Pleno; fundamenta la subsistencia de la figura de la alienación parental como fenómeno jurídicamente relevante.** (es):
-
-> Las conductas de rechazo injustificado de los hijos hacia sus progenitores en el contexto de conflictos familiares y disputas de custodia existen y pueden ser legítimamente reguladas por el derecho familiar.
-
-*Translation:* Unjustified rejection behaviours by children toward their parents in the context of family conflicts and custody disputes do exist and may legitimately be regulated by family law.
-
-<https://www.scjn.gob.mx/sites/default/files/cronicas_pleno_salas/documento/2019-08/cr-NLPH-0011-16.pdf>
-
-**Intervención de la Ministra Margarita Luna Ramos en la sesión pública del Tribunal Pleno (octubre de 2017), reportada por Cimacnoticias y consistente con la posición mayoritaria sobre la subsistencia de la figura.** (es):
-
-> Las legislaciones deben reconocer que estas conductas existen y requieren regulación.
-
-*Translation:* Legislatures must recognise that these behaviours exist and require regulation.
-
-<https://cimacnoticias.com.mx/2017/10/25/scjn-avala-incluir-en-codigo-penal-oaxaqueno-alienacion-parental/>
-
-**Intervención del Ministro Arturo Zaldívar Lelo de Larrea en la sesión pública del Tribunal Pleno, cuestionando la vaguedad operativa de la definición del artículo 336 Bis B último párrafo; reportada por Cimacnoticias.** (es):
-
-> ¿Qué significa 'transformar la conciencia'? Esto podría aplicarse a cualquier disputa de custodia.
-
-*Translation:* What does 'transform consciousness' mean? This could apply to any custody dispute.
-
-<https://cimacnoticias.com.mx/2017/10/25/scjn-avala-incluir-en-codigo-penal-oaxaqueno-alienacion-parental/>
-
 ## Outcome
 
 DECLARACIÓN DE INVALIDEZ PARCIAL por mayoría calificada del Tribunal Pleno (8/11 votos requeridos por art. 105 fracción II CPEUM). INVALIDADOS: (a) artículo 336 Bis B, último párrafo, del Código Civil para el Estado de Oaxaca, en la porción normativa que define la alienación parental como conducta que 'transforme la conciencia' del menor (vaguedad inconstitucional, violación al art. 14 CPEUM); (b) artículo 429 Bis A, primer párrafo, en la porción normativa 'bajo pena de suspensión o pérdida de su ejercicio' (automatismo sancionatorio inconstitucional por violación al interés superior del menor y al principio de proporcionalidad); (c) artículo 459, fracción IV, que listaba a la alienación parental como causal de pérdida de la patria potestad. SUBSISTEN como constitucionales: (d) el deber afirmativo del progenitor custodio, contenido en el artículo 429 Bis A en su porción no invalidada, de 'promover el respeto y contacto constante entre los menores y el otro progenitor' y de abstenerse de actos tendientes a producir en el menor rechazo, resentimiento, odio, miedo o desprecio hacia el otro progenitor; (e) por extensión, el reconocimiento legislativo de la figura de la alienación parental como fenómeno jurídicamente relevante. Voto concurrente del Ministro Luis María Aguilar Morales publicado junto con la sentencia. Publicación DOF: 16 de mayo de 2018.
@@ -120,6 +86,7 @@ DECLARACIÓN DE INVALIDEZ PARCIAL por mayoría calificada del Tribunal Pleno (8/
 - DEROGACIÓN CDMX 323 SEPTIMUS (4 de agosto de 2017, ALDF 36-0) — confirmada como precedente legislativo coetáneo que precede en aproximadamente once semanas la decisión del Pleno SCJN (23-26 de octubre de 2017). Documentada en el informe CELIG 2024. No es subsiguiente a AI 11/2016 stricto sensu, sino concurrente en el mismo ciclo de reforma; se incluye en subsequent_reception como contexto legislativo del campo.
 - AI 74/2024 (TLAXCALA) — confirmada como aplicación posterior directa de la doctrina 11/2016 por la propia SCJN en abril de 2025 (Comunicado 119/2025). Confirma que AI 11/2016 sigue siendo derecho vigente en 2025 y precedente vinculante para reformas estatales subsiguientes.
 - PANEL — composición del Tribunal Pleno reconstruida a partir del expediente SCJN. Los 11 ministros listados (Aguilar Morales, Cossío Díaz, Franco González Salas, Gutiérrez Ortiz Mena, Laynez Potisek, Luna Ramos, Medina Mora I., Pardo Rebolledo, Piña Hernández, Pérez Dayán, Zaldívar Lelo de Larrea) corresponden al Pleno operativo en octubre de 2017. Conteos de votos artículo-por-artículo disponibles en el engrose; no transcritos integralmente en esta ficha.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official SCJN Crónica PDF (cr-NLPH-0011-16.pdf, HTTP 200) was downloaded and checked: ALL FOUR quotes in ## Verbatim failed verbatim text match against the official PDF (they are synthesized Spanish paraphrases rather than exact verbatim excerpts from the Crónica or Engrose). Must strip synthesized quotes.
 
 *Author: Alan Markson.*
 

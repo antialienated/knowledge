@@ -118,7 +118,7 @@ This is the single navigation hub for AntiAlienate's comprehensive case-law repo
 
 ## Region: Supranational (1)
 
-- [Council of Europe / ECHR](../case-law/european-court-of-human-rights/README.md) — Article 8 contact-enforcement doctrine
+- [Council of Europe / ECHR](../case-law/echr/README.md) — Article 8 contact-enforcement doctrine
   - **Strand Lobben v Norway [GC] (2019)** — standalone deep-dive — landmark
   - **Improta v Italy (2017)** — standalone deep-dive — positive obligation
   - **Solarino v Italy (2017)** — standalone deep-dive — protracted inaction

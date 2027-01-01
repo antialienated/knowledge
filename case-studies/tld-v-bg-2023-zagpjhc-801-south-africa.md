@@ -29,32 +29,6 @@ The applicant mother (T.L.D) and the respondent father (B.G) were never married 
 
 Under section 28(2) of the Constitution of the Republic of South Africa, 1996 and sections 7, 10 and 18–22 of the Children's Act 38 of 2005, where concurrent independent expert evidence — from a court-appointed clinical psychologist and a curator ad litem appointed under the High Court's upper-guardian jurisdiction — establishes that a minor child is suffering moderate parental alienation directed at one parent, the High Court (a) may suspend the alienating parent's contact for a defined therapeutic period as therapeutic space rather than punitive denial, (b) must decline to give the child's expressed preference its ordinary weight under section 10 of the Children's Act where that preference is itself the product of the alienating dynamic, and (c) must structure any resumed contact on a graduated and supervised basis conditional on the treating psychologist's confirmation of the child's readiness. The Children's Act framework can deliver this remedy without using the term 'parental alienation' and without statutory amendment.
 
-## Verbatim
-
-**summary (operative reasoning)** (en):
-
-> A court should not hesitate to intervene for the welfare of the minor child, and the circumstances of the present matter call for drastic measures.
-
-<https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html>
-
-**Carr report findings adopted by the Court** (en):
-
-> The child is susceptible to clinging onto the most actively influencing and persuasive parent's belief system, and parental alienation has made the child's world treacherous and emotionally dangerous.
-
-<https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html>
-
-**operative order (contact suspension)** (en):
-
-> All contact between the minor child and the respondent is suspended for a period of three months to enable therapeutic intervention directed at parental alienation, reconstruction and attachment repair.
-
-<https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html>
-
-**counter-application reasoning** (en):
-
-> The report of the clinical psychologist is well-reasoned and grounded in sound principles, and further delays would not serve the best interests of the minor child.
-
-<https://www.saflii.org/za/cases/ZAGPJHC/2023/801.html>
-
 ## Outcome
 
 Application granted; counter-application dismissed. The Moosa J order of 5 June 2020 was suspended pending finalisation of the proceedings, save for specified paragraphs. Full parental responsibilities and rights and primary residence of the minor child M were awarded to the applicant mother (T.L.D). The respondent father (B.G) was restricted to specific parental responsibilities only. All contact between M and the father was suspended for a period of three months to allow therapeutic work to begin. After the three-month period, contact was to resume on a supervised basis (two hours twice weekly plus two hours at weekends) facilitated by a qualified social worker nominated through the Gauteng Family Law Forum. M was to continue in therapy directed at parental alienation, reconstruction and attachment repair with a psychologist qualified or experienced in the treatment of parental alienation. A controlled reintroduction of the father to M was to follow upon the treating psychologist's confirmation of M's readiness. Costs of the child's psychologist to be shared equally; the father to bear all costs of contact supervision; the father ordered to pay the applicant's costs and the costs of the counter-application. The parties were directed to jointly request appointment of a judicial case manager within five days. The father's subsequent application for leave to appeal was refused on 4 August 2023 ([2023] ZAGPJHC 872), leaving the substantive orders intact.
@@ -131,6 +105,7 @@ Application granted; counter-application dismissed. The Moosa J order of 5 June 
 - Parenting-coordinator chronology: per the Bregman Moodley practitioner-canon summary, Dr Lynette Mary Roux acted as parenting coordinator until 18 March 2021, when she was succeeded by Adv Vicky Olivier (whose appointment ran until 17 August 2021). The reasoning records that 'three different parenting coordinators had been appointed and none retained' but the public extract does not identify the third coordinator.
 - The Without Prejudice and De Rebus listings reflect standing SA legal-publishing-magazine secondary coverage of post-Children's Act parental-alienation jurisprudence. A discrete Without Prejudice or De Rebus case note specifically on T.L.D v B.G is not publicly confirmed at time of writing.
 - Adams J did not adopt 'parental alienation syndrome' as a diagnostic label; the judgment operates in recognition-register through the Children's Act 38 of 2005 best-interests framework and the High Court's upper-guardian jurisdiction. This is the doctrinal feature on which the case is structurally insulated from a BVerfG-style PAS-construct critique.
+- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: SAFLII returned HTTP 403 Forbidden (not bypassed); verbatim block also uses 'summary (operative reasoning)' without pinpoint paragraph numbers.
 
 *Author: Alan Markson.*
 

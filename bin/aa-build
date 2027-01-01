@@ -202,6 +202,18 @@ def cmd_validate(args) -> int:
         for e in c_val.iter_errors(data):
             print(f"FAIL {f}: {e.message} at {list(e.absolute_path)}", file=sys.stderr)
             errors += 1
+        if not json_is_quarantined(data):
+            for idx, q in enumerate(data.get("verbatim_quotes") or []):
+                for field in ("text", "translation_en", "paragraph"):
+                    val = str(q.get(field) or "")
+                    for pat in _PLACEHOLDER_PATTERNS:
+                        if pat.search(val):
+                            print(
+                                f"FAIL {f}: placeholder text in active verbatim_quotes[{idx}].{field}: {val[:100]}",
+                                file=sys.stderr,
+                            )
+                            errors += 1
+                            break
     if j_val is not None:
         for f in all_jurisdiction_jsons():
             data = json.loads(f.read_text(encoding="utf-8"))
