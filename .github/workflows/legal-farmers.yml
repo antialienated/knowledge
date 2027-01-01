@@ -1,0 +1,141 @@
+name: Primary-Source Legal Farmers (Staging Review Queue)
+
+on:
+  schedule:
+    # Weekly on Monday at 06:00 UTC
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Sources preset ('all', 'free', 'keyed') or comma-separated IDs"
+        required: false
+        default: 'all'
+        type: string
+      since_days:
+        description: 'Lookback window in days (0 = no cutoff)'
+        required: false
+        default: '30'
+        type: string
+      max_per_source:
+        description: 'Max candidates to collect per source'
+        required: false
+        default: '10'
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: legal-farmers-review-queue
+  cancel-in-progress: false
+
+jobs:
+  harvest-review-queue:
+    name: Harvest Official Primary Sources & Open Draft PR
+    runs-on: ubuntu-latest
+    env:
+      COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
+      LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
+      OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+      CANLII_API_KEY: ${{ secrets.CANLII_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests for legal farmers
+        run: python3 -m unittest discover -s farmers/tests -p 'test_*.py' -v
+
+      - name: Prepare staging branch (never pushes to main)
+        run: |
+          BRANCH="farmers/weekly-review-queue"
+          git fetch origin "$BRANCH" 2>/dev/null || true
+          if git show-ref --verify --quiet "refs/remotes/origin/$BRANCH"; then
+            git checkout -B "$BRANCH" "origin/$BRANCH"
+            git merge --no-edit origin/main || git reset --hard origin/main
+          else
+            git checkout -B "$BRANCH" origin/main
+          fi
+
+      - name: Run Official Primary-Source Legal Farmers
+        run: |
+          SOURCES="${{ inputs.sources || 'all' }}"
+          SINCE_DAYS="${{ inputs.since_days || '30' }}"
+          MAX_PER_SOURCE="${{ inputs.max_per_source || '10' }}"
+          python3 -m farmers run \
+            --sources "$SOURCES" \
+            --since-days "$SINCE_DAYS" \
+            --max-per-source "$MAX_PER_SOURCE" \
+            --repo-root . \
+            --queue-dir review-queue
+
+      - name: Enforce hard legal-hygiene validator gate
+        run: |
+          python3 -m farmers.validator review-queue
+          python3 -m farmers validate --queue-dir review-queue
+
+      - name: Optional repo build & preflight hooks (when present after Step 2)
+        run: |
+          if [ -f requirements.txt ]; then
+            pip install -q -r requirements.txt
+          fi
+          if [ -x bin/aa-build ]; then
+            echo "Running bin/aa-build validate & refs --strict..."
+            python3 bin/aa-build validate
+            python3 bin/aa-build refs --strict
+          fi
+          if [ -x bin/aa-preflight ]; then
+            echo "Running bin/aa-preflight..."
+            bin/aa-preflight
+          fi
+
+      - name: Commit staged candidates and open/update Draft PR (NEVER auto-merge)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="farmers/weekly-review-queue"
+          git add review-queue/
+          if git diff --cached --quiet; then
+            echo "No new primary-source candidates staged in review-queue/; skipping Draft PR update."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          RUN_DATE="$(date -u +%Y-%m-%d)"
+          git commit -m "chore(farmers): stage primary-source review candidates (${RUN_DATE})"
+
+          # Safety guard: refuse to ever push directly to main
+          CURRENT_BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+          if [ "$CURRENT_BRANCH" = "main" ] || [ "$CURRENT_BRANCH" = "master" ]; then
+            echo "Refusing to push to protected branch: $CURRENT_BRANCH" >&2
+            exit 1
+          fi
+
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR="$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')"
+          PR_TITLE="chore(review-queue): Primary-Source Legal Candidates (${RUN_DATE}) [Human Verification Required]"
+
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" \
+              --title "$PR_TITLE" \
+              --body-file review-queue/PR_SUMMARY.md
+            echo "Updated existing Draft PR #${EXISTING_PR}"
+          else
+            gh pr create \
+              --draft \
+              --base main \
+              --head "$BRANCH" \
+              --title "$PR_TITLE" \
+              --body-file review-queue/PR_SUMMARY.md
+            echo "Created new Draft PR for human legal verification."
+          fi
