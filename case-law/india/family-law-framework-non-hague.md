@@ -1,10 +1,14 @@
 ---
+statute_name: "India — Family Law Framework + Non-Hague Status (Hindu Marriage Act + Guardians and Wards Act + Supreme Court jurisprudence)"
 court: Indian Family Courts + High Courts + Supreme Court of India
-jurisdiction: 
-statute_name: India — Family Law Framework + Non-Hague Status (Hindu Marriage Act + Guardians and Wards Act + Supreme Court jurisprudence)
-last_reviewed: 2026-05-17
-location_tags: ["india", "asia", "non-hague-signatory", "hindu-marriage-act", "guardians-wards-act", "supreme-court-india", "diaspora", "cross-border-pa"]
+jurisdiction:
+  primary: India (national + state)
+  binding_on: All Indian family courts (Supreme Court on points of law)
+  origin_country: India
+  legal_basis: Hindu Marriage Act 1955; Guardians and Wards Act 1890; Special Marriage Act 1954; Muslim Personal Law (Shariat) Application Act 1937; Supreme Court of India jurisprudence
 citation_strength: foundational — primary Indian framework; critical context for India non-Hague-signatory cross-border PA cases
+last_reviewed: 2026-05-17
+location_tags: [india, asia, non-hague-signatory, hindu-marriage-act, guardians-wards-act, supreme-court-india, diaspora, cross-border-pa]
 ---
 
 # India — Family Law Framework + Non-Hague Status

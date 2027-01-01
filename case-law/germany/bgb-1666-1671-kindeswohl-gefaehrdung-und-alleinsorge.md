@@ -1,13 +1,17 @@
 ---
+statute_name: "BGB §§ 1666 & 1671 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls + Übertragung der Alleinsorge bei Getrenntleben (Germany — endangerment + sole custody)"
 court: Bundesgerichtshof (BGH) + Oberlandesgerichte + Amtsgerichte (Familiengerichte) + Bundesverfassungsgericht
-fetched: 2026-06-13
-licence: Public domain — German federal statute
-source_url: "https://www.gesetze-im-internet.de/bgb/__1666.html"
-jurisdiction: 
-statute_name: BGB §§ 1666 & 1671 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls + Übertragung der Alleinsorge bei Getrenntleben (Germany — endangerment + sole custody)
-last_reviewed: 2026-06-13
-location_tags: ["germany", "bgb", "paragraph-1666", "paragraph-1671", "kindeswohlgefaehrdung", "alleinsorge", "gefaehrdung", "separation", "familiengericht", "sorgerechtsentzug"]
+jurisdiction:
+  primary: Germany (federal Bürgerliches Gesetzbuch)
+  binding_on: All German Familiengerichte
+  origin_country: Germany
+  legal_basis: Bürgerliches Gesetzbuch (BGB), Buch 4 (Familienrecht), Abschnitt 2, Titel 5 (Elterliche Sorge), §§ 1666 + 1671 — current consolidated text under 1998 Kindschaftsrechtsreform and 2008 Kindeswohl-Gefährdung-Reform amendments
 citation_strength: foundational — § 1666 is the key German judicial-intervention statute for Kindeswohlgefährdung (endangerment of the child's welfare); § 1671 is the canonical statute for sole-custody applications during separation
+last_reviewed: 2026-06-13
+location_tags: [germany, bgb, paragraph-1666, paragraph-1671, kindeswohlgefaehrdung, alleinsorge, gefaehrdung, separation, familiengericht, sorgerechtsentzug]
+source_url: https://www.gesetze-im-internet.de/bgb/__1666.html
+licence: Public domain — German federal statute
+fetched: 2026-06-13
 ---
 
 # BGB §§ 1666 & 1671 — Welfare endangerment + sole custody during separation

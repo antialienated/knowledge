@@ -1,12 +1,16 @@
 ---
+case_name: "Re W (Children) [2012] EWCA Civ 999"
 court: England and Wales Court of Appeal (Civil Division)
-case_name: Re W (Children) [2012] EWCA Civ 999
+neutral_citation: "[2012] EWCA Civ 999"
 date_decided: 2012-07-19
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["united-kingdom", "england", "wales", "court-of-appeal", "transfer-of-residence", "intractable-contact-dispute"]
-neutral_citation: [2012] EWCA Civ 999
+jurisdiction:
+  primary: England and Wales
+  binding_on: All English/Welsh family courts (subject to Supreme Court)
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989; UK family-court doctrine on transfer of residence
 citation_strength: significant — leading UK Court of Appeal authority endorsing transfer of residence as remedy in entrenched alienation cases
+last_reviewed: 2026-05-16
+location_tags: [united-kingdom, england, wales, court-of-appeal, transfer-of-residence, intractable-contact-dispute]
 ---
 
 # Re W (Children) [2012] EWCA Civ 999 — Transfer of Residence in Intractable PA Cases

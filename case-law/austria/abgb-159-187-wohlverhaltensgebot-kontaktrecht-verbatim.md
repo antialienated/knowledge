@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: ABGB §§ 159 + 187 — Wohlverhaltensgebot + Recht auf persönliche Kontakte (verbatim)
-status: in-force
-citation: Allgemeines Bürgerliches Gesetzbuch §§ 159, 187
+title: "ABGB §§ 159 + 187 — Wohlverhaltensgebot + Recht auf persönliche Kontakte (verbatim)"
 jurisdiction: austria
-last_amended: current
+type: statute
+citation: "Allgemeines Bürgerliches Gesetzbuch §§ 159, 187"
+date_in_force: "2013-02-01 (post-KindNamRÄG 2013 numbering)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=159
+tags:
+  - wohlverhaltensgebot
+  - kontaktrecht
+  - persoenliche-kontakte
+  - kindeswohl
+  - anti-pa-statute
 pa_relevance: high
-date_in_force: 2013-02-01 (post-KindNamRÄG 2013 numbering)
-authoritative_url: "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=159"
 ---
 
 # ABGB §§ 159 + 187 — Wohlverhaltensgebot + Recht auf persönliche Kontakte (verbatim)

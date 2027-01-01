@@ -1,13 +1,17 @@
 ---
+statute_name: "Divorce Act (Canada) section 16 — Best interests of the child (as amended by Bill C-78, in force 1 March 2021)"
 court: All Canadian superior courts hearing divorce proceedings + provincial Courts of Appeal + Supreme Court of Canada
-fetched: 2026-06-13
-licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order (free reproduction of federal statutes without further permission)
-source_url: "https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.html"
-jurisdiction: 
-statute_name: Divorce Act (Canada) section 16 — Best interests of the child (as amended by Bill C-78, in force 1 March 2021)
-last_reviewed: 2026-06-13
-location_tags: ["canada", "divorce-act", "section-16", "best-interests-of-the-child", "bill-c-78", "friendly-parent-factor", "family-violence", "parenting-order", "contact-order", "federal-canada"]
+jurisdiction:
+  primary: Canada (federal — applies in all provinces and territories for divorce proceedings)
+  binding_on: All courts of superior jurisdiction in Canada hearing matters under the Divorce Act
+  origin_country: Canada
+  legal_basis: Divorce Act, R.S.C., 1985, c. 3 (2nd Supp.), s. 16, as substantially amended by An Act to amend the Divorce Act, the Family Orders and Agreements Enforcement Assistance Act and the Garnishment, Attachment and Pension Diversion Act and to make consequential amendments to another Act, S.C. 2019, c. 16 (Bill C-78), in force 1 March 2021
 citation_strength: foundational — federal Canadian welfare-of-the-child statutory framework; the post-Bill C-78 best-interests factor list (incl. friendly-parent factor at (3)(c) and family-violence factor at (3)(j)) governs every divorce-based parenting/contact decision in Canada
+last_reviewed: 2026-06-13
+location_tags: [canada, divorce-act, section-16, best-interests-of-the-child, bill-c-78, friendly-parent-factor, family-violence, parenting-order, contact-order, federal-canada]
+source_url: https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.html
+licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order (free reproduction of federal statutes without further permission)
+fetched: 2026-06-13
 ---
 
 # Divorce Act (Canada) section 16 — Best interests of the child

@@ -1,12 +1,17 @@
 ---
-court: European Court of Human Rights (Second Section)
 case_name: Bondavalli v. Italy
-date_decided: 2015-11-17
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "enforcement", "family-life", "contact-rights"]
+court: European Court of Human Rights (Second Section)
 application_no: 35532/12
+date_decided: 2015-11-17
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Italy
+  also_directly_applicable: [Belgium, France, Germany, Spain, Italy, Netherlands, UK (historical), Portugal, Greece, Austria, Switzerland, Poland, Czech Republic, Ireland, Sweden, Norway, Finland, Denmark, and 28 others]
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — the foundational PA-enforcement case in Europe
+last_reviewed: 2026-05-15
+location_tags: [europe, italy, echr, strasbourg, article-8, enforcement, family-life, contact-rights]
 ---
 
 # Bondavalli v. Italy — ECHR (2015), App. no. 35532/12

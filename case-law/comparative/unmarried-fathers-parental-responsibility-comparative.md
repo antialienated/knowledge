@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Unmarried fathers' acquisition of parental responsibility — cross-jurisdictional comparative
-status: in-force
-citation: Comparative entry — unmarried fathers' acquisition of PR/custody across UK/DE/IT/FR/US/AU
+title: "Unmarried fathers' acquisition of parental responsibility — cross-jurisdictional comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — unmarried fathers' acquisition of PR/custody across UK/DE/IT/FR/US/AU"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/unmarried-fathers-parental-responsibility-comparative/
+tags:
+  - unmarried-father
+  - parental-responsibility-acquisition
+  - sorgeerklarungen
+  - presumed-father
+  - comparative-law
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/unmarried-fathers-parental-responsibility-comparative/"
 ---
 
 # Unmarried fathers' acquisition of parental responsibility — cross-jurisdictional comparative

@@ -1,12 +1,16 @@
 ---
-court: Supreme Court of the United States
-citation: 560 U.S. 1 (2010)
 case_name: Abbott v. Abbott
+court: Supreme Court of the United States
+citation: "560 U.S. 1 (2010)"
 date_decided: 2010-05-17
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["united-states", "scotus", "federal", "hague-convention", "ne-exeat", "international-abduction", "custody-rights"]
+jurisdiction:
+  primary: United States (Federal — Hague Convention)
+  binding_on: All US federal + state courts in Hague matters
+  origin_country: United States
+  legal_basis: 1980 Hague Convention on Civil Aspects of International Child Abduction; ICARA 22 U.S.C. § 9001 et seq.
 citation_strength: landmark — defines "ne exeat" rights as enforceable rights of custody under Hague 1980
+last_reviewed: 2026-05-16
+location_tags: [united-states, scotus, federal, hague-convention, ne-exeat, international-abduction, custody-rights]
 ---
 
 # Abbott v. Abbott — 560 U.S. 1 (2010)

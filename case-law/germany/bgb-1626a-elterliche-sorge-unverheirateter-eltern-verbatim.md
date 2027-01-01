@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1626a — Elterliche Sorge nicht miteinander verheirateter Eltern (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1626a
+title: "BGB § 1626a — Elterliche Sorge nicht miteinander verheirateter Eltern (verbatim)"
 jurisdiction: germany
-last_amended: current (2013 ZRBV reform following BVerfG 1 BvR 420/09 + ECtHR Zaunegger v Germany)
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1626a"
+date_in_force: "1998-07-01 (Kindschaftsrechtsreform); current consolidated post-2013 reform"
+last_amended: "current (2013 ZRBV reform following BVerfG 1 BvR 420/09 + ECtHR Zaunegger v Germany)"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1626a.html
+tags:
+  - elterliche-sorge
+  - unverheiratete-eltern
+  - sorgeerklarungen
+  - bgb-1626a
+  - kindeswohl
 pa_relevance: high
-date_in_force: 1998-07-01 (Kindschaftsrechtsreform); current consolidated post-2013 reform
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1626a.html"
 ---
 
 # BGB § 1626a — Elterliche Sorge nicht miteinander verheirateter Eltern (verbatim)

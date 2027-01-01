@@ -1,13 +1,17 @@
 ---
+statute_name: "Código Civil español — artículos 92, 154, 156, 158 (patria potestad + custodia + audiencia del menor + medidas de protección)"
 court: Juzgados de Familia + Audiencias Provinciales + Tribunal Supremo + Tribunal Constitucional
-fetched: 2026-06-14
-licence: Public domain — Spanish state statute (Código Civil — BOE consolidated text)
-source_url: "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
-jurisdiction: 
-statute_name: Código Civil español — artículos 92, 154, 156, 158 (patria potestad + custodia + audiencia del menor + medidas de protección)
-last_reviewed: 2026-06-14
-location_tags: ["spain", "codigo-civil", "articulo-92", "articulo-154", "articulo-156", "articulo-158", "patria-potestad", "custodia-compartida", "guarda-y-custodia", "audiencia-del-menor", "medidas-judiciales-proteccion"]
+jurisdiction:
+  primary: Spain (Reino de España — Código Civil aplicable en todo el territorio, sin perjuicio de derechos forales/autonómicos)
+  binding_on: All Spanish family courts; foral/autonomic civil-law systems (Cataluña, Aragón, Navarra, País Vasco, Galicia, Islas Baleares) supply parallel substantive rules
+  origin_country: Spain
+  legal_basis: Código Civil español (RD de 24 de julio de 1889 sobre la publicación del Código Civil — BOE-A-1889-4763), arts. 92 (custodia en separación/divorcio), 154 (patria potestad — principios), 156 (ejercicio conjunto + desacuerdo), 158 (medidas judiciales de protección)
 citation_strength: foundational — el operative estatuto sustantivo de patria potestad y custodia en el sistema español; los arts. 92 (post-Ley 15/2005 reforma + Ley 8/2021 reforma) + 158 (post-Ley Orgánica 8/2015 protección de la infancia) son los textos consolidados de referencia
+last_reviewed: 2026-06-14
+location_tags: [spain, codigo-civil, articulo-92, articulo-154, articulo-156, articulo-158, patria-potestad, custodia-compartida, guarda-y-custodia, audiencia-del-menor, medidas-judiciales-proteccion]
+source_url: https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763
+licence: Public domain — Spanish state statute (Código Civil — BOE consolidated text)
+fetched: 2026-06-14
 ---
 
 # Código Civil español — arts. 92, 154, 156, 158

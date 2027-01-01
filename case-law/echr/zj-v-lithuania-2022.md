@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Second Section)
 case_name: Z.J. v. Lithuania
-date_decided: 2022-04-26
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "lithuania", "echr", "strasbourg", "article-8", "alienation-severity", "baltic-line"]
+court: European Court of Human Rights (Second Section)
 application_no: 60092/12
+date_decided: 2022-04-26
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Lithuania
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: significant — Baltic-line ECHR ruling on alienation severity threshold + state enforcement duty
+last_reviewed: 2026-05-16
+location_tags: [europe, lithuania, echr, strasbourg, article-8, alienation-severity, baltic-line]
 ---
 
 # Z.J. v. Lithuania — ECHR (2022), App. no. 60092/12

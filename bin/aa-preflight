@@ -1,0 +1,92 @@
+#!/usr/bin/env bash
+# Pre-push gate for antialienated/knowledge. Exits non-zero on anything that
+# must never reach the public repository. Run from the repo root before push.
+set -u
+cd "$(dirname "$0")/.." || exit 2
+fail=0
+say() { printf '  %-52s %s\n' "$1" "$2"; }
+
+PYTHON="${AA_PYTHON:-}"
+if [ -z "$PYTHON" ]; then
+  if [ -x ".venv-aa/bin/python" ]; then PYTHON=".venv-aa/bin/python"
+  else PYTHON="python3"; fi
+fi
+
+MKDOCS="${AA_MKDOCS:-}"
+if [ -z "$MKDOCS" ]; then
+  if [ -x ".venv-aa/bin/mkdocs" ]; then MKDOCS=".venv-aa/bin/mkdocs"
+  elif command -v mkdocs >/dev/null 2>&1; then MKDOCS="$(command -v mkdocs)"
+  else MKDOCS=""; fi
+fi
+
+echo "aa-preflight"
+
+# 1. Structured data validates against JSON schemas.
+if "$PYTHON" bin/aa-build validate >/tmp/aa-preflight-validate.log 2>&1; then say "schema validation" ok
+else say "schema validation" FAIL; tail -10 /tmp/aa-preflight-validate.log; fail=1; fi
+
+# 2. Cross-link resolution.
+if "$PYTHON" bin/aa-build refs --strict >/tmp/aa-preflight-refs.log 2>&1; then say "cross-link refs" ok
+else say "cross-link refs" FAIL; tail -10 /tmp/aa-preflight-refs.log; fail=1; fi
+
+# 3. Placeholder quote report (warning-only until Step 3 enables --strict).
+ph_summary=$("$PYTHON" bin/aa-build check-placeholders 2>&1 | tail -1)
+say "placeholder quotes (Step 3 gate)" "$ph_summary"
+
+# 4. Forbidden bloat & file-size guard.
+bloat=$(git ls-files | grep -E '^(videos/|infographics/heros/|_site/|bin/aa-sync$)' || true)
+if [ -z "$bloat" ]; then say "excluded bloat paths" clean
+else say "excluded bloat paths" FAIL; printf '%s\n' "$bloat" | head -5; fail=1; fi
+
+oversized=$("$PYTHON" -c '
+import os, subprocess
+files = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
+big = [f"{f} ({os.path.getsize(f)}B)" for f in files if os.path.isfile(f) and os.path.getsize(f) > 5*1024*1024]
+print("\n".join(big))
+')
+if [ -z "$oversized" ]; then say "max file size (<= 5 MB)" ok
+else say "max file size (<= 5 MB)" FAIL; printf '%s\n' "$oversized" | head -5; fail=1; fi
+
+# 5. No corrupted [object Object] frontmatter/body strings.
+obj_hits=$(git ls-files '*.md' | xargs -r -d '\n' grep -lF '[object Object]' 2>/dev/null | head -5 || true)
+if [ -z "$obj_hits" ]; then say "[object Object] corruption check" clean
+else say "[object Object] corruption check" FAIL; printf '%s\n' "$obj_hits"; fail=1; fi
+
+# 6. Nothing that identifies the operator, retired names, or credentials.
+tracked=$(git ls-files | grep -vE '^(_site|docs|\.github/workflows|tests)/')
+chk() { # label, regex
+  hits=$(printf '%s\n' "$tracked" | xargs -r -d '\n' grep -nIE "$2" 2>/dev/null | grep -v '^bin/aa-preflight:' | head -3 || true)
+  if [ -z "$hits" ]; then say "$1" clean; else say "$1" FAIL; printf '%s\n' "$hits" | cut -c1-140; fail=1; fi
+}
+chk "real name / company"      'Adam Palmer|adam@automatescale|AutomateScale|automatescale\.com'
+chk "retired repo names"       'antialienateorg|github\.com/[A-Za-z]+/antialienate-knowledge|[A-Za-z]+/antialienate-knowledge\.git|AntiAlienate/antialienate[^-]'
+chk "local paths"              '/home/mada|/Users/mada|/Users/adampalmer|/tmp/\.aa-secrets'
+chk "credentials"              'ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|cfut_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|eyJ[A-Za-z0-9_-]{30,}\.[A-Za-z0-9_-]{30,}'
+chk "AI attribution trailers"  'Co-Authored-By: Claude|Claude-Session:'
+
+# 7. Optional MkDocs build check (staged into temporary dir so repo stays clean).
+if [ -n "$MKDOCS" ]; then
+  if [ "${SKIP_MKDOCS:-0}" = "1" ]; then
+    say "mkdocs build" "skipped (SKIP_MKDOCS=1)"
+  else
+    rm -rf docs _site && mkdir -p docs
+    for d in */; do
+      name="${d%/}"
+      case "$name" in docs|_site|.git|.github|node_modules|.venv|.venv-aa|quarantine|review-queue|tests|bin) continue ;; esac
+      ln -s "../$name" "docs/$name"
+    done
+    for f in README.md CONTRIBUTING.md LICENSE LICENSE-DATA manifest.json; do
+      [ -f "$f" ] && ln -s "../$f" "docs/$f" || true
+    done
+    if "$MKDOCS" build -q --site-dir _site >/tmp/aa-preflight-mkdocs.log 2>&1; then
+      say "mkdocs build" ok
+    else
+      say "mkdocs build" FAIL; tail -10 /tmp/aa-preflight-mkdocs.log; fail=1
+    fi
+    rm -rf docs _site
+  fi
+else
+  say "mkdocs build" "skipped (mkdocs not installed)"
+fi
+
+[ $fail = 0 ] && echo "PASS" || { echo "BLOCKED"; exit 1; }

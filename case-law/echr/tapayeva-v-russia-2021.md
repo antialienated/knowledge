@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Third Section)
 case_name: Tapayeva and Others v. Russia
-date_decided: 2021-12-23
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "russia", "echr", "strasbourg", "article-8", "child-removal", "cultural-motivation", "mother-rights"]
+court: European Court of Human Rights (Third Section)
 application_no: 24757/18
+date_decided: 2021-12-23
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: Was binding on Russia at time of decision (Russia excluded from CoE 2022)
+  origin_country: Russia
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: significant — established that culturally/religiously-motivated child removal still violates Article 8
+last_reviewed: 2026-05-16
+location_tags: [europe, russia, echr, strasbourg, article-8, child-removal, cultural-motivation, mother-rights]
 ---
 
 # Tapayeva and Others v. Russia — ECHR (2021), App. no. 24757/18

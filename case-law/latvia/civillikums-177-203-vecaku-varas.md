@@ -1,14 +1,14 @@
 ---
-year: 1937 (originating); 1993 restoration; 2002 + 2018 + 2022 family-law amendments
-court: Augstaka tiesa (Supreme Court of Latvia) + Satversmes tiesa
-binding_on: All Latvian courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Latvia
-location_tags: ["latvia", "latvija", "riga", "daugavpils", "liepaja", "baltic"]
-related_cases: ["AT SKC-153/2019", "ST 2018-12-01"]
+binding_on: All Latvian courts (national civil code)
 citation_strength: Foundational statute (Civillikums 1937, restored 1993)
+location_tags: [latvia, latvija, riga, daugavpils, liepaja, baltic]
+court: Augstaka tiesa (Supreme Court of Latvia) + Satversmes tiesa
+year: 1937 (originating); 1993 restoration; 2002 + 2018 + 2022 family-law amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [AT SKC-153/2019, ST 2018-12-01]
 ---
 
 # Latvija Civillikums — Pirma Dala (Vecaku Varas, Bernu Tiesibas)

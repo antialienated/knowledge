@@ -1,14 +1,14 @@
 ---
-year: 1907 (originating ZGB); revisions 2000, 2014 (joint custody), 2017
-court: Bundesgericht / Tribunal fédéral (Federal Supreme Court)
-language: de/fr/it (trilingual official)
-binding_on: All Swiss cantons (federal civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR (Switzerland party since 1974)
-brussels_iib: Non-EU; Lugano Convention applies
 jurisdiction: Switzerland
-location_tags: ["switzerland", "suisse", "schweiz", "svizzera", "geneva", "zurich", "bern", "lausanne", "basel"]
+binding_on: All Swiss cantons (federal civil code)
 citation_strength: Foundational statute (Schweizerisches Zivilgesetzbuch / Code civil suisse / Codice civile svizzero)
+location_tags: [switzerland, suisse, schweiz, svizzera, geneva, zurich, bern, lausanne, basel]
+court: Bundesgericht / Tribunal fédéral (Federal Supreme Court)
+year: 1907 (originating ZGB); revisions 2000, 2014 (joint custody), 2017
+language: de/fr/it (trilingual official)
+echr_anchor: Article 8 ECHR (Switzerland party since 1974)
+hague_1980: Signatory
+brussels_iib: Non-EU; Lugano Convention applies
 ---
 
 # Schweizerisches Zivilgesetzbuch — Art. 273-275a: Personal Relations & Parental Alienation

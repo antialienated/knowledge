@@ -1,14 +1,14 @@
 ---
-year: 1949 originating; 1998 + 2006 reforms; 2022 amendments
-court: Hogsta domstolen (Supreme Court of Sweden)
-binding_on: All Swedish courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Sweden
-location_tags: ["sweden", "sverige", "stockholm", "gothenburg", "malmo", "uppsala", "nordic"]
-related_cases: ["NJA 2017 s. 557", "NJA 2019 s. 668"]
+binding_on: All Swedish courts
 citation_strength: Foundational statute
+location_tags: [sweden, sverige, stockholm, gothenburg, malmo, uppsala, nordic]
+court: Hogsta domstolen (Supreme Court of Sweden)
+year: 1949 originating; 1998 + 2006 reforms; 2022 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [NJA 2017 s. 557, NJA 2019 s. 668]
 ---
 
 # Sverige Foraldrabalken Chapter 6

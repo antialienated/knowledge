@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Domestic violence allegations and parental alienation — bidirectional-risk comparative
-status: in-force
-citation: Comparative entry — DV-PA bidirectional dynamics across statutory and procedural frameworks
+title: "Domestic violence allegations and parental alienation — bidirectional-risk comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — DV-PA bidirectional dynamics across statutory and procedural frameworks"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/dv-allegations-pa-bidirectionality-comparative/
+tags:
+  - domestic-violence
+  - pa-bidirectionality
+  - dvla-2021
+  - lei-14713
+  - lopivi-2021
+  - mariana-da-penha
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/dv-allegations-pa-bidirectionality-comparative/"
 ---
 
 # Domestic violence allegations and parental alienation — bidirectional-risk comparative

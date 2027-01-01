@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, Section 91 — Effect and Duration of Orders, including s.91(14) Barring Orders
-status: in-force
-citation: Children Act 1989, c. 41, s. 91
+title: "Children Act 1989, Section 91 — Effect and Duration of Orders, including s.91(14) Barring Orders"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children Act 1989, c. 41, s. 91"
+date_in_force: "1991-10-14"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/91
+tags:
+  - section-91-14
+  - barring-order
+  - leave-of-court
+  - vexatious-applications
+  - re-p-1999
 pa_relevance: high
-date_in_force: 1991-10-14
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/91"
 ---
 
 # Children Act 1989, Section 91 — Effect and Duration of Orders, including s.91(14) Barring Orders

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Codice Civile, art. 333 — Condotta del genitore pregiudizievole ai figli
-status: in-force
-citation: Codice Civile, art. 333
+title: "Codice Civile, art. 333 — Condotta del genitore pregiudizievole ai figli"
 jurisdiction: italy
-last_amended: current (Lex 219/2012 + D.lgs. 154/2013 updates)
+type: statute
+citation: "Codice Civile, art. 333"
+date_in_force: "1942-03-16"
+last_amended: "current (Lex 219/2012 + D.lgs. 154/2013 updates)"
+status: in-force
+authoritative_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art333.html
+tags:
+  - condotta-pregiudizievole
+  - allontanamento
+  - provvedimenti-convenienti
+  - intermediate-remedy
+  - tribunale-per-i-minorenni
 pa_relevance: high
-date_in_force: 1942-03-16
-authoritative_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art333.html"
 ---
 
 # Codice Civile, art. 333 — Condotta del genitore pregiudizievole ai figli

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, Section 41 — Representation of Child (Children's Guardian)
-status: in-force
-citation: Children Act 1989, c. 41, s. 41
+title: "Children Act 1989, Section 41 — Representation of Child (Children's Guardian)"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children Act 1989, c. 41, s. 41"
+date_in_force: "1991-10-14"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/41
+tags:
+  - childrens-guardian
+  - cafcass
+  - tandem-model
+  - specified-proceedings
+  - representation
 pa_relevance: high
-date_in_force: 1991-10-14
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/41"
 ---
 
 # Children Act 1989, Section 41 — Representation of Child (Children's Guardian)

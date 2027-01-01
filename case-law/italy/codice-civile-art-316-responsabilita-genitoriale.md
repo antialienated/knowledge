@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 316 — Responsabilità genitoriale (Italy — general parental-responsibility statute)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
-fetched: 2026-06-13
-licence: Public domain — Italian state statute
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art316.html"
-jurisdiction: 
-statute_name: Codice Civile art. 316 — Responsabilità genitoriale (Italy — general parental-responsibility statute)
-last_reviewed: 2026-06-13
-location_tags: ["italy", "codice-civile", "articolo-316", "responsabilita-genitoriale", "common-accord", "residenza-abituale", "comune-accordo", "ascolto-del-minore"]
+jurisdiction:
+  primary: Italy (federal Codice Civile)
+  binding_on: All Italian family courts
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo, Titolo IX (Della responsabilità genitoriale e dei diritti e doveri del figlio), Capo I, articolo 316 — as reformulated by D.Lgs. 28 dicembre 2013 n. 154 (which renamed "potestà dei genitori" → "responsabilità genitoriale" and reformulated the substantive provisions)
 citation_strength: foundational — the foundational Italian responsabilità genitoriale statute (the title-IX general rule), applying to both married and unmarried parents
+last_reviewed: 2026-06-13
+location_tags: [italy, codice-civile, articolo-316, responsabilita-genitoriale, common-accord, residenza-abituale, comune-accordo, ascolto-del-minore]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art316.html
+licence: Public domain — Italian state statute
+fetched: 2026-06-13
 ---
 
 # Codice Civile art. 316 — Responsabilità genitoriale

@@ -1,12 +1,16 @@
 ---
+case_name: "Re S (Transfer of Residence) [2010] EWCA Civ 219"
 court: England and Wales Court of Appeal (Civil Division)
-case_name: Re S (Transfer of Residence) [2010] EWCA Civ 219
+neutral_citation: "[2010] EWCA Civ 219"
 date_decided: 2010-03-04
-jurisdiction: 
-last_reviewed: 2026-05-17
-location_tags: ["united-kingdom", "england", "wales", "court-of-appeal", "transfer-of-residence", "intractable-contact", "foundational"]
-neutral_citation: [2010] EWCA Civ 219
+jurisdiction:
+  primary: England and Wales
+  binding_on: All English/Welsh family courts (subject to Supreme Court)
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989; intractable contact-dispute doctrine
 citation_strength: significant — earliest leading UK appellate authority endorsing transfer of residence in intractable PA cases
+last_reviewed: 2026-05-17
+location_tags: [united-kingdom, england, wales, court-of-appeal, transfer-of-residence, intractable-contact, foundational]
 ---
 
 # Re S (Transfer of Residence) [2010] EWCA Civ 219

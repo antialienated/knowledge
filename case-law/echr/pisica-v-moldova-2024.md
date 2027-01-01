@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Second Section)
 case_name: Pisică v. Republic of Moldova
-date_decided: 2024-04-30
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "moldova", "echr", "strasbourg", "article-8", "2024-ruling", "alienation-enforcement", "child-removal"]
+court: European Court of Human Rights (Second Section)
 application_no: 23641/17
+date_decided: 2024-04-30
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Moldova
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — most-recent ECHR Article 8 ruling on state failure to enforce contact + alienation
+last_reviewed: 2026-05-16
+location_tags: [europe, moldova, echr, strasbourg, article-8, 2024-ruling, alienation-enforcement, child-removal]
 ---
 
 # Pisică v. Republic of Moldova — ECHR (2024), App. no. 23641/17

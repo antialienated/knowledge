@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: ZGB arts. 307 + 308 — Kindesschutzmaßnahmen + Beistandschaft (verbatim)
-status: in-force
-citation: Schweizerisches Zivilgesetzbuch arts. 307, 308
+title: "ZGB arts. 307 + 308 — Kindesschutzmaßnahmen + Beistandschaft (verbatim)"
 jurisdiction: switzerland
-last_amended: current
+type: statute
+citation: "Schweizerisches Zivilgesetzbuch arts. 307, 308"
+date_in_force: "1978-01-01 (Neues Kindesrecht); revised 2013-07-01 (gemeinsame elterliche Sorge)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de
+tags:
+  - kindesschutzmassnahmen
+  - beistandschaft
+  - zgb-307
+  - zgb-308
+  - umgangsbeistandschaft
 pa_relevance: high
-date_in_force: 1978-01-01 (Neues Kindesrecht); revised 2013-07-01 (gemeinsame elterliche Sorge)
-authoritative_url: "https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de"
 ---
 
 # ZGB arts. 307 + 308 — Kindesschutzmaßnahmen + Beistandschaft (verbatim)

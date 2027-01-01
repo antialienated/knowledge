@@ -1,10 +1,14 @@
 ---
-court: Rechtbanken + Hoge Raad der Nederlanden
-jurisdiction: 
 statute_name: "Netherlands — Burgerlijk Wetboek Boek 1 (Civil Code Book 1): Ouderlijke Verantwoordelijkheid + Omgangsregeling"
-last_reviewed: 2026-05-17
-location_tags: ["netherlands", "europe", "eu", "burgerlijk-wetboek", "bw-boek-1", "omgangsregeling", "ouderlijk-gezag", "hoge-raad", "hague-signatory"]
+court: Rechtbanken + Hoge Raad der Nederlanden
+jurisdiction:
+  primary: Netherlands (national)
+  binding_on: All Dutch family courts
+  origin_country: Netherlands
+  legal_basis: Burgerlijk Wetboek Boek 1 Art. 247, 377a et seq.; Hoge Raad family-law jurisprudence
 citation_strength: foundational — primary Dutch statutory framework for parental responsibility + contact-rights enforcement
+last_reviewed: 2026-05-17
+location_tags: [netherlands, europe, eu, burgerlijk-wetboek, bw-boek-1, omgangsregeling, ouderlijk-gezag, hoge-raad, hague-signatory]
 ---
 
 # Netherlands — Burgerlijk Wetboek Boek 1 (Parental Responsibility + Contact)

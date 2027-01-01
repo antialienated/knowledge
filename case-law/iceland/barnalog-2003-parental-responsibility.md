@@ -1,14 +1,14 @@
 ---
-year: 2003 (Barnalog 76/2003); 2012 + 2021 amendments
-court: Haestirettur (Supreme Court of Iceland) + Landsrettur (Court of Appeals)
-binding_on: All Icelandic courts
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: Non-EU; EEA via Lugano-equivalent framework
 jurisdiction: Iceland
-location_tags: ["iceland", "island", "reykjavik", "akureyri", "nordic"]
-related_cases: ["Hrd. 449/2018", "Lrd. 312/2021"]
+binding_on: All Icelandic courts
 citation_strength: Foundational statute (Barnalog 76/2003)
+location_tags: [iceland, island, reykjavik, akureyri, nordic]
+court: Haestirettur (Supreme Court of Iceland) + Landsrettur (Court of Appeals)
+year: 2003 (Barnalog 76/2003); 2012 + 2021 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: Non-EU; EEA via Lugano-equivalent framework
+related_cases: [Hrd. 449/2018, Lrd. 312/2021]
 ---
 
 # Island Barnalog 76/2003 — Foraldraabyrgo

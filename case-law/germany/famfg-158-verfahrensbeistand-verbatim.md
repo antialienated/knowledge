@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: FamFG § 158 — Bestellung eines Verfahrensbeistands (verbatim)
-status: in-force
-citation: Gesetz über das Verfahren in Familiensachen § 158
+title: "FamFG § 158 — Bestellung eines Verfahrensbeistands (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Gesetz über das Verfahren in Familiensachen § 158"
+date_in_force: "2009-09-01 (FamFG enactment)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/famfg/__158.html
+tags:
+  - verfahrensbeistand
+  - famfg-158
+  - guardian-ad-litem
+  - kindesinteressen
+  - childs-advocate
 pa_relevance: high
-date_in_force: 2009-09-01 (FamFG enactment)
-authoritative_url: "https://www.gesetze-im-internet.de/famfg/__158.html"
 ---
 
 # FamFG § 158 — Bestellung eines Verfahrensbeistands (verbatim)

@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Expert evidence in PA cases — admissibility + evidential standards comparative
-status: in-force
-citation: Comparative entry — expert evidence admissibility in PA cases across common-law + civil-law jurisdictions
+title: "Expert evidence in PA cases — admissibility + evidential standards comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — expert evidence admissibility in PA cases across common-law + civil-law jurisdictions"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/expert-evidence-admissibility-comparative/
+tags:
+  - expert-evidence
+  - daubert
+  - frye
+  - ctu
+  - perizia-psicologica
+  - admissibility
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/expert-evidence-admissibility-comparative/"
 ---
 
 # Expert evidence in PA cases — admissibility + evidential standards comparative

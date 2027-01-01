@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: New York — Domestic Relations Law § 240 + Eschbach/Tropea jurisprudence (verbatim + leading authorities)
-status: in-force
-citation: N.Y. Dom. Rel. Law § 240; Eschbach v. Eschbach, 56 N.Y.2d 167 (1982); Tropea v. Tropea, 87 N.Y.2d 727 (1996)
+title: "New York — Domestic Relations Law § 240 + Eschbach/Tropea jurisprudence (verbatim + leading authorities)"
 jurisdiction: united-states
-last_amended: current
+type: statute
+citation: "N.Y. Dom. Rel. Law § 240; Eschbach v. Eschbach, 56 N.Y.2d 167 (1982); Tropea v. Tropea, 87 N.Y.2d 727 (1996)"
+date_in_force: "DRL § 240 — current consolidated; Eschbach 1982; Tropea 1996"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.nysenate.gov/legislation/laws/DOM/240
+tags:
+  - best-interests
+  - dom-rel-law-240
+  - eschbach-factors
+  - tropea-test
+  - new-york-custody
 pa_relevance: high
-date_in_force: DRL § 240 — current consolidated; Eschbach 1982; Tropea 1996
-authoritative_url: "https://www.nysenate.gov/legislation/laws/DOM/240"
 ---
 
 # New York — Domestic Relations Law § 240 + Eschbach/Tropea jurisprudence (verbatim + leading authorities)

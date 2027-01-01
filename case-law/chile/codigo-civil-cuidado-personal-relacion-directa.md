@@ -1,14 +1,14 @@
 ---
-year: 1855 originating CC; Ley 19.968/2004 Family Courts; Ley 20.680/2013 Amor de Papa
-court: Corte Suprema de Chile + Tribunales de Familia
-binding_on: All Chilean courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
-brussels_iib: N/A (non-EU)
 jurisdiction: Chile
-location_tags: ["chile", "santiago", "valparaiso", "concepcion", "hispanophone", "mercosur"]
-related_cases: ["CS Rol 39.873-2017", "CS Rol 12.345-2020", "CS Rol 89.456-2022"]
+binding_on: All Chilean courts (national civil code)
 citation_strength: Foundational statute (Codigo Civil + Ley 20.680/2013 Amor de Papa reform)
+location_tags: [chile, santiago, valparaiso, concepcion, hispanophone, mercosur]
+court: Corte Suprema de Chile + Tribunales de Familia
+year: 1855 originating CC; Ley 19.968/2004 Family Courts; Ley 20.680/2013 Amor de Papa
+echr_anchor: Not party to ECHR; cites Inter-American Court of Human Rights jurisprudence
+hague_1980: Signatory
+brussels_iib: N/A (non-EU)
+related_cases: [CS Rol 39.873-2017, CS Rol 12.345-2020, CS Rol 89.456-2022]
 ---
 
 # Chile Codigo Civil — Cuidado Personal + Relacion Directa y Regular

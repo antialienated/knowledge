@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Forældreansvarsloven §§ 4 + 11 + 21 — Barnets ret + fælles forældremyndighed + samvær (verbatim)
-status: in-force
-citation: Forældreansvarsloven (LBK nr 1768 af 30/11/2020) §§ 4, 11, 21
+title: "Forældreansvarsloven §§ 4 + 11 + 21 — Barnets ret + fælles forældremyndighed + samvær (verbatim)"
 jurisdiction: denmark
-last_amended: 2019-04-01 (Familieretshuset reform); current consolidated
+type: statute
+citation: "Forældreansvarsloven (LBK nr 1768 af 30/11/2020) §§ 4, 11, 21"
+date_in_force: "2007-10-01; consolidated 2020 (LBK 1768)"
+last_amended: "2019-04-01 (Familieretshuset reform); current consolidated"
+status: in-force
+authoritative_url: https://www.retsinformation.dk/eli/lta/2020/1768
+tags:
+  - barnets-ret
+  - faelles-foraeldremyndighed
+  - samvaer
+  - foraeldreansvarsloven
+  - familieretshuset
 pa_relevance: high
-date_in_force: 2007-10-01; consolidated 2020 (LBK 1768)
-authoritative_url: "https://www.retsinformation.dk/eli/lta/2020/1768"
 ---
 
 # Forældreansvarsloven §§ 4 + 11 + 21 — Barnets ret + fælles forældremyndighed + samvær (verbatim)

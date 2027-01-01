@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Israel — Capacity and Guardianship Law 5722-1962 arts. 14 + 15 + 17 + 19 (verbatim)
-status: in-force
-citation: Capacity and Guardianship Law, 5722-1962 (Israel) arts. 14, 15, 17, 19
+title: "Israel — Capacity and Guardianship Law 5722-1962 arts. 14 + 15 + 17 + 19 (verbatim)"
 jurisdiction: israel
-last_amended: current (Schnitt Committee 2008 recommendations partially implemented)
+type: statute
+citation: "Capacity and Guardianship Law, 5722-1962 (Israel) arts. 14, 15, 17, 19"
+date_in_force: "1962; current consolidated"
+last_amended: "current (Schnitt Committee 2008 recommendations partially implemented)"
+status: in-force
+authoritative_url: https://www.nevo.co.il/law_html/Law01/044_001.htm
+tags:
+  - capacity-and-guardianship-law
+  - parental-responsibility
+  - child-welfare
+  - schnitt-committee
+  - tender-years-presumption
 pa_relevance: high
-date_in_force: 1962; current consolidated
-authoritative_url: "https://www.nevo.co.il/law_html/Law01/044_001.htm"
 ---
 
 # Israel — Capacity and Guardianship Law 5722-1962 arts. 14 + 15 + 17 + 19 (verbatim)

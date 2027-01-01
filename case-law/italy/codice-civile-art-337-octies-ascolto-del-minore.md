@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 337-octies — Poteri del giudice e ascolto del minore (Italy — abrogated 28 February 2023 by Riforma Cartabia; replaced by c.p.c. arts. 473-bis 4 + 473-bis 5)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione
-fetched: 2026-06-13
-licence: Public domain — Italian state statute
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337octies.html"
-jurisdiction: 
-statute_name: Codice Civile art. 337-octies — Poteri del giudice e ascolto del minore (Italy — abrogated 28 February 2023 by Riforma Cartabia; replaced by c.p.c. arts. 473-bis 4 + 473-bis 5)
-last_reviewed: 2026-06-13
-location_tags: ["italy", "codice-civile", "articolo-337-octies", "ascolto-del-minore", "listening-of-the-minor", "capacita-di-discernimento", "riforma-cartabia", "abrogated-2023", "transitional-rule"]
+jurisdiction:
+  primary: Italy (federal Codice Civile, transitional)
+  binding_on: All Italian family courts — applies to proceedings instituted before 28 February 2023; for proceedings instituted on/after 28 February 2023 the listening-of-the-minor regime is now governed by c.p.c. arts. 473-bis 4 and 473-bis 5 (introduced by the Riforma Cartabia, D.Lgs. 149/2022)
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo, Titolo IX, Capo II, articolo 337-octies — inserted by D.Lgs. 28 dicembre 2013 n. 154 (reformulating art. 155-sexies); ABROGATED by art. 1 paragraph 5 of D.Lgs. 10 ottobre 2022 n. 149 (Riforma Cartabia), effective 28 February 2023
 citation_strength: foundational (historical) — the canonical Italian listening-of-the-minor statute from 2013 to 2023; transitional rule applies to pending proceedings; current law is c.p.c. 473-bis 4 + 473-bis 5
+last_reviewed: 2026-06-13
+location_tags: [italy, codice-civile, articolo-337-octies, ascolto-del-minore, listening-of-the-minor, capacita-di-discernimento, riforma-cartabia, abrogated-2023, transitional-rule]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337octies.html
+licence: Public domain — Italian state statute
+fetched: 2026-06-13
 ---
 
 # Codice Civile art. 337-octies — Poteri del giudice e ascolto del minore

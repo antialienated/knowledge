@@ -1,0 +1,5 @@
+jsonschema>=4.20,<5
+PyYAML>=6.0,<7
+mkdocs>=1.5,<1.7
+mkdocs-material>=9.5,<9.8
+mkdocs-awesome-pages-plugin>=2.9,<2.11

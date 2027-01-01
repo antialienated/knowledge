@@ -1,10 +1,14 @@
 ---
+case_name: "Tribunal Supremo (Spain) — Síndrome de Alienación Parental doctrine line (consolidated)"
 court: Tribunal Supremo (Sala 1ª, Civil) + Audiencias Provinciales
-case_name: Tribunal Supremo (Spain) — Síndrome de Alienación Parental doctrine line (consolidated)
-jurisdiction: 
-last_reviewed: 2026-05-16
-location_tags: ["europe", "spain", "tribunal-supremo", "audiencia-provincial", "sap", "behavior-frame", "lo-8-2021"]
+jurisdiction:
+  primary: Spain (Tribunal Supremo + Audiencias Provinciales)
+  binding_on: All Spanish family courts (TS on points of law)
+  origin_country: Spain
+  legal_basis: Código Civil Art. 92, 94, 158; LO 8/2021 (protección integral a la infancia); ECHR Article 8
 citation_strength: significant — Spanish jurisprudential convergence on "behaviors not syndrome" framing
+last_reviewed: 2026-05-16
+location_tags: [europe, spain, tribunal-supremo, audiencia-provincial, sap, behavior-frame, lo-8-2021]
 ---
 
 # Tribunal Supremo (Spain) — Coached Refusal + Alienating Behaviors Doctrine Line

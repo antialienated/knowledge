@@ -1,10 +1,14 @@
 ---
+statute_name: "Belgium — Loi du 30 juillet 2013 (Tribunal de la famille et de la jeunesse)"
 court: Tribunal de la famille / Familierechtbank (created by this law)
-jurisdiction: 
-statute_name: Belgium — Loi du 30 juillet 2013 (Tribunal de la famille et de la jeunesse)
-last_reviewed: 2026-05-17
-location_tags: ["belgium", "europe", "eu", "family-court-act", "tribunal-de-la-famille", "familierechtbank", "procedural-unification"]
+jurisdiction:
+  primary: Belgium (national — federal)
+  binding_on: All Belgian family + juvenile courts
+  origin_country: Belgium
+  legal_basis: Loi du 30 juillet 2013 portant création d'un tribunal de la famille et de la jeunesse
 citation_strength: foundational — Belgium's unified family-court structure replacing the prior fragmented system
+last_reviewed: 2026-05-17
+location_tags: [belgium, europe, eu, family-court-act, tribunal-de-la-famille, familierechtbank, procedural-unification]
 ---
 
 # Belgium — Loi du 30 juillet 2013 (Tribunal de la famille)

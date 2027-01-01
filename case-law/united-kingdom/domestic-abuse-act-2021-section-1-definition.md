@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse
-status: in-force
-citation: Domestic Abuse Act 2021, c. 17, s. 1
+title: "Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Domestic Abuse Act 2021, c. 17, s. 1"
+date_in_force: "2021-10-01"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2021/17/section/1
+tags:
+  - statutory-definition
+  - controlling-or-coercive-behaviour
+  - economic-abuse
+  - psychological-emotional-abuse
+  - children-witnessing-abuse
 pa_relevance: high
-date_in_force: 2021-10-01
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2021/17/section/1"
 ---
 
 # Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse

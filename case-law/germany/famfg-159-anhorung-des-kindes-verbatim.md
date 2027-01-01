@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: FamFG § 159 — Persönliche Anhörung des Kindes (verbatim, post-2022 reform)
-status: in-force
-citation: Gesetz über das Verfahren in Familiensachen § 159 (as amended by KJSG 2021, in force 9 June 2021)
+title: "FamFG § 159 — Persönliche Anhörung des Kindes (verbatim, post-2022 reform)"
 jurisdiction: germany
-last_amended: 2021 (Kinder- und Jugendstärkungsgesetz)
+type: statute
+citation: "Gesetz über das Verfahren in Familiensachen § 159 (as amended by KJSG 2021, in force 9 June 2021)"
+date_in_force: "2009-09-01 (FamFG enactment); current consolidated post-KJSG reform"
+last_amended: "2021 (Kinder- und Jugendstärkungsgesetz)"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/famfg/__159.html
+tags:
+  - anhorung-des-kindes
+  - famfg-159
+  - childs-hearing
+  - kjsg-reform
+  - personlicher-eindruck
 pa_relevance: high
-date_in_force: 2009-09-01 (FamFG enactment); current consolidated post-KJSG reform
-authoritative_url: "https://www.gesetze-im-internet.de/famfg/__159.html"
 ---
 
 # FamFG § 159 — Persönliche Anhörung des Kindes (verbatim, post-2022 reform)

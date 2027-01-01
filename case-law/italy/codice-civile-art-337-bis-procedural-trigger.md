@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 337-bis — Ambito di applicazione (Italy — procedural trigger for capo II)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
-fetched: 2026-06-13
-licence: Public domain — Italian state statute
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337bis.html"
-jurisdiction: 
-statute_name: Codice Civile art. 337-bis — Ambito di applicazione (Italy — procedural trigger for capo II)
-last_reviewed: 2026-06-13
-location_tags: ["italy", "codice-civile", "articolo-337-bis", "procedural-trigger", "capo-ii", "separazione", "divorzio", "scioglimento", "filiazione", "fuori-matrimonio"]
+jurisdiction:
+  primary: Italy (federal Codice Civile)
+  binding_on: All Italian family courts
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo, Titolo IX, Capo II, articolo 337-bis — inserted by D.Lgs. 28 dicembre 2013 n. 154
 citation_strength: foundational — the procedural-trigger article that sets the scope of capo II (arts. 337-bis through 337-octies) covering separation, divorce, dissolution, annulment, and proceedings concerning children born outside marriage; the entry-point provision for the whole Italian custody-on-separation framework
+last_reviewed: 2026-06-13
+location_tags: [italy, codice-civile, articolo-337-bis, procedural-trigger, capo-ii, separazione, divorzio, scioglimento, filiazione, fuori-matrimonio]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337bis.html
+licence: Public domain — Italian state statute
+fetched: 2026-06-13
 ---
 
 # Codice Civile art. 337-bis — Ambito di applicazione

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Código Civil art. 1906 — Exercício das responsabilidades parentais em caso de divórcio (verbatim, Lei 61/2008 + 65/2020)
-status: in-force
-citation: Código Civil português art. 1906 (Lei n.º 61/2008, alterado pela Lei n.º 65/2020)
+title: "Código Civil art. 1906 — Exercício das responsabilidades parentais em caso de divórcio (verbatim, Lei 61/2008 + 65/2020)"
 jurisdiction: portugal
-last_amended: current
+type: statute
+citation: "Código Civil português art. 1906 (Lei n.º 61/2008, alterado pela Lei n.º 65/2020)"
+date_in_force: "2008-11-28 (Lei 61/2008); reforma 2020-11-04 (Lei 65/2020)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-49356275
+tags:
+  - responsabilidades-parentais
+  - exercicio-conjunto
+  - codigo-civil
+  - interesse-da-crianca
+  - residencia-alternada
 pa_relevance: high
-date_in_force: 2008-11-28 (Lei 61/2008); reforma 2020-11-04 (Lei 65/2020)
-authoritative_url: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-49356275"
 ---
 
 # Código Civil art. 1906 — Exercício das responsabilidades parentais em caso de divórcio (verbatim, Lei 61/2008 + 65/2020)

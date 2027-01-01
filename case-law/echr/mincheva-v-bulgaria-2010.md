@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Fifth Section)
 case_name: Mincheva v. Bulgaria
-date_decided: 2010-09-02
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["europe", "bulgaria", "echr", "strasbourg", "article-8", "state-inaction", "child-refusal"]
+court: European Court of Human Rights (Fifth Section)
 application_no: 21558/03
+date_decided: 2010-09-02
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Bulgaria
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — the "state cannot rely on the consequences of its own inaction" principle
+last_reviewed: 2026-05-15
+location_tags: [europe, bulgaria, echr, strasbourg, article-8, state-inaction, child-refusal]
 ---
 
 # Mincheva v. Bulgaria — ECHR (2010), App. no. 21558/03

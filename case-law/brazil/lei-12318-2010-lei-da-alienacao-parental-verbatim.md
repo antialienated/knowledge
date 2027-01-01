@@ -1,13 +1,17 @@
 ---
+statute_name: "Brazilian Lei nº 12.318, de 26 de agosto de 2010 — Lei da Alienação Parental (as amended by Lei nº 14.340, de 18 de maio de 2022)"
 court: All Brazilian family courts (varas de família); Tribunais de Justiça dos Estados (state appellate); Superior Tribunal de Justiça (STJ); Supremo Tribunal Federal (STF — constitutional review)
-fetched: 2026-06-14
-licence: Public domain — Brazilian federal law (Planalto.gov.br official text)
-source_url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm"
-jurisdiction: 
-statute_name: Brazilian Lei nº 12.318, de 26 de agosto de 2010 — Lei da Alienação Parental (as amended by Lei nº 14.340, de 18 de maio de 2022)
-last_reviewed: 2026-06-14
-location_tags: ["brazil", "lei-12318-2010", "lei-da-alienacao-parental", "parental-alienation", "alienacao-parental", "ato-de-alienacao-parental", "pericia-biopsicossocial", "guarda-compartilhada", "mudanca-abusiva-domicilio", "lei-14340-2022"]
+jurisdiction:
+  primary: Brazil (Federative Republic of Brazil)
+  binding_on: All Brazilian family courts — federal law of nationwide application
+  origin_country: Brazil
+  legal_basis: Lei nº 12.318 de 26 de agosto de 2010, "Dispõe sobre a alienação parental e altera o art. 236 da Lei nº 8.069, de 13 de julho de 1990" — as amended by Lei nº 14.340 de 18 de maio de 2022 ("Altera a Lei nº 12.318, de 26 de agosto de 2010 (Lei da Alienação Parental)")
 citation_strength: foundational — **the world's most explicit and comprehensive statutory codification of parental alienation as a legal concept.** Brazil is one of the very few jurisdictions globally to enact a dedicated PA-specific statute. The law defines PA explicitly, enumerates exemplary forms, sets out judicial remedies, and provides for biopsicossocial expert evaluation. Internationally cited in PA-recognition advocacy globally.
+last_reviewed: 2026-06-14
+location_tags: [brazil, lei-12318-2010, lei-da-alienacao-parental, parental-alienation, alienacao-parental, ato-de-alienacao-parental, pericia-biopsicossocial, guarda-compartilhada, mudanca-abusiva-domicilio, lei-14340-2022]
+source_url: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.htm
+licence: Public domain — Brazilian federal law (Planalto.gov.br official text)
+fetched: 2026-06-14
 ---
 
 # Brazilian Lei nº 12.318/2010 — Lei da Alienação Parental

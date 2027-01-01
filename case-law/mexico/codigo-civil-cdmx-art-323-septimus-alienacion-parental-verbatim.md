@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Código Civil CDMX art. 323 Septimus — Alienación parental (verbatim, reforma 2014)
-status: in-force
-citation: Código Civil para el Distrito Federal art. 323 Septimus (reforma DOF 2014-05-09)
+title: "Código Civil CDMX art. 323 Septimus — Alienación parental (verbatim, reforma 2014)"
 jurisdiction: mexico
-last_amended: current
+type: statute
+citation: "Código Civil para el Distrito Federal art. 323 Septimus (reforma DOF 2014-05-09)"
+date_in_force: "2014-05-09 (CDMX); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/CODIGO_CIVIL_PARA_EL_DISTRITO_FEDERAL.pdf
+tags:
+  - alienacion-parental
+  - cdmx
+  - codigo-civil
+  - guarda-y-custodia
+  - patria-potestad
 pa_relevance: high
-date_in_force: 2014-05-09 (CDMX); current consolidated
-authoritative_url: "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/CODIGO_CIVIL_PARA_EL_DISTRITO_FEDERAL.pdf"
 ---
 
 # Código Civil CDMX art. 323 Septimus — Alienación parental (verbatim, reforma 2014)

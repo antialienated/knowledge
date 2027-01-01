@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: ABGB § 182 — Proportionality cap on § 181 measures (verbatim)
-status: in-force
-citation: Allgemeines Bürgerliches Gesetzbuch § 182
+title: "ABGB § 182 — Proportionality cap on § 181 measures (verbatim)"
 jurisdiction: austria
-last_amended: current
+type: statute
+citation: "Allgemeines Bürgerliches Gesetzbuch § 182"
+date_in_force: "2013-02-01 (post-KindNamRÄG 2013)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=182
+tags:
+  - proportionality
+  - abgb-182
+  - obsorge
+  - sicherung-kindeswohl
+  - graduated-remedy
 pa_relevance: medium
-date_in_force: 2013-02-01 (post-KindNamRÄG 2013)
-authoritative_url: "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=182"
 ---
 
 # ABGB § 182 — Proportionality cap on § 181 measures (verbatim)

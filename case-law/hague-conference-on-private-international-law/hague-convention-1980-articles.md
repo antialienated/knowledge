@@ -1,13 +1,17 @@
 ---
+statute_name: "Hague Convention 1980 — Convention on the Civil Aspects of International Child Abduction (full text of Articles 1-20)"
 court: All national courts of Contracting States; coordination via HCCH Permanent Bureau
-fetched: 2026-06-13
-licence: Public (international treaty text; HCCH publishes official text without copyright restriction)
-source_url: "https://assets.hcch.net/docs/e86d9f72-dc8d-46f3-b3bf-e102911c8532.pdf"
-jurisdiction: 
-statute_name: Hague Convention 1980 — Convention on the Civil Aspects of International Child Abduction (full text of Articles 1-20)
-last_reviewed: 2026-06-13
-location_tags: ["hague-convention-1980", "international", "child-abduction", "wrongful-removal", "wrongful-retention", "return-petition", "central-authority", "article-12", "article-13", "article-13b", "grave-risk", "article-15", "article-20", "fundamental-principles"]
+jurisdiction:
+  primary: International (Hague Conference on Private International Law)
+  binding_on: 103 Contracting States (as at 2026) — each State's courts apply via implementing legislation
+  origin_country: International (concluded at The Hague, 25 October 1980)
+  legal_basis: Convention on the Civil Aspects of International Child Abduction, done at The Hague 25 October 1980, in force 1 December 1983 (HCCH Convention No. 28)
 citation_strength: foundational — the global standard for cross-border child-return remedies; cited in every Hague return proceeding worldwide
+last_reviewed: 2026-06-13
+location_tags: [hague-convention-1980, international, child-abduction, wrongful-removal, wrongful-retention, return-petition, central-authority, article-12, article-13, article-13b, grave-risk, article-15, article-20, fundamental-principles]
+source_url: https://assets.hcch.net/docs/e86d9f72-dc8d-46f3-b3bf-e102911c8532.pdf
+licence: Public (international treaty text; HCCH publishes official text without copyright restriction)
+fetched: 2026-06-13
 ---
 
 # Hague Convention 1980 — Civil Aspects of International Child Abduction

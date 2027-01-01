@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 337-quater — Affidamento ad un solo genitore e opposizione all'affidamento condiviso (Italy — exclusive-custody statute)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
-fetched: 2026-06-13
-licence: Public domain — Italian state statute
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quater.html"
-jurisdiction: 
-statute_name: Codice Civile art. 337-quater — Affidamento ad un solo genitore e opposizione all'affidamento condiviso (Italy — exclusive-custody statute)
-last_reviewed: 2026-06-13
-location_tags: ["italy", "codice-civile", "articolo-337-quater", "affidamento-esclusivo", "sole-custody", "residual-exception", "PA-pattern-conduct", "affidamento-super-esclusivo", "cass-31571-2024"]
+jurisdiction:
+  primary: Italy (federal Codice Civile)
+  binding_on: All Italian family courts
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo, Titolo IX, Capo II, articolo 337-quater — inserted by D.Lgs. 28 dicembre 2013 n. 154 (reformulating art. 155-bis introduced by Law 54/2006 affido condiviso reform)
 citation_strength: foundational — the canonical Italian exclusive-custody (affido esclusivo) statute defining the residual exception to the joint-custody-default rule of art. 337-ter; routinely invoked in PA-context cases to displace joint custody where alienating-pattern conduct renders joint exercise contrary to the child's interest
+last_reviewed: 2026-06-13
+location_tags: [italy, codice-civile, articolo-337-quater, affidamento-esclusivo, sole-custody, residual-exception, PA-pattern-conduct, affidamento-super-esclusivo, cass-31571-2024]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quater.html
+licence: Public domain — Italian state statute
+fetched: 2026-06-13
 ---
 
 # Codice Civile art. 337-quater — Affidamento ad un solo genitore

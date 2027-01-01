@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Občanský zákoník §§ 865-928 — Rodičovská odpovědnost + styk s dítětem (verbatim selections)
-status: in-force
-citation: Zákon č. 89/2012 Sb., občanský zákoník §§ 865, 875, 884, 887, 888, 891, 906, 907, 908, 909, 911, 920, 924
+title: "Občanský zákoník §§ 865-928 — Rodičovská odpovědnost + styk s dítětem (verbatim selections)"
 jurisdiction: czech-republic
-last_amended: current
+type: statute
+citation: "Zákon č. 89/2012 Sb., občanský zákoník §§ 865, 875, 884, 887, 888, 891, 906, 907, 908, 909, 911, 920, 924"
+date_in_force: "2014-01-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.zakonyprolidi.cz/cs/2012-89
+tags:
+  - rodicovska-odpovednost
+  - styk-s-ditetem
+  - obcansky-zakonik
+  - rodinne-pravo
+  - zajem-ditete
 pa_relevance: high
-date_in_force: 2014-01-01; current consolidated
-authoritative_url: "https://www.zakonyprolidi.cz/cs/2012-89"
 ---
 
 # Občanský zákoník §§ 865-928 — Rodičovská odpovědnost + styk s dítětem (verbatim selections)

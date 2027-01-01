@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Barnalög nr. 76/2003 — arts. 28 + 34 + 46 (verbatim)
-status: in-force
-citation: Barnalög nr. 76/2003 (Icelandic Children's Act 2003), arts. 28, 34, 46
+title: "Barnalög nr. 76/2003 — arts. 28 + 34 + 46 (verbatim)"
 jurisdiction: iceland
-last_amended: current (multiple amendments)
+type: statute
+citation: "Barnalög nr. 76/2003 (Icelandic Children's Act 2003), arts. 28, 34, 46"
+date_in_force: "2003-11-01"
+last_amended: "current (multiple amendments)"
+status: in-force
+authoritative_url: https://www.althingi.is/lagas/nuna/2003076.html
+tags:
+  - barnalog
+  - forsja
+  - umgengni
+  - icelandic-childrens-act
+  - parental-responsibility
 pa_relevance: medium
-date_in_force: 2003-11-01
-authoritative_url: "https://www.althingi.is/lagas/nuna/2003076.html"
 ---
 
 # Barnalög nr. 76/2003 — arts. 28 + 34 + 46 (verbatim)

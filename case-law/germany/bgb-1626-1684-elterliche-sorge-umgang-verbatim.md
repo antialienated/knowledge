@@ -1,13 +1,17 @@
 ---
+statute_name: "BGB §§ 1626 & 1684 — Elterliche Sorge & Umgang des Kindes mit den Eltern (Germany — Bürgerliches Gesetzbuch verbatim text + English translation)"
 court: Bundesgerichtshof (BGH) + Oberlandesgerichte + Amtsgerichte (Familiengerichte) + Bundesverfassungsgericht
-fetched: 2026-06-13
-licence: Public domain — German federal statute (Bundesgesetz; freely reproducible)
-source_url: "https://www.gesetze-im-internet.de/bgb/__1626.html"
-jurisdiction: 
-statute_name: BGB §§ 1626 & 1684 — Elterliche Sorge & Umgang des Kindes mit den Eltern (Germany — Bürgerliches Gesetzbuch verbatim text + English translation)
-last_reviewed: 2026-06-13
-location_tags: ["germany", "bgb", "burgerliches-gesetzbuch", "paragraph-1626", "paragraph-1684", "elterliche-sorge", "umgang", "wohlverhaltensgebot", "anti-alienation", "kindeswohl"]
+jurisdiction:
+  primary: Germany (federal Bürgerliches Gesetzbuch)
+  binding_on: All German Familiengerichte (Family Courts) and appellate courts
+  origin_country: Germany
+  legal_basis: Bürgerliches Gesetzbuch (BGB), Buch 4 (Familienrecht), Abschnitt 2, Titel 5 (Elterliche Sorge), §§ 1626 + 1684; current consolidated text under 1998 Kindschaftsrechtsreform and subsequent amendments
 citation_strength: foundational — the operative parental-authority + contact statute for the entire German family-law framework; § 1684(2) is one of the strongest explicit anti-alienation statutory provisions in European law
+last_reviewed: 2026-06-13
+location_tags: [germany, bgb, burgerliches-gesetzbuch, paragraph-1626, paragraph-1684, elterliche-sorge, umgang, wohlverhaltensgebot, anti-alienation, kindeswohl]
+source_url: https://www.gesetze-im-internet.de/bgb/__1626.html
+licence: Public domain — German federal statute (Bundesgesetz; freely reproducible)
+fetched: 2026-06-13
 ---
 
 # BGB §§ 1626 & 1684 — Elterliche Sorge & Umgang des Kindes mit den Eltern

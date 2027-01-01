@@ -1,14 +1,14 @@
 ---
-year: 2017 (DZ enacted, effective 2019); replaces 1976 Zakon o zakonski zvezi in druzinskih razmerjih
-court: Vrhovno sodisce Republike Slovenije (Supreme Court of Slovenia)
-binding_on: All Slovenian courts (national family code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Slovenia
-location_tags: ["slovenia", "slovenija", "ljubljana", "maribor", "celje", "kranj"]
-related_cases: ["VS RS II Ips 234/2020", "Up-383/22 Constitutional Court"]
+binding_on: All Slovenian courts (national family code)
 citation_strength: Foundational statute (Druzinski zakonik / Family Code Act 2017)
+location_tags: [slovenia, slovenija, ljubljana, maribor, celje, kranj]
+court: Vrhovno sodisce Republike Slovenije (Supreme Court of Slovenia)
+year: 2017 (DZ enacted, effective 2019); replaces 1976 Zakon o zakonski zvezi in druzinskih razmerjih
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [VS RS II Ips 234/2020, Up-383/22 Constitutional Court]
 ---
 
 # Slovenija Druzinski Zakonik (DZ) 2017

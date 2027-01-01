@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Global PA-recognition synthesis — regional + statutory + jurisprudential frameworks
-status: in-force
-citation: Global synthesis across 7 regional frameworks + 12 express PA-statute jurisdictions + 50+ functional PA-recognition systems
+title: "Global PA-recognition synthesis — regional + statutory + jurisprudential frameworks"
 jurisdiction: comparative
+type: comparative
+citation: "Global synthesis across 7 regional frameworks + 12 express PA-statute jurisdictions + 50+ functional PA-recognition systems"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - global-pa-recognition
+  - synthesis
+  - regional-comparison
+  - express-pa-statute
+  - functional-recognition
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Global PA-recognition synthesis — regional + statutory + jurisprudential frameworks

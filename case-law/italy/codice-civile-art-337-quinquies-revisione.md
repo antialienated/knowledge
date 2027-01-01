@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 337-quinquies — Revisione delle disposizioni concernenti l'affidamento dei figli (Italy — revision of custody arrangements)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
-fetched: 2026-06-14
-licence: Public domain — Italian state statute
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quinquies.html"
-jurisdiction: 
-statute_name: Codice Civile art. 337-quinquies — Revisione delle disposizioni concernenti l'affidamento dei figli (Italy — revision of custody arrangements)
-last_reviewed: 2026-06-14
-location_tags: ["italy", "codice-civile", "articolo-337-quinquies", "revisione", "modification", "custody-arrangements", "contribution", "sopravvenuto", "changed-circumstances", "residenza-abituale"]
+jurisdiction:
+  primary: Italy (federal Codice Civile)
+  binding_on: All Italian family courts
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo, Titolo IX, Capo II, articolo 337-quinquies — inserted by D.Lgs. 28 dicembre 2013 n. 154 (reformulating art. 155-ter abrogated by the same decree)
 citation_strength: foundational — the canonical Italian revision-at-any-time provision; the procedural anchor for modifying custody, parental-responsibility, and contribution arrangements where circumstances change (including emergent or worsening PA-pattern conduct)
+last_reviewed: 2026-06-14
+location_tags: [italy, codice-civile, articolo-337-quinquies, revisione, modification, custody-arrangements, contribution, sopravvenuto, changed-circumstances, residenza-abituale]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quinquies.html
+licence: Public domain — Italian state statute
+fetched: 2026-06-14
 ---
 
 # Codice Civile art. 337-quinquies — Revisione delle disposizioni

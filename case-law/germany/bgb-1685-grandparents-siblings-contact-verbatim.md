@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1685 — Umgang des Kindes mit anderen Bezugspersonen (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1685
+title: "BGB § 1685 — Umgang des Kindes mit anderen Bezugspersonen (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1685"
+date_in_force: "1900-01-01 (BGB enactment); current reform 2004 KindRG"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1685.html
+tags:
+  - umgang-grosseltern
+  - bezugspersonen
+  - sozial-familiäre-beziehung
+  - bgb-1685
+  - third-party-contact
 pa_relevance: medium
-date_in_force: 1900-01-01 (BGB enactment); current reform 2004 KindRG
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1685.html"
 ---
 
 # BGB § 1685 — Umgang des Kindes mit anderen Bezugspersonen (verbatim)

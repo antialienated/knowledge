@@ -1,13 +1,17 @@
 ---
+statute_name: "Florida Statutes § 61.13(3) — Time-sharing factors (Florida — Support of children; parenting and time-sharing; powers of court)"
 court: Florida Circuit Courts (Family Division) + District Courts of Appeal + Supreme Court of Florida
-fetched: 2026-06-13
-licence: Public domain — Florida state statute
-source_url: "http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0061/Sections/0061.13.html"
-jurisdiction: 
-statute_name: Florida Statutes § 61.13(3) — Time-sharing factors (Florida — Support of children; parenting and time-sharing; powers of court)
-last_reviewed: 2026-06-13
-location_tags: ["united-states", "florida", "fla.-stat.-61.13", "time-sharing", "parenting-plan", "best-interests", "friendly-parent-factor", "anti-disparagement-factor", "domestic-violence"]
+jurisdiction:
+  primary: Florida (state)
+  binding_on: All Florida family courts
+  origin_country: United States (state-level)
+  legal_basis: Florida Statutes Chapter 61 (Dissolution of Marriage; Support; Time-Sharing), § 61.13(3) — codified at Fla. Stat. § 61.13(3)
 citation_strength: foundational — Florida's primary time-sharing factors statute; 20-paragraph factor list including friendly-parent factor at (a) and anti-disparagement factor at (r)
+last_reviewed: 2026-06-13
+location_tags: [united-states, florida, fla.-stat.-61.13, time-sharing, parenting-plan, best-interests, friendly-parent-factor, anti-disparagement-factor, domestic-violence]
+source_url: http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0000-0099/0061/Sections/0061.13.html
+licence: Public domain — Florida state statute
+fetched: 2026-06-13
 ---
 
 # Florida Statute § 61.13(3) — Time-sharing Factors

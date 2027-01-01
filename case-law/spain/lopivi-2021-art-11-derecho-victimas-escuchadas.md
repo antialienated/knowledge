@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Ley Orgánica 8/2021 (LOPIVI), Artículo 11 — Derecho de las víctimas a ser escuchadas (inadmissió del 'Síndrome de Alienación Parental')
-status: in-force
-citation: Ley Orgánica 8/2021, de 4 de junio (LOPIVI), art. 11
+title: "Ley Orgánica 8/2021 (LOPIVI), Artículo 11 — Derecho de las víctimas a ser escuchadas (inadmissió del 'Síndrome de Alienación Parental')"
 jurisdiction: spain
-last_amended: current
+type: statute
+citation: "Ley Orgánica 8/2021, de 4 de junio (LOPIVI), art. 11"
+date_in_force: "2021-06-25"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347
+tags:
+  - sap-inadmission
+  - derecho-a-ser-escuchado
+  - lopivi
+  - parental-alienation-syndrome
+  - testimonio-menores-edad
 pa_relevance: high
-date_in_force: 2021-06-25
-authoritative_url: "https://www.boe.es/buscar/act.php?id=BOE-A-2021-9347"
 ---
 
 # Ley Orgánica 8/2021 (LOPIVI), Artículo 11 — Derecho de las víctimas a ser escuchadas (inadmissió del "Síndrome de Alienación Parental")

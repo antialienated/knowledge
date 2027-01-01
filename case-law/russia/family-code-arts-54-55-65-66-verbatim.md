@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Russia — Family Code arts. 54 + 55 + 65 + 66 — Child's rights + parental rights + access (verbatim)
-status: in-force
-citation: Семейный кодекс РФ (Family Code of the Russian Federation) arts. 54, 55, 65, 66
+title: "Russia — Family Code arts. 54 + 55 + 65 + 66 — Child's rights + parental rights + access (verbatim)"
 jurisdiction: russia
-last_amended: current
+type: statute
+citation: "Семейный кодекс РФ (Family Code of the Russian Federation) arts. 54, 55, 65, 66"
+date_in_force: "1996-03-01 (Federal Law 223-FZ); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: http://pravo.gov.ru/proxy/ips/?docbody=&nd=102039582
+tags:
+  - child-rights
+  - parental-rights
+  - russian-family-code
+  - access-rights
+  - dispossessed-parent
 pa_relevance: high
-date_in_force: 1996-03-01 (Federal Law 223-FZ); current consolidated
-authoritative_url: "http://pravo.gov.ru/proxy/ips/?docbody=&nd=102039582"
 ---
 
 # Russia — Family Code arts. 54 + 55 + 65 + 66 — Child's rights + parental rights + access (verbatim)

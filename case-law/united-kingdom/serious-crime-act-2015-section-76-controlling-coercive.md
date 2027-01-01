@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Serious Crime Act 2015, Section 76 — Controlling or Coercive Behaviour in an Intimate or Family Relationship
-status: in-force
-citation: Serious Crime Act 2015, c. 9, s. 76
+title: "Serious Crime Act 2015, Section 76 — Controlling or Coercive Behaviour in an Intimate or Family Relationship"
 jurisdiction: united-kingdom
-last_amended: 2023-04-05 (DAA 2021)
+type: statute
+citation: "Serious Crime Act 2015, c. 9, s. 76"
+date_in_force: "2015-12-29"
+last_amended: "2023-04-05 (DAA 2021)"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2015/9/section/76
+tags:
+  - controlling-or-coercive-behaviour
+  - criminal-offence
+  - personally-connected
+  - serious-effect-test
+  - daa-2021-amendment
 pa_relevance: high
-date_in_force: 2015-12-29
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2015/9/section/76"
 ---
 
 # Serious Crime Act 2015, Section 76 — Controlling or Coercive Behaviour in an Intimate or Family Relationship

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1697a — Kindeswohlprinzip (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1697a
+title: "BGB § 1697a — Kindeswohlprinzip (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1697a"
+date_in_force: "1998-07-01 (Kindschaftsrechtsreform); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1697a.html
+tags:
+  - kindeswohlprinzip
+  - welfare-principle
+  - bgb-1697a
+  - residual-clause
+  - kontinuitatsprinzip
 pa_relevance: high
-date_in_force: 1998-07-01 (Kindschaftsrechtsreform); current consolidated
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1697a.html"
 ---
 
 # BGB § 1697a — Kindeswohlprinzip (verbatim)

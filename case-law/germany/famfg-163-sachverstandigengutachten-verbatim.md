@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: FamFG § 163 — Sachverständigengutachten (verbatim)
-status: in-force
-citation: Gesetz über das Verfahren in Familiensachen § 163
+title: "FamFG § 163 — Sachverständigengutachten (verbatim)"
 jurisdiction: germany
-last_amended: current (post-2013 expert qualifications reform)
+type: statute
+citation: "Gesetz über das Verfahren in Familiensachen § 163"
+date_in_force: "2009-09-01 (FamFG enactment); current consolidated"
+last_amended: "current (post-2013 expert qualifications reform)"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/famfg/__163.html
+tags:
+  - sachverstandiger
+  - famfg-163
+  - expert-evidence
+  - psychologisches-gutachten
+  - mindestanforderungen
 pa_relevance: high
-date_in_force: 2009-09-01 (FamFG enactment); current consolidated
-authoritative_url: "https://www.gesetze-im-internet.de/famfg/__163.html"
 ---
 
 # FamFG § 163 — Sachverständigengutachten (verbatim)

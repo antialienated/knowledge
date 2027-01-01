@@ -1,10 +1,14 @@
 ---
+statute_name: "Italy — Codice Civile Art. 337-bis to 337-octies (Affidamento + Provvedimenti)"
 court: Italian Tribunali Ordinari (Family Division) + Tribunali per i Minorenni + Corte di Cassazione
-jurisdiction: 
-statute_name: Italy — Codice Civile Art. 337-bis to 337-octies (Affidamento + Provvedimenti)
-last_reviewed: 2026-05-17
-location_tags: ["italy", "europe", "eu", "codice-civile", "affidamento", "riforma-diritto-famiglia", "italian-line"]
+jurisdiction:
+  primary: Italy (national)
+  binding_on: All Italian family + juvenile courts
+  origin_country: Italy
+  legal_basis: Codice Civile Art. 337-bis to 337-octies (introduced by Riforma del Diritto di Famiglia 2012 + 2013 amendments)
 citation_strength: foundational — primary Italian substantive framework for parental responsibility post-separation
+last_reviewed: 2026-05-17
+location_tags: [italy, europe, eu, codice-civile, affidamento, riforma-diritto-famiglia, italian-line]
 ---
 
 # Italy — Codice Civile Art. 337-bis to 337-octies (Affidamento + Family Court Powers)

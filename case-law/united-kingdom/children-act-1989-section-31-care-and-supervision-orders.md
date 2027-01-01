@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, Section 31 — Care and Supervision Orders
-status: in-force
-citation: Children Act 1989, c. 41, s. 31
+title: "Children Act 1989, Section 31 — Care and Supervision Orders"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children Act 1989, c. 41, s. 31"
+date_in_force: "1991-10-14"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/31
+tags:
+  - care-order
+  - supervision-order
+  - significant-harm
+  - threshold-criteria
+  - section-31A-plan
 pa_relevance: high
-date_in_force: 1991-10-14
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/31"
 ---
 
 # Children Act 1989, Section 31 — Care and Supervision Orders

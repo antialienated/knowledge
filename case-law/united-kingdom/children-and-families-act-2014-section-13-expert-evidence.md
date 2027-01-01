@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings
-status: in-force
-citation: Children and Families Act 2014, c. 6, s. 13
+title: "Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children and Families Act 2014, c. 6, s. 13"
+date_in_force: "2014-04-22"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2014/6/section/13
+tags:
+  - expert-evidence
+  - psychological-assessment
+  - necessary-to-resolve-justly
+  - permission-of-court
+  - re-c-2023
 pa_relevance: high
-date_in_force: 2014-04-22
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/13"
 ---
 
 # Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings

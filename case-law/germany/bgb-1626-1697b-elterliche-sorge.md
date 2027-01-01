@@ -1,14 +1,14 @@
 ---
-year: 1896 originating BGB; major Kindschaftsrechtsreform 1998; FamFG 2009
-court: Bundesgerichtshof (BGH) + Bundesverfassungsgericht (BVerfG)
-binding_on: All German courts (federal civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Germany
-location_tags: ["germany", "deutschland", "berlin", "munich", "hamburg", "koln", "frankfurt", "dusseldorf"]
-related_cases: ["BGH XII ZB 565/15", "BVerfG 1 BvR 16/13", "Sahin v Germany ECHR", "Sommerfeld v Germany ECHR"]
+binding_on: All German courts (federal civil code)
 citation_strength: Foundational statute (Burgerliches Gesetzbuch)
+location_tags: [germany, deutschland, berlin, munich, hamburg, koln, frankfurt, dusseldorf]
+court: Bundesgerichtshof (BGH) + Bundesverfassungsgericht (BVerfG)
+year: 1896 originating BGB; major Kindschaftsrechtsreform 1998; FamFG 2009
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [BGH XII ZB 565/15, BVerfG 1 BvR 16/13, Sahin v Germany ECHR, Sommerfeld v Germany ECHR]
 ---
 
 # Deutschland BGB §§ 1626-1697b — Elterliche Sorge

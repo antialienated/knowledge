@@ -1,10 +1,14 @@
 ---
-court: Belgian Family Courts (Tribunal de la famille / Familierechtbank)
-jurisdiction: 
 statute_name: Belgian Civil Code Article 375bis — Personal Right of Grandparents to Contact with Grandchildren
-last_reviewed: 2026-05-16
-location_tags: ["europe", "belgium", "brussels", "wallonia", "flanders", "grandparents", "civil-code", "article-375bis"]
+court: Belgian Family Courts (Tribunal de la famille / Familierechtbank)
+jurisdiction:
+  primary: Belgium (Brussels, Wallonia, Flanders)
+  binding_on: Belgian family-court judges
+  origin_country: Belgium
+  legal_basis: Belgian Civil Code, introduced 1995, expanded 2014
 citation_strength: foundational — primary statutory authority for grandparent contact rights in Belgium
+last_reviewed: 2026-05-16
+location_tags: [europe, belgium, brussels, wallonia, flanders, grandparents, civil-code, article-375bis]
 ---
 
 # Belgian Civil Code Article 375bis — Grandparents' Right to Contact

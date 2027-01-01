@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children and Families Act 2014, Section 14 — 26-Week Time Limit for Care, Supervision and Family Proceedings
-status: in-force
-citation: Children and Families Act 2014, c. 6, s. 14
+title: "Children and Families Act 2014, Section 14 — 26-Week Time Limit for Care, Supervision and Family Proceedings"
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children and Families Act 2014, c. 6, s. 14"
+date_in_force: "2014-04-22"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/2014/6/section/14
+tags:
+  - twenty-six-week-rule
+  - public-law-outline
+  - extension-eight-weeks
+  - section-32-amendment
+  - interim-care-order
 pa_relevance: high
-date_in_force: 2014-04-22
-authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/14"
 ---
 
 # Children and Families Act 2014, Section 14 — 26-Week Time Limit for Care, Supervision and Family Proceedings

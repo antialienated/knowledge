@@ -1,13 +1,17 @@
 ---
+statute_name: "Codice Civile art. 337-ter — Provvedimenti riguardo ai figli (Italy — joint-custody-default + bigenitoriality provision)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
-fetched: 2026-06-13
-licence: Public domain — Italian state statute (verbatim text from open repository)
-source_url: "https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337ter.html"
-jurisdiction: 
-statute_name: Codice Civile art. 337-ter — Provvedimenti riguardo ai figli (Italy — joint-custody-default + bigenitoriality provision)
-last_reviewed: 2026-06-13
-location_tags: ["italy", "codice-civile", "articolo-337-ter", "bigenitorialita", "affido-condiviso", "responsabilita-genitoriale", "riforma-cartabia", "diritto-del-minore"]
+jurisdiction:
+  primary: Italy (federal Codice Civile)
+  binding_on: All Italian family courts (Tribunali Ordinari sezione famiglia)
+  origin_country: Italy
+  legal_basis: Codice Civile italiano, Libro Primo (Delle persone e della famiglia), Titolo IX (Della responsabilità genitoriale e dei diritti e doveri del figlio), Capo II (Esercizio della responsabilità genitoriale a seguito di separazione, scioglimento, cessazione degli effetti civili, annullamento, nullità del matrimonio ovvero all'esito di procedimenti relativi ai figli nati fuori del matrimonio), articolo 337-ter. Article inserted by D.Lgs. 28 dicembre 2013 n. 154 (which reformulated the prior art. 155 ushered in by Law 54/2006 — the affido condiviso reform); second paragraph reformulated by D.Lgs. 10 ottobre 2022 n. 149 ("Riforma Cartabia"), in force from 28 February 2023.
 citation_strength: foundational — the canonical Italian bigenitoriality + joint-custody-default statute; the operative statutory anchor for all PA-relevant custody decisions in Italy
+last_reviewed: 2026-06-13
+location_tags: [italy, codice-civile, articolo-337-ter, bigenitorialita, affido-condiviso, responsabilita-genitoriale, riforma-cartabia, diritto-del-minore]
+source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337ter.html
+licence: Public domain — Italian state statute (verbatim text from open repository)
+fetched: 2026-06-13
 ---
 
 # Codice Civile art. 337-ter — Provvedimenti riguardo ai figli

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Quebec — Code civil arts. 32 + 33 + 599 + 600 + 604 + 606 — Welfare + autorité parentale (verbatim)
-status: in-force
-citation: Code civil du Québec (CCQ) arts. 32, 33, 599, 600, 604, 606
+title: "Quebec — Code civil arts. 32 + 33 + 599 + 600 + 604 + 606 — Welfare + autorité parentale (verbatim)"
 jurisdiction: canada-quebec
-last_amended: current
+type: statute
+citation: "Code civil du Québec (CCQ) arts. 32, 33, 599, 600, 604, 606"
+date_in_force: "1994-01-01 (CCQ entry into force); current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991
+tags:
+  - autorite-parentale
+  - interet-de-lenfant
+  - code-civil-quebec
+  - exercice-conjoint
+  - quebec-charter
 pa_relevance: high
-date_in_force: 1994-01-01 (CCQ entry into force); current consolidated
-authoritative_url: "https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991"
 ---
 
 # Quebec — Code civil arts. 32 + 33 + 599 + 600 + 604 + 606 — Welfare + autorité parentale (verbatim)

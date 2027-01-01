@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Child's voice in custody and contact — age-threshold comparative (IT/DE/AT/NO/SE/IS/ES/UK)
-status: in-force
-citation: Comparative entry — age thresholds for the child's hearing and weighting of expressed wishes
+title: "Child's voice in custody and contact — age-threshold comparative (IT/DE/AT/NO/SE/IS/ES/UK)"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — age thresholds for the child's hearing and weighting of expressed wishes"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/childs-voice-age-thresholds-comparative/
+tags:
+  - childs-voice
+  - age-threshold
+  - childs-wishes-feelings
+  - gillick
+  - ascolto-del-minore
+  - kindesanhorung
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/childs-voice-age-thresholds-comparative/"
 ---
 
 # Child's voice in custody and contact — age-threshold comparative (IT/DE/AT/NO/SE/IS/ES/UK)

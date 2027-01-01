@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Mediterranean shared-care + alternating-residence comparative — IT, FR, ES, PT, GR
-status: in-force
-citation: IT CC arts. 337-bis to 337-octies · FR CC arts. 372-373-2-11 · ES CC arts. 92+94+156 · PT CC art. 1906 · GR AK arts. 1510+1513+1520
+title: "Mediterranean shared-care + alternating-residence comparative — IT, FR, ES, PT, GR"
 jurisdiction: comparative
+type: comparative
+citation: "IT CC arts. 337-bis to 337-octies · FR CC arts. 372-373-2-11 · ES CC arts. 92+94+156 · PT CC art. 1906 · GR AK arts. 1510+1513+1520"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - mediterranean-comparative
+  - shared-care
+  - alternating-residence
+  - affidamento-condiviso
+  - synepimeleia
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Mediterranean shared-care + alternating-residence comparative — IT, FR, ES, PT, GR

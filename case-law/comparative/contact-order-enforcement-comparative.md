@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative-doctrinal
-title: Enforcement of contact orders — sanctions and compulsion comparative
-status: in-force
-citation: Comparative entry — enforcement mechanisms for contact orders breached by alienating parent
+title: "Enforcement of contact orders — sanctions and compulsion comparative"
 jurisdiction: comparative
+type: comparative-doctrinal
+citation: "Comparative entry — enforcement mechanisms for contact orders breached by alienating parent"
+date_in_force: "current"
+status: in-force
+authoritative_url: https://knowledge.antialienate.com/case-law/comparative/contact-order-enforcement-comparative/
+tags:
+  - enforcement
+  - astreintes
+  - umgangspflegschaft
+  - contact-breach
+  - committal
+  - fines
 pa_relevance: high
-date_in_force: current
-authoritative_url: "https://knowledge.antialienate.com/case-law/comparative/contact-order-enforcement-comparative/"
 ---
 
 # Enforcement of contact orders — sanctions and compulsion comparative

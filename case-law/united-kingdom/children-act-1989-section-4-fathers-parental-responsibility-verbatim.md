@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, s. 4 — Acquisition of parental responsibility by father (verbatim)
-status: in-force
-citation: Children Act 1989, section 4
+title: "Children Act 1989, s. 4 — Acquisition of parental responsibility by father (verbatim)"
 jurisdiction: united-kingdom
-last_amended: current (CFA 2014 + civil-partnership amendments)
+type: statute
+citation: "Children Act 1989, section 4"
+date_in_force: "1991-10-14 (CA 1989 commencement); subsection (1)(a) amended ACA 2002 + later"
+last_amended: "current (CFA 2014 + civil-partnership amendments)"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/4
+tags:
+  - section-4
+  - parental-responsibility
+  - unmarried-father
+  - pr-agreement
+  - childrens-act-1989
 pa_relevance: high
-date_in_force: 1991-10-14 (CA 1989 commencement); subsection (1)(a) amended ACA 2002 + later
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/4"
 ---
 
 # Children Act 1989, s. 4 — Acquisition of parental responsibility by father (verbatim)

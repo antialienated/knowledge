@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1632 — Herausgabe des Kindes; Verbleibensanordnung bei Familienpflege (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1632
+title: "BGB § 1632 — Herausgabe des Kindes; Verbleibensanordnung bei Familienpflege (verbatim)"
 jurisdiction: germany
-last_amended: current
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1632"
+date_in_force: "1900-01-01 (BGB enactment); subsection (4) reformed 2017 (KJSG predecessor)"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1632.html
+tags:
+  - herausgabe-des-kindes
+  - verbleibensanordnung
+  - familienpflege
+  - bgb-1632
+  - dauerverbleib
 pa_relevance: medium
-date_in_force: 1900-01-01 (BGB enactment); subsection (4) reformed 2017 (KJSG predecessor)
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1632.html"
 ---
 
 # BGB § 1632 — Herausgabe des Kindes; Bestimmung des Umgangs; Verbleibensanordnung bei Familienpflege (verbatim)

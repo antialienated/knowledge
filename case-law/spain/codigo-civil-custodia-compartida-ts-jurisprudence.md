@@ -1,14 +1,14 @@
 ---
-year: 1889 originating CC; Ley 15/2005 reform; LO 8/2021 (LO de proteccion integral)
-court: Tribunal Supremo (TS — Sala Primera de lo Civil)
-binding_on: All Spanish courts (national civil code + autonomous community laws)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Spain
-location_tags: ["spain", "espana", "madrid", "barcelona", "valencia", "sevilla", "bilbao", "catalonia", "aragon"]
-related_cases: ["TS Sentencia 257/2013", "TS 654/2018", "TS 95/2020", "TS 446/2022"]
+binding_on: All Spanish courts (national civil code + autonomous community laws)
 citation_strength: Foundational statute (Codigo Civil + LO 8/2021)
+location_tags: [spain, espana, madrid, barcelona, valencia, sevilla, bilbao, catalonia, aragon]
+court: Tribunal Supremo (TS — Sala Primera de lo Civil)
+year: 1889 originating CC; Ley 15/2005 reform; LO 8/2021 (LO de proteccion integral)
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [TS Sentencia 257/2013, TS 654/2018, TS 95/2020, TS 446/2022]
 ---
 
 # Espana Codigo Civil — Custodia Compartida + Sindrome de Alienacion Parental

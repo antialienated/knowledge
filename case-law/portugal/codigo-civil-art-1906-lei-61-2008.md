@@ -1,14 +1,14 @@
 ---
-year: 1966 originating CC; major Lei 61/2008 reform; Lei 24/2017 amendments
-court: Supremo Tribunal de Justica (STJ — Supreme Court of Justice)
-binding_on: All Portuguese courts (national civil code)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR
-brussels_iib: EU member
 jurisdiction: Portugal
-location_tags: ["portugal", "lisboa", "lisbon", "porto", "oporto", "coimbra", "braga", "lusophone"]
-related_cases: ["STJ 2018-02-08", "STJ Ac. de 06-12-2018", "Improta v Italy (cited)"]
+binding_on: All Portuguese courts (national civil code)
 citation_strength: Foundational statute (Codigo Civil + Lei 61/2008)
+location_tags: [portugal, lisboa, lisbon, porto, oporto, coimbra, braga, lusophone]
+court: Supremo Tribunal de Justica (STJ — Supreme Court of Justice)
+year: 1966 originating CC; major Lei 61/2008 reform; Lei 24/2017 amendments
+echr_anchor: Article 8 ECHR
+hague_1980: Signatory
+brussels_iib: EU member
+related_cases: [STJ 2018-02-08, STJ Ac. de 06-12-2018, Improta v Italy (cited)]
 ---
 
 # Portugal Codigo Civil art. 1906 + Lei 61/2008

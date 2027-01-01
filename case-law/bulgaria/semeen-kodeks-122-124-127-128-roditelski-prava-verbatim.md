@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Семеен кодекс чл. 122 + 124 + 127 + 128 — Родителски права и задължения + лични отношения (verbatim)
-status: in-force
-citation: Семеен кодекс (ДВ, бр. 47/2009) чл. 122, 124, 127, 128
+title: "Семеен кодекс чл. 122 + 124 + 127 + 128 — Родителски права и задължения + лични отношения (verbatim)"
 jurisdiction: bulgaria
-last_amended: current
+type: statute
+citation: "Семеен кодекс (ДВ, бр. 47/2009) чл. 122, 124, 127, 128"
+date_in_force: "2009-10-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://lex.bg/laws/ldoc/2135637484
+tags:
+  - roditelski-prava
+  - lichni-otnosheniya
+  - semeen-kodeks
+  - interes-na-deteto
+  - semeino-pravo
 pa_relevance: high
-date_in_force: 2009-10-01; current consolidated
-authoritative_url: "https://lex.bg/laws/ldoc/2135637484"
 ---
 
 # Семеен кодекс чл. 122 + 124 + 127 + 128 — Родителски права и задължения + лични отношения (verbatim)

@@ -1,13 +1,13 @@
 ---
-kind: statute-verbatim
-slug: civil-commercial-code-book-v-1520-1584-parental-power-verbatim
-tags: ["statute", "verbatim", "civil-code", "parental-power", "amnat-pokkrong", "right-of-contact", "joint-exercise", "buddhist-legal-tradition", "southeast-asia"]
-title: Thailand Civil and Commercial Code Book V sections 1520 · 1521 · 1522 · 1566 · 1567 · 1582 · 1584/1 — Amnat Pokkrong and Right of Contact (Verbatim)
-country: TH
-language: ["th", "en"]
 jurisdiction: thailand
-last_reviewed: 2026-07-13
+slug: civil-commercial-code-book-v-1520-1584-parental-power-verbatim
+title: "Thailand Civil and Commercial Code Book V sections 1520 · 1521 · 1522 · 1566 · 1567 · 1582 · 1584/1 — Amnat Pokkrong and Right of Contact (Verbatim)"
+kind: statute-verbatim
+country: TH
+language: [th, en]
 date_effective: 1935-10-01
+last_reviewed: 2026-07-13
+tags: [statute, verbatim, civil-code, parental-power, amnat-pokkrong, right-of-contact, joint-exercise, buddhist-legal-tradition, southeast-asia]
 ---
 
 # Thailand Civil and Commercial Code Book V (Family) — Amnat Pokkrong and Right of Contact (Verbatim)

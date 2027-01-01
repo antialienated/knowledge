@@ -1,15 +1,15 @@
 ---
-year: 1981 (originating Act); reforms 1997, 2010, 2013, 2018
-court: Høyesterett (Supreme Court of Norway)
-language: no (Bokmål/Nynorsk)
-binding_on: All Norwegian courts (national family law)
-hague_1980: Signatory
-echr_anchor: Article 8 ECHR (Norway party since 1953)
-brussels_iib: Non-EU; Lugano Convention applies
 jurisdiction: Norway
-location_tags: ["norway", "norge", "oslo", "bergen", "trondheim", "stavanger", "nordic"]
-related_cases: ["Strand Lobben v Norway 2019", "K.O. v Norway 2021", "Pedersen v Norway 2022"]
+binding_on: All Norwegian courts (national family law)
 citation_strength: Foundational statute (Lov om barn og foreldre)
+location_tags: [norway, norge, oslo, bergen, trondheim, stavanger, nordic]
+court: Høyesterett (Supreme Court of Norway)
+year: 1981 (originating Act); reforms 1997, 2010, 2013, 2018
+language: no (Bokmål/Nynorsk)
+echr_anchor: Article 8 ECHR (Norway party since 1953)
+hague_1980: Signatory
+brussels_iib: Non-EU; Lugano Convention applies
+related_cases: [Strand Lobben v Norway 2019, K.O. v Norway 2021, Pedersen v Norway 2022]
 ---
 
 # Norway Barnelova — Lov om barn og foreldre (1981)

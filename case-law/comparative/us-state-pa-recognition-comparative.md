@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: US state PA-recognition comparative — CA, TX, NY, FL, TN + 50-state survey
-status: in-force
-citation: CA Fam Code §§ 3011+3020+3040 · TX Fam Code §§ 153.001+153.134 · NY DRL § 240 + Eschbach + Tropea · FL Stat § 61.13 · TN TCA § 36-6-106 + 36-6-404 · KS KSA § 23-3203 · WA RCW § 26.09.187
+title: "US state PA-recognition comparative — CA, TX, NY, FL, TN + 50-state survey"
 jurisdiction: comparative
+type: comparative
+citation: "CA Fam Code §§ 3011+3020+3040 · TX Fam Code §§ 153.001+153.134 · NY DRL § 240 + Eschbach + Tropea · FL Stat § 61.13 · TN TCA § 36-6-106 + 36-6-404 · KS KSA § 23-3203 · WA RCW § 26.09.187"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - us-state-comparative
+  - friendly-parent-factor
+  - pa-statute
+  - welfare-checklist
+  - state-by-state
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # US state PA-recognition comparative — CA, TX, NY, FL, TN + 50-state survey

@@ -1,14 +1,14 @@
 ---
-year: 2002 (Simeyniy Kodeks); 2017 + 2023 wartime amendments
-court: Verkhovnyi Sud (Supreme Court) + Constitutional Court
-binding_on: All Ukrainian courts (national family code)
-hague_1980: Signatory (continuing application despite displacement)
-echr_anchor: Article 8 ECHR (Ukraine remains party despite Russian withdrawal context)
-brussels_iib: Non-EU (candidate state since 2022)
 jurisdiction: Ukraine
-location_tags: ["ukraine", "ukraina", "kyiv", "kiev", "lviv", "odesa", "kharkiv", "displaced-persons"]
-related_cases: ["VS Postanova 580/2020", "Hunt v Ukraine HUDOC", "Mansur Yalcin v Turkey (cited)"]
+binding_on: All Ukrainian courts (national family code)
 citation_strength: Foundational statute (Simeyniy Kodeks 2002)
+location_tags: [ukraine, ukraina, kyiv, kiev, lviv, odesa, kharkiv, displaced-persons]
+court: Verkhovnyi Sud (Supreme Court) + Constitutional Court
+year: 2002 (Simeyniy Kodeks); 2017 + 2023 wartime amendments
+echr_anchor: Article 8 ECHR (Ukraine remains party despite Russian withdrawal context)
+hague_1980: Signatory (continuing application despite displacement)
+brussels_iib: Non-EU (candidate state since 2022)
+related_cases: [VS Postanova 580/2020, Hunt v Ukraine HUDOC, Mansur Yalcin v Turkey (cited)]
 ---
 
 # Ukraina Simeyniy Kodeks — Batkivski Prava

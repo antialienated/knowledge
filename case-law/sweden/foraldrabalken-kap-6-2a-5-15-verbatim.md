@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Föräldrabalken kap 6 §§ 2a + 5 + 15 — barnets bästa, vårdnadsbeslut, umgängesrätt (verbatim)
-status: in-force
-citation: "Föräldrabalken (SFS 1949:381) kap 6, §§ 2a, 5, 15"
+title: "Föräldrabalken kap 6 §§ 2a + 5 + 15 — barnets bästa, vårdnadsbeslut, umgängesrätt (verbatim)"
 jurisdiction: sweden
-last_amended: current (most recent significant reforms 2006 + 2021)
+type: statute
+citation: "Föräldrabalken (SFS 1949:381) kap 6, §§ 2a, 5, 15"
+date_in_force: "1950-01-01 (multiple amendments; current consolidated)"
+last_amended: "current (most recent significant reforms 2006 + 2021)"
+status: in-force
+authoritative_url: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/
+tags:
+  - foraldrabalken
+  - barnets-basta
+  - umgangesratt
+  - vardnad
+  - swedish-family-code
 pa_relevance: high
-date_in_force: 1950-01-01 (multiple amendments; current consolidated)
-authoritative_url: "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/"
 ---
 
 # Föräldrabalken kap 6 §§ 2a + 5 + 15 — barnets bästa, vårdnadsbeslut, umgängesrätt (verbatim)

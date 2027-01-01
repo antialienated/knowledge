@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Barnalög art. 43 — Child's right to be heard (verbatim)
-status: in-force
-citation: Barnalög nr. 76/2003, 43. gr.
+title: "Barnalög art. 43 — Child's right to be heard (verbatim)"
 jurisdiction: iceland
-last_amended: current
+type: statute
+citation: "Barnalög nr. 76/2003, 43. gr."
+date_in_force: "2003-11-01"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.althingi.is/lagas/nuna/2003076.html
+tags:
+  - childs-voice
+  - barnalog
+  - article-43
+  - icelandic-childrens-act
+  - age-maturity
 pa_relevance: medium
-date_in_force: 2003-11-01
-authoritative_url: "https://www.althingi.is/lagas/nuna/2003076.html"
 ---
 
 # Barnalög art. 43 — Child's right to be heard (verbatim)

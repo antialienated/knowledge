@@ -1,14 +1,14 @@
 ---
-year: 2022 Children Act (replaces 2001 Act); 2010 Constitution
-court: Court of Appeal + High Court of Kenya + Children's Court
-binding_on: All Kenyan courts (national child welfare statute)
-hague_1980: Signatory (acceded 2007)
-echr_anchor: Not party to ECHR; bound by African Charter on Human and Peoples' Rights + African Charter on the Rights and Welfare of the Child
-brussels_iib: N/A
 jurisdiction: Kenya
-location_tags: ["kenya", "nairobi", "mombasa", "kisumu", "africa", "east-africa", "common-law"]
-related_cases: ["KMK v MN [2021] eKLR", "In re ZN (Minor) [2019] eKLR"]
+binding_on: All Kenyan courts (national child welfare statute)
 citation_strength: Foundational statute (Children Act 2022, repealing 2001 Act)
+location_tags: [kenya, nairobi, mombasa, kisumu, africa, east-africa, common-law]
+court: Court of Appeal + High Court of Kenya + Children's Court
+year: 2022 Children Act (replaces 2001 Act); 2010 Constitution
+echr_anchor: Not party to ECHR; bound by African Charter on Human and Peoples' Rights + African Charter on the Rights and Welfare of the Child
+hague_1980: Signatory (acceded 2007)
+brussels_iib: N/A
+related_cases: [KMK v MN [2021] eKLR, In re ZN (Minor) [2019] eKLR]
 ---
 
 # Kenya Children Act 2022 — Parental Responsibility

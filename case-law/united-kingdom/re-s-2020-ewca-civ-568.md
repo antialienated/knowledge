@@ -1,12 +1,15 @@
 ---
-court: Court of Appeal (Civil Division), England & Wales
-citation: [2020] EWCA Civ 568
 case_name: "Re S (Parental Alienation: Cult)"
+court: Court of Appeal (Civil Division), England & Wales
+citation: "[2020] EWCA Civ 568"
 date_decided: 2020-04-30
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["united-kingdom", "england", "wales", "court-of-appeal", "parental-alienation", "cult-context", "mother-targeted"]
+jurisdiction:
+  primary: England & Wales
+  binding_on: lower courts in England & Wales; persuasive across UK + Commonwealth
+  legal_basis: Children Act 1989 + appellate review
 citation_strength: landmark — first explicit Court of Appeal recognition of PA framework in English law
+last_reviewed: 2026-05-15
+location_tags: [united-kingdom, england, wales, court-of-appeal, parental-alienation, cult-context, mother-targeted]
 ---
 
 # Re S (Parental Alienation: Cult) — [2020] EWCA Civ 568

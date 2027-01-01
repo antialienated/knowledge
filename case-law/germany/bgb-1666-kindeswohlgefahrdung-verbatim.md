@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: BGB § 1666 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls (verbatim)
-status: in-force
-citation: Bürgerliches Gesetzbuch § 1666
+title: "BGB § 1666 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls (verbatim)"
 jurisdiction: germany
-last_amended: current (most recent significant amendment via Kinder- und Jugendhilfe-Weiterentwicklungsgesetz 2008 + later)
+type: statute
+citation: "Bürgerliches Gesetzbuch § 1666"
+date_in_force: "1900-01-01 (BGB enactment); current reform 2008 KiSchG"
+last_amended: "current (most recent significant amendment via Kinder- und Jugendhilfe-Weiterentwicklungsgesetz 2008 + later)"
+status: in-force
+authoritative_url: https://www.gesetze-im-internet.de/bgb/__1666.html
+tags:
+  - kindeswohlgefahrdung
+  - bgb-1666
+  - schutzmassnahmen
+  - familiengericht
+  - kindeswohl
 pa_relevance: high
-date_in_force: 1900-01-01 (BGB enactment); current reform 2008 KiSchG
-authoritative_url: "https://www.gesetze-im-internet.de/bgb/__1666.html"
 ---
 
 # BGB § 1666 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls (verbatim)

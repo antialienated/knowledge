@@ -1,12 +1,16 @@
 ---
-court: England and Wales Court of Appeal (Civil Division)
 case_name: "Re H-N and Others (children) (domestic abuse: finding of fact hearings)"
+court: England and Wales Court of Appeal (Civil Division)
+neutral_citation: "[2021] EWCA Civ 448"
 date_decided: 2021-03-30
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["united-kingdom", "england", "wales", "court-of-appeal", "ewca", "domestic-abuse", "pd-12j", "alienation-vs-abuse"]
-neutral_citation: [2021] EWCA Civ 448
+jurisdiction:
+  primary: England and Wales
+  binding_on: All English/Welsh family courts (subject to Supreme Court)
+  origin_country: United Kingdom
+  legal_basis: Children Act 1989 + Practice Direction 12J (domestic abuse)
 citation_strength: landmark — leading appellate authority on the intersection of domestic abuse + alienation allegations
+last_reviewed: 2026-05-15
+location_tags: [united-kingdom, england, wales, court-of-appeal, ewca, domestic-abuse, pd-12j, alienation-vs-abuse]
 ---
 
 # Re H-N and Others (children) — EWCA Civ 448 (2021)

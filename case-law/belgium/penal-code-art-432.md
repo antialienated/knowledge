@@ -1,11 +1,16 @@
 ---
-jurisdiction: 
 statute_name: Belgian Penal Code Article 432 — Non-représentation d'enfant
-date_in_force: 1867-06-08 (Code pénal); current text as amended
-last_reviewed: 2026-05-15
-location_tags: ["belgium", "brussels", "wallonia", "flanders", "penal-code", "non-representation", "criminal", "contact-obstruction", "parquet"]
-citation_strength: foundational — the Belgian criminal hammer for contact obstruction
 court_or_legislature: Belgian Federal Parliament
+date_in_force: 1867-06-08 (Code pénal); current text as amended
+jurisdiction:
+  primary: Belgium (federal)
+  binding_on: All Belgian residents and parties to Belgian custody orders
+  applies_to: Wallonia, Brussels-Capital Region, Flanders
+  legal_basis: Code pénal belge, Article 432
+  penalty: Up to 1 year imprisonment + fine (8–150€ × 8 décimes additionnels)
+citation_strength: foundational — the Belgian criminal hammer for contact obstruction
+last_reviewed: 2026-05-15
+location_tags: [belgium, brussels, wallonia, flanders, penal-code, non-representation, criminal, contact-obstruction, parquet]
 ---
 
 # Belgian Penal Code Art. 432 — Non-représentation d'enfant

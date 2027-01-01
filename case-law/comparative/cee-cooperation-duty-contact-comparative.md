@@ -1,13 +1,19 @@
 ---
-tags: 
-type: comparative
-title: CEE cooperation-duty + contact-framework comparative — PL, CZ, HU, RO, SI, HR
-status: in-force
-citation: "PL KRO art. 113 · CZ NOZ §§ 865+891+907 · HU Ptk §§ 4:167+4:178 · RO Codul civil arts. 397+401+487 · SI DZ arts. 141+143 · HR OZ arts. 95+117+121"
+title: "CEE cooperation-duty + contact-framework comparative — PL, CZ, HU, RO, SI, HR"
 jurisdiction: comparative
+type: comparative
+citation: "PL KRO art. 113 · CZ NOZ §§ 865+891+907 · HU Ptk §§ 4:167+4:178 · RO Codul civil arts. 397+401+487 · SI DZ arts. 141+143 · HR OZ arts. 95+117+121"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - cee-comparative
+  - cooperation-duty
+  - contact-framework
+  - kontakty
+  - styk
+  - kapcsolattartas
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # CEE cooperation-duty + contact-framework comparative — PL, CZ, HU, RO, SI, HR

@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Obiteljski zakon arts. 95 + 104 + 117 + 121 — Roditeljska skrb + susreti i druženje (verbatim)
-status: in-force
-citation: Obiteljski zakon (NN 103/15) arts. 95, 104, 117, 121
+title: "Obiteljski zakon arts. 95 + 104 + 117 + 121 — Roditeljska skrb + susreti i druženje (verbatim)"
 jurisdiction: croatia
-last_amended: current
+type: statute
+citation: "Obiteljski zakon (NN 103/15) arts. 95, 104, 117, 121"
+date_in_force: "2015-11-01; current consolidated"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.zakon.hr/z/88/Obiteljski-zakon
+tags:
+  - roditeljska-skrb
+  - susreti-i-druzenje
+  - obiteljski-zakon
+  - dobrobit-djeteta
+  - obiteljsko-pravo
 pa_relevance: high
-date_in_force: 2015-11-01; current consolidated
-authoritative_url: "https://www.zakon.hr/z/88/Obiteljski-zakon"
 ---
 
 # Obiteljski zakon arts. 95 + 104 + 117 + 121 — Roditeljska skrb + susreti i druženje (verbatim)

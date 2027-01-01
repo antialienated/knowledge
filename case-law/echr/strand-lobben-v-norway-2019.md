@@ -1,12 +1,16 @@
 ---
-court: European Court of Human Rights (Grand Chamber)
 case_name: Strand Lobben and Others v. Norway
-date_decided: 2019-09-10
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["europe", "norway", "echr", "strasbourg", "grand-chamber", "article-8", "reunification-duty", "child-protection"]
+court: European Court of Human Rights (Grand Chamber)
 application_no: 37283/13
+date_decided: 2019-09-10
+jurisdiction:
+  primary: ECHR (Strasbourg)
+  binding_on: 46 Council of Europe member states
+  origin_country: Norway
+  legal_basis: European Convention on Human Rights, Article 8
 citation_strength: landmark — Grand Chamber ruling on family-life severance + state duty to actively work toward reunification
+last_reviewed: 2026-05-15
+location_tags: [europe, norway, echr, strasbourg, grand-chamber, article-8, reunification-duty, child-protection]
 ---
 
 # Strand Lobben and Others v. Norway — ECHR Grand Chamber (2019), App. no. 37283/13

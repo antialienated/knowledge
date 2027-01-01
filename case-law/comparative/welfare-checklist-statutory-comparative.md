@@ -1,13 +1,18 @@
 ---
-tags: 
-type: comparative
-title: Welfare-checklist statutory comparative — AT, DE, FR, UK, IE
-status: in-force
-citation: AT ABGB § 138 · DE BGB § 1697a · FR Code civil art. 373-2-11 · UK Children Act 1989 s. 1(3) · IE Guardianship of Infants Act 1964 Part V
+title: "Welfare-checklist statutory comparative — AT, DE, FR, UK, IE"
 jurisdiction: comparative
+type: comparative
+citation: "AT ABGB § 138 · DE BGB § 1697a · FR Code civil art. 373-2-11 · UK Children Act 1989 s. 1(3) · IE Guardianship of Infants Act 1964 Part V"
+date_in_force: "current consolidated"
+status: in-force
+authoritative_url: https://www.antialienate.com/knowledge
+tags:
+  - welfare-checklist
+  - kindeswohl
+  - statutory-criteria
+  - comparative-doctrinal-layer
+  - pa-criteria
 pa_relevance: high
-date_in_force: current consolidated
-authoritative_url: "https://www.antialienate.com/knowledge"
 ---
 
 # Welfare-checklist statutory comparative — AT, DE, FR, UK, IE

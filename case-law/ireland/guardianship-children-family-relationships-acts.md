@@ -1,10 +1,14 @@
 ---
+statute_name: "Ireland — Guardianship of Infants Act 1964 + Children and Family Relationships Act 2015"
 court: Irish District Court (family) + Circuit Court + High Court of Ireland
-jurisdiction: 
-statute_name: Ireland — Guardianship of Infants Act 1964 + Children and Family Relationships Act 2015
-last_reviewed: 2026-05-17
-location_tags: ["ireland", "eu", "europe", "guardianship-infants-act", "children-family-relationships-act", "welfare-paramountcy", "hague-signatory"]
+jurisdiction:
+  primary: Ireland (national)
+  binding_on: All Irish family courts
+  origin_country: Ireland
+  legal_basis: Guardianship of Infants Act 1964 (as amended); Children and Family Relationships Act 2015; Hague Convention 1980 ratified 1991; Brussels IIb (until Brexit-era reset)
 citation_strength: foundational — primary Irish statutory framework for guardianship + access + welfare-paramountcy
+last_reviewed: 2026-05-17
+location_tags: [ireland, eu, europe, guardianship-infants-act, children-family-relationships-act, welfare-paramountcy, hague-signatory]
 ---
 
 # Ireland — Guardianship of Infants Act 1964 + Children and Family Relationships Act 2015

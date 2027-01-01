@@ -1,10 +1,14 @@
 ---
+statute_name: "Family Law Act 1975 (Cth), Section 60CC — Best Interests of the Child"
 court: Federal Circuit and Family Court of Australia (FCFCOA)
-jurisdiction: 
-statute_name: Family Law Act 1975 (Cth), Section 60CC — Best Interests of the Child
-last_reviewed: 2026-05-16
-location_tags: ["australia", "federal", "family-law-act", "s60cc", "best-interests", "fcfcoa", "post-2024-amendments"]
+jurisdiction:
+  primary: Australia (federal)
+  binding_on: All Australian family courts
+  origin_country: Australia
+  legal_basis: Family Law Act 1975 (Cth), as amended by Family Law Amendment Act 2023 (in force 6 May 2024)
 citation_strength: foundational — primary Australian statutory framework for best-interests analysis in PA cases
+last_reviewed: 2026-05-16
+location_tags: [australia, federal, family-law-act, s60cc, best-interests, fcfcoa, post-2024-amendments]
 ---
 
 # Family Law Act 1975 (Cth), Section 60CC — Best Interests Framework

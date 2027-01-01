@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
-title: Children Act 1989, s. 11O — Compensation for financial loss (verbatim)
-status: in-force
-citation: Children Act 1989, section 11O
+title: "Children Act 1989, s. 11O — Compensation for financial loss (verbatim)"
 jurisdiction: united-kingdom
-last_amended: current (Children and Families Act 2014 amendments to 'child arrangements order')
+type: statute
+citation: "Children Act 1989, section 11O"
+date_in_force: "2008-12-08 (CCA 2006 s. 5 insertion)"
+last_amended: "current (Children and Families Act 2014 amendments to 'child arrangements order')"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11O
+tags:
+  - compensation-order
+  - section-11O
+  - financial-loss
+  - childrens-act-1989
+  - contact-breach
 pa_relevance: high
-date_in_force: 2008-12-08 (CCA 2006 s. 5 insertion)
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/11O"
 ---
 
 # Children Act 1989, s. 11O — Compensation for financial loss (verbatim)

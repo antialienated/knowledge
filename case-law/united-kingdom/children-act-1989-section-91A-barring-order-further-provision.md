@@ -1,14 +1,19 @@
 ---
-tags: 
-type: statute
 title: "Children Act 1989, Section 91A — Section 91(14) Orders: Further Provision (2022 amendment)"
-status: in-force
-citation: Children Act 1989, c. 41, s. 91A
 jurisdiction: united-kingdom
-last_amended: current
+type: statute
+citation: "Children Act 1989, c. 41, s. 91A"
+date_in_force: "2022-02-28"
+last_amended: "current"
+status: in-force
+authoritative_url: https://www.legislation.gov.uk/ukpga/1989/41/section/91A
+tags:
+  - section-91A
+  - barring-order
+  - domestic-abuse-act-2021
+  - risk-of-harm
+  - material-change-of-circumstances
 pa_relevance: high
-date_in_force: 2022-02-28
-authoritative_url: "https://www.legislation.gov.uk/ukpga/1989/41/section/91A"
 ---
 
 # Children Act 1989, Section 91A — Section 91(14) Orders: Further Provision

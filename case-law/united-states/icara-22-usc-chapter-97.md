@@ -1,13 +1,17 @@
 ---
+statute_name: "ICARA — International Child Abduction Remedies Act, 22 U.S.C. §§ 9001-9011 (United States federal)"
 court: US District Courts (concurrent original jurisdiction) + US Courts of Appeals + State courts of concurrent jurisdiction + US Supreme Court
-fetched: 2026-06-13
-licence: Public domain — US federal statute (US Code, no copyright)
-source_url: "https://www.law.cornell.edu/uscode/text/22/chapter-97"
-jurisdiction: 
-statute_name: ICARA — International Child Abduction Remedies Act, 22 U.S.C. §§ 9001-9011 (United States federal)
-last_reviewed: 2026-06-13
-location_tags: ["united-states", "icara", "hague-convention-1980", "international-child-abduction", "22-usc-9001", "22-usc-9003", "federal-implementing-statute", "judicial-remedies", "burdens-of-proof", "article-13b", "full-faith-and-credit"]
+jurisdiction:
+  primary: United States (federal)
+  binding_on: All US federal and state courts hearing Hague Convention 1980 return petitions
+  origin_country: United States
+  legal_basis: International Child Abduction Remedies Act of 1988, Pub. L. 100-300, 102 Stat. 437 — codified at 22 U.S.C. Chapter 97 (§§ 9001-9011); implements the Hague Convention 1980 on the Civil Aspects of International Child Abduction
 citation_strength: foundational — the US federal implementing statute for the Hague Convention 1980; the operative cause-of-action statute in every US Hague return case
+last_reviewed: 2026-06-13
+location_tags: [united-states, icara, hague-convention-1980, international-child-abduction, 22-usc-9001, 22-usc-9003, federal-implementing-statute, judicial-remedies, burdens-of-proof, article-13b, full-faith-and-credit]
+source_url: https://www.law.cornell.edu/uscode/text/22/chapter-97
+licence: Public domain — US federal statute (US Code, no copyright)
+fetched: 2026-06-13
 ---
 
 # ICARA — International Child Abduction Remedies Act (22 U.S.C. §§ 9001-9011)

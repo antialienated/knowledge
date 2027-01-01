@@ -1,13 +1,17 @@
 ---
+case_name: Re C (Parental Alienation: Instruction of Expert)
 court: High Court of Justice, Family Division (England & Wales)
-judge: Mr Justice Williams
-citation: [2023] EWHC 345 (Fam)
-case_name: "Re C (Parental Alienation: Instruction of Expert)"
+citation: "[2023] EWHC 345 (Fam)"
 date_decided: 2023-02-16
-jurisdiction: 
-last_reviewed: 2026-05-15
-location_tags: ["united-kingdom", "england", "wales", "family-court", "parental-alienation", "expert-testimony", "cafcass", "unregulated-experts"]
+judge: Mr Justice Williams
+jurisdiction:
+  primary: England & Wales
+  binding_on: lower courts in England & Wales; persuasive elsewhere in UK + Commonwealth
+  origin_country: United Kingdom
+  legal_basis: Family Procedure Rules + Children Act 1989
 citation_strength: landmark — the current strongest authority on PA expert testimony in English law
+last_reviewed: 2026-05-15
+location_tags: [united-kingdom, england, wales, family-court, parental-alienation, expert-testimony, cafcass, unregulated-experts]
 ---
 
 # Re C (Parental Alienation: Instruction of Expert) — [2023] EWHC 345 (Fam)
