@@ -287,7 +287,7 @@ class TestLiveRepoCanonicalContract(unittest.TestCase):
         self.assertEqual(len(cl_index["jurisdictions"]), 81)
         self.assertEqual(m["counts"]["judicial_opinions_count"], cl_index["judicial_opinions_count"])
         self.assertEqual(m["counts"]["statutes_in_case_law"], cl_index["statutes_count"])
-        self.assertEqual(cl_index["judicial_opinions_count"], 47)
+        self.assertEqual(cl_index["judicial_opinions_count"], 79)
         self.assertEqual(cl_index["statutes_count"], 245)
         self.assertEqual(cl_index["comparative_count"], 20)
         self.assertEqual(cl_index["guidance_count"], 1)
