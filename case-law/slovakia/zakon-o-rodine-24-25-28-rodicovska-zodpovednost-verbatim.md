@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Zákon o rodine §§ 24 + 25 + 28 — Rodičovská zodpovednosť + styk + úprava (verbatim)"
 jurisdiction: slovakia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - rodinne-pravo
 pa_relevance: high
 ---
-
 # Zákon o rodine §§ 24 + 25 + 28 — Rodičovská zodpovednosť + styk + úprava (verbatim)
 
 **Jurisdiction:** Slovakia · **Citation:** *Zákon č. 36/2005 Z. z. o rodine* §§ 24, 25, 28 · **Authoritative source:** [slov-lex.sk — Zákon o rodine](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2005/36/)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Malta — Civil Code art. 143A — Shared parental authority (verbatim, Act XIV of 2020 reform)"
 jurisdiction: malta
 type: statute
@@ -15,7 +16,6 @@ tags:
   - 2020-reform
 pa_relevance: high
 ---
-
 # Malta — Civil Code art. 143A — Shared parental authority (verbatim, Act XIV of 2020 reform)
 
 **Jurisdiction:** Malta · **Citation:** *Civil Code* (Cap. 16) art. 143A (as introduced by Act XIV of 2020) · **Authoritative source:** [legislation.mt — Civil Code Cap. 16](https://legislation.mt/eli/cap/16/eng/pdf)

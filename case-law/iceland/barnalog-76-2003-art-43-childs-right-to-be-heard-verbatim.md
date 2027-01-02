@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Barnalög art. 43 — Child's right to be heard (verbatim)"
 jurisdiction: iceland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - age-maturity
 pa_relevance: medium
 ---
-
 # Barnalög art. 43 — Child's right to be heard (verbatim)
 
 **Jurisdiction:** Iceland · **Citation:** *Barnalög* nr. 76/2003, 43. gr. *(Réttur barns til að tjá sig um mál o.fl.)* · **Authoritative source:** [althingi.is](https://www.althingi.is/lagas/nuna/2003076.html)

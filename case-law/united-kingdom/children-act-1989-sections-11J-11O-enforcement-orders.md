@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 sections 11J & 11O — Enforcement orders + financial compensation for breach of child arrangements orders (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11J
 licence: Open Government Licence v3.0 (Crown copyright)
 fetched: 2026-06-13
 ---
-
 # Children Act 1989 ss.11J & 11O — Enforcement orders + financial compensation
 
 > **TL;DR.** Sections 11J and 11O are the **two principal enforcement provisions** for breach of a child arrangements order in England and Wales (added to the Children Act 1989 by the Children and Adoption Act 2006, in force 8 December 2008).
@@ -369,7 +369,6 @@ The framework operates as a tiered enforcement architecture: court-led activitie
 ## Related on antialienate.com
 
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Why Children Always Need Both Parents Alienation Is Abuse](https://www.antialienate.com/blog/why-children-always-need-both-parents-alienation-is-abuse)
 - [Why Children Say They Hate You The Psychology Of Alienation](https://www.antialienate.com/blog/why-children-say-they-hate-you-the-psychology-of-alienation)

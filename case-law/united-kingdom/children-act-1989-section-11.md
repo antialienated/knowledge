@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 section 11 — General principles and supplementary provisions (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/11
 licence: Open Government Licence v3.0 (Crown copyright)
 fetched: 2026-06-13
 ---
-
 # Children Act 1989 section 11 — General principles and supplementary provisions
 
 > **TL;DR.** Section 11 is the **timetabling + general-principles + interim-orders statute** for section 8 proceedings in England and Wales. **Subsection (1)** is the operationally critical **no-delay principle in action** — courts must "draw up a timetable with a view to determining the question without delay" and give directions to ensure adherence. **Subsection (3)** permits **interim section 8 orders** at any time during proceedings. **Subsections (5)-(6)** automatically discharge child arrangements orders where the parents resume cohabitation for more than six months. **Subsection (7)** is the procedural toolkit — section 8 orders may contain directions, conditions on named persons, time limits, and consequential provisions. PA-context cases routinely engage **s.11(1)** (timetabling to address sustained alienating conduct), **s.11(3)** (urgent interim CAOs), and **s.11(7)** (conditional CAOs imposing specific contact-facilitation requirements on the obstructing parent).

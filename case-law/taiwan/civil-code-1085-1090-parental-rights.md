@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Republic of China (Taiwan)
 binding_on: All Taiwan courts
 citation_strength: Foundational statute (Civil Code + Family Procedure Act 2012)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory (Taiwan's international status complicates membershi
 brussels_iib: N/A
 related_cases: Limited published English summaries; Taiwan Supreme Court family-law rulings
 ---
-
 # Taiwan Civil Code (1930) + Family Procedure Act (2012)
 
 ## TL;DR
@@ -351,7 +351,6 @@ Disclaimer: Educational summary, not legal advice. Taiwan family-law cases requi
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

@@ -269,6 +269,5 @@ PRs welcome for additional templates, adaptations to specific jurisdictions, and
 - [Co Parenting Communication Guide Bypass Gatekeeping](https://www.antialienate.com/blog/co-parenting-communication-guide-bypass-gatekeeping)
 - [Digital Gatekeeping Parental Alienation Tactics](https://www.antialienate.com/blog/digital-gatekeeping-parental-alienation-tactics)
 - [Guardian Ad Litem Interview Preparation Guide](https://www.antialienate.com/blog/guardian-ad-litem-interview-preparation-guide)
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 
 <!-- AA-CROSSLINK-END -->

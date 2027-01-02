@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "India — Family Law Framework + Non-Hague Status (Hindu Marriage Act + Guardians and Wards Act + Supreme Court jurisprudence)"
 court: Indian Family Courts + High Courts + Supreme Court of India
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Indian framework; critical context f
 last_reviewed: 2026-05-17
 location_tags: [india, asia, non-hague-signatory, hindu-marriage-act, guardians-wards-act, supreme-court-india, diaspora, cross-border-pa]
 ---
-
 # India — Family Law Framework + Non-Hague Status
 
 > **TL;DR.** India is a major jurisdiction (1.4B population, 30M+ NRI diaspora) with a **complex personal-law system** — different statutes apply based on religion (Hindu, Muslim, Christian, Parsi). The Guardians and Wards Act 1890 governs custody for all Indians. **Critical for cross-border PA cases: India is NOT a Hague Convention signatory** — making it one of the most challenging jurisdictions for international parental abduction cases. Indian Supreme Court has progressively developed PA-relevant doctrine.

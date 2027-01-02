@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Arab Republic of Egypt
 binding_on: All Egyptian courts (Personal Status Courts for Muslim parties; ecclesiastical for Christians)
 citation_strength: Foundational statute (Personal Status Law 25/1929 + 100/1985 + 2008 + 2025 reforms)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2005, in force 2008)
 brussels_iib: N/A
 related_cases: [Court of Cassation rulings; Constitutional Court Personal Status reforms]
 ---
-
 # Egypt Personal Status Law — Custody Framework
 
 ## TL;DR
@@ -359,7 +359,6 @@ Disclaimer: Educational summary, not legal advice. Egyptian family-law cases req
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Custody Evaluators What To Expect Prepare](https://www.antialienate.com/blog/custody-evaluators-what-to-expect-prepare)
 
 <!-- AA-CROSSLINK-END -->

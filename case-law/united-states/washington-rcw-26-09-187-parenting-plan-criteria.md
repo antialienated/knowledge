@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan (Washington State)"
 court: Washington Superior Courts (Family Division) + Court of Appeals of Washington + Washington Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.187
 licence: Public domain — Washington state statute
 fetched: 2026-06-13
 ---
-
 # Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan
 
 > **TL;DR.** RCW 26.09.187 is Washington's **primary parenting-plan statute**. It structures the court's analysis into three subsections: **(1) Dispute Resolution Process** — selecting which forum the family must use (with mandatory court-only action where "limiting factors" under RCW 26.09.191 / 26.09.192 are present, which include domestic violence, child abuse, and serious neglect); **(2) Allocation of Decision-making Authority** — choosing between mutual, sole, or party-agreed decision-making, again gated by limiting factors; and **(3) Residential Provisions** — the **7-factor residential-schedule test**, with the unusual structural rule that **"Factor (i) shall be given the greatest weight"** — that being "the relative strength, nature, and stability of the child's relationship with each parent." This greatest-weight statutory rule makes Washington one of the most explicit US state frameworks tying residential-schedule outcomes to the documented strength of the parent-child relationship — a structurally distinctive PA-relevant statutory anchor.
@@ -338,6 +338,5 @@ The combination of the **greatest-weight relationship-strength rule** + the **in
 - [Co Parenting Communication Guide Bypass Gatekeeping](https://www.antialienate.com/blog/co-parenting-communication-guide-bypass-gatekeeping)
 - [Co Parenting With An Alienator Survival Strategies](https://www.antialienate.com/blog/co-parenting-with-an-alienator-survival-strategies)
 - [Parallel Parenting High Conflict Survival Guide](https://www.antialienate.com/blog/parallel-parenting-high-conflict-survival-guide)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

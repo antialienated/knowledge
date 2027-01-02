@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Cengiz Kılıç v. Turkey
 court: European Court of Human Rights (Second Section)
 application_no: 16192/06
 date_decided: 2011-12-06
+decision_date: "2011-12-06"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: significant — Turkish-line authority on state enforcement d
 last_reviewed: 2026-05-16
 location_tags: [europe, turkey, echr, strasbourg, article-8, contact-enforcement, state-duty]
 ---
-
 # Cengiz Kılıç v. Turkey — ECHR (2011), App. no. 16192/06
 
 > **TL;DR.** ECHR ruling that Turkey violated Article 8 by failing to take adequate measures to enforce a father's contact rights with his son over multiple years. The Court re-affirmed the **positive obligation** doctrine: Article 8 requires not just non-interference, but **active state enforcement** of family-life rights. Particularly useful citation for non-Italian-line ECHR jurisprudence — extends the doctrine geographically.
@@ -326,7 +327,6 @@ Wiki entry, not legal advice.
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 

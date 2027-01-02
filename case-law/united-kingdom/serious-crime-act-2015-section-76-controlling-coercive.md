@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Serious Crime Act 2015, Section 76 — Controlling or Coercive Behaviour in an Intimate or Family Relationship"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - daa-2021-amendment
 pa_relevance: high
 ---
-
 # Serious Crime Act 2015, Section 76 — Controlling or Coercive Behaviour in an Intimate or Family Relationship
 
 **Jurisdiction:** England & Wales · **Citation:** Serious Crime Act 2015 (c. 9), section 76 · **Authoritative source:** [legislation.gov.uk — s.76](https://www.legislation.gov.uk/ukpga/2015/9/section/76)

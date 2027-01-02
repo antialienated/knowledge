@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Kenya
 binding_on: All Kenyan courts (national child welfare statute)
 citation_strength: Foundational statute (Children Act 2022, repealing 2001 Act)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2007)
 brussels_iib: N/A
 related_cases: [KMK v MN [2021] eKLR, In re ZN (Minor) [2019] eKLR]
 ---
-
 # Kenya Children Act 2022 — Parental Responsibility
 
 ## TL;DR
@@ -337,7 +337,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Kenyan fa
 ## Related on antialienate.com
 
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

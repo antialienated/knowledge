@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Republic of Turkey
 binding_on: All Turkish courts (national civil code)
 citation_strength: Foundational statute (Turk Medeni Kanunu 2001 + Turk Ceza Kanunu)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU, candidate-state status frozen)
 related_cases: [Yargitay 2. Hukuk Dairesi rulings; ECHR cases against Turkey on Art. 8 family life]
 ---
-
 # Turkey Turk Medeni Kanunu (2001) — Velayet
 
 ## TL;DR
@@ -354,7 +354,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Turkish f
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Código Civil art. 1906 — Exercício das responsabilidades parentais em caso de divórcio (verbatim, Lei 61/2008 + 65/2020)"
 jurisdiction: portugal
 type: statute
@@ -15,7 +16,6 @@ tags:
   - residencia-alternada
 pa_relevance: high
 ---
-
 # Código Civil art. 1906 — Exercício das responsabilidades parentais em caso de divórcio (verbatim, Lei 61/2008 + 65/2020)
 
 **Jurisdiction:** Portugal · **Citation:** *Código Civil* art. 1906 (Lei n.º 61/2008, alterado pela Lei n.º 65/2020) · **Authoritative source:** [diariodarepublica.pt — CC](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075-49356275)

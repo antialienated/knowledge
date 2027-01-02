@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Mexico — Federal Civil Code + state PA statutes (CDMX, Estado de México, Nuevo León)"
 jurisdiction: MX
 location_tags: [mexico, north-america, latin-america, civil-law, federal-and-state, hague-1980-signatory, pa-statutory-recognition-state-level]
@@ -9,7 +10,6 @@ hague_1996: signatory-2015
 pa_statutory_recognition: state-level
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Mexico operates 32 separate state civil codes plus the **Federal Civil Code**, with significant variation in family-law provisions. Multiple states have codified **alienación parental** statutes inspired by Brazil's Law 12.318/2010, including **Ciudad de México (Mexico City), Estado de México, Nuevo León, Aguascalientes, Coahuila, Veracruz, and Sonora**. Hague 1980 (1991) + Hague 1996 (2015). SCJN (Supreme Court) jurisprudence increasingly cites PA concepts; major diaspora destinations (US 38M+) create high-volume cross-border caseload.
@@ -358,7 +358,6 @@ Mexico operates 32 separate state civil codes plus the **Federal Civil Code**, w
 ## Related on antialienate.com
 
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)

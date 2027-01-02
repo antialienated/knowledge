@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "East Asian joint-custody reform comparative — JP, KR, TW, CN, HK"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - sole-custody-tradition
 pa_relevance: high
 ---
-
 # East Asian joint-custody reform comparative — JP, KR, TW, CN, HK
 
 **Jurisdiction:** Comparative · **Coverage:** Japan · South Korea · Taiwan · China · Hong Kong

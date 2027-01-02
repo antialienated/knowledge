@@ -2,7 +2,7 @@
   "schema": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
   "type": "case-study",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-01T18:02:55Z",
+  "generated": "2027-01-02T01:03:29Z",
   "cases": [
     {
       "path": "case-studies/abc-v-xyz-2023-scc-online-del-6099.json",
@@ -130,7 +130,7 @@
       "court": "Corte Suprema de Justicia de la Nación",
       "schema_version": "1.0",
       "references_count": 9,
-      "sources_count": 12
+      "sources_count": 14
     },
     {
       "path": "case-studies/ewm-v-vs-2024-kemc-82-kenya.json",
@@ -162,7 +162,7 @@
       "court": "Institutional advisory body (not a court) — Expertteam Ouderverstoting/Complexe Omgangsproblematiek, instelled door minister voor Rechtsbescherming (Sander Dekker, VVD); chair prof. dr. C. (Catrin) Finkenauer (Universiteit Utrecht)",
       "schema_version": "1.0",
       "references_count": 8,
-      "sources_count": 5
+      "sources_count": 7
     },
     {
       "path": "case-studies/green-and-green-2024-fedcfamc1f-896.json",
@@ -210,7 +210,7 @@
       "court": "Hoge Raad der Nederlanden (Strafkamer)",
       "schema_version": "1.0",
       "references_count": 7,
-      "sources_count": 13
+      "sources_count": 14
     },
     {
       "path": "case-studies/improta-v-italy-echr-66396-14-2017.json",
@@ -414,7 +414,7 @@
       "ecli": null,
       "neutral_citation": null,
       "jurisdiction_code": "MX",
-      "decision_date": "2017-10-26",
+      "decision_date": "2017-10-24",
       "court": "Suprema Corte de Justicia de la Nación, Tribunal Pleno (en banc)",
       "schema_version": "1.0",
       "references_count": 6,
@@ -546,7 +546,7 @@
       "court": "Oakland County Circuit Court (Family Division), Michigan",
       "schema_version": "1.0",
       "references_count": 6,
-      "sources_count": 24
+      "sources_count": 26
     },
     {
       "path": "case-studies/vivek-singh-v-romani-singh-2017-india.json",
@@ -562,7 +562,7 @@
       "court": "Supreme Court of India",
       "schema_version": "1.0",
       "references_count": 6,
-      "sources_count": 9
+      "sources_count": 10
     },
     {
       "path": "case-studies/williamson-v-williamson-2016-bcca-87.json",
@@ -574,11 +574,11 @@
       "ecli": null,
       "neutral_citation": "2016 BCCA 87",
       "jurisdiction_code": "CA",
-      "decision_date": "2016-03-01",
+      "decision_date": "2016-02-19",
       "court": "British Columbia Court of Appeal",
       "schema_version": "1.0",
       "references_count": 7,
-      "sources_count": 4
+      "sources_count": 5
     },
     {
       "path": "case-studies/zde-v-ce-2024-zasca-159-south-africa.json",
@@ -586,15 +586,15 @@
       "md_url": null,
       "html_url": "https://knowledge.antialienate.com/case-studies/zde-v-ce-2024-zasca-159-south-africa/",
       "slug": "zde-v-ce-2024-zasca-159-south-africa",
-      "caption": "ZDE v CE [2024] ZASCA 159",
+      "caption": "Z D E v C E (1011/2022) [2024] ZASCA 159",
       "ecli": null,
       "neutral_citation": "[2024] ZASCA 159",
       "jurisdiction_code": "ZA",
-      "decision_date": "2024-11-20",
+      "decision_date": "2024-11-18",
       "court": "Supreme Court of Appeal of South Africa",
       "schema_version": "1.0",
       "references_count": 9,
-      "sources_count": 5
+      "sources_count": 7
     }
   ]
 }

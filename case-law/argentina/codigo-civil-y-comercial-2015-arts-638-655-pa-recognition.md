@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Argentina — Código Civil y Comercial 2015 (arts. 638–655) + Buenos Aires Province PA draft"
 jurisdiction: AR
 location_tags: [argentina, south-america, civil-law, hague-1980-signatory, hague-1996-signatory, mercosur, brazilian-pa-influence]
@@ -8,7 +9,6 @@ hague_1980: signatory-1991
 hague_1996: signatory-2010
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Argentina's **Código Civil y Comercial de la Nación 2015** (CCyC, in force 1 Aug 2015) modernized family law nationally — arts. 638–655 govern *responsabilidad parental*, *cuidado personal*, *régimen comunicacional*. The CCyC strongly favors **shared custody** (*cuidado personal compartido*) and explicitly recognises *interferencias parentales* as detrimental to children. **Buenos Aires Province draft PA bill 2024** would establish explicit Brazilian-style PA statute. Hague 1980 (1991) + Hague 1996 (2011). Mercosur framework supplements bilateral relations.
@@ -348,7 +348,6 @@ Argentina's **Código Civil y Comercial de la Nación 2015** (CCyC, in force 1 A
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)

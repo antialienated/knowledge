@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Germany
 binding_on: All German courts (federal civil code)
 citation_strength: Foundational statute (Burgerliches Gesetzbuch)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [BGH XII ZB 565/15, BVerfG 1 BvR 16/13, Sahin v Germany ECHR, Sommerfeld v Germany ECHR]
 ---
-
 # Deutschland BGB §§ 1626-1697b — Elterliche Sorge
 
 ## TL;DR

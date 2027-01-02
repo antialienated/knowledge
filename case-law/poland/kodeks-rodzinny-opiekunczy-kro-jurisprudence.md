@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Poland
 binding_on: All Polish courts (national family code)
 citation_strength: Foundational statute (Kodeks Rodzinny i Opiekunczy 1964 + 2008 + 2015 reforms)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [SN III CZP 80/13, SN IV CSK 22/16, P. and S. v Poland HUDOC]
 ---
-
 # Polska Kodeks Rodzinny i Opiekunczy (KRO) — Wladza Rodzicielska
 
 ## TL;DR
@@ -330,7 +330,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Polish fa
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

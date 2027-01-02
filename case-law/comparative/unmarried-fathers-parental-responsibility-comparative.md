@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Unmarried fathers' acquisition of parental responsibility — cross-jurisdictional comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -14,7 +15,6 @@ tags:
   - comparative-law
 pa_relevance: high
 ---
-
 # Unmarried fathers' acquisition of parental responsibility — cross-jurisdictional comparative
 
 A comparative-law map of how the principal European and common-law jurisdictions handle **acquisition of parental responsibility (or its functional equivalent) by unmarried fathers**. This is doctrinally critical in PA litigation because:
@@ -187,6 +187,5 @@ The reform wave reshaped the German framework via the 2013 ZRBV. Other Council o
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

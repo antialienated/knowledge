@@ -1,11 +1,12 @@
 {
-  "manifest_version": "1.1",
+  "manifest_version": "1.2",
   "repository": "antialienated/knowledge",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T00:44:33Z",
+  "generated": "2027-01-02T01:03:29Z",
   "schemas": {
     "practitioner": "https://knowledge.antialienate.com/schemas/practitioner.schema.json",
     "case-study": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
+    "statute": "https://knowledge.antialienate.com/schemas/statute.schema.json",
     "jurisdiction": "https://knowledge.antialienate.com/schemas/jurisdiction.schema.json"
   },
   "exclusions": {
@@ -23,15 +24,15 @@
     "jurisdiction": "<filename stem under jurisdictions/>  e.g. germany",
     "evidence": "<filename stem under evidence/>  e.g. alienating-tactics-as-child-abuse",
     "playbook": "<filename stem under playbooks/>  e.g. reunification-two-parents-playbook",
-    "statute": "<filename stem under statutes/>  e.g. brussels-iib-2019-1111",
+    "statute": "<filename stem under statutes/> or <jurisdiction>/<slug> (entry_type: statute)  e.g. brussels-iib-2019-1111",
     "clinical": "<filename stem under clinical/>  e.g. baker-eight-behavioral-manifestations-assessment-tool",
     "template": "<filename stem under templates/>  e.g. astreintes-application",
-    "case-law": "<jurisdiction>/<slug> under case-law/  e.g. united-states/troxel-v-granville-2000"
+    "case-law": "<jurisdiction>/<slug> under case-law/ (tagged with entry_type: statute | judicial_opinion | comparative | guidance)  e.g. united-states/troxel-v-granville-2000"
   },
   "cross_link_format": "<type>:<id>  e.g. case-study:bverfg-1-bvr-1076-23-germany-2023",
   "consumption": {
-    "rag": "Prefer JSON over MD. Use entry.id / case-study.slug as stable vector-ID prefix.",
-    "discovery": "Walk this manifest; per-type index.json files give compact listings.",
+    "rag": "Prefer JSON over MD. Use entry.id / case-study.slug as stable vector-ID prefix. Filter case-law/ entries by entry_type (judicial_opinion vs statute vs comparative vs guidance).",
+    "discovery": "Walk this manifest; per-type index.json files (including statutes/index.json and case-law/index.json) give compact listings.",
     "updates": "Re-fetch manifest.json + per-type index.json from knowledge.antialienate.com; re-ingest entries whose JSON changed.",
     "anonymisation": "Children + family parties are anonymised per the deciding court's convention. Do not attempt de-anonymisation.",
     "license": "CC BY 4.0 — attribute to AntiAlienate Knowledge with link."
@@ -41,7 +42,13 @@
     "practitioners_lawyers": 10,
     "case_studies": 37,
     "case_law": 295,
-    "jurisdictions": 359,
+    "judicial_opinions_count": 29,
+    "statutes_count": 250,
+    "statutes_top_level": 5,
+    "statutes_in_case_law": 245,
+    "comparative_count": 20,
+    "guidance_count": 1,
+    "jurisdictions": 334,
     "evidence_pages": 29,
     "playbooks": 20,
     "statutes": 5,
@@ -52,7 +59,8 @@
     "practitioners_therapists": "https://knowledge.antialienate.com/practitioners/therapists/index.json",
     "practitioners_lawyers": "https://knowledge.antialienate.com/practitioners/lawyers/index.json",
     "case_studies": "https://knowledge.antialienate.com/case-studies/index.json",
-    "case_law": "https://knowledge.antialienate.com/case-law/index.json"
+    "case_law": "https://knowledge.antialienate.com/case-law/index.json",
+    "statutes": "https://knowledge.antialienate.com/statutes/index.json"
   },
   "jurisdictions": [
     {
@@ -70,10 +78,6 @@
     {
       "id": "african-court",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/african-court/"
-    },
-    {
-      "id": "aksai-chin",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/aksai-chin/"
     },
     {
       "id": "aland-islands",
@@ -108,10 +112,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/anguilla/"
     },
     {
-      "id": "antarctica",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/antarctica/"
-    },
-    {
       "id": "antigua-and-barbuda",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/antigua-and-barbuda/"
     },
@@ -122,10 +122,6 @@
     {
       "id": "argentina",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/argentina/"
-    },
-    {
-      "id": "argentine-antarctica",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/argentine-antarctica/"
     },
     {
       "id": "armenia",
@@ -140,10 +136,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/arunachal-pradesh/"
     },
     {
-      "id": "ascension-island",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/ascension-island/"
-    },
-    {
       "id": "asia",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/asia/"
     },
@@ -154,10 +146,6 @@
     {
       "id": "australia",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/australia/"
-    },
-    {
-      "id": "australian-antarctic-territory",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/australian-antarctic-territory/"
     },
     {
       "id": "austria",
@@ -240,20 +228,8 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/botswana/"
     },
     {
-      "id": "bouvet-island",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/bouvet-island/"
-    },
-    {
       "id": "brazil",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/brazil/"
-    },
-    {
-      "id": "british-antarctic-territory",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/british-antarctic-territory/"
-    },
-    {
-      "id": "british-indian-ocean-territory",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/british-indian-ocean-territory/"
     },
     {
       "id": "british-virgin-islands",
@@ -322,10 +298,6 @@
     {
       "id": "chile",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/chile/"
-    },
-    {
-      "id": "chilean-antarctic-territory",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/chilean-antarctic-territory/"
     },
     {
       "id": "china",
@@ -484,10 +456,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/french-polynesia/"
     },
     {
-      "id": "french-southern-and-antarctic-lands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/french-southern-and-antarctic-lands/"
-    },
-    {
       "id": "friuli-venezia-giulia",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/friuli-venezia-giulia/"
     },
@@ -570,14 +538,6 @@
     {
       "id": "haiti",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/haiti/"
-    },
-    {
-      "id": "hans-island",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/hans-island/"
-    },
-    {
-      "id": "heard-island-and-mcdonald-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/heard-island-and-mcdonald-islands/"
     },
     {
       "id": "holy-see",
@@ -708,10 +668,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/lesotho/"
     },
     {
-      "id": "liancourt-rocks",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/liancourt-rocks/"
-    },
-    {
       "id": "liberia",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/liberia/"
     },
@@ -826,10 +782,6 @@
     {
       "id": "morocco",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/morocco/"
-    },
-    {
-      "id": "mount-athos",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/mount-athos/"
     },
     {
       "id": "mozambique",
@@ -956,20 +908,12 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/papua-new-guinea/"
     },
     {
-      "id": "paracel-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/paracel-islands/"
-    },
-    {
       "id": "paraguay",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/paraguay/"
     },
     {
       "id": "peru",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/peru/"
-    },
-    {
-      "id": "peter-i-island",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/peter-i-island/"
     },
     {
       "id": "philippines",
@@ -988,10 +932,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/portugal/"
     },
     {
-      "id": "pratas-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/pratas-islands/"
-    },
-    {
       "id": "puerto-rico",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/puerto-rico/"
     },
@@ -1002,10 +942,6 @@
     {
       "id": "quebec",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/quebec/"
-    },
-    {
-      "id": "queen-maud-land",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/queen-maud-land/"
     },
     {
       "id": "rapa-nui",
@@ -1022,10 +958,6 @@
     {
       "id": "romania",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/romania/"
-    },
-    {
-      "id": "ross-dependency",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/ross-dependency/"
     },
     {
       "id": "russia",
@@ -1092,24 +1024,12 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/saudi-arabia/"
     },
     {
-      "id": "scarborough-shoal",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/scarborough-shoal/"
-    },
-    {
       "id": "scotland",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/scotland/"
     },
     {
-      "id": "sealand",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/sealand/"
-    },
-    {
       "id": "senegal",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/senegal/"
-    },
-    {
-      "id": "senkaku-diaoyu-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/senkaku-diaoyu-islands/"
     },
     {
       "id": "serbia",
@@ -1164,10 +1084,6 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/south-africa/"
     },
     {
-      "id": "south-georgia-and-south-sandwich-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/south-georgia-and-south-sandwich-islands/"
-    },
-    {
       "id": "south-korea",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/south-korea/"
     },
@@ -1184,16 +1100,8 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/south-tyrol/"
     },
     {
-      "id": "sovereign-order-of-malta",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/sovereign-order-of-malta/"
-    },
-    {
       "id": "spain",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/spain/"
-    },
-    {
-      "id": "spratly-islands",
-      "html_url": "https://knowledge.antialienate.com/jurisdictions/spratly-islands/"
     },
     {
       "id": "sri-lanka",

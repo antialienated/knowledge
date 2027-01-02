@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Latin American PA-recognition comparative — BR, MX, AR, CO, CL"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - comparative-doctrinal-layer
 pa_relevance: high
 ---
-
 # Latin American PA-recognition comparative — BR, MX, AR, CO, CL
 
 **Jurisdiction:** Comparative · **Coverage:** Brazil · Mexico · Argentina · Colombia · Chile
@@ -215,7 +215,6 @@ The Colombian ICBF + Defensoría de Familia integration is doctrinally distincti
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)
 
 <!-- AA-CROSSLINK-END -->

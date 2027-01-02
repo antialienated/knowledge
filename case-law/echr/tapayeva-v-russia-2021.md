@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 type: case-law
 court: European Court of Human Rights (Third Section)
 case_name: "Tapayeva and Others v. Russia"
@@ -16,7 +17,6 @@ last_reviewed: "2027-01-01"
 location_tags: ["europe", "russia", "echr", "strasbourg", "article-8", "article-14", "extended-family-obstruction", "gender-discrimination"]
 citation_strength: "landmark — ECHR violation of both Article 8 and Article 14+8 where authorities failed to enforce widow's custody against paternal grandfather invoking customary patrilineal practices"
 ---
-
 # Tapayeva and Others v. Russia — ECHR (2021), App. no. 24757/18
 
 > **TL;DR.** Unanimous Third Section judgment of **23 November 2021** (final **23 February 2022**) holding that Russia violated **Article 8** (in respect of all five applicants: the mother and her four daughters) and **Article 14 taken in conjunction with Article 8** (sex-based discrimination against the mother). Following the father's death in 2015, the paternal grandfather (`B.A.`) kidnapped the four daughters and refused to comply with domestic judgments (including a Supreme Court residence determination) awarding custody to the mother—invoking customary patrilineal authority as "family elder." Authorities not only failed to enforce the custody orders promptly, but later retrospectively legalized the grandfather's unlawful retention.

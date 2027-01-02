@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "ECHR Article 8 — Right to respect for private and family life (European Convention on Human Rights)"
 court: European Court of Human Rights (Strasbourg) + all national courts of 46 Council of Europe member states
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1998/42/schedule/1
 licence: Public (international treaty text; UK Schedule 1 incorporation under Open Government Licence v3.0)
 fetched: 2026-06-13
 ---
-
 # ECHR Article 8 — Right to respect for private and family life
 
 > **TL;DR.** Article 8 of the European Convention on Human Rights is the **foundational human-rights anchor for European family-court jurisprudence**. **Subsection (1)** confers a positive right: "Everyone has the right to respect for his private and family life, his home and his correspondence." **Subsection (2)** sets the necessary-in-a-democratic-society interference framework — any State interference must be (i) in accordance with law, (ii) pursuing a legitimate aim listed in (2), and (iii) necessary and proportionate. Strasbourg has developed an extensive **positive-obligations doctrine** under Article 8 requiring States to take active steps to facilitate parent-child contact and reunification, particularly where one parent obstructs the other parent's relationship with the child. The leading Strasbourg authorities (*Hoppe v Germany*, *Sahin v Germany*, *Strand Lobben v Norway*, *Iosub Caras v Romania*, *Ignaccolo-Zenide v Romania*, *Improta v Italy*, *Bondavalli v Italy*) form a sustained positive-obligations line directly applicable to PA-pattern contact-obstruction litigation.
@@ -314,7 +314,6 @@ Strasbourg has repeatedly held States in violation where domestic courts failed 
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 

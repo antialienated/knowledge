@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Mexico — Código Civil Federal + Convención sobre Sustracción Internacional (Hague signatory)"
 court: Juzgados de lo Familiar + Tribunales Superiores de Justicia + Suprema Corte de Justicia de la Nación (SCJN)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Mexican framework + critical context
 last_reviewed: 2026-05-17
 location_tags: [mexico, latin-america, north-america, codigo-civil, hague-signatory, lgdnna, us-mexico-border, diaspora]
 ---
-
 # Mexico — Código Civil + Hague Convention Framework
 
 > **TL;DR.** Mexico is a Hague Convention signatory (since 1991) with a **31-state + federal** family-law system. The 2014 General Law on the Rights of Girls, Boys and Adolescents (LGDNNA) modernized children's-rights protection. Critical context for **US-Mexico cross-border PA cases**: ~37M Mexican-Americans + significant US-Mexico custody-dispute traffic. Mexico's Hague Central Authority is responsive but processing times have historically been slow.
@@ -380,6 +380,5 @@ Wiki entry, not legal advice. Mexican family-law + US-Mexico cross-border matter
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 
 <!-- AA-CROSSLINK-END -->

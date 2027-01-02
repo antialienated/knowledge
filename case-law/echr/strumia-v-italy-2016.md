@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Strumia v. Italy
 court: European Court of Human Rights (First Section)
 application_no: 53377/13
 date_decided: 2016-06-23
+decision_date: "2016-06-23"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: landmark — established the "exceptional diligence" standard
 last_reviewed: 2026-05-16
 location_tags: [europe, italy, echr, strasbourg, article-8, exceptional-diligence, italian-line, enforcement]
 ---
-
 # Strumia v. Italy — ECHR (2016), App. no. 53377/13
 
 > **TL;DR.** ECHR ruling establishing that state authorities must exercise **exceptional diligence** when enforcing contact orders in cases involving alienating parental behavior. Italy was held responsible for failing to deploy the full range of available enforcement measures despite documented obstruction. This case sits between Bondavalli (2015) and Improta (2017) in the Italian-line doctrinal arc — and is the key authority for **"the State must do more than the minimum"** arguments.
@@ -355,8 +356,6 @@ Wiki entry, not legal advice.
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Parental Alienation Laws By Country](https://www.antialienate.com/blog/parental-alienation-laws-by-country)
 

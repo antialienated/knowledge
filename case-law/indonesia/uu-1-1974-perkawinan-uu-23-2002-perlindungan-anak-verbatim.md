@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: indonesia
 slug: uu-1-1974-perkawinan-uu-23-2002-perlindungan-anak-verbatim
 title: "Indonesia UU 1/1974 Perkawinan arts. 41 · 45 · 47 · 49 and UU 23/2002 Perlindungan Anak arts. 14 · 26 (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 1975-10-01
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, marriage-law, child-protection, kekuasaan-orangtua, hadhanah, dual-track, non-hague, southeast-asia]
 ---
-
 # Indonesia UU 1/1974 Perkawinan and UU 23/2002 Perlindungan Anak (Verbatim)
 
 ## TL;DR

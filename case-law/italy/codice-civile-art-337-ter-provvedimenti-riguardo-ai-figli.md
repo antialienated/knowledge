@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 337-ter — Provvedimenti riguardo ai figli (Italy — joint-custody-default + bigenitoriality provision)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/
 licence: Public domain — Italian state statute (verbatim text from open repository)
 fetched: 2026-06-13
 ---
-
 # Codice Civile art. 337-ter — Provvedimenti riguardo ai figli
 
 > **TL;DR.** Italian Codice Civile article 337-ter is the **canonical Italian bigenitoriality + joint-custody-default statute**. The first paragraph codifies the child's **right to maintain a balanced and continuous relationship with each parent** (rapporto equilibrato e continuativo con ciascuno dei genitori). The second paragraph mandates that the court **prioritise the possibility of joint custody to both parents** (affido condiviso) — exclusive custody is the residual exception. The third paragraph allocates **joint responsabilità genitoriale** to both parents with common-accord decision-making on major matters and judicial recourse on disagreement; importantly, it includes the explicit enforcement signal that "**if a parent fails to comply with the conditions set, the court shall evaluate that conduct also for the purpose of modifying the custody arrangements**" (qualora il genitore non si attenga alle condizioni dettate, il giudice valuterà detto comportamento anche al fine della modifica delle modalità di affidamento). The fourth and fifth paragraphs cover proportional maintenance, and the sixth provides for tax-police investigation of undocumented income claims. The current text reflects the **2022 Riforma Cartabia** (D.Lgs. 149/2022, in force 28 February 2023), with the predecessor text traceable to the **Law 54/2006 affido condiviso reform** via subsequent D.Lgs. 154/2013 consolidation.
@@ -323,7 +323,5 @@ Italy's history with the ECtHR on Article 8 positive-obligations cases — the *
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [Narcissistic Personality Disorder Parental Alienation Connection](https://www.antialienate.com/blog/narcissistic-personality-disorder-parental-alienation-connection)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

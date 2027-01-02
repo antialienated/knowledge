@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "ABGB §§ 159 + 187 — Wohlverhaltensgebot + Recht auf persönliche Kontakte (verbatim)"
 jurisdiction: austria
 type: statute
@@ -15,7 +16,6 @@ tags:
   - anti-pa-statute
 pa_relevance: high
 ---
-
 # ABGB §§ 159 + 187 — Wohlverhaltensgebot + Recht auf persönliche Kontakte (verbatim)
 
 **Jurisdiction:** Austria · **Citation:** Allgemeines Bürgerliches Gesetzbuch §§ 159 + 187 · **Authoritative source:** [ris.bka.gv.at](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=159)

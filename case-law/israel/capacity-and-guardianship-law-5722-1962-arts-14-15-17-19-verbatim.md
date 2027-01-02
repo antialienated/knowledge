@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Israel — Capacity and Guardianship Law 5722-1962 arts. 14 + 15 + 17 + 19 (verbatim)"
 jurisdiction: israel
 type: statute
@@ -15,7 +16,6 @@ tags:
   - tender-years-presumption
 pa_relevance: high
 ---
-
 # Israel — Capacity and Guardianship Law 5722-1962 arts. 14 + 15 + 17 + 19 (verbatim)
 
 **Jurisdiction:** Israel · **Citation:** *Capacity and Guardianship Law, 5722-1962* (חוק הכשרות המשפטית והאפוטרופסות) arts. 14, 15, 17, 19 · **Authoritative source:** [nevo.co.il — Capacity and Guardianship Law](https://www.nevo.co.il/law_html/Law01/044_001.htm)

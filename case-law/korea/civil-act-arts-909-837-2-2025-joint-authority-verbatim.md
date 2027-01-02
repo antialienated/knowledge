@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "민법 (Civil Act) arts. 909 + 909-2 + 837 + 837-2 — Joint parental authority + custody + visitation (verbatim, post-2025 reform)"
 jurisdiction: korea
 type: statute
@@ -15,7 +16,6 @@ tags:
   - 2025-reform
 pa_relevance: high
 ---
-
 # 민법 (Civil Act) arts. 909 + 909-2 + 837 + 837-2 — Joint parental authority + custody + visitation (verbatim, post-2025 reform)
 
 **Jurisdiction:** South Korea · **Citation:** *민법* (Minbeop — Civil Act) arts. 909, 909-2, 837, 837-2 (as amended by Act No. 19945 of 2024, effective 2026-01-01) · **Authoritative source:** [elaw.klri.re.kr — Civil Act](https://elaw.klri.re.kr/eng_service/lawView.do?hseq=61291)

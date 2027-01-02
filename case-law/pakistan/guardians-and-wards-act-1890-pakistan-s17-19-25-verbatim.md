@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Pakistan — Guardians and Wards Act 1890 ss. 17 + 19 + 25 (verbatim)"
 jurisdiction: pakistan
 type: statute
@@ -15,7 +16,6 @@ tags:
   - shariat
 pa_relevance: high
 ---
-
 # Pakistan — Guardians and Wards Act 1890 ss. 17 + 19 + 25 (verbatim)
 
 **Jurisdiction:** Pakistan · **Citation:** *Guardians and Wards Act 1890* (Act VIII of 1890) as in force in Pakistan, ss. 17, 19, 25; *Family Courts Act 1964*; *Muslim Family Laws Ordinance 1961* · **Authoritative source:** [pakistancode.gov.pk — Guardians and Wards Act](https://www.pakistancode.gov.pk/)

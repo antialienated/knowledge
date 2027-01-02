@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Bondavalli v. Italy
 court: European Court of Human Rights (Second Section)
 application_no: 35532/12
 date_decided: 2015-11-17
+decision_date: "2015-11-17"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -13,7 +15,6 @@ citation_strength: landmark — the foundational PA-enforcement case in Europe
 last_reviewed: 2026-05-15
 location_tags: [europe, italy, echr, strasbourg, article-8, enforcement, family-life, contact-rights]
 ---
-
 # Bondavalli v. Italy — ECHR (2015), App. no. 35532/12
 
 > **TL;DR.** The foundational ECHR case on parental alienation enforcement. The European Court of Human Rights held that Italian authorities' years-long failure to enforce a father's contact rights against an obstructing mother violated Article 8 of the European Convention on Human Rights. The positive obligation under Art. 8 includes *taking adequate enforcement measures* — not merely issuing paper orders. This jurisprudence is binding on all 46 Council of Europe member states.
@@ -338,8 +339,6 @@ This is a wiki entry, not legal advice. Verify the official HUDOC text before ci
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Iceland
 binding_on: All Icelandic courts
 citation_strength: Foundational statute (Barnalog 76/2003)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: Non-EU; EEA via Lugano-equivalent framework
 related_cases: [Hrd. 449/2018, Lrd. 312/2021]
 ---
-
 # Island Barnalog 76/2003 — Foraldraabyrgo
 
 ## TL;DR
@@ -330,7 +330,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Icelandic
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)

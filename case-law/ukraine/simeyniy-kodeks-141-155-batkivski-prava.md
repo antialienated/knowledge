@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Ukraine
 binding_on: All Ukrainian courts (national family code)
 citation_strength: Foundational statute (Simeyniy Kodeks 2002)
@@ -10,7 +11,6 @@ hague_1980: Signatory (continuing application despite displacement)
 brussels_iib: Non-EU (candidate state since 2022)
 related_cases: [VS Postanova 580/2020, Hunt v Ukraine HUDOC, Mansur Yalcin v Turkey (cited)]
 ---
-
 # Ukraina Simeyniy Kodeks — Batkivski Prava
 
 ## TL;DR
@@ -354,7 +354,6 @@ Disclaimer: Educational summary, not legal advice. The wartime context creates e
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

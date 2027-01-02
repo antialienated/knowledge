@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Austria
 binding_on: All Austrian courts
 citation_strength: Foundational statute
@@ -9,7 +10,6 @@ echr_anchor: Article 8 ECHR
 hague_1980: Signatory
 brussels_iib: Yes
 ---
-
 # Austria ABGB — KindNamRAG 2013
 
 ## TL;DR

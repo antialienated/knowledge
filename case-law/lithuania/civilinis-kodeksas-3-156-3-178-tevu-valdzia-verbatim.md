@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: lithuania
 slug: civilinis-kodeksas-3-156-3-178-tevu-valdzia-verbatim
 title: "Lithuania Civilinis Kodeksas Book Three §§ 3.156 · 3.159 · 3.165 · 3.168 · 3.170 · 3.175 · 3.176 — Parental Rights and Contact (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 2001-07-01
 last_reviewed: 2026-06-21
 tags: [statute, verbatim, civil-code, parental-rights, joint-exercise, contact, anti-obstruction, baltic]
 ---
-
 # Lithuania Civilinis Kodeksas Book Three (Family Law) — Parental Rights and Contact (Verbatim)
 
 ## TL;DR

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1697a — Kindeswohlprinzip (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - kontinuitatsprinzip
 pa_relevance: high
 ---
-
 # BGB § 1697a — Kindeswohlprinzip (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1697a · **Authoritative source:** [gesetze-im-internet.de — § 1697a BGB](https://www.gesetze-im-internet.de/bgb/__1697a.html)

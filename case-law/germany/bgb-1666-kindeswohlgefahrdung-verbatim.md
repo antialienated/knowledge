@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1666 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - kindeswohl
 pa_relevance: high
 ---
-
 # BGB § 1666 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1666 · **Authoritative source:** [gesetze-im-internet.de — § 1666 BGB](https://www.gesetze-im-internet.de/bgb/__1666.html)

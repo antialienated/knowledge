@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: Belgian Penal Code Article 432 — Non-représentation d'enfant
 court_or_legislature: Belgian Federal Parliament
 date_in_force: 1867-06-08 (Code pénal); current text as amended
@@ -12,7 +13,6 @@ citation_strength: foundational — the Belgian criminal hammer for contact obst
 last_reviewed: 2026-05-15
 location_tags: [belgium, brussels, wallonia, flanders, penal-code, non-representation, criminal, contact-obstruction, parquet]
 ---
-
 # Belgian Penal Code Art. 432 — Non-représentation d'enfant
 
 > **TL;DR.** Withholding a child from court-ordered contact is a **crime** in Belgium under Penal Code Article 432 — *non-représentation d'enfant.* Punishable by up to **1 year imprisonment** plus fine. Most targeted parents have never been told. The PV (procès-verbal) is filed at any commissariat; the parquet decides whether to prosecute. Most first-time PVs are *classés sans suite*, but each builds the pattern. The third one rarely gets ignored.

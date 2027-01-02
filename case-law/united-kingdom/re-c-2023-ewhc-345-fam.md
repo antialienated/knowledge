@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Re C (Parental Alienation: Instruction of Expert)
 court: High Court of Justice, Family Division (England & Wales)
 citation: "[2023] EWHC 345 (Fam)"
 date_decided: 2023-02-16
+decision_date: "2023-02-16"
 judge: Mr Justice Williams
 jurisdiction:
   primary: England & Wales
@@ -13,7 +15,6 @@ citation_strength: landmark — the current strongest authority on PA expert tes
 last_reviewed: 2026-05-15
 location_tags: [united-kingdom, england, wales, family-court, parental-alienation, expert-testimony, cafcass, unregulated-experts]
 ---
-
 # Re C (Parental Alienation: Instruction of Expert) — [2023] EWHC 345 (Fam)
 
 > **TL;DR.** The current strongest authority on parental-alienation expert testimony in English law. Mr Justice Williams set out the framework for instructing experts in PA cases — and addressed the use of "unregulated experts," correcting practices that had crept in during the post-*Re S* (2020) period. Required reading for any UK family-law proceeding involving alienation.
@@ -332,7 +333,6 @@ Wiki entry, not legal advice. Consult an English family-law solicitor before rel
 
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Parental Alienation Laws By Country](https://www.antialienate.com/blog/parental-alienation-laws-by-country)
 

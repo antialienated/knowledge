@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Barnelova § 48 — Det viktigaste omsynet til barnets beste (verbatim)"
 jurisdiction: norway
 type: statute
@@ -15,7 +16,6 @@ tags:
   - paramountcy
 pa_relevance: high
 ---
-
 # Barnelova § 48 — Det viktigaste omsynet til barnets beste (verbatim)
 
 **Jurisdiction:** Norway · **Citation:** *Lov om barn og foreldre* (barnelova) 8 april 1981 nr 7, § 48 · **Authoritative source:** [lovdata.no — barnelova § 48](https://lovdata.no/dokument/NL/lov/1981-04-08-7/§48)

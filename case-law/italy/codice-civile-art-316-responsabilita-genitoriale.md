@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 316 — Responsabilità genitoriale (Italy — general parental-responsibility statute)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/a
 licence: Public domain — Italian state statute
 fetched: 2026-06-13
 ---
-
 # Codice Civile art. 316 — Responsabilità genitoriale
 
 > **TL;DR.** Italian Codice Civile article 316 is the **foundational responsabilità genitoriale statute** — the general rule applicable to both married and unmarried parents (regardless of whether the parents have separated). **First paragraph**: both parents hold parental responsibility, exercised by common accord, taking into account the child's capacities, natural inclinations and aspirations; the parents agree the child's habitual residence and choices about education. **Second paragraph**: in case of conflict on particularly important matters (including habitual residence and choice of school), each parent may apply to the court without formalities, indicating proposed solutions. **Third paragraph**: the court, having heard the parents and arranged the hearing of the child (mandatory for children aged 12+, optional for younger children capable of discernment), attempts to reach an agreed solution; failing that, adopts the solution best serving the child's interest. **Fourth paragraph**: applies to unmarried parents — the parent who has acknowledged the child exercises parental responsibility; if both acknowledge, both exercise jointly. **Fifth paragraph**: the parent not exercising parental responsibility nevertheless retains oversight ("vigila") over the child's education, instruction and conditions of life.
@@ -306,7 +306,6 @@ Article 316 operates upstream of article 337-ter (which applies in the separatio
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Parental Alienation Laws By Country](https://www.antialienate.com/blog/parental-alienation-laws-by-country)
 

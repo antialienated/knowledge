@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Comparative-doctrinal layer — index and navigation"
 jurisdiction: comparative
 type: comparative-doctrinal-index
@@ -13,7 +14,6 @@ tags:
   - navigation
 pa_relevance: high
 ---
-
 # Comparative-doctrinal layer — index and navigation
 
 The `comparative/` pseudo-jurisdiction in this corpus contains a nine-entry **comparative-doctrinal layer** that maps cross-jurisdictional doctrinal questions in parental alienation litigation. Each entry aggregates the primary-source coverage in the per-jurisdiction entries into a structured cross-jurisdictional analysis.
@@ -215,7 +215,6 @@ The comparative-doctrinal layer is constructed by the AntiAlienate knowledge eng
 
 - [What Childrens Therapists Must Provide Both Parents](https://www.antialienate.com/blog/what-childrens-therapists-must-provide-both-parents)
 - [Why Children Always Need Both Parents Alienation Is Abuse](https://www.antialienate.com/blog/why-children-always-need-both-parents-alienation-is-abuse)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Self Care For Targeted Parents Beyond Surviving](https://www.antialienate.com/blog/self-care-for-targeted-parents-beyond-surviving)
 

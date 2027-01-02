@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Obiteljski zakon arts. 95 + 104 + 117 + 121 — Roditeljska skrb + susreti i druženje (verbatim)"
 jurisdiction: croatia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - obiteljsko-pravo
 pa_relevance: high
 ---
-
 # Obiteljski zakon arts. 95 + 104 + 117 + 121 — Roditeljska skrb + susreti i druženje (verbatim)
 
 **Jurisdiction:** Croatia · **Citation:** *Obiteljski zakon* (NN 103/15) arts. 95, 104, 117, 121 · **Authoritative source:** [zakon.hr — Obiteljski zakon](https://www.zakon.hr/z/88/Obiteljski-zakon)

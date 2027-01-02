@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Province of Quebec, Canada (civil-law tradition, distinct from common-law Canadian provinces)
 binding_on: All Quebec courts; federal Divorce Act applies for divorce; Quebec Code civil applies for non-divorce family matters
 citation_strength: Foundational statute (Code civil du Quebec 1991 + Code de procedure civile)
@@ -10,7 +11,6 @@ hague_1980: Signatory (via Canada federal accession)
 brussels_iib: N/A
 related_cases: [Cour d'appel QC 2018 QCCA 142, Droit de la famille — 102865 (2010 QCCA 1942)]
 ---
-
 # Quebec Code civil + Code de procedure civile — Autorité Parentale
 
 ## TL;DR

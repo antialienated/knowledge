@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Barnelova §§ 42-43a — Samværsrett + supervised access (verbatim, official EN translation)"
 jurisdiction: norway
 type: statute
@@ -15,7 +16,6 @@ tags:
   - childrens-act-norway
 pa_relevance: high
 ---
-
 # Barnelova §§ 42 + 43 + 43a — Samværsrett + supervised access (verbatim, official EN translation)
 
 **Jurisdiction:** Norway · **Citation:** *Lov om barn og foreldre (barnelova)* 8 April 1981 No. 7, §§ 42, 43, 43 a · **Authoritative source:** [lovdata.no — official English translation](https://lovdata.no/dokument/NLE/lov/1981-04-08-7)
@@ -209,6 +209,5 @@ These authorities establish that, while Norway has not codified "parental aliena
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
-- [Supervised Visits Belgium Parental Alienation](https://www.antialienate.com/blog/supervised-visits-belgium-parental-alienation)
 
 <!-- AA-CROSSLINK-END -->

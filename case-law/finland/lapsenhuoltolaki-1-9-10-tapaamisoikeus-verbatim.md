@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Lapsenhuoltolaki §§ 1 + 9 + 10 — Lapsen huolto + tapaamisoikeus + mielipide (verbatim, 2019 reform)"
 jurisdiction: finland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - 2019-reform
 pa_relevance: high
 ---
-
 # Lapsenhuoltolaki §§ 1 + 9 + 10 — Lapsen huolto + tapaamisoikeus + mielipide (verbatim, 2019 reform)
 
 **Jurisdiction:** Finland · **Citation:** *Laki lapsen huollosta ja tapaamisoikeudesta* (361/1983, as amended by 190/2019) §§ 1, 9, 10 · **Authoritative source:** [finlex.fi — Lapsenhuoltolaki](https://www.finlex.fi/fi/laki/ajantasa/1983/19830361)
@@ -193,7 +193,6 @@ Finland is doctrinally distinctive among the Nordic jurisdictions because the 20
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Global PA-recognition synthesis — regional + statutory + jurisprudential frameworks"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - functional-recognition
 pa_relevance: high
 ---
-
 # Global PA-recognition synthesis — regional + statutory + jurisprudential frameworks
 
 **Jurisdiction:** Comparative · **Coverage:** Global synthesis · **Scope:** 80+ jurisdictions across 7 regional frameworks

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "California Family Code §§ 3011, 3020, 3040 — Best-interests factors, public policy, custody preference order (verbatim text)"
 court: California Superior Courts (Family Law Division) + California Courts of Appeal + California Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?
 licence: Public domain — California state statutes
 fetched: 2026-06-14
 ---
-
 # California Family Code §§ 3011, 3020, 3040 — Verbatim text
 
 > **TL;DR.** California's custody-determination architecture is structured across three core statutes: **§ 3011** lists the **best-interests factors** the court must consider (health/safety/welfare; history of abuse; nature/amount of contact with both parents; substance-abuse allegations; safety-protection findings for sole/joint custody; sex/gender-identity exclusion); **§ 3020** sets the **public-policy framework** (safety paramount; both-parents frequent-and-continuing-contact policy; resolution rule when safety conflicts with contact); **§ 3040** establishes the **order of preference** for custody (joint or either parent first → person providing wholesome environment → other suitable person), and explicitly includes the **friendly-parent factor** ("which parent is more likely to allow the child frequent and continuing contact with the noncustodial parent"). The 2024 amendments to § 3011 (SB 599) added the requirement that when allegations of abuse or substance abuse are raised and the court still orders sole/joint custody to that parent, the court must **state reasons in writing or on the record** that the order is in the best interests and protects safety.
@@ -333,7 +333,6 @@ California's three-statute architecture (§§ 3011 + 3020 + 3040) is **the most 
 
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 

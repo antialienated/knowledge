@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Ptk IV. könyv §§ 4:167 + 4:171 + 4:178-181 — Szülői felügyelet + kapcsolattartás (verbatim)"
 jurisdiction: hungary
 type: statute
@@ -15,7 +16,6 @@ tags:
   - csaladjog
 pa_relevance: high
 ---
-
 # Ptk IV. könyv §§ 4:167 + 4:171 + 4:178-181 — Szülői felügyelet + kapcsolattartás (verbatim)
 
 **Jurisdiction:** Hungary · **Citation:** *2013. évi V. törvény a Polgári Törvénykönyvről* (Ptk) §§ 4:167, 4:171, 4:178, 4:181 · **Authoritative source:** [net.jogtar.hu — Ptk](https://net.jogtar.hu/jogszabaly?docid=A1300005.TV)
@@ -182,6 +182,5 @@ Hungary is doctrinally distinctive among CEE jurisdictions because the 2014 Ptk 
 - [20 Parental Alienation Strategies](https://www.antialienate.com/blog/20-parental-alienation-strategies)
 - [A Mothers Battle My Story Of Parental Alienation](https://www.antialienate.com/blog/a-mothers-battle-my-story-of-parental-alienation)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

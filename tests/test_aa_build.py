@@ -95,9 +95,13 @@ class TestManifestExclusionsAndInclusions(unittest.TestCase):
             json.dumps(dict(active_cs, slug="unverified-farmer"), indent=2), encoding="utf-8"
         )
 
-        # Case-law: active, frontmatter status: quarantined, inside quarantine/, inside review-queue/
+        # Case-law: active judicial opinion, active statute, frontmatter status: quarantined, inside quarantine/, inside review-queue/
         (self.tmp / "case-law" / "echr" / "active-echr.md").write_text(
-            "---\ntitle: Active ECHR Decision\nstatus: active\n---\n# Active ECHR Decision\nBody.\n",
+            "---\nentry_type: judicial_opinion\ntitle: Active ECHR Decision\ndecision_date: \"2025-01-15\"\ndate_decided: \"2025-01-15\"\nstatus: active\n---\n# Active ECHR Decision\nBody.\n",
+            encoding="utf-8",
+        )
+        (self.tmp / "case-law" / "echr" / "active-statute.md").write_text(
+            "---\nentry_type: statute\ntitle: Active Statute Entry\nstatus: active\n---\n# Active Statute Entry\nBody.\n",
             encoding="utf-8",
         )
         (self.tmp / "case-law" / "echr" / "quarantined-echr.md").write_text(
@@ -162,9 +166,18 @@ class TestManifestExclusionsAndInclusions(unittest.TestCase):
         self.assertEqual(manifest["counts"]["case_studies"], 1)
 
         cl_slugs = [e["slug"] for entries in cl_index["jurisdictions"].values() for e in entries]
-        self.assertEqual(cl_slugs, ["active-echr"])
-        self.assertEqual(cl_index["count"], 1)
-        self.assertEqual(manifest["counts"]["case_law"], 1)
+        self.assertEqual(cl_slugs, ["active-echr", "active-statute"])
+        self.assertEqual(cl_index["count"], 2)
+        self.assertEqual(cl_index["judicial_opinions_count"], 1)
+        self.assertEqual(cl_index["statutes_count"], 1)
+        self.assertEqual(manifest["counts"]["case_law"], 2)
+        self.assertEqual(manifest["counts"]["judicial_opinions_count"], 1)
+        self.assertEqual(manifest["counts"]["statutes_in_case_law"], 1)
+        self.assertEqual(manifest["counts"]["statutes_count"], 2)
+        st_index = json.loads((self.tmp / "statutes" / "index.json").read_text(encoding="utf-8"))
+        self.assertEqual(st_index["count"], 2)
+        self.assertEqual(st_index["top_level_count"], 1)
+        self.assertEqual(st_index["case_law_statutes_count"], 1)
         # Stale JSON sidecar of newly quarantined case-law entry must be removed
         self.assertFalse((self.tmp / "case-law" / "echr" / "quarantined-echr.json").exists())
 
@@ -210,6 +223,32 @@ class TestManifestExclusionsAndInclusions(unittest.TestCase):
         res_val_ok = run_build(self.tmp, "validate")
         self.assertEqual(res_val_ok.returncode, 0, res_val_ok.stderr + res_val_ok.stdout)
 
+    def test_statute_schema_enforces_official_primary_url_and_required_fields(self) -> None:
+        valid_statute = {
+            "schema_version": "1.0",
+            "entry_type": "statute",
+            "slug": "children-act-1989-s1",
+            "title": "Children Act 1989, Section 1",
+            "citation": "Children Act 1989 (c. 41), s. 1",
+            "jurisdiction_code": "UK-EWS",
+            "effective_date": "1991-10-14",
+            "last_amended": "2014-10-22",
+            "repeal_status": "repeal_pending",
+            "primary_url": "https://www.legislation.gov.uk/ukpga/1989/41/section/1",
+            "license": "CC-BY-4.0",
+        }
+        st_path = self.tmp / "statutes" / "children-act-1989-s1.json"
+        st_path.write_text(json.dumps(valid_statute, indent=2), encoding="utf-8")
+        res_ok = run_build(self.tmp, "validate")
+        self.assertEqual(res_ok.returncode, 0, res_ok.stderr + res_ok.stdout)
+
+        # Reject private blog primary_url
+        bad_statute = dict(valid_statute, primary_url="https://randomlawblog.com/children-act")
+        st_path.write_text(json.dumps(bad_statute, indent=2), encoding="utf-8")
+        res_bad = run_build(self.tmp, "validate")
+        self.assertEqual(res_bad.returncode, 1)
+        self.assertIn("FAIL", res_bad.stderr)
+
 
 class TestLiveRepoCanonicalContract(unittest.TestCase):
     """Verify the actual antialienated/knowledge repository satisfies Step 2 invariants."""
@@ -246,6 +285,20 @@ class TestLiveRepoCanonicalContract(unittest.TestCase):
         cl_index = json.loads((REPO_ROOT / "case-law" / "index.json").read_text(encoding="utf-8"))
         self.assertEqual(m["counts"]["case_law"], cl_index["count"])
         self.assertEqual(len(cl_index["jurisdictions"]), 81)
+        self.assertEqual(m["counts"]["judicial_opinions_count"], cl_index["judicial_opinions_count"])
+        self.assertEqual(m["counts"]["statutes_in_case_law"], cl_index["statutes_count"])
+        self.assertEqual(cl_index["judicial_opinions_count"], 29)
+        self.assertEqual(cl_index["statutes_count"], 245)
+        self.assertEqual(cl_index["comparative_count"], 20)
+        self.assertEqual(cl_index["guidance_count"], 1)
+        st_index = json.loads((REPO_ROOT / "statutes" / "index.json").read_text(encoding="utf-8"))
+        self.assertEqual(m["counts"]["statutes_count"], st_index["count"])
+        self.assertEqual(st_index["count"], 250)
+
+        # Verify quarantined non-jurisdictions are absent from manifest.json
+        jur_ids = {j["id"] for j in m["jurisdictions"]}
+        for non_jur in ("antarctica", "bouvet-island", "sealand", "aksai-chin", "heard-island-and-mcdonald-islands", "south-georgia-and-south-sandwich-islands"):
+            self.assertNotIn(non_jur, jur_ids)
         echr_slugs = {e["slug"] for e in cl_index["jurisdictions"]["echr"]}
         self.assertIn("pisica-v-moldova-2019", echr_slugs)
         self.assertIn("zj-v-lithuania-2014", echr_slugs)

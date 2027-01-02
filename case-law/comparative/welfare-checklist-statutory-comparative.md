@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Welfare-checklist statutory comparative — AT, DE, FR, UK, IE"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - pa-criteria
 pa_relevance: high
 ---
-
 # Welfare-checklist statutory comparative — AT, DE, FR, UK, IE
 
 **Jurisdiction:** Comparative · **Coverage:** Austria · Germany · France · United Kingdom · Ireland

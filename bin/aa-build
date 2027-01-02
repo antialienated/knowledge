@@ -74,6 +74,7 @@ LICENSE_FOOTER = (
 )
 
 _NON_ENTITY_BASENAMES = {"index.json", "manifest.json"}
+VALID_ENTRY_TYPES = ("statute", "judicial_opinion", "comparative", "guidance")
 _FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*(?:\n|$)", re.S)
 _PLACEHOLDER_PATTERNS = [
     re.compile(r"\bto be confirmed\b", re.I),
@@ -101,6 +102,49 @@ def is_excluded_path(path: pathlib.Path) -> bool:
 def extract_frontmatter(text: str) -> str:
     m = _FRONTMATTER_RE.match(text)
     return m.group(1) if m else ""
+
+
+def md_frontmatter_field(text: str, field: str) -> str:
+    fm = extract_frontmatter(text)
+    if not fm:
+        return ""
+    m = re.search(rf'(?im)^{re.escape(field)}:\s*(.+)$', fm)
+    if not m:
+        return ""
+    val = m.group(1).strip()
+    if len(val) >= 2 and val[0] == val[-1] and val[0] in ('"', "'"):
+        val = val[1:-1]
+    return val.strip()
+
+
+def md_entry_type(text: str, rel_parts: tuple[str, ...] = ()) -> str:
+    """Return normalized entry_type for a case-law/ or statutes/ markdown file.
+
+    Prefers explicit `entry_type:` frontmatter; falls back safely to legacy `type:` /
+    directory heuristics so synthetic fixtures without `entry_type` still classify cleanly.
+    """
+    explicit = md_frontmatter_field(text, "entry_type").lower()
+    if explicit in VALID_ENTRY_TYPES:
+        return explicit
+    legacy_type = md_frontmatter_field(text, "type").lower()
+    legacy_kind = md_frontmatter_field(text, "kind").lower()
+    if legacy_type == "statute" or legacy_kind == "statute-verbatim":
+        return "statute"
+    if legacy_type.startswith("comparative") or (rel_parts and rel_parts[0] == "comparative"):
+        return "comparative"
+    if legacy_type == "guidance":
+        return "guidance"
+    if legacy_type in ("case-law", "judicial_opinion", "judicial-opinion"):
+        return "judicial_opinion"
+    if md_frontmatter_field(text, "statute_name") and not (
+        md_frontmatter_field(text, "decision_date") or md_frontmatter_field(text, "date_decided")
+    ):
+        return "statute"
+    return "judicial_opinion"
+
+
+def md_decision_date(text: str) -> str:
+    return md_frontmatter_field(text, "decision_date") or md_frontmatter_field(text, "date_decided")
 
 
 def md_status(text: str) -> str:
@@ -179,6 +223,15 @@ def all_jurisdiction_jsons() -> list[pathlib.Path]:
     ]
 
 
+def all_statute_jsons() -> list[pathlib.Path]:
+    if not STATUTES.exists():
+        return []
+    return [
+        p for p in sorted(STATUTES.glob("*.json"))
+        if p.name not in _NON_ENTITY_BASENAMES and not is_excluded_path(p)
+    ]
+
+
 # ---------- validate ----------
 
 def cmd_validate(args) -> int:
@@ -187,6 +240,9 @@ def cmd_validate(args) -> int:
     j_val = None
     if (SCHEMAS / "jurisdiction.schema.json").exists():
         j_val = validator_for("jurisdiction")
+    s_val = None
+    if (SCHEMAS / "statute.schema.json").exists():
+        s_val = validator_for("statute")
     errors = 0
     for f in all_practitioner_jsons():
         data = json.loads(f.read_text(encoding="utf-8"))
@@ -220,6 +276,29 @@ def cmd_validate(args) -> int:
             for e in j_val.iter_errors(data):
                 print(f"FAIL {f}: {e.message} at {list(e.absolute_path)}", file=sys.stderr)
                 errors += 1
+    if s_val is not None:
+        for f in all_statute_jsons():
+            data = json.loads(f.read_text(encoding="utf-8"))
+            for e in s_val.iter_errors(data):
+                print(f"FAIL {f}: {e.message} at {list(e.absolute_path)}", file=sys.stderr)
+                errors += 1
+    if CASE_LAW.exists():
+        for f in sorted(CASE_LAW.rglob("*.md")):
+            if is_excluded_path(f):
+                continue
+            rel = f.relative_to(CASE_LAW)
+            if f.stem == "README" or len(rel.parts) < 2:
+                continue
+            text = f.read_text(encoding="utf-8", errors="ignore")
+            if md_is_quarantined(text):
+                continue
+            explicit_et = md_frontmatter_field(text, "entry_type").lower()
+            if explicit_et and explicit_et not in VALID_ENTRY_TYPES:
+                print(
+                    f"FAIL {f}: invalid entry_type '{explicit_et}' (must be one of {', '.join(VALID_ENTRY_TYPES)})",
+                    file=sys.stderr,
+                )
+                errors += 1
     print(f"validate: {errors} error(s)")
     return 1 if errors else 0
 
@@ -233,6 +312,7 @@ def collect_all_ids() -> dict[str, set[str]]:
         "case-study": set(),
         "jurisdiction": set(),
         "evidence": set(),
+        "statute": set(),
     }
     for f in all_practitioner_jsons():
         try:
@@ -264,6 +344,22 @@ def collect_all_ids() -> dict[str, set[str]]:
         for f in EVIDENCE.glob("*.md"):
             if not is_excluded_path(f):
                 ids["evidence"].add(f.stem)
+    if STATUTES.exists():
+        for f in STATUTES.glob("*.md"):
+            if f.stem != "README" and not is_excluded_path(f):
+                ids["statute"].add(f.stem)
+    if CASE_LAW.exists():
+        for f in CASE_LAW.rglob("*.md"):
+            if is_excluded_path(f) or f.stem == "README":
+                continue
+            rel = f.relative_to(CASE_LAW)
+            if len(rel.parts) < 2:
+                continue
+            text = f.read_text(encoding="utf-8", errors="ignore")
+            if md_is_quarantined(text):
+                continue
+            if md_entry_type(text, rel.parts) == "statute":
+                ids["statute"].add(f"{rel.parts[0]}/{'/'.join(rel.parts[1:])[:-3]}")
     return ids
 
 
@@ -826,12 +922,118 @@ def _collect_md_section(directory: pathlib.Path, section_slug: str) -> list[dict
     return items
 
 
+def _collect_case_law_taxonomy() -> tuple[dict[str, list[dict[str, Any]]], dict[str, int]]:
+    """Scan active case-law/<jur>/*.md entries and return (by_jur, counts_by_entry_type)."""
+    by_jur: dict[str, list[dict[str, Any]]] = {}
+    counts: dict[str, int] = {et: 0 for et in VALID_ENTRY_TYPES}
+    if not CASE_LAW.exists():
+        return by_jur, counts
+    for f in sorted(CASE_LAW.rglob("*.md")):
+        if is_excluded_path(f):
+            continue
+        rel = f.relative_to(CASE_LAW)
+        parts = rel.parts
+        if f.stem == "README" or len(parts) < 2:
+            continue
+        md = f.read_text(encoding="utf-8", errors="ignore")
+        if md_is_quarantined(md):
+            continue
+        jur = parts[0]
+        slug = "/".join(parts[1:])[:-3]
+        title = md_title(md, slug)
+        et = md_entry_type(md, parts)
+        counts[et] = counts.get(et, 0) + 1
+        entry: dict[str, Any] = {
+            "jurisdiction": jur,
+            "slug": slug,
+            "title": title,
+            "entry_type": et,
+            "path": f.relative_to(REPO_ROOT).as_posix(),
+            "html_url": f"{SITE_BASE}/case-law/{jur}/{slug}/",
+        }
+        if et == "judicial_opinion":
+            dd = md_decision_date(md)
+            if dd:
+                entry["decision_date"] = dd
+        by_jur.setdefault(jur, []).append(entry)
+    for jur in by_jur:
+        by_jur[jur].sort(key=lambda e: e["slug"])
+    return dict(sorted(by_jur.items())), counts
+
+
+def write_statutes_index(now: str) -> dict[str, Any]:
+    """Write statutes/index.json combining top-level statutes/*.md and all
+    entry_type: statute files under case-law/ while preserving canonical URLs.
+    """
+    top_level: list[dict[str, Any]] = []
+    if STATUTES.exists():
+        for f in sorted(STATUTES.glob("*.md")):
+            if f.stem == "README" or is_excluded_path(f):
+                continue
+            text = f.read_text(encoding="utf-8", errors="ignore")
+            if md_is_quarantined(text):
+                continue
+            entry: dict[str, Any] = {
+                "id": f.stem,
+                "jurisdiction": md_frontmatter_field(text, "jurisdiction") or "global",
+                "slug": f.stem,
+                "title": md_title(text, f.stem),
+                "entry_type": "statute",
+                "source_collection": "statutes",
+                "path": f.relative_to(REPO_ROOT).as_posix(),
+                "html_url": f"{SITE_BASE}/statutes/{f.stem}/",
+            }
+            eff = md_frontmatter_field(text, "effective_date") or md_frontmatter_field(text, "date_in_force")
+            if eff:
+                entry["effective_date"] = eff
+            top_level.append(entry)
+
+    by_jur_cl, _ = _collect_case_law_taxonomy()
+    from_caselaw: list[dict[str, Any]] = []
+    by_jur_statutes: dict[str, list[dict[str, Any]]] = {}
+    for jur, entries in by_jur_cl.items():
+        for e in entries:
+            if e["entry_type"] != "statute":
+                continue
+            se = {
+                "id": f"{jur}/{e['slug']}",
+                "jurisdiction": jur,
+                "slug": e["slug"],
+                "title": e["title"],
+                "entry_type": "statute",
+                "source_collection": "case-law",
+                "path": e["path"],
+                "html_url": e["html_url"],
+            }
+            from_caselaw.append(se)
+            by_jur_statutes.setdefault(jur, []).append(se)
+
+    all_statutes = top_level + from_caselaw
+    idx = {
+        "schema": f"{RAW_BASE}/schemas/statute.schema.json",
+        "type": "statutes",
+        "license": "CC-BY-4.0",
+        "generated": now,
+        "count": len(all_statutes),
+        "top_level_count": len(top_level),
+        "case_law_statutes_count": len(from_caselaw),
+        "top_level": top_level,
+        "jurisdictions": dict(sorted(by_jur_statutes.items())),
+    }
+    if STATUTES.exists():
+        (STATUTES / "index.json").write_text(
+            json.dumps(idx, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+    return idx
+
+
 def cmd_manifest(args) -> int:
     """Write /manifest.json (canonical enumeration for downstream consumers)
     plus per-type indexes:
       practitioners/therapists/index.json
       practitioners/lawyers/index.json
       case-studies/index.json
+      statutes/index.json
 
     Excludes any files in quarantine/, any files in review-queue/, and any
     entry marked status: quarantined in YAML frontmatter or JSON.
@@ -841,6 +1043,7 @@ def cmd_manifest(args) -> int:
     schemas = {
         "practitioner": f"{RAW_BASE}/schemas/practitioner.schema.json",
         "case-study": f"{RAW_BASE}/schemas/case-study.schema.json",
+        "statute": f"{RAW_BASE}/schemas/statute.schema.json",
     }
 
     def file_meta(path: pathlib.Path) -> dict:
@@ -971,20 +1174,12 @@ def cmd_manifest(args) -> int:
     clinical = _collect_md_section(CLINICAL, "clinical")
     templates = _collect_md_section(TEMPLATES, "templates")
 
-    case_law_count = 0
-    if CASE_LAW.exists():
-        for f in CASE_LAW.rglob("*.md"):
-            if is_excluded_path(f):
-                continue
-            rel = f.relative_to(CASE_LAW)
-            if f.stem == "README" or len(rel.parts) < 2:
-                continue
-            if md_is_quarantined(f.read_text(encoding="utf-8", errors="ignore")):
-                continue
-            case_law_count += 1
+    _, cl_counts = _collect_case_law_taxonomy()
+    case_law_count = sum(cl_counts.values())
+    statutes_idx = write_statutes_index(now)
 
     manifest = {
-        "manifest_version": "1.1",
+        "manifest_version": "1.2",
         "repository": "antialienated/knowledge",
         "license": "CC-BY-4.0",
         "generated": now,
@@ -999,15 +1194,15 @@ def cmd_manifest(args) -> int:
             "jurisdiction": "<filename stem under jurisdictions/>  e.g. germany",
             "evidence": "<filename stem under evidence/>  e.g. alienating-tactics-as-child-abuse",
             "playbook": "<filename stem under playbooks/>  e.g. reunification-two-parents-playbook",
-            "statute": "<filename stem under statutes/>  e.g. brussels-iib-2019-1111",
+            "statute": "<filename stem under statutes/> or <jurisdiction>/<slug> (entry_type: statute)  e.g. brussels-iib-2019-1111",
             "clinical": "<filename stem under clinical/>  e.g. baker-eight-behavioral-manifestations-assessment-tool",
             "template": "<filename stem under templates/>  e.g. astreintes-application",
-            "case-law": "<jurisdiction>/<slug> under case-law/  e.g. united-states/troxel-v-granville-2000",
+            "case-law": "<jurisdiction>/<slug> under case-law/ (tagged with entry_type: statute | judicial_opinion | comparative | guidance)  e.g. united-states/troxel-v-granville-2000",
         },
         "cross_link_format": "<type>:<id>  e.g. case-study:bverfg-1-bvr-1076-23-germany-2023",
         "consumption": {
-            "rag": "Prefer JSON over MD. Use entry.id / case-study.slug as stable vector-ID prefix.",
-            "discovery": "Walk this manifest; per-type index.json files give compact listings.",
+            "rag": "Prefer JSON over MD. Use entry.id / case-study.slug as stable vector-ID prefix. Filter case-law/ entries by entry_type (judicial_opinion vs statute vs comparative vs guidance).",
+            "discovery": "Walk this manifest; per-type index.json files (including statutes/index.json and case-law/index.json) give compact listings.",
             "updates": "Re-fetch manifest.json + per-type index.json from knowledge.antialienate.com; re-ingest entries whose JSON changed.",
             "anonymisation": "Children + family parties are anonymised per the deciding court's convention. Do not attempt de-anonymisation.",
             "license": "CC BY 4.0 — attribute to AntiAlienate Knowledge with link.",
@@ -1017,6 +1212,12 @@ def cmd_manifest(args) -> int:
             "practitioners_lawyers": len(practitioners["lawyers"]),
             "case_studies": len(case_studies),
             "case_law": case_law_count,
+            "judicial_opinions_count": cl_counts["judicial_opinion"],
+            "statutes_count": statutes_idx["count"],
+            "statutes_top_level": statutes_idx["top_level_count"],
+            "statutes_in_case_law": cl_counts["statute"],
+            "comparative_count": cl_counts["comparative"],
+            "guidance_count": cl_counts["guidance"],
             "jurisdictions": len(jurisdictions),
             "evidence_pages": len(evidence),
             "playbooks": len(playbooks),
@@ -1029,6 +1230,7 @@ def cmd_manifest(args) -> int:
             "practitioners_lawyers": f"{RAW_BASE}/practitioners/lawyers/index.json",
             "case_studies": f"{RAW_BASE}/case-studies/index.json",
             "case_law": f"{RAW_BASE}/case-law/index.json",
+            "statutes": f"{RAW_BASE}/statutes/index.json",
         },
         "jurisdictions": jurisdictions,
         "evidence": evidence,
@@ -1041,9 +1243,12 @@ def cmd_manifest(args) -> int:
     print(
         f"manifest: written; {len(practitioners['therapists'])} v2 therapist files, "
         f"{len(practitioners['lawyers'])} v2 lawyer files, {len(case_studies)} case studies, "
-        f"{case_law_count} case-law entries, {len(jurisdictions)} jurisdictions, "
-        f"{len(evidence)} evidence pages, {len(playbooks)} playbooks, "
-        f"{len(statutes)} statutes, {len(clinical)} clinical, {len(templates)} templates"
+        f"{case_law_count} case-law entries ({cl_counts['judicial_opinion']} judicial opinions, "
+        f"{cl_counts['statute']} statutes, {cl_counts['comparative']} comparative, "
+        f"{cl_counts['guidance']} guidance), {statutes_idx['count']} total statutes "
+        f"({len(statutes)} top-level + {cl_counts['statute']} in case-law/), "
+        f"{len(jurisdictions)} jurisdictions, {len(evidence)} evidence pages, "
+        f"{len(playbooks)} playbooks, {len(clinical)} clinical, {len(templates)} templates"
     )
     return 0
 
@@ -1052,7 +1257,8 @@ def cmd_manifest(args) -> int:
 
 def cmd_caselaw(args) -> int:
     """Export the case-law/ markdown corpus as JSON: a light index grouped by
-    jurisdiction, plus one JSON per entry carrying the markdown body.
+    jurisdiction with explicit entry_type counts, plus one JSON per entry carrying
+    the markdown body, plus statutes/index.json.
     Excludes quarantine/, review-queue/, and any status: quarantined entries.
     """
     now = utc_now_iso()
@@ -1060,6 +1266,7 @@ def cmd_caselaw(args) -> int:
         print("caselaw: no case-law/ dir; skipped")
         return 0
     by_jur: dict[str, list[dict]] = {}
+    counts_by_type: dict[str, int] = {et: 0 for et in VALID_ENTRY_TYPES}
     total = 0
     for f in sorted(CASE_LAW.rglob("*.md")):
         if is_excluded_path(f):
@@ -1078,13 +1285,20 @@ def cmd_caselaw(args) -> int:
         jur = parts[0]
         slug = "/".join(parts[1:])[:-3]
         title = md_title(md, slug)
+        et = md_entry_type(md, parts)
+        counts_by_type[et] = counts_by_type.get(et, 0) + 1
         body = re.sub(r"^---\s*\n.*?\n---\s*\n", "", md, count=1, flags=re.S)
-        entry = {
+        entry: dict[str, Any] = {
             "jurisdiction": jur,
             "slug": slug,
             "title": title,
+            "entry_type": et,
             "html_url": f"{SITE_BASE}/case-law/{jur}/{slug}/",
         }
+        if et == "judicial_opinion":
+            dd = md_decision_date(md)
+            if dd:
+                entry["decision_date"] = dd
         by_jur.setdefault(jur, []).append(entry)
         f.with_suffix(".json").write_text(
             json.dumps({**entry, "body": body, "generated": now}, indent=2, ensure_ascii=False) + "\n",
@@ -1098,12 +1312,23 @@ def cmd_caselaw(args) -> int:
         "license": "CC-BY-4.0",
         "generated": now,
         "count": total,
+        "judicial_opinions_count": counts_by_type["judicial_opinion"],
+        "statutes_count": counts_by_type["statute"],
+        "comparative_count": counts_by_type["comparative"],
+        "guidance_count": counts_by_type["guidance"],
+        "counts_by_entry_type": counts_by_type,
         "jurisdictions": dict(sorted(by_jur.items())),
     }
     (CASE_LAW / "index.json").write_text(
         json.dumps(index, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    print(f"caselaw: {total} entries across {len(by_jur)} jurisdictions; index + per-entry JSON written")
+    statutes_idx = write_statutes_index(now)
+    print(
+        f"caselaw: {total} entries across {len(by_jur)} jurisdictions "
+        f"({counts_by_type['judicial_opinion']} judicial_opinion, {counts_by_type['statute']} statute, "
+        f"{counts_by_type['comparative']} comparative, {counts_by_type['guidance']} guidance); "
+        f"statutes/index.json written ({statutes_idx['count']} total statutes)"
+    )
     return 0
 
 

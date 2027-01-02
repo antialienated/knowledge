@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Portugal — Código Civil arts. 1901–1912 + 2008 divorce reform + lusophone framework"
 jurisdiction: PT
 location_tags: [portugal, southern-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, lusophone-corridor, 2008-shared-custody]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Portugal's **Código Civil** arts. 1901–1912 governs *responsabilidades parentais* (parental responsibilities) — a 2008 reform replaced the prior "poder paternal" framework. **Joint parental responsibilities** are the post-divorce default per Art. 1906. Hague 1980 (1984) + Hague 1996 (2011) + Brussels IIb. Active lusophone-corridor activity with Brazil (massive bilateral), Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé. Substantial post-2008 EU mobility creates active corridors with Switzerland, France, Luxembourg, UK.
@@ -323,7 +323,6 @@ Portugal's **Código Civil** arts. 1901–1912 governs *responsabilidades parent
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)

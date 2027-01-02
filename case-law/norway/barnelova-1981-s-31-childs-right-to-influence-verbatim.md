@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Barnelova § 31 — Child's right to influence decisions (verbatim, official EN translation)"
 jurisdiction: norway
 type: statute
@@ -15,7 +16,6 @@ tags:
   - section-31
 pa_relevance: high
 ---
-
 # Barnelova § 31 — Child's right to influence decisions (verbatim, official EN translation)
 
 **Jurisdiction:** Norway · **Citation:** *Lov om barn og foreldre (barnelova)* 8 April 1981 No. 7, § 31 · **Authoritative source:** [lovdata.no — official English translation](https://lovdata.no/dokument/NLE/lov/1981-04-08-7/KAPITTEL_2#%C2%A731)

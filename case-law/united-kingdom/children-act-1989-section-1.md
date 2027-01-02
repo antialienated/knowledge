@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 section 1 — Welfare of the child (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/1
 licence: Open Government Licence v3.0 (Crown copyright; UK government statutory text)
 fetched: 2026-06-13
 ---
-
 # Children Act 1989 section 1 — Welfare of the child
 
 > **TL;DR.** Children Act 1989 s.1 is the **foundational welfare-paramountcy statute for England and Wales** — every contested children-law decision must apply it. **Subsection (1)** establishes the welfare-paramountcy principle ("the child's welfare shall be the court's paramount consideration"). **Subsection (3)** sets out the seven-factor welfare checklist that courts must consider when making, varying, or discharging contested section 8 orders or special-guardianship/Part IV orders. **Subsection (2A)** (inserted by Children and Families Act 2014) creates the rebuttable **presumption of parental involvement** — that involvement of each parent in the child's life furthers the child's welfare, unless that involvement would put the child at risk of harm. **Subsection (5)** is the no-order principle: courts must not make an order unless doing so is better for the child than no order at all.

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, s. 11O — Compensation for financial loss (verbatim)"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - contact-breach
 pa_relevance: high
 ---
-
 # Children Act 1989, s. 11O — Compensation for financial loss (verbatim)
 
 **Jurisdiction:** England & Wales · **Citation:** *Children Act 1989*, s. 11O · **Authoritative source:** [legislation.gov.uk — s. 11O](https://www.legislation.gov.uk/ukpga/1989/41/section/11O)

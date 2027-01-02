@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Brussels IIb Regulation — Council Regulation (EU) 2019/1111 of 25 June 2019 on jurisdiction, the recognition and enforcement of decisions in matrimonial matters and the matters of parental responsibility, and on international child abduction (recast)"
 court: National courts of EU Member States (except Denmark, which has not opted into Brussels IIb); Court of Justice of the European Union (CJEU) for interpretation
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019
 licence: Public — EU Official Journal text
 fetched: 2026-06-14
 ---
-
 # Brussels IIb Regulation — Council Regulation (EU) 2019/1111
 
 > **TL;DR.** Brussels IIb is the **EU regulation governing cross-border jurisdiction, recognition, and enforcement of decisions in matrimonial matters and matters of parental responsibility**, plus a specific framework for international child abduction that complements (and partly supersedes) the 1980 Hague Convention as between EU Member States. Adopted 25 June 2019, applies from 1 August 2022, directly applicable in 26 EU Member States (all except Denmark). Key articles for PA-context analysis:

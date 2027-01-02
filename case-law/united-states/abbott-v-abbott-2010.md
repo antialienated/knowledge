@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Abbott v. Abbott
 court: Supreme Court of the United States
 citation: "560 U.S. 1 (2010)"
 date_decided: 2010-05-17
+decision_date: "2010-05-17"
 jurisdiction:
   primary: United States (Federal — Hague Convention)
   binding_on: All US federal + state courts in Hague matters
@@ -12,7 +14,6 @@ citation_strength: landmark — defines "ne exeat" rights as enforceable rights 
 last_reviewed: 2026-05-16
 location_tags: [united-states, scotus, federal, hague-convention, ne-exeat, international-abduction, custody-rights]
 ---
-
 # Abbott v. Abbott — 560 U.S. 1 (2010)
 
 > **TL;DR.** US Supreme Court 6-3 ruling holding that a parent's **"ne exeat" right** — the right to consent before the other parent removes the child from the country — constitutes a **right of custody** under the 1980 Hague Convention. Therefore, removal in violation of that right is a **wrongful removal** triggering the Hague return mechanism. This decision substantially strengthened the Hague framework's application in alienation-driven international relocation cases.

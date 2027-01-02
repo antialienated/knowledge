@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: France
 binding_on: All French courts (national civil code)
 citation_strength: Foundational statute (Code Civil + Loi Taubira 2002 + Loi 2019)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [Cass civ 1re 11.5.2022 21-12.728, Cass civ 1re 18.5.2022 20-22.099, Maire v France ECHR]
 ---
-
 # France Code Civil — Autorité Parentale (arts. 371-1 à 377)
 
 ## TL;DR
@@ -346,7 +346,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified French fa
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Abuse Criminal Offense](https://www.antialienate.com/blog/parental-alienation-abuse-criminal-offense)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

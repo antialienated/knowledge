@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "New York — Domestic Relations Law § 240 + Eschbach/Tropea jurisprudence (verbatim + leading authorities)"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - new-york-custody
 pa_relevance: high
 ---
-
 # New York — Domestic Relations Law § 240 + Eschbach/Tropea jurisprudence (verbatim + leading authorities)
 
 **Jurisdiction:** United States — New York · **Citation:** *N.Y. Dom. Rel. Law* § 240; *Eschbach v. Eschbach*, 56 N.Y.2d 167 (1982); *Tropea v. Tropea*, 87 N.Y.2d 727 (1996) · **Authoritative sources:** [nysenate.gov — DRL § 240](https://www.nysenate.gov/legislation/laws/DOM/240); [N.Y. Court of Appeals — Eschbach](https://www.nycourts.gov/) and Tropea

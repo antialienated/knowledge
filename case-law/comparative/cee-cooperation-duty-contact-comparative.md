@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "CEE cooperation-duty + contact-framework comparative — PL, CZ, HU, RO, SI, HR"
 jurisdiction: comparative
 type: comparative
@@ -15,7 +16,6 @@ tags:
   - kapcsolattartas
 pa_relevance: high
 ---
-
 # CEE cooperation-duty + contact-framework comparative — PL, CZ, HU, RO, SI, HR
 
 **Jurisdiction:** Comparative · **Coverage:** Poland · Czech Republic · Hungary · Romania · Slovenia · Croatia
@@ -244,7 +244,6 @@ The Czech Ústavní soud's *střídavá péče* doctrine (Pl. ÚS 26/2014) is th
 
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
 - [Why Consistency Beats Intensity Small Contact Often](https://www.antialienate.com/blog/why-consistency-beats-intensity-small-contact-often)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 

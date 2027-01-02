@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Belgium — Loi du 30 juillet 2013 (Tribunal de la famille et de la jeunesse)"
 court: Tribunal de la famille / Familierechtbank (created by this law)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — Belgium's unified family-court structure rep
 last_reviewed: 2026-05-17
 location_tags: [belgium, europe, eu, family-court-act, tribunal-de-la-famille, familierechtbank, procedural-unification]
 ---
-
 # Belgium — Loi du 30 juillet 2013 (Tribunal de la famille)
 
 > **TL;DR.** Belgium's 2013 Family Court Act created the **unified Tribunal de la famille / Familierechtbank** — replacing the prior fragmented system where different family-law matters were handled by different courts. Now all family-related disputes (divorce, custody, child protection, alimony, parental authority) flow through one specialist court. Critical operational context for any Belgian PA-context litigation. The Tribunal de la famille is where ECHR Article 8 motions, Civil Code 374/375bis/387ter enforcement, and Penal Code Art. 432 referrals all happen.

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 337-bis — Ambito di applicazione (Italy — procedural trigger for capo II)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/
 licence: Public domain — Italian state statute
 fetched: 2026-06-13
 ---
-
 # Codice Civile art. 337-bis — Ambito di applicazione
 
 > **TL;DR.** Italian Codice Civile article 337-bis is the **procedural-trigger article** for the entire Capo II framework (articles 337-bis through 337-octies) governing custody/contact decisions in the separation, divorce, dissolution, annulment, and unmarried-parent contexts. It is a single-sentence article: "In case of separation, dissolution, cessation of civil effects, annulment, nullity of marriage and in proceedings concerning children born outside marriage, the provisions of this Chapter apply." Every other PA-relevant Italian custody provision — joint-custody-default (337-ter), exclusive custody (337-quater), measures in case of breach (337-quinquies), and the listening of the child (337-octies) — is engaged via the article 337-bis trigger.

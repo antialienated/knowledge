@@ -56,7 +56,15 @@
   "procedural_history": "Underlying family proceedings concerned Umgangsregelung (contact regulation) under §§ 1684, 1696 BGB. The Amtsgericht obtained a Sachverständigengutachten in 2020 that framed the children's contact-refusal through a PAS lens. The OLG Köln Beschwerdesenat issued the impugned orders on 8 May 2023 and 17 May 2023 (II-25 UF 19/23), relying on that PAS-framed Gutachten. The mother brought a Verfassungsbeschwerde under Art. 93 Abs. 1 Nr. 4a GG / § 90 BVerfGG, invoking Art. 6 Abs. 2 Satz 1 GG (elterliches Erziehungsrecht) and Art. 103 Abs. 1 GG (Anspruch auf rechtliches Gehör). The 2. Kammer des Ersten Senats decided unanimously on 17.11.2023, annulling the OLG Köln Beschlüsse and remanding.",
   "summary": "Germany's Federal Constitutional Court held that a family-court decision relying on the PAS construct is not constitutionally tenable. Rn. 34 of the Kammerbeschluss describes PAS as an outdated concept regarded in the relevant scientific literature as refuted, and cites the DJI-anchored Zimmermann/Fichtner/Walper/Lux/Kindler 2023 ZKJ critique as authority. The OLG Köln decisions were annulled and remanded. The ruling has moved the German PA-critique camp from minority position to institutional mainstream — the inverse of most other PASG-active jurisdictions.",
   "holding": "A family-court order is constitutionally untenable to the extent it relies on a Sachverständigengutachten whose reasoning is grounded in the PAS construct. PAS is regarded in the scientific literature as refuted (\"überkommene und fachwissenschaftlich als widerlegt geltende Konzept\"), and a Gutachten resting on it is not a sufficiently sound basis (\"hinreichend tragfähige Grundlage\") for a Kindeswohl-oriented decision under Art. 6 Abs. 2 GG.",
-  "verbatim_quotes": [],
+  "verbatim_quotes": [
+    {
+      "paragraph": "Rn. 34",
+      "language": "de",
+      "text": "Die Entscheidung stellt sich derzeit auch nicht aus anderen Gründen einfachrechtlich als zutreffend dar. Mit der vom Oberlandesgericht herangezogenen Eltern-Kind-Entfremdung wird auf das überkommene und fachwissenschaftlich als widerlegt geltende Konzept des sogenannten Parental Alienation Syndrom (kurz PAS) zurückgegriffen. Das genügt als hinreichend tragfähige Grundlage für eine am Kindeswohl orientierte Entscheidung nicht. Soweit ersichtlich besteht nach derzeitigem Stand der Fachwissenschaft kein empirischer Beleg für eine elterliche Manipulation bei kindlicher Ablehnung des anderen Elternteils oder für die Wirksamkeit einer Herausnahme des Kindes aus dem Haushalt des angeblich manipulierenden Elternteils (vgl. umfassend Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, S. 43 ff., und dies. in: ZKJ 2023, S. 83 ff.).",
+      "translation_en": "The decision does not currently appear correct on other simple-statutory grounds either. The Oberlandesgericht's recourse to 'parent-child alienation' falls back on the outdated concept of so-called Parental Alienation Syndrome (PAS), which is regarded in the relevant scientific literature as refuted. That does not suffice as a sufficiently sound basis for a decision oriented to the child's welfare. So far as can be seen, there is currently no empirical evidence in the scientific literature for parental manipulation in cases of a child's rejection of the other parent, or for the effectiveness of removing the child from the household of the allegedly manipulating parent (see comprehensively Zimmermann/Fichtner/Walper/Lux/Kindler, in: ZKJ 2023, p. 43 ff., and same, in: ZKJ 2023, p. 83 ff.).",
+      "source_url": "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2023/11/rk20231117_1bvr107623.html"
+    }
+  ],
   "outcome": "OLG Köln Beschlüsse vom 8.5.2023 und 17.5.2023 (II-25 UF 19/23) aufgehoben; Sache zurückverwiesen.",
   "comparative_jurisprudence": [
     {
@@ -139,11 +147,11 @@
     "Composition of the OLG Köln Beschwerdesenat that issued the impugned orders is not in the Kammerbeschluss text.",
     "No discrete DGPs or BPtK press release specifically welcoming this decision by case number was located; the existing DJI/ZKJ literature pre- and post-dating the decision serves as the institutional critique register.",
     "GREVIO 2022 Germany paragraph numbers on alienation framing are flagged as out of scope for this case study.",
-    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official bundesverfassungsgericht.de URL returned connection reset by peer ([Errno 104]) during audit; verbatim Rn. 34 text could not be independently re-verified via HTTP 200 in this session."
+    "PRIMARY VERIFICATION (2027-01-02): Rn. 34 verbatim text verified character-for-character against official HTTP 200 Bundesverfassungsgericht HTML (bundesverfassungsgericht.de)."
   ],
   "word_count": 3419,
   "author": "Alan Markson",
   "license": "CC-BY-4.0",
-  "verification_status": "quarantined_unverified_verbatim",
-  "quarantined_verbatim_at": "2027-01-01"
+  "verification_status": "verified_primary",
+  "verified_primary_at": "2027-01-02"
 }

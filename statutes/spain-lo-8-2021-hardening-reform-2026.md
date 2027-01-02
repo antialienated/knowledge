@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Spain — LO 8/2021 (LOPIVI) proposed hardening reform (2026)"
 court: Consejo de Ministros del Reino de España + Cortes Generales
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: active-legislative-process — corpus needs to reflect that S
 last_reviewed: 2026-08-02
 location_tags: [spain, europe, ley-organica, lopivi, sap-inadmission, hardening-reform, 2026-anteproyecto]
 ---
-
 # Spain — LO 8/2021 (LOPIVI) proposed hardening reform (2026)
 
 > **TL;DR.** Spain is **strengthening**, not softening, its statutory prohibition on the "síndrome de alienación parental" (SAP) construct. On 5 May 2026 the Council of Ministers approved (in first reading) a draft reform of Ley Orgánica 8/2021 (LOPIVI). The reform, as reported by Spanish press covering the Consejo de Ministros press briefing, expressly prohibits **"SAP or any of its reformulations"** and bars reports based on such approaches in any judicial or administrative procedure. This companion tracks the parliamentary status through eventual enactment and BOE publication. **Companion note to `case-law/spain/lopivi-2021-art-11-derecho-victimas-escuchadas.md`.** Any corpus content treating the 2021 SAP-inadmission language as the last word on Spanish PA doctrine should acknowledge the 2026 hardening trajectory.

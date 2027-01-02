@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Domestic Abuse Act 2021, Section 63 — Special Measures in Family Proceedings: Victims of Domestic Abuse"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - participation-directions
 pa_relevance: high
 ---
-
 # Domestic Abuse Act 2021, Section 63 — Special Measures in Family Proceedings: Victims of Domestic Abuse
 
 **Jurisdiction:** England & Wales · **Citation:** Domestic Abuse Act 2021 (c. 17), section 63 · **Authoritative source:** [legislation.gov.uk — s.63](https://www.legislation.gov.uk/ukpga/2021/17/section/63)

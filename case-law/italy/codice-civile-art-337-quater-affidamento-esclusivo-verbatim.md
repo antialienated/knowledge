@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 337-quater — Affidamento a un solo genitore (verbatim)"
 jurisdiction: italy
 type: statute
@@ -15,7 +16,6 @@ tags:
   - false-allegation-sanction
 pa_relevance: high
 ---
-
 # Codice Civile, art. 337-quater — Affidamento a un solo genitore (verbatim)
 
 **Jurisdiction:** Italy · **Citation:** *Codice Civile*, art. 337-quater · **Authoritative source:** [brocardi.it — art. 337-quater](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337quater.html)
@@ -171,7 +171,6 @@ The art. 337-quater route is the principal Italian operational tool for custody 
 
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Arrested Development Single Parent Alienation](https://www.antialienate.com/blog/arrested-development-single-parent-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Custody Evaluators What To Expect Prepare](https://www.antialienate.com/blog/custody-evaluators-what-to-expect-prepare)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 

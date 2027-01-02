@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "ABGB § 181 — Entziehung oder Einschränkung der Obsorge (verbatim, Absatz 1)"
 jurisdiction: austria
 type: statute
@@ -15,7 +16,6 @@ tags:
   - austrian-graduated-remedy
 pa_relevance: high
 ---
-
 # ABGB § 181 — Entziehung oder Einschränkung der Obsorge (verbatim, Absatz 1)
 
 **Jurisdiction:** Austria · **Citation:** *Allgemeines Bürgerliches Gesetzbuch* § 181 · **Authoritative source:** [ris.bka.gv.at — § 181 ABGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=181)

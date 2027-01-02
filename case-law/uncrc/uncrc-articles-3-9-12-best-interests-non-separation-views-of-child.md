@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "UN Convention on the Rights of the Child — Articles 3, 9, and 12 (best-interests, non-separation from parents, views of the child)"
 court: National courts of all 196 States Parties; UN Committee on the Rights of the Child (concluding observations + General Comments + individual communications under Optional Protocol 3)
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.ohchr.org/sites/default/files/Documents/ProfessionalInte
 licence: Public (international treaty text published by OHCHR)
 fetched: 2026-06-13
 ---
-
 # UN Convention on the Rights of the Child — Articles 3, 9, and 12
 
 > **TL;DR.** The UN CRC is the **substantive universal human-rights framework for children**, ratified by every UN member state except the United States. Articles 3, 9, and 12 form the **substantive triad** invoked in family-law cases worldwide:

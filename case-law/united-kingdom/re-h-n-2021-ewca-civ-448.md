@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re H-N and Others (children) (domestic abuse: finding of fact hearings)"
 court: England and Wales Court of Appeal (Civil Division)
 neutral_citation: "[2021] EWCA Civ 448"
 date_decided: 2021-03-30
+decision_date: "2021-03-30"
 jurisdiction:
   primary: England and Wales
   binding_on: All English/Welsh family courts (subject to Supreme Court)
@@ -12,7 +14,6 @@ citation_strength: landmark — leading appellate authority on the intersection 
 last_reviewed: 2026-05-15
 location_tags: [united-kingdom, england, wales, court-of-appeal, ewca, domestic-abuse, pd-12j, alienation-vs-abuse]
 ---
-
 # Re H-N and Others (children) — EWCA Civ 448 (2021)
 
 > **TL;DR.** UK Court of Appeal joined-appeal ruling that re-set the framework for how family courts handle the intersection of **domestic-abuse allegations and parental-alienation allegations**. The Court refused to treat alienation as a "diagnosis" — it must be assessed as a **pattern of behaviors**. Critically, the Court held that **abuse and alienation are not mutually exclusive** and that courts must investigate both fairly.

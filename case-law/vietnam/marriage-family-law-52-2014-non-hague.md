@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Socialist Republic of Vietnam
 binding_on: All Vietnamese courts
 citation_strength: Foundational statute (Law on Marriage and Family 52/2014/QH13)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — complication for cross-border PA
 brussels_iib: N/A
 related_cases: Limited published case-law; Supreme People's Court guiding opinions developing
 ---
-
 # Vietnam Law on Marriage and Family 52/2014 — Custody Framework
 
 ## TL;DR
@@ -349,7 +349,6 @@ Disclaimer: Educational summary, not legal advice. Vietnamese family-law cases r
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 
 <!-- AA-CROSSLINK-END -->

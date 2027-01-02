@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "California Family Code Section 3027.1 — Sanctions for Knowingly False Child-Abuse Accusations"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - alienation-deterrent
 pa_relevance: high
 ---
-
 # California Family Code Section 3027.1 — Sanctions for Knowingly False Child-Abuse Accusations
 
 **Jurisdiction:** United States (California) · **Citation:** California Family Code § 3027.1 · **Authoritative source:** [leginfo.legislature.ca.gov — § 3027.1](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.1.&lawCode=FAM)
@@ -211,6 +211,5 @@ The statutory deterrent against weaponised child-abuse allegations during custod
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Medical Child Abuse When Alienators Recruit Healthcare Providers](https://www.antialienate.com/blog/medical-child-abuse-when-alienators-recruit-healthcare-providers)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Lawyer Ethics False Documents Parental Alienation Belgium](https://www.antialienate.com/blog/lawyer-ethics-false-documents-parental-alienation-belgium)
 
 <!-- AA-CROSSLINK-END -->

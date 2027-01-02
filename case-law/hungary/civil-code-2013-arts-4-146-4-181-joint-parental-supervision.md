@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Hungary — Civil Code 2013 arts. 4:146–4:181 + Kúria jurisprudence + Brussels IIb"
 jurisdiction: HU
 location_tags: [hungary, central-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib]
@@ -9,7 +10,6 @@ hague_1996: signatory-2002
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Hungary's **Polgári Törvénykönyv (Ptk., Civil Code) 2013** Book 4 (Family Law) arts. 4:146–4:181 governs *szülői felügyelet* (parental supervision/authority), *gyermekelhelyezés* (child placement), and *kapcsolattartás* (contact). The 2013 Civil Code (in force 15 Mar 2014) replaced prior Family Law Act of 1952. Hague 1980 (1986) + Hague 1996 (2002) + Brussels IIb. Substantial Hungarian-heritage minorities in Romania (Transylvania), Slovakia, Serbia (Vojvodina), Ukraine — generating distinctive cross-border family-law dynamics.

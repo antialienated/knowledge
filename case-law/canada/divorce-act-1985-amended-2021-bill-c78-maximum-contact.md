@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Canada — Divorce Act 1985 amended 2021 (Bill C-78) + provincial frameworks"
 jurisdiction: CA
 location_tags: [canada, north-america, common-law-and-civil-quebec, federal-and-provincial, hague-1980-signatory, hague-1996-signatory, bilingual]
@@ -8,7 +9,6 @@ hague_1980: signatory-1983
 hague_1996: signatory-2017
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Canada's **Divorce Act 1985** (federal, applies to divorcing spouses) was substantially amended by **Bill C-78** (Royal Assent 21 Jun 2019, in force 1 Mar 2021). The reform replaced "custody/access" with "parenting time/decision-making responsibility," entrenched **best-interests-of-child paramountcy** (s.16), and added explicit duties for parents to protect the child from conflict and facilitate the child's relationship with the other parent. Provincial family-law statutes (Ontario CLRA, Quebec CCQ, BC FLA, etc.) govern unmarried parents. Hague 1980 (1983) + Hague 1996 (2017). Two official languages (English + French); Quebec civil-law tradition.

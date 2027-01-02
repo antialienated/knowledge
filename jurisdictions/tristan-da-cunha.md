@@ -61,7 +61,6 @@ Tristan da Cunha decisions are anonymised per UK overseas-territory court practi
 - `jurisdiction:saint-helena`
 - `jurisdiction:south-africa`
 - `jurisdiction:falkland-islands`
-- `jurisdiction:bouvet-island`
 - `evidence:cross-border-parental-abduction-and-pa-intersection`
 - `evidence:childrens-rights-paramountcy-doctrine`
 
@@ -319,6 +318,5 @@ Tristan da Cunha decisions are anonymised per UK overseas-territory court practi
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Código Civil español — artículos 92, 154, 156, 158 (patria potestad + custodia + audiencia del menor + medidas de protección)"
 court: Juzgados de Familia + Audiencias Provinciales + Tribunal Supremo + Tribunal Constitucional
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763
 licence: Public domain — Spanish state statute (Código Civil — BOE consolidated text)
 fetched: 2026-06-14
 ---
-
 # Código Civil español — arts. 92, 154, 156, 158
 
 > **TL;DR.** Cuatro artículos centrales del Código Civil español en materia de patria potestad y custodia:
@@ -381,10 +381,8 @@ The combination of (3.º), (4.º), (5.º), and (6.º) gives Spanish judges an ex
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

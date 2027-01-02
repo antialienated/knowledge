@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Iglesias Casarrubios and Cantalapiedra Iglesias v. Spain
 court: European Court of Human Rights (Third Section)
 application_no: 23298/12
 date_decided: 2016-10-11
+decision_date: "2016-10-11"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: significant — Spanish-line ECHR ruling on child's hearing r
 last_reviewed: 2026-05-16
 location_tags: [europe, spain, echr, strasbourg, article-6, article-8, child-hearing-right, spanish-line]
 ---
-
 # Iglesias Casarrubios and Cantalapiedra Iglesias v. Spain — ECHR (2016), App. no. 23298/12
 
 > **TL;DR.** ECHR ruling against Spain for procedural failures in custody proceedings — specifically, failing to hear the child + failing to address the alienation pattern. Establishes that Spanish (and by extension other ECHR-state) courts have a procedural duty to investigate the source of a child's stated position, not merely accept the resident parent's account. Sits alongside Solarino v Italy as the procedural-fairness twin to the substantive Article 8 enforcement-failure line.
@@ -351,7 +352,6 @@ Wiki entry, not legal advice.
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 

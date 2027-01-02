@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Cross-border parental alienation — Hague 1980, Hague 1996, Brussels IIb intersection"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - grave-risk-13b
 pa_relevance: high
 ---
-
 # Cross-border parental alienation — Hague 1980, Hague 1996, Brussels IIb intersection
 
 **Framework:** 1980 Hague Convention on Child Abduction · 1996 Hague Convention on Parental Responsibility · Brussels IIb Regulation (EU) 2019/1111 · CJEU + HCCH guidance · National implementation
@@ -246,7 +246,6 @@ The verbatim Hague 1980 Art. 13 text is reproduced above. Primary citations for 
 ## Related on antialienate.com
 
 - [Financial Cost Parental Alienation Funding Defense](https://www.antialienate.com/blog/financial-cost-parental-alienation-funding-defense)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Digital Gatekeeping Parental Alienation Tactics](https://www.antialienate.com/blog/digital-gatekeeping-parental-alienation-tactics)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

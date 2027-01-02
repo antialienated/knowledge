@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Sweden — Föräldrabalken 6 kap + 2006 shared-custody presumption + 2021 strengthened risk-assessment"
 jurisdiction: SE
 location_tags: [sweden, nordic, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, shared-custody-presumption]
@@ -9,7 +10,6 @@ hague_1996: signatory-2012
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Sweden's **Föräldrabalken** (Parental Code) 6 kap governs custody (*vårdnad*), residence (*boende*), and contact (*umgänge*). Since the 1998 reform, **joint custody is the strong statutory presumption** even where one parent objects; the 2006 amendment further strengthened this — sole custody requires concrete welfare evidence. The 2021 amendment (Prop 2020/21:150) introduced enhanced risk-assessment in cases involving alleged violence. Hague 1980 (1989) + Hague 1996 (2012) + Brussels IIb. Major non-EU diaspora from Iraq, Syria, Iran, Eritrea, Somalia, Afghanistan post-2015.
@@ -352,7 +352,6 @@ Sweden's shared-custody presumption is **stronger** than Norway's discretionary 
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)

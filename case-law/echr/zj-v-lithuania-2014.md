@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 type: case-law
 court: European Court of Human Rights (Second Section)
 case_name: "Z.J. v. Lithuania"
@@ -17,7 +18,6 @@ location_tags: ["europe", "lithuania", "echr", "strasbourg", "article-8", "2014-
 citation_strength: "distinguishing authority — ECHR unanimously found NO violation of Article 8 where domestic courts acted proactively and placed child welfare first"
 supersedes: "case-law/echr/zj-v-lithuania-2022.md"
 ---
-
 # Z.J. v. Lithuania — ECHR (2014), App. no. 60092/12
 
 > **TL;DR.** Unanimous Second Section judgment of **29 April 2014** (final **29 July 2014**) finding **NO violation of Article 8**. After the death of the mother of his five children in December 2003, the applicant father voluntarily agreed to temporary guardianship of his infant twins by his late former wife's cousin (`I.N.`). When he later sought custody in 2008 after the twins had lived with `I.N.` for 5.5 years, Lithuanian courts refused an immediate transfer of residence due to the twins' frail health and special needs, while actively facilitating contact (including psychologist-assisted visits) and leaving the door open to future reunification. **Courtroom caution:** Do **not** cite *Z.J. v. Lithuania* as a state-violation authority; cite it to understand the **boundaries** of Article 8 positive obligations and what constitutes adequate domestic-court diligence.

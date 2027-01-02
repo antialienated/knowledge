@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Netherlands — Burgerlijk Wetboek Boek 1 (Civil Code Book 1): Ouderlijke Verantwoordelijkheid + Omgangsregeling"
 court: Rechtbanken + Hoge Raad der Nederlanden
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Dutch statutory framework for parent
 last_reviewed: 2026-05-17
 location_tags: [netherlands, europe, eu, burgerlijk-wetboek, bw-boek-1, omgangsregeling, ouderlijk-gezag, hoge-raad, hague-signatory]
 ---
-
 # Netherlands — Burgerlijk Wetboek Boek 1 (Parental Responsibility + Contact)
 
 > **TL;DR.** The Netherlands' primary family-law framework — Civil Code Book 1 (Burgerlijk Wetboek Boek 1) — governs parental responsibility (ouderlijk gezag) + contact arrangements (omgangsregeling). Dutch family courts apply a child-welfare-paramount framework alongside ECHR Article 8 obligations (directly binding). The Hoge Raad has progressively recognized the duty to investigate the source of a child's stated wishes when alienation pattern is documented.
@@ -361,10 +361,6 @@ Wiki entry, not legal advice. Dutch family-law matters require qualified Nederla
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Keyser Advocaten Breaking Parental Alienation Taboo Belgium](https://www.antialienate.com/blog/keyser-advocaten-breaking-parental-alienation-taboo-belgium)
-- [Lawyer Ethics False Documents Parental Alienation Belgium](https://www.antialienate.com/blog/lawyer-ethics-false-documents-parental-alienation-belgium)
 
 <!-- AA-CROSSLINK-END -->

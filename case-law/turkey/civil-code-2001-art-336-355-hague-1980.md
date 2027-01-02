@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Türkiye — Civil Code 2001 (arts. 336–355) + Hague 1980 + ECHR"
 jurisdiction: TR
 location_tags: [turkey, eurasia, civil-law, hague-1980-signatory, echr-jurisdiction, secular-civil-code, diaspora-de, diaspora-nl, diaspora-fr]
@@ -9,7 +10,6 @@ hague_1996: signatory-2017
 echr_jurisdiction: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Türkiye's **Turkish Civil Code** (Türk Medeni Kanunu) of 2001 (Law 4721) replaced the 1926 Code and modernized custody framework. Arts. 336–355 govern parental authority (*velayet*), custody, and visitation; child's welfare (*çocuğun yararı*) is paramount. **Hague 1980 signatory** (acceded 1999, effective 2000); **Hague 1996 signatory** (effective 2017). Subject to ECHR Art 8 jurisdiction — repeatedly held in violation in long-delay custody cases (*Hokkanen v TR* lineage). ~6M-strong diaspora — Germany (3M+), Netherlands (430k), France (700k), Austria, UK, US, Canada.

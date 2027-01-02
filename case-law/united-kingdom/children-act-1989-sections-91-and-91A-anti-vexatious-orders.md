@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 sections 91 + 91A — Effect/duration of orders + section 91(14) anti-vexatious-application restrictions (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/91A
 licence: Open Government Licence v3.0 (Crown copyright)
 fetched: 2026-06-14
 ---
-
 # Children Act 1989 ss.91 + 91A — Effect/duration of orders + s.91(14) anti-vexatious-application restrictions
 
 > **TL;DR.** Section 91 sets out the **effect and duration** of orders under the Children Act 1989 — including the duration of section-8 orders, the discharge effects between care orders and other orders, and the 6-month delay-on-renewal rule for certain applications. **Section 91(14)** is the operative anti-vexatious-application restriction: on disposing of any application, the court may order that **"no application for an order under this Act of any specified kind may be made with respect to the child concerned by any person named in the order without leave of the court"**. **Section 91A** (inserted by Domestic Abuse Act 2021 s.67(1), in force 19 May 2022) substantially strengthens the s.91(14) regime: it sets out an explicit **risk-of-harm trigger** (the s.91(14) order may be made where a further application "would put the child concerned, or another individual ("the relevant individual"), at risk of harm"), permits the court to make s.91(14) orders **of its own motion** (s.91A(5)(b)), and requires the court to consider whether there has been **a material change of circumstances** when determining leave applications by a named person. The 2021 amendments were a direct legislative response to documented PA-context and domestic-abuse-context litigation patterns where abusive parents (or the resident parent in PA cases) used repeated applications as an instrument of harassment.

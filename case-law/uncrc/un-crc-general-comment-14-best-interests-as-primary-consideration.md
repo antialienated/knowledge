@@ -1,4 +1,5 @@
 ---
+entry_type: guidance
 statute_name: "UN Committee on the Rights of the Child — General Comment No. 14 (2013) on the right of the child to have his or her best interests taken as a primary consideration"
 court: National courts of all 196 States Parties; UN Committee on the Rights of the Child (interpretive authority)
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www2.ohchr.org/english/bodies/crc/docs/GC/CRC_C_GC_14_ENG.pd
 licence: Public (international UN document published by OHCHR)
 fetched: 2026-06-14
 ---
-
 # UN CRC General Comment No. 14 (2013) — Best interests of the child as a primary consideration
 
 > **TL;DR.** General Comment No. 14 is the **authoritative international interpretation of Article 3(1) of the UN Convention on the Rights of the Child** — the "best interests as a primary consideration" principle. Adopted 29 May 2013 by the UN Committee on the Rights of the Child. The document elaborates the principle as a **threefold concept** (paragraph 6): a **substantive right**, a **fundamental interpretive principle**, and a **procedural rule**. For PA-context analysis the most important passages are paragraphs 58-66 (preservation of the family environment + non-separation principle + both-parents-contact maintenance) and paragraphs 67+ (shared parental responsibilities). The ECtHR and national constitutional courts (including the UK Supreme Court, the Italian Cassazione, and the German BVerfG) routinely cite GC14 in family-court reasoning, particularly on the bigenitorialità / both-parents-contact dimension.

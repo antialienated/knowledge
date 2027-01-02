@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Estonia — Perekonnaseadus (Family Law Act) 2010 §§ 116 + 118 + 137 + 143 — Parental rights + joint exercise + custody (verbatim)"
 jurisdiction: estonia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - welfare-of-the-child
 pa_relevance: high
 ---
-
 # Estonia — Perekonnaseadus (Family Law Act) 2010 §§ 116 + 118 + 137 + 143 — Parental rights + joint exercise + custody (verbatim)
 
 **Jurisdiction:** Estonia · **Citation:** *Perekonnaseadus* (Family Law Act, RT I 2009, 60, 395) §§ 116, 118, 137, 143 · **Authoritative source:** [riigiteataja.ee — Perekonnaseadus](https://www.riigiteataja.ee/en/eli/509072021015/consolide)

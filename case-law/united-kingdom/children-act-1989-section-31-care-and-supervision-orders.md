@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, Section 31 — Care and Supervision Orders"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - section-31A-plan
 pa_relevance: high
 ---
-
 # Children Act 1989, Section 31 — Care and Supervision Orders
 
 **Jurisdiction:** England & Wales · **Citation:** Children Act 1989 (c. 41), section 31 · **Authoritative source:** [legislation.gov.uk — s.31](https://www.legislation.gov.uk/ukpga/1989/41/section/31)

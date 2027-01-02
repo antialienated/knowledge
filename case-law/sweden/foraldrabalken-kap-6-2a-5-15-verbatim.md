@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Föräldrabalken kap 6 §§ 2a + 5 + 15 — barnets bästa, vårdnadsbeslut, umgängesrätt (verbatim)"
 jurisdiction: sweden
 type: statute
@@ -15,7 +16,6 @@ tags:
   - swedish-family-code
 pa_relevance: high
 ---
-
 # Föräldrabalken kap 6 §§ 2a + 5 + 15 — barnets bästa, vårdnadsbeslut, umgängesrätt (verbatim)
 
 **Jurisdiction:** Sweden · **Citation:** *Föräldrabalken* (SFS 1949:381) kap 6, §§ 2a, 5, 15 · **Authoritative source:** [riksdagen.se](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/)
@@ -236,7 +236,6 @@ These authorities establish the Swedish operative position: alienating-conduct i
 ## Related on antialienate.com
 
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

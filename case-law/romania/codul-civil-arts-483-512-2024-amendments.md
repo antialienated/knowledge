@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Romania — Codul civil arts. 483–512 + ICCJ jurisprudence + Ignaccolo-Zenide foundational"
 jurisdiction: RO
 location_tags: [romania, eastern-europe, civil-law, hague-1980-signatory-1992, hague-1996-signatory-2007, brussels-iib, ignaccolo-zenide-foundational]
@@ -9,7 +10,6 @@ hague_1996: signatory-2007
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Romania's **Codul civil 2011** (in force 1 Oct 2011) arts. 483–512 governs *autoritate părintească* (parental authority), *locuința copilului* (child's residence), and *legături personale* (personal relations / contact). Joint parental authority is the post-divorce default. Hague 1980 (1992) + Hague 1996 (2007) + Brussels IIb. **Foundational ECHR Ignaccolo-Zenide v Romania (2000) was the global Article 8 positive-obligation case** establishing state duty to enforce contact orders. Major source-country for EU mobility.
@@ -364,7 +364,6 @@ The case is what transforms Article 8 from a defensive shield (state must not in
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Global Crackdown Parental Alienation Laws](https://www.antialienate.com/blog/global-crackdown-parental-alienation-laws)
 
 <!-- AA-CROSSLINK-END -->

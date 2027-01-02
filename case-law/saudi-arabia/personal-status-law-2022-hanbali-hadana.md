@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Saudi Arabia — Personal Status Law 2022 (first codified family law)"
 jurisdiction: SA
 location_tags: [saudi-arabia, gulf, sharia, hanbali, gcc, diaspora-source, expat-host]
@@ -9,7 +10,6 @@ hague_1996: non-signatory
 religious_codes: [hanbali-sunni-dominant]
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Saudi Arabia enacted its **first codified Personal Status Law in 2022** (Royal Decree M/73, effective June 2022), a landmark Vision-2030 reform. Prior to 2022, family-law disputes were adjudicated solely on judicial discretion applying classical **Hanbali Sunni** *fiqh*. The 2022 Law codifies marriage, divorce, custody (*hadanah*), guardianship (*wilayah*), maintenance, and inheritance. Non-signatory to Hague 1980/1996. Massive expat custody caseload — ~13M foreigners on Saudi soil (35% of population); abductions to/from Saudi Arabia frequent in Pakistani, Egyptian, Filipino, Indonesian, and Western expat communities.
@@ -321,7 +321,6 @@ Saudi Arabia enacted its **first codified Personal Status Law in 2022** (Royal D
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Scope History Future](https://www.antialienate.com/blog/parental-alienation-scope-history-future)

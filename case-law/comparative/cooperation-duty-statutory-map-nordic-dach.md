@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Cooperation-duty statutory map — Nordic + DACH comparative (Wohlverhaltensgebot family)"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -14,7 +15,6 @@ tags:
   - statutory-anti-pa
 pa_relevance: high
 ---
-
 # Cooperation-duty statutory map — Nordic + DACH comparative (Wohlverhaltensgebot family)
 
 **Jurisdictions covered:** Germany · Austria · Norway · Sweden · Iceland · *(plus Denmark, Finland on the descriptive layer)*

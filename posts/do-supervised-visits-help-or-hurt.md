@@ -333,10 +333,8 @@ Educational content. **Not legal advice.** Consult licensed family-law counsel i
 
 ## Related on antialienate.com
 
-- [Supervised Visits Belgium Parental Alienation](https://www.antialienate.com/blog/supervised-visits-belgium-parental-alienation)
 - [Supervised Settings Backfire When They Help](https://www.antialienate.com/blog/supervised-settings-backfire-when-they-help)
 - [Therapists Recommending Supervised Visits Unqualified](https://www.antialienate.com/blog/therapists-recommending-supervised-visits-unqualified)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [The Problem With Supervised Visitation Espace Rencontres Belgium](https://www.antialienate.com/blog/the-problem-with-supervised-visitation-espace-rencontres-belgium)
 
 <!-- AA-CROSSLINK-END -->

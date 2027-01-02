@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Romania
 binding_on: All Romanian courts (national civil code)
 citation_strength: Foundational statute (Codul Civil 287/2009)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [ICCJ Decizia 2/2018, Curtea Constitutionala Decizia 478/2021, Strumia v Italy + RO citations]
 ---
-
 # Romania Codul Civil — Autoritatea Parinteasca
 
 ## TL;DR
@@ -332,7 +332,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Romanian 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

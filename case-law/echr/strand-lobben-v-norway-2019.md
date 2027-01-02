@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Strand Lobben and Others v. Norway
 court: European Court of Human Rights (Grand Chamber)
 application_no: 37283/13
 date_decided: 2019-09-10
+decision_date: "2019-09-10"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: landmark — Grand Chamber ruling on family-life severance + 
 last_reviewed: 2026-05-15
 location_tags: [europe, norway, echr, strasbourg, grand-chamber, article-8, reunification-duty, child-protection]
 ---
-
 # Strand Lobben and Others v. Norway — ECHR Grand Chamber (2019), App. no. 37283/13
 
 > **TL;DR.** Grand Chamber ruling — 13/4 majority — that Norway violated Article 8 by approving the adoption of a child without sufficiently considering reunification with the biological mother. The Court re-affirmed that **family-life severance is a measure of last resort, and the state has a positive obligation to actively support family reunification, not merely to monitor.** This is the most-cited recent ECHR authority on state duty in alienation/severance contexts.

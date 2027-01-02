@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Netherlands — BW 1:251–377 + Jeugdwet 2015 + mandatory ouderschapsplan"
 jurisdiction: NL
 location_tags: [netherlands, western-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, mandatory-parenting-plan]
@@ -9,7 +10,6 @@ hague_1996: signatory-2010
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 The Netherlands operates **Boek 1 Burgerlijk Wetboek** (Book 1 of the Civil Code) arts. 251–377 governing *ouderlijk gezag* (parental authority), *zorg- en opvoedingstaken* (care and upbringing tasks), and contact (*omgang*). Since the 2009 reform, **mandatory parenting plan** (*ouderschapsplan*) must be filed in divorce or separation involving children. The 2015 **Jeugdwet** (Youth Act) decentralized child-welfare services to municipalities. Hague 1980 (1990) + Hague 1996 (2011) + Brussels IIb. Major diaspora destination for Indonesia, Suriname, Türkiye, Morocco, Eastern Europe.
@@ -361,10 +361,7 @@ The Netherlands operates **Boek 1 Burgerlijk Wetboek** (Book 1 of the Civil Code
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Grandparents And Parental Alienation The Extended Wound](https://www.antialienate.com/blog/grandparents-and-parental-alienation-the-extended-wound)
-- [Keyser Advocaten Breaking Parental Alienation Taboo Belgium](https://www.antialienate.com/blog/keyser-advocaten-breaking-parental-alienation-taboo-belgium)
-- [Lawyer Ethics False Documents Parental Alienation Belgium](https://www.antialienate.com/blog/lawyer-ethics-false-documents-parental-alienation-belgium)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Greece — Civil Code arts. 1505-1518 + Law 4800/2021 shared parental care reform"
 jurisdiction: GR
 location_tags: [greece, southern-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, 2021-reform-koinos-goneikos-merimna]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Greece's **Civil Code (Αστικός Κώδικας) arts. 1505–1518** governs parental care (*goniki merimna* — γονική μέριμνα) and the 2021 **Law 4800/2021** introduced major reform — making *koinos goneikos merimna* (joint parental care) the post-divorce default and codifying contact-obstruction prevention. Hague 1980 (1992) + Hague 1996 (2011) + Brussels IIb. Diaspora destinations include Germany, US, Australia, UK; significant Albania-Greece cross-border family-law activity.

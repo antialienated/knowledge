@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Código Civil arts. 225 + 227 + 229 — Cuidado personal + Relación directa y regular (verbatim, Ley 20.680/2013)"
 jurisdiction: chile
 type: statute
@@ -15,7 +16,6 @@ tags:
   - corresponsabilidad
 pa_relevance: high
 ---
-
 # Código Civil arts. 225 + 227 + 229 — Cuidado personal + Relación directa y regular (verbatim, Ley 20.680/2013)
 
 **Jurisdiction:** Chile · **Citation:** *Código Civil de Chile* arts. 225, 227, 229 (post Ley 20.680/2013) · **Authoritative source:** [bcn.cl — Código Civil](https://www.bcn.cl/leychile/navegar?idNorma=172986)

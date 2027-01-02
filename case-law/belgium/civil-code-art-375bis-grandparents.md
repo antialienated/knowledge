@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: Belgian Civil Code Article 375bis — Personal Right of Grandparents to Contact with Grandchildren
 court: Belgian Family Courts (Tribunal de la famille / Familierechtbank)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary statutory authority for grandparent 
 last_reviewed: 2026-05-16
 location_tags: [europe, belgium, brussels, wallonia, flanders, grandparents, civil-code, article-375bis]
 ---
-
 # Belgian Civil Code Article 375bis — Grandparents' Right to Contact
 
 > **TL;DR.** Article 375bis of the Belgian Civil Code grants grandparents a **personal, independent statutory right** to maintain contact with their grandchildren — irrespective of which parent has custody, and irrespective of whether the parents are alive, divorced, or in conflict. The right can only be denied where contact is contrary to the child's interest. One of Europe's strongest grandparent-rights statutes.

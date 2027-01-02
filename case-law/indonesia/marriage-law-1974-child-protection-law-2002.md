@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Indonesia — Marriage Law 1974 + Child Protection Law 2002"
 jurisdiction: ID
 location_tags: [indonesia, southeast-asia, civil-law, sharia-shafi, diaspora-nl, diaspora-au, diaspora-saudi]
@@ -9,7 +10,6 @@ hague_1996: non-signatory
 religious_codes: [shafi-sunni-majority, compilation-of-islamic-law]
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Indonesia (population 280M, world's largest Muslim-majority country) operates a dual-track family-law system: **Religious Courts** (*Pengadilan Agama*) for Muslims under the **Compilation of Islamic Law 1991** (*Kompilasi Hukum Islam*, KHI), and **District Courts** (*Pengadilan Negeri*) for non-Muslims under the **Marriage Law 1974** (UU 1/1974, amended 2019) plus **Child Protection Law 2002** (UU 23/2002, amended 2014). Non-signatory to Hague 1980/1996. Large diasporas in Netherlands (~1.8M Indo-Dutch), Saudi Arabia, Australia, Hong Kong, Singapore.
@@ -326,6 +326,5 @@ Indonesia (population 280M, world's largest Muslim-majority country) operates a 
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

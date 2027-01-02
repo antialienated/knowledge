@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re W (Children) [2012] EWCA Civ 999"
 court: England and Wales Court of Appeal (Civil Division)
 neutral_citation: "[2012] EWCA Civ 999"
 date_decided: 2012-07-19
+decision_date: "2012-07-19"
 jurisdiction:
   primary: England and Wales
   binding_on: All English/Welsh family courts (subject to Supreme Court)
@@ -12,7 +14,6 @@ citation_strength: significant — leading UK Court of Appeal authority endorsin
 last_reviewed: 2026-05-16
 location_tags: [united-kingdom, england, wales, court-of-appeal, transfer-of-residence, intractable-contact-dispute]
 ---
-
 # Re W (Children) [2012] EWCA Civ 999 — Transfer of Residence in Intractable PA Cases
 
 > **TL;DR.** UK Court of Appeal decision endorsing **transfer of residence** as an available judicial remedy when one parent has implacably resisted contact and conventional measures (mediation, supervised visits, fines) have failed. The Court confirmed that while transfer is a serious step, it can be the only effective remedy in entrenched alienation cases — and the trial judge's discretion to order it must be respected on appeal absent error of principle.
@@ -350,6 +351,5 @@ Wiki entry, not legal advice.
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Why Children Always Need Both Parents Alienation Is Abuse](https://www.antialienate.com/blog/why-children-always-need-both-parents-alienation-is-abuse)
 - [Why Children Say They Hate You The Psychology Of Alienation](https://www.antialienate.com/blog/why-children-say-they-hate-you-the-psychology-of-alienation)
-- [Supervised Visits Belgium Parental Alienation](https://www.antialienate.com/blog/supervised-visits-belgium-parental-alienation)
 
 <!-- AA-CROSSLINK-END -->

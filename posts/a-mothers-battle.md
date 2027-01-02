@@ -342,6 +342,5 @@ Educational fiction. **Not clinical or legal advice.** If you are in crisis: US 
 - [Parental Alienation Statistics Mothers Fathers](https://www.antialienate.com/blog/parental-alienation-statistics-mothers-fathers)
 - [My Journey Through Alienation A Fathers Story](https://www.antialienate.com/blog/my-journey-through-alienation-a-fathers-story)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Council Regulation (EU) 2019/1111 — Brussels IIb (matters of parental responsibility + international child abduction within the EU)"
 court: All EU member-state family courts (binding)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary EU framework for cross-border PA + H
 last_reviewed: 2026-05-16
 location_tags: [europe, european-union, brussels-iib, cross-border, hague-integration, parental-responsibility, eu-regulation]
 ---
-
 # Council Regulation (EU) 2019/1111 — Brussels IIb
 
 > **TL;DR.** Brussels IIb (in force 1 August 2022) is the primary EU regulation governing **cross-border parental responsibility, custody enforcement, and international child abduction** between EU member states. Replaces Brussels IIa. Key improvements: faster Hague return timelines (6 weeks target), enhanced child-hearing requirements, mediation requirements, and tighter coordination between member-state central authorities. The operational framework for any PA case that crosses EU internal borders.
@@ -345,7 +345,6 @@ Wiki entry, not legal advice. Cross-border EU family matters require specialist 
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Co Regulation Skill Matters More Than Explanations](https://www.antialienate.com/blog/co-regulation-skill-matters-more-than-explanations)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Financial Cost Parental Alienation Funding Defense](https://www.antialienate.com/blog/financial-cost-parental-alienation-funding-defense)

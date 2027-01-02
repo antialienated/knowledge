@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 case_name: "Tribunal Supremo (Spain) — Síndrome de Alienación Parental doctrine line (consolidated)"
 court: Tribunal Supremo (Sala 1ª, Civil) + Audiencias Provinciales
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: significant — Spanish jurisprudential convergence on "behav
 last_reviewed: 2026-05-16
 location_tags: [europe, spain, tribunal-supremo, audiencia-provincial, sap, behavior-frame, lo-8-2021]
 ---
-
 # Tribunal Supremo (Spain) — Coached Refusal + Alienating Behaviors Doctrine Line
 
 > **TL;DR.** Spanish Tribunal Supremo and provincial-court (Audiencias Provinciales) jurisprudence has converged on the same international pattern: **reject "PAS" as a diagnosable syndrome, accept "alienating behaviors" (conductas alienadoras) as legally cognizable, and require courts to investigate the origin of a child's refusal of contact**. Anchored by LO 8/2021 (Spain's child-protection statute) and Código Civil Art. 92 + 94 + 158 (medidas para el cumplimiento del régimen de visitas).

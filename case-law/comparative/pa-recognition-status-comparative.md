@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Parental alienation — recognition-status comparative across jurisdictions"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -13,7 +14,6 @@ tags:
   - comparative-law
 pa_relevance: high
 ---
-
 # Parental alienation — recognition-status comparative across jurisdictions
 
 A comparative-law map of **how each domestic system juridically recognises (or declines to recognise) parental alienation**. The recognition question is doctrinally fragmented because PA can be approached three different ways:
@@ -252,7 +252,6 @@ This entry summarises a complex jurisprudential landscape. Practitioners should 
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [People Against Parental Alienation Global Movement](https://www.antialienate.com/blog/people-against-parental-alienation-global-movement)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Syndrome Complete Guide](https://www.antialienate.com/blog/parental-alienation-syndrome-complete-guide)
 
 <!-- AA-CROSSLINK-END -->

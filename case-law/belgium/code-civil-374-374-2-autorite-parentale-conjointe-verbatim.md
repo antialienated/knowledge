@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Code civil belge arts. 374 + 374/2 — Autorité parentale conjointe + hébergement égalitaire (verbatim)"
 jurisdiction: belgium
 type: statute
@@ -15,7 +16,6 @@ tags:
   - loi-2006-18-juillet
 pa_relevance: high
 ---
-
 # Code civil belge arts. 374 + 374/2 — Autorité parentale conjointe + hébergement égalitaire (verbatim)
 
 **Jurisdiction:** Belgium · **Citation:** *Code civil belge* arts. 374, 374/2 · **Authoritative source:** [ejustice.just.fgov.be — Code civil](https://www.ejustice.just.fgov.be/eli/loi/1804/03/21/1804032150/justel)

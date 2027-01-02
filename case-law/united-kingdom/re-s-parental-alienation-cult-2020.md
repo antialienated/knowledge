@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re S (Parental Alienation: Cult) [2020] EWCA Civ 568"
 court: England and Wales Court of Appeal (Civil Division)
 neutral_citation: "[2020] EWCA Civ 568"
 date_decided: 2020-04-30
+decision_date: "2020-04-30"
 jurisdiction:
   primary: England and Wales
   binding_on: All English/Welsh family courts (subject to Supreme Court)
@@ -12,7 +14,6 @@ citation_strength: significant — leading UK appellate authority on PA in relig
 last_reviewed: 2026-05-17
 location_tags: [united-kingdom, england, wales, court-of-appeal, cult-context, religious-group, medical-child-abuse-intersection]
 ---
-
 # Re S (Parental Alienation: Cult) [2020] EWCA Civ 568
 
 > **TL;DR.** UK Court of Appeal decision in an intractable PA case where the alienating parent had drawn the child into a religious-group context as part of the alienation campaign. The Court upheld substantial intervention including residence transfer + therapy orders. Important precedent for cases where **religious/cult framing** is used to justify or operationalize the alienation. Sits alongside the broader UK transfer-of-residence stack (Re S 2010, Re W 2012, Re H-N 2021, Re C 2023).

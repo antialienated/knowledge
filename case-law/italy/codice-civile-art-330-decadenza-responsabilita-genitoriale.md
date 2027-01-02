@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 330 — Decadenza dalla responsabilità genitoriale sui figli"
 jurisdiction: italy
 type: statute
@@ -15,7 +16,6 @@ tags:
   - maximum-remedy
 pa_relevance: high
 ---
-
 # Codice Civile, art. 330 — Decadenza dalla responsabilità genitoriale sui figli
 
 **Jurisdiction:** Italy · **Citation:** Codice Civile, art. 333 · **Authoritative source:** [brocardi.it — art. 330](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art330.html)

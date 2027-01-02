@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: ukraine
 slug: simeyniy-kodeks-141-163-batkivski-prava-verbatim
 title: "Ukraine Simeyniy Kodeks arts. 141 · 150 · 153 · 157 · 158 · 159 · 160 · 162 — Rivnist and Spilkuvannya (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 2004-01-01
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, family-code, parental-rights, spilkuvannya, joint-exercise, anti-obstruction, eastern-europe, diaspora]
 ---
-
 # Ukraine Simeyniy Kodeks (Family Code 2002) — Rivnist ta Spilkuvannya (Verbatim)
 
 ## TL;DR

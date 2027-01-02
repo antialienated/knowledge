@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, s. 7 — Welfare reports (verbatim)"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - childrens-act-1989
 pa_relevance: high
 ---
-
 # Children Act 1989, s. 7 — Welfare reports (verbatim)
 
 **Jurisdiction:** England & Wales · **Citation:** *Children Act 1989*, s. 7 · **Authoritative source:** [legislation.gov.uk — s. 7](https://www.legislation.gov.uk/ukpga/1989/41/section/7)

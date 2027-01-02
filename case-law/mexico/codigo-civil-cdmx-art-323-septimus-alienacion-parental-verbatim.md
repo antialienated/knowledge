@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Código Civil CDMX art. 323 Septimus — Alienación parental (verbatim, reforma 2014)"
 jurisdiction: mexico
 type: statute
@@ -15,7 +16,6 @@ tags:
   - patria-potestad
 pa_relevance: high
 ---
-
 # Código Civil CDMX art. 323 Septimus — Alienación parental (verbatim, reforma 2014)
 
 **Jurisdiction:** Mexico — Ciudad de México (CDMX) · **Citation:** *Código Civil para el Distrito Federal* art. 323 Septimus (reforma DOF 2014-05-09) · **Authoritative source:** [consejeria.cdmx.gob.mx — Código Civil](https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/CODIGO_CIVIL_PARA_EL_DISTRITO_FEDERAL.pdf)
@@ -152,7 +152,6 @@ Each adopting state code mirrors the CDMX structure with minor variations on pro
 - [20 Parental Alienation Strategies](https://www.antialienate.com/blog/20-parental-alienation-strategies)
 - [A Mothers Battle My Story Of Parental Alienation](https://www.antialienate.com/blog/a-mothers-battle-my-story-of-parental-alienation)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Digital Gatekeeping Parental Alienation](https://www.antialienate.com/blog/digital-gatekeeping-parental-alienation)
 
 <!-- AA-CROSSLINK-END -->

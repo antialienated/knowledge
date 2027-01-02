@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "FamFG § 158 — Bestellung eines Verfahrensbeistands (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - childs-advocate
 pa_relevance: high
 ---
-
 # FamFG § 158 — Bestellung eines Verfahrensbeistands (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Gesetz über das Verfahren in Familiensachen* § 158 · **Authoritative source:** [gesetze-im-internet.de — § 158 FamFG](https://www.gesetze-im-internet.de/famfg/__158.html)

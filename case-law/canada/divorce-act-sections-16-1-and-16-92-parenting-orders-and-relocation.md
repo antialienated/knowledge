@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Divorce Act (Canada) sections 16.1 + 16.92 — Parenting orders + Relocation factors (post-Bill C-78, in force 1 March 2021)"
 court: All Canadian superior courts hearing divorce proceedings + provincial Courts of Appeal + Supreme Court of Canada
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.1.html
 licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order
 fetched: 2026-06-14
 ---
-
 # Divorce Act (Canada) sections 16.1 + 16.92 — Parenting orders + Relocation factors
 
 > **TL;DR.** Bill C-78 (in force 1 March 2021) substantially restructured Canadian divorce-act parenting orders. **Section 16.1** is the new operative parenting-order statute: it allows the court to make orders for parenting time + decision-making responsibility on application of a spouse or a person who is/stands in for a parent (with leave). Subsections (4)-(9) enumerate the contents — allocate parenting time + decision-making + communications provisions + any other appropriate matter, with definite or indefinite duration, family-dispute-resolution direction, **relocation authorisation or prohibition**, **supervision**, and **prohibition on removal of child from a specified geographic area**. **Section 16.92** is the 7-paragraph relocation-factors statute: the court must consider additional factors (in addition to section 16) including reasons for relocation, impact, time-with-child by each parent, compliance with section 16.9 notice requirement, existing residence-area orders, reasonableness of proposed parenting-time variation, and compliance history. **Subsection 16.92(2)** contains the critical anti-coercion rule: in deciding whether to authorise a relocation, the court shall NOT consider whether the relocating-parent would relocate without the child or not relocate if relocation were prohibited.

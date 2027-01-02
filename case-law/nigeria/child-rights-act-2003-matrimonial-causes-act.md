@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Nigeria
 binding_on: Federal courts + state courts (varies by state adoption of Child Rights Act)
 citation_strength: Foundational statute (CRA 2003 — federal model law)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2017)
 brussels_iib: N/A
 related_cases: [Owolabi v Owolabi (2012) Court of Appeal, Egungun v Egungun (2010)]
 ---
-
 # Nigeria Child Rights Act 2003 + Matrimonial Causes Act 1970 — Custody Framework
 
 ## TL;DR

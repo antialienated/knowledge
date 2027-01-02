@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Ireland — Guardianship of Infants Act 1964 + Children and Family Relationships Act 2015"
 court: Irish District Court (family) + Circuit Court + High Court of Ireland
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Irish statutory framework for guardi
 last_reviewed: 2026-05-17
 location_tags: [ireland, eu, europe, guardianship-infants-act, children-family-relationships-act, welfare-paramountcy, hague-signatory]
 ---
-
 # Ireland — Guardianship of Infants Act 1964 + Children and Family Relationships Act 2015
 
 > **TL;DR.** Ireland's primary family-law framework — the Guardianship of Infants Act 1964 (as substantially amended by the Children and Family Relationships Act 2015) — governs parental rights post-separation. Section 3 establishes welfare as paramount; Section 11B enables court enforcement of contact orders. Ireland is an EU member state (post-Brexit context), Hague signatory since 1991, and ECHR-binding. The 2015 reforms modernized terminology + extended rights to non-traditional family structures.

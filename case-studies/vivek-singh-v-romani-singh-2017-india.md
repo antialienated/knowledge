@@ -21,6 +21,20 @@ Custody / guardianship dispute over the minor son of the parties arising from ma
 
 In Indian custody and guardianship proceedings, the court may consider parental alienation as a substantive factor in assessing the child's best interests, and may engage a court-appointed counsellor's psychological / sociological report when determining whether a child's stated preference for one parent reflects genuine attachment or alienation effects of the other parent's conduct. The Supreme Court's express definition of 'The Parental Alienation Syndrome' establishes the apex-court framework for subsequent High Court engagement with PA as a factor in custody / guardianship under the Hindu Minority and Guardianship Act 1956 and the Guardians and Wards Act 1890, and (as the subsequent Delhi HC line has developed) under the Hindu Marriage Act 1955 s.13(1)(ia) on mental cruelty.
 
+## Verbatim
+
+**para. 16 (p. 22 of official SCI PDF; fn. 4 cites R. Gardner, 1985)** (en):
+
+> Psychologist term it as 'The Parental Alienation Syndrome'4. It has at least two psychological destructive effects: (i) First, it puts the child squarely in the middle of a contest of loyalty, a contest which cannot possibly be won. The child is asked to choose who is the preferred parent. No matter whatever is the choice, the child is very likely to end up feeling painfully guilty and confused. This is because in the overwhelming majority of cases, what the child wants and needs is to continue a relationship with each parent, as independent as possible from their own conflicts. (ii) Second, the child is required to make a shift in assessing reality. One parent is presented as being totally to blame for all problems, and as someone who is devoid of any positive characteristics. Both of these assertions represent one parent's distortions of reality.
+
+<https://api.sci.gov.in/jonew/judis/44566.pdf>
+
+**para. 18 (pp. 23–24 of official SCI PDF)** (en):
+
+> No doubt, this presumption in favour of maternal custody as sound child welfare policy, is rebuttable and in a given case, it can be shown that father is better suited to have the custody of the child. Such an assessment, however, can be only after level playing field is granted to both the parents. That has not happened in the instant case so far.
+
+<https://api.sci.gov.in/jonew/judis/44566.pdf>
+
 ## Outcome
 
 Custody and guardianship determination made by reference to the child's best interests, with explicit engagement of the court-appointed counsellor's report on alienation dynamics.
@@ -55,15 +69,16 @@ Custody and guardianship determination made by reference to the child's best int
 
 ## Sources
 
-1. **Lt Col Vivek Singh v Romani Singh — Supreme Court of India judgment PDF (Civil Appeal No. 3962 of 2016)** — <https://main.sci.gov.in/judgment/judis/44566.pdf> (Supreme Court of India) [en] — accessed 2026-05-30
-2. **Vivek Singh v Romani Singh — Indian Kanoon** — <https://indiankanoon.org/doc/48721287/> (Indian Kanoon) [en] — accessed 2026-05-30
-3. **Vivek Singh v Romani Singh — SCC Cases** — <https://www.supremecourtcases.com/vivek-singh-v-romani-singh-3/> (Supreme Court Cases (Eastern Book Company)) [en] — accessed 2026-05-30
-4. **ABC v XYZ — Alienation of the child from his father is an extreme act of mental cruelty: Delhi HC** — <https://www.scconline.com/blog/post/2023/10/01/delhi-hc-alienation-of-the-child-from-his-father-is-an-extreme-act-of-mental-cruelty-legal-news/> (SCC Online Blog) [en] — accessed 2026-05-30
-5. **A v B — Del HC: Custody to father on parental alienation** — <https://www.scconline.com/blog/post/2026/02/02/del-hc-custody-to-father-parental-alienation/> (SCC Online Blog) [en] — accessed 2026-05-30
-6. **Family Court, Patiala House Courts Complex, New Delhi** — <https://session.delhi.gov.in/session/patiala-house> (Delhi District Courts) [en] — accessed 2026-05-30
-7. **Family Courts Act 1984 (Act 66 of 1984) — establishing court-attached counsellor mechanism** — <https://www.indiacode.nic.in/handle/123456789/1873> (India Code (Government of India)) [en] — accessed 2026-05-30
-8. **Nambiar, Jangam & Seshadri (2023) Parental Alienation: Case Series from India — IJPM 45(3):304-306** — <https://journals.sagepub.com/doi/10.1177/02537176221104363> (Indian Journal of Psychological Medicine) [en] — accessed 2026-05-30
-9. **Sharma (2025) Parental alienation syndrome (PAS) in India: A complex legal and psychological challenge — IJSP 71(6):1193-1194** — <https://journals.sagepub.com/doi/10.1177/00207640251325836> (International Journal of Social Psychiatry) [en] — accessed 2026-05-30
+1. **Vivek Singh v. Romani Singh, Civil Appeal No. 3962 of 2016 — Official Supreme Court of India Judgment PDF** — <https://api.sci.gov.in/jonew/judis/44566.pdf> (Supreme Court of India) [en] — accessed 2027-01-02
+2. **Lt Col Vivek Singh v Romani Singh — Supreme Court of India judgment PDF (Civil Appeal No. 3962 of 2016)** — <https://main.sci.gov.in/judgment/judis/44566.pdf> (Supreme Court of India) [en] — accessed 2026-05-30
+3. **Vivek Singh v Romani Singh — Indian Kanoon** — <https://indiankanoon.org/doc/48721287/> (Indian Kanoon) [en] — accessed 2026-05-30
+4. **Vivek Singh v Romani Singh — SCC Cases** — <https://www.supremecourtcases.com/vivek-singh-v-romani-singh-3/> (Supreme Court Cases (Eastern Book Company)) [en] — accessed 2026-05-30
+5. **ABC v XYZ — Alienation of the child from his father is an extreme act of mental cruelty: Delhi HC** — <https://www.scconline.com/blog/post/2023/10/01/delhi-hc-alienation-of-the-child-from-his-father-is-an-extreme-act-of-mental-cruelty-legal-news/> (SCC Online Blog) [en] — accessed 2026-05-30
+6. **A v B — Del HC: Custody to father on parental alienation** — <https://www.scconline.com/blog/post/2026/02/02/del-hc-custody-to-father-parental-alienation/> (SCC Online Blog) [en] — accessed 2026-05-30
+7. **Family Court, Patiala House Courts Complex, New Delhi** — <https://session.delhi.gov.in/session/patiala-house> (Delhi District Courts) [en] — accessed 2026-05-30
+8. **Family Courts Act 1984 (Act 66 of 1984) — establishing court-attached counsellor mechanism** — <https://www.indiacode.nic.in/handle/123456789/1873> (India Code (Government of India)) [en] — accessed 2026-05-30
+9. **Nambiar, Jangam & Seshadri (2023) Parental Alienation: Case Series from India — IJPM 45(3):304-306** — <https://journals.sagepub.com/doi/10.1177/02537176221104363> (Indian Journal of Psychological Medicine) [en] — accessed 2026-05-30
+10. **Sharma (2025) Parental alienation syndrome (PAS) in India: A complex legal and psychological challenge — IJSP 71(6):1193-1194** — <https://journals.sagepub.com/doi/10.1177/00207640251325836> (International Journal of Social Psychiatry) [en] — accessed 2026-05-30
 
 ## Editorial notes
 
@@ -73,7 +88,7 @@ Custody and guardianship determination made by reference to the child's best int
 - Ms Kanungo's individual psychology / social-work credentials and current incumbency are not publicly displayed; the Family Courts Act 1984 counsellor mechanism under which she was appointed is itself a court-administrative rather than RCI/NMC-regulated profession.
 - Verbatim quote paragraph is a placeholder pending full-text retrieval; the JSON includes one verbatim_quotes entry with explicit 'not independently verified from primary text' flagging rather than risk paraphrase-as-verbatim.
 - The structural framing as 'India's foundational apex-court engagement with parental alienation' is supported by the absence of any earlier Supreme Court of India authority defining PAS on the record and by the consistent treatment of Vivek Singh as the apex anchor in the subsequent Delhi HC line (ABC v XYZ 2023, A v B 2026).
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Legacy unverified placeholder inside ## Verbatim removed pending official SCI PDF retrieval. Official main.sci.gov.in failed DNS resolution ([Errno -2]).
+- PRIMARY VERIFICATION (2027-01-02): Verbatim quotes from paras. 16 and 18 verified character-for-character against official HTTP 200 Supreme Court of India judgment PDF (api.sci.gov.in/jonew/judis/44566.pdf).
 
 *Author: Alan Markson.*
 

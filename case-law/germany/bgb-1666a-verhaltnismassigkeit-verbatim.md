@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1666a — Grundsatz der Verhältnismäßigkeit; Vorrang öffentlicher Hilfen (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - trennungsschwelle
 pa_relevance: high
 ---
-
 # BGB § 1666a — Grundsatz der Verhältnismäßigkeit; Vorrang öffentlicher Hilfen (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1666a · **Authoritative source:** [gesetze-im-internet.de — § 1666a BGB](https://www.gesetze-im-internet.de/bgb/__1666a.html)

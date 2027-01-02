@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Graduated-remedy ladder for alienating-conduct cases — Italy, Germany, Austria, UK comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - remedy-ladder
 pa_relevance: high
 ---
-
 # Graduated-remedy ladder for alienating-conduct cases — Italy, Germany, Austria, UK comparative
 
 **Jurisdictions covered:** Italy · Germany · Austria · England & Wales

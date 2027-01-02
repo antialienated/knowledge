@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Switzerland — ZGB arts. 296–298 + 2014 shared parental authority reform"
 jurisdiction: CH
 location_tags: [switzerland, central-europe, civil-law, hague-1980-signatory, hague-1996-signatory, federal, multilingual]
@@ -9,7 +10,6 @@ hague_1996: signatory-2009
 echr_jurisdiction: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Switzerland's **Zivilgesetzbuch** (Swiss Civil Code, ZGB) arts. 296–298 govern parental authority (*elterliche Sorge / autorité parentale / autorità parentale*). The 2014 reform (Bundesgesetz vom 21 Juni 2013) made **joint parental authority the default** for both married and unmarried parents, replacing the prior maternal-default regime. Hague 1980 (1984) + Hague 1996 (2009) + ECHR jurisdiction. Federal Council reforms 2022–2024 strengthened KESB (Child and Adult Protection Authorities) oversight in high-conflict cases. Major diaspora destinations across all language regions; significant cross-border activity with Germany, France, Italy, Portugal, Türkiye, Sri Lanka, Eritrea.

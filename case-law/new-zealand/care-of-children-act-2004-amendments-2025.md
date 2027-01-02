@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "New Zealand — Care of Children Act 2004 + 2025 amendments + Trans-Tasman framework"
 jurisdiction: NZ
 location_tags: [new-zealand, oceania, common-law, hague-1980-signatory, hague-1996-signatory, trans-tasman, maori-tikanga]
@@ -8,7 +9,6 @@ hague_1980: signatory-1991
 hague_1996: signatory-2006
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 New Zealand's **Care of Children Act 2004** (CoCA, in force 1 Jul 2005) governs guardianship, day-to-day care, and contact. Best interest of child is paramount (s.4). The 2025 reform consolidated procedural framework + strengthened trans-Tasman cooperation. Hague 1980 (1991) + Hague 1996 (2006). **Trans-Tasman Family Court Cooperation Act 1989** provides streamlined Australia-NZ family-court interface. Maori *tikanga* (customary law) framework integrated under s.5 + s.7A CoCA — special considerations for whanau, hapu, iwi context.

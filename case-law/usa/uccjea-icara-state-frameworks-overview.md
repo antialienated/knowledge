@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "USA — UCCJEA + ICARA + state custody frameworks + Troxel grandparent rights"
 jurisdiction: US
 location_tags: [usa, north-america, common-law, 50-states-plus-dc-puerto-rico, hague-1980-signatory, hague-1996-pending-ratification, uniform-law-commission]
@@ -8,7 +9,6 @@ hague_1980: signatory-1988
 hague_1996: signed-not-ratified
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 The United States operates a **dual federal-state custody framework**: state law governs custody substantively (50 separate frameworks); federal law (ICARA — International Child Abduction Remedies Act, 22 USC §9001) implements Hague 1980; and the **UCCJEA** (Uniform Child Custody Jurisdiction and Enforcement Act, adopted by all 50 states + DC + PR + USVI except Massachusetts) coordinates interstate jurisdiction. Hague 1980 signatory since 1988; Hague 1996 signed 2010 but **not yet ratified**. Troxel v Granville (2000) established grandparent-visitation constitutional framework.
@@ -385,7 +385,6 @@ The United States operates a **dual federal-state custody framework**: state law
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [When International Authorities Intervene Custody Dual Citizen](https://www.antialienate.com/blog/when-international-authorities-intervene-custody-dual-citizen)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)

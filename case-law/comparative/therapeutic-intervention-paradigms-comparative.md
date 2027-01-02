@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Therapeutic intervention paradigms in PA cases — court-ordered programs comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -14,7 +15,6 @@ tags:
   - parenting-coordination
 pa_relevance: high
 ---
-
 # Therapeutic intervention paradigms in PA cases — court-ordered programs comparative
 
 A comparative-law map of **how each domestic system orders and supervises therapeutic intervention** in alienating-conduct cases. Court-ordered therapy is the principal modality through which the graduated-remedy framework operationalises behavioural change requirements; it is also the principal modality through which sustained alienating-conduct cases can be addressed without escalating to deprivation-of-parental-responsibility remedies.

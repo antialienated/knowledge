@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Chile — Ley 19.947/2004 + Tribunales de Familia + 2013 cuidado personal compartido"
 jurisdiction: CL
 location_tags: [chile, south-america, civil-law, hague-1980-signatory, hague-1996-signatory, 2013-shared-custody-reform]
@@ -8,7 +9,6 @@ hague_1980: signatory-1994
 hague_1996: signatory-2017
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Chile's family-law framework comprises **Ley 19.947 (2004)** on civil marriage, **Ley 19.968 (2004)** establishing specialised Family Courts (Tribunales de Familia), and the **2013 reform** introducing *cuidado personal compartido* (shared custody) as preferred regime. Hague 1980 (1994) + Hague 1996 (2017). Active corridors with USA, Argentina, Peru, Bolivia, Spain.
@@ -312,7 +312,6 @@ Chile's family-law framework comprises **Ley 19.947 (2004)** on civil marriage, 
 ## Related on antialienate.com
 
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)

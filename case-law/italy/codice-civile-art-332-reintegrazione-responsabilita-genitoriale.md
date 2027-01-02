@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 332 — Reintegrazione nella responsabilità genitoriale"
 jurisdiction: italy
 type: statute
@@ -15,7 +16,6 @@ tags:
   - rehabilitation
 pa_relevance: medium
 ---
-
 # Codice Civile, art. 332 — Reintegrazione nella responsabilità genitoriale
 
 **Jurisdiction:** Italy · **Citation:** Codice Civile, art. 332 · **Authoritative source:** [brocardi.it — art. 332](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art332.html)

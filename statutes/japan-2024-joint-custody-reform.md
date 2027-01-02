@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Japan — 2024 Civil Code Amendment introducing Joint Parental Authority (共同親権)"
 court: Japanese Family Courts (家庭裁判所) + Supreme Court of Japan (最高裁判所)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: landmark — Japan's first national framework for joint custo
 last_reviewed: 2026-08-01
 location_tags: [japan, asia, civil-code-amendment, joint-custody, kyodo-shinken, sole-custody-end, hague-context, in-force-2026]
 ---
-
 # Japan — 2024 Joint Parental Authority Amendment (共同親権)
 
 > **✅ Status update (2026-08-01): the reform is now in force.** Act No. 33 of 2024, amending the Civil Code (民法), was passed by the National Diet on 17 May 2024 and **entered into force on 1 April 2026**. Japanese family courts have been operating under the joint-parental-authority (kyodo shinken, 共同親権) framework since that date. First-instance implementation cases are now working through the courts; early-implementation observations will be added to this entry as they become citable from primary sources.
@@ -370,7 +370,6 @@ Wiki entry, not legal advice. Cross-border Japan-involved family matters require
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [When International Authorities Intervene Custody Dual Citizen](https://www.antialienate.com/blog/when-international-authorities-intervene-custody-dual-citizen)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

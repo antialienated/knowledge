@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, Section 91A — Section 91(14) Orders: Further Provision (2022 amendment)"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - material-change-of-circumstances
 pa_relevance: high
 ---
-
 # Children Act 1989, Section 91A — Section 91(14) Orders: Further Provision
 
 **Jurisdiction:** England & Wales · **Citation:** Children Act 1989 (c. 41), section 91A · **Authoritative source:** [legislation.gov.uk — s.91A](https://www.legislation.gov.uk/ukpga/1989/41/section/91A)

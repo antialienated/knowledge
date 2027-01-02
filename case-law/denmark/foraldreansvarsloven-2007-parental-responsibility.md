@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Denmark
 binding_on: All Danish courts (national family law)
 citation_strength: Foundational statute
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: Non-EU opt-out; Lugano applies
 related_cases: [U.2018.2227.H, U.2021.4032.H]
 ---
-
 # Danmark Foraldreansvarsloven (Parental Responsibility Act 2007)
 
 ## TL;DR
@@ -319,7 +319,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Danish fa
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)

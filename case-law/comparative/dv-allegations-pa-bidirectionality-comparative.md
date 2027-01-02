@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Domestic violence allegations and parental alienation — bidirectional-risk comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - mariana-da-penha
 pa_relevance: high
 ---
-
 # Domestic violence allegations and parental alienation — bidirectional-risk comparative
 
 A comparative-law map of the **bidirectional dynamic** between domestic violence (DV) protective frameworks and parental alienation (PA) frameworks. The two operate in genuine tension: DV-protective frameworks rightly facilitate protection of genuine victims through contact restriction and presumptions against shared custody; PA frameworks rightly address the conduct pattern in which one parent mobilises false or exaggerated allegations against the other as a tactic to block contact.
@@ -234,8 +234,6 @@ This entry addresses sensitive territory. The framework descriptions are drawn f
 
 - [Parental Alienation Abuse Criminal Offense](https://www.antialienate.com/blog/parental-alienation-abuse-criminal-offense)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
-- [Lawyer Ethics False Documents Parental Alienation Belgium](https://www.antialienate.com/blog/lawyer-ethics-false-documents-parental-alienation-belgium)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
 
 <!-- AA-CROSSLINK-END -->

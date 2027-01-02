@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Colombia — Código Civil arts. 253–262 + Código de la Infancia y Adolescencia 2006 + 2024 PA bill"
 jurisdiction: CO
 location_tags: [colombia, south-america, civil-law, hague-1980-signatory, mercosur-adjacent, 2024-pa-bill, custodia-compartida]
@@ -8,7 +9,6 @@ hague_1980: signatory-1995
 hague_1996: signatory-2007
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Colombia operates a dual framework: **Código Civil** (arts. 253–262 on parental authority) + **Ley 1098 of 2006** (Código de la Infancia y Adolescencia, Children and Adolescents Code). 2024 saw introduction of a Brazilian-style **PA bill** (Proyecto de Ley) in Congress drawing on Law 12.318/2010. Hague 1980 (1995) + Hague 1996 (2007). Major diaspora corridors with USA, Spain, Venezuela, Ecuador, Chile, Mexico.

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Peru — Código Civil + Código de los Niños y Adolescentes 2024"
 jurisdiction: PE
 location_tags: [peru, south-america, civil-law, hague-1980-signatory, hague-1996-signatory, 2024-pa-bill-pending]
@@ -8,7 +9,6 @@ hague_1980: signatory-2001
 hague_1996: signatory-2017
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Peru's **Código Civil** arts. 418–446 governs *patria potestad*, supplemented by the **Código de los Niños y Adolescentes** (Law 27,337 of 2000, regularly amended) which is the principal child-welfare statute. The 2024 PA bill (Proyecto de Ley) is under congressional consideration following Brazilian + Mexican models. Hague 1980 (2001) + Hague 1996 (2017). Active diaspora corridors with USA, Chile, Argentina, Spain, Italy.
@@ -295,7 +295,6 @@ Peru's **Código Civil** arts. 418–446 governs *patria potestad*, supplemented
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

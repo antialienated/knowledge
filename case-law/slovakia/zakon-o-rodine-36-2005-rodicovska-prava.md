@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Slovakia
 binding_on: All Slovak courts
 citation_strength: Foundational statute
@@ -9,7 +10,6 @@ echr_anchor: Article 8 ECHR
 hague_1980: Signatory
 brussels_iib: EU member
 ---
-
 # Slovensko Zakon o rodine 36/2005
 
 ## TL;DR
@@ -316,7 +316,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Slovak fa
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

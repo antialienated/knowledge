@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Care of Children Act 2004 (NZ) — Day-to-Day Care + Contact Framework"
 court: Family Court of New Zealand + Court of Appeal
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary New Zealand statutory framework for 
 last_reviewed: 2026-05-17
 location_tags: [new-zealand, oceania, care-of-children-act, day-to-day-care, contact, family-court, hague-signatory]
 ---
-
 # Care of Children Act 2004 (NZ) — Day-to-Day Care + Contact Framework
 
 > **TL;DR.** New Zealand's primary statute governing parental rights post-separation. Notable for moving away from "custody" + "access" language to **"day-to-day care" + "contact"** — language that more accurately reflects the relationship-centered focus. Section 4 establishes welfare + best interests as paramount; Section 5 lists specific factors. Strong statutory hooks for PA-context arguments + child-relationship preservation. Hague signatory since 1991.

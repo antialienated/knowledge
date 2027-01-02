@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "California Family Code Section 3044 — Domestic Violence Presumption Against Custody"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - sb-899-2024
 pa_relevance: high
 ---
-
 # California Family Code Section 3044 — Domestic Violence Presumption Against Custody
 
 **Jurisdiction:** United States (California) · **Citation:** California Family Code § 3044 · **Authoritative source:** [leginfo.legislature.ca.gov — § 3044](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3044.&lawCode=FAM)
@@ -253,6 +253,5 @@ The current version (operative January 1, 2026 under SB 899 / Stats. 2024 Ch. 54
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

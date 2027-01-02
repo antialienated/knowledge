@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Islamic Republic of Iran
 binding_on: All Iran courts; specialized Family Courts
 citation_strength: Foundational statute (Family Protection Law 2013 + Iranian Civil Code articles 1168-1180)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory
 brussels_iib: N/A
 related_cases: Limited published English summaries; Supreme Court family-law rulings
 ---
-
 # Iran Family Protection Law 2013 + Civil Code — Shia Jurisprudence Framework
 
 ## TL;DR
@@ -363,6 +363,5 @@ Disclaimer: Educational summary, not legal advice. Iran family-law cases require
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

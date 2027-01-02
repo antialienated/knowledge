@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Republic of Ghana
 binding_on: All Ghana courts (Family Tribunals + Customary courts for customary marriages)
 citation_strength: Foundational statute (Children's Act 1998 Act 560 + Matrimonial Causes Act 1971 Act 367)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory
 brussels_iib: N/A
 related_cases: [Supreme Court customary-marriage rulings; Family Tribunal jurisprudence]
 ---
-
 # Ghana Children's Act 1998 + Matrimonial Causes Act 1971
 
 ## TL;DR

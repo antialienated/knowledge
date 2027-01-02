@@ -4,7 +4,7 @@
 **Neutral citation:** HR 15 februari 2005, NJ 2005/218  
 **Court:** Hoge Raad der Nederlanden (Strafkamer)  
 **Decided:** 2005-02-15  
-**Panel:** Strafkamer (Criminal Chamber), raadkamer composition not separately published in the secondary practitioner literature on which this entry relies; published in the cassation arrest front sheet on Rechtspraak.nl  
+**Panel:** Strafkamer (nr. 01198/04): C.J.G. Bleichrodt (vice-president, voorzitter), J.P. Balkema en A.J.A. van Dorst; Advocaat-Generaal Machielse  
 
 ## Why this case matters
 
@@ -25,6 +25,24 @@ Cassatieberoep in strafzaken voor de Strafkamer van de Hoge Raad. Eerste aanleg:
 ## Holding
 
 Onder artikel 279 lid 1 Wetboek van Strafrecht kan degene die mede het gezag over een minderjarig kind uitoefent, dit kind desondanks aan het gezag en/of het opzicht van een ander onttrekken. Het gezamenlijk uitoefenen van het ouderlijk gezag staat derhalve niet in de weg aan strafrechtelijke aansprakelijkheid wegens het niet naleven van een door de rechter vastgestelde omgangsregeling. Het beschermde rechtsbelang is het wettige gezag- of opzichtsverhouding van de andere ouder ten opzichte van het kind, niet de subjectieve voorkeur of het belang van die andere ouder als zodanig. (English: under Art. 279(1) Wetboek van Strafrecht, a person who jointly exercises parental authority over a minor child can nonetheless withdraw that child from the authority and/or supervision of another. Joint exercise of parental authority is therefore not a bar to criminal liability for non-compliance with a court-ordered contact arrangement. The protected interest is the other co-holder's lawful authority/supervision relationship over the child, not the other parent's subjective preference.)
+
+## Verbatim
+
+**rov. 3.4** (nl):
+
+> Voorzover in de middelen het standpunt wordt ingenomen dat de verdachte het kind niet aan het gezag en het opzicht van de moeder kan onttrekken in de zin van art. 279 Sr, omdat ook de verdachte het gezag over het kind had, wordt miskend dat degene die (mede) het gezag over een minderjarig kind uitoefent, dit kind desondanks aan het gezag en/of het opzicht van een ander kan onttrekken bijvoorbeeld door zich niet te houden aan een bij rechterlijke beslissing vastgestelde (voorlopige) omgangsregeling. 's Hofs onder 3.3 weergegeven oordeel getuigt derhalve niet van een onjuiste rechtsopvatting.
+
+*Translation:* Insofar as the grounds of appeal take the position that the defendant cannot withdraw the child from the mother's authority and supervision within the meaning of Art. 279 of the Criminal Code because the defendant also exercised parental authority over the child, this overlooks that a person who (jointly) exercises authority over a minor child can nonetheless withdraw that child from the authority and/or supervision of another, for example by failing to comply with a (provisional) contact arrangement established by judicial decision. The Court of Appeal's ruling set out under 3.3 therefore does not reflect an incorrect view of the law.
+
+<https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:2005:AR8250>
+
+**rov. 3.3 (quoting Gerechtshof Arnhem, 7 November 2003)** (nl):
+
+> Anders dan de raadsman stelt is het hof van oordeel dat een ouder die formeel nog wel het gezag heeft over zijn minderjarig kind dat kind aan het ouderlijke gezag/opzicht van de andere ouder kan onttrekken. Verdachte heeft zijn dochter niet teruggebracht naar haar moeder nadat de omgangsregeling ten einde was gekomen. Het verweer wordt dan ook verworpen.
+
+*Translation:* Contrary to counsel's submission, the Court of Appeal is of the opinion that a parent who formally retains parental authority over his minor child can withdraw that child from the parental authority/supervision of the other parent. The defendant failed to return his daughter to her mother after the contact arrangement had ended. The defence is therefore rejected.
+
+<https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:2005:AR8250>
 
 ## Outcome
 
@@ -67,19 +85,20 @@ Cassatieberoep verworpen; de veroordeling van het Gerechtshof Amsterdam (werkstr
 
 ## Sources
 
-1. **Rechtspraak.nl — ECLI:NL:HR:2005:AR8250 (primary court record, Hoge Raad arrest of 15 februari 2005)** — <https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2005%3AAR8250> (Raad voor de rechtspraak / Rechtspraak.nl) [nl] — accessed 2026-05-30
-2. **Wetboek van Strafrecht — artikel 279 Sr (statutory anchor: onttrekking aan het wettig gezag)** — <http://www.wetboek-online.nl/wet/sr/279.html> (Wetboek-online.nl) [nl] — accessed 2026-05-30
-3. **Burgerlijk Wetboek Boek 1 — artikelen 247–253 (ouderlijk gezag, omgang, gezamenlijk gezag; civil-law backdrop to the omgangsregeling)** — <https://wetten.overheid.nl/BWBR0002656/2024-01-01/0/Boek1/Titeldeel14/Afdeling1/Artikel247> (Overheid.nl — Wetten.nl) [nl] — accessed 2026-05-30
-4. **Wet bestrijding seksueel misbruik en seksueel geweld tegen kinderen / Wet kindermishandeling (statutory framework on child abuse and the protective interest of art. 279 Sr)** — <https://wetten.overheid.nl/BWBR0001854/2024-07-01> (Overheid.nl — Wetten.nl) [nl] — accessed 2026-05-30
-5. **P. Dorhout, 'Strafrecht: het niet afgeven van een kind voor de omgangsregeling levert een misdrijf op — onttrekking aan het gezag', Tijdschrift voor Familie- en Jeugdrecht (FJR) 2010/24** — <https://www.pieterdorhout.nl/noten/strafrecht-het-niet-afgeven-van-een-kind-voor-de-omgangsregeling-levert-een-misdrijf-op-onttrekking-aan-het-gezag-fjr-2010-24> (Tijdschrift voor Familie- en Jeugdrecht (FJR) / Pieter Dorhout) [nl] — accessed 2026-05-30
-6. **Hoge Raad (Strafkamer), HR 22 mei 2018, ECLI:NL:HR:2018:704 — subsequent application of the AR8250 doctrine** — <https://sociaalweb.nl/jurisprudentie/eclinlhr2018704/> (Sociaalweb (jurisprudentie-database)) [nl] — accessed 2026-05-30
-7. **Stichting Vaderkenniscentrum (VKC) — 'Aangifte Onttrekking Ouderlijk Gezag (art. 279 Sr)'** — <https://vaderkenniscentrum.nl/wat-doen-wij/advies/aangifte-onttrekking-ouderlijk-gezag-art-279-sr/> (Stichting Vaderkenniscentrum) [nl] — accessed 2026-05-30
-8. **Stichting Kinderen, Ouders, Grootouders (KOG) — 'Omgangsbeschikking niet uitvoeren strafbaar feit'** — <https://www.stichtingkog.info/posts/omgangsbeschikking-niet-uitvoeren-strafbaar-feit-138/> (Stichting KOG) [nl] — accessed 2026-05-30
-9. **Dwazevaders.nl — 'Aangifte doen Artikel 279'** — <https://www.dwazevaders.nl/wetenregel/279.php> (Dwazevaders.nl) [nl] — accessed 2026-05-30
-10. **VBS Advocaten — 'Inzet strafrecht bij niet-nakomen omgangsregeling: geen goed idee' (critical practitioner note)** — <https://www.vbsadvocaten.nl/blog/familierecht/inzet-strafrecht-bij-niet-nakomen-omgangsregeling-geen-goed-idee/> (VBS Advocaten) [nl] — accessed 2026-05-30
-11. **Rutten x Welling Advocaten — 'Ouderverstoting en het recht op omgang'** — <https://ruttenwelling.nl/ouderverstoting-en-het-recht-op-omgang/> (Rutten x Welling Advocaten) [nl] — accessed 2026-05-30
-12. **recht.nl record for ECLI:NL:HR:2005:AR8250** — <https://www.recht.nl/rechtspraak/?ecli=ECLI%3ANL%3AHR%3A2005%3AAR8250> (recht.nl) [nl] — accessed 2026-05-30
-13. **De Kinderombudsman — institutional advice on omgangsregeling enforcement and the child's perspective** — <https://www.dekinderombudsman.nl/> (De Kinderombudsman) [nl] — accessed 2026-05-30
+1. **Hoge Raad 15 februari 2005, ECLI:NL:HR:2005:AR8250 (Rechtspraak Open Data XML)** — <https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:HR:2005:AR8250> (Raad voor de Rechtspraak) [nl] — accessed 2027-01-02
+2. **Rechtspraak.nl — ECLI:NL:HR:2005:AR8250 (primary court record, Hoge Raad arrest of 15 februari 2005)** — <https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3AHR%3A2005%3AAR8250> (Raad voor de rechtspraak / Rechtspraak.nl) [nl] — accessed 2026-05-30
+3. **Wetboek van Strafrecht — artikel 279 Sr (statutory anchor: onttrekking aan het wettig gezag)** — <http://www.wetboek-online.nl/wet/sr/279.html> (Wetboek-online.nl) [nl] — accessed 2026-05-30
+4. **Burgerlijk Wetboek Boek 1 — artikelen 247–253 (ouderlijk gezag, omgang, gezamenlijk gezag; civil-law backdrop to the omgangsregeling)** — <https://wetten.overheid.nl/BWBR0002656/2024-01-01/0/Boek1/Titeldeel14/Afdeling1/Artikel247> (Overheid.nl — Wetten.nl) [nl] — accessed 2026-05-30
+5. **Wet bestrijding seksueel misbruik en seksueel geweld tegen kinderen / Wet kindermishandeling (statutory framework on child abuse and the protective interest of art. 279 Sr)** — <https://wetten.overheid.nl/BWBR0001854/2024-07-01> (Overheid.nl — Wetten.nl) [nl] — accessed 2026-05-30
+6. **P. Dorhout, 'Strafrecht: het niet afgeven van een kind voor de omgangsregeling levert een misdrijf op — onttrekking aan het gezag', Tijdschrift voor Familie- en Jeugdrecht (FJR) 2010/24** — <https://www.pieterdorhout.nl/noten/strafrecht-het-niet-afgeven-van-een-kind-voor-de-omgangsregeling-levert-een-misdrijf-op-onttrekking-aan-het-gezag-fjr-2010-24> (Tijdschrift voor Familie- en Jeugdrecht (FJR) / Pieter Dorhout) [nl] — accessed 2026-05-30
+7. **Hoge Raad (Strafkamer), HR 22 mei 2018, ECLI:NL:HR:2018:704 — subsequent application of the AR8250 doctrine** — <https://sociaalweb.nl/jurisprudentie/eclinlhr2018704/> (Sociaalweb (jurisprudentie-database)) [nl] — accessed 2026-05-30
+8. **Stichting Vaderkenniscentrum (VKC) — 'Aangifte Onttrekking Ouderlijk Gezag (art. 279 Sr)'** — <https://vaderkenniscentrum.nl/wat-doen-wij/advies/aangifte-onttrekking-ouderlijk-gezag-art-279-sr/> (Stichting Vaderkenniscentrum) [nl] — accessed 2026-05-30
+9. **Stichting Kinderen, Ouders, Grootouders (KOG) — 'Omgangsbeschikking niet uitvoeren strafbaar feit'** — <https://www.stichtingkog.info/posts/omgangsbeschikking-niet-uitvoeren-strafbaar-feit-138/> (Stichting KOG) [nl] — accessed 2026-05-30
+10. **Dwazevaders.nl — 'Aangifte doen Artikel 279'** — <https://www.dwazevaders.nl/wetenregel/279.php> (Dwazevaders.nl) [nl] — accessed 2026-05-30
+11. **VBS Advocaten — 'Inzet strafrecht bij niet-nakomen omgangsregeling: geen goed idee' (critical practitioner note)** — <https://www.vbsadvocaten.nl/blog/familierecht/inzet-strafrecht-bij-niet-nakomen-omgangsregeling-geen-goed-idee/> (VBS Advocaten) [nl] — accessed 2026-05-30
+12. **Rutten x Welling Advocaten — 'Ouderverstoting en het recht op omgang'** — <https://ruttenwelling.nl/ouderverstoting-en-het-recht-op-omgang/> (Rutten x Welling Advocaten) [nl] — accessed 2026-05-30
+13. **recht.nl record for ECLI:NL:HR:2005:AR8250** — <https://www.recht.nl/rechtspraak/?ecli=ECLI%3ANL%3AHR%3A2005%3AAR8250> (recht.nl) [nl] — accessed 2026-05-30
+14. **De Kinderombudsman — institutional advice on omgangsregeling enforcement and the child's perspective** — <https://www.dekinderombudsman.nl/> (De Kinderombudsman) [nl] — accessed 2026-05-30
 
 ## Editorial notes
 
@@ -92,7 +111,7 @@ Cassatieberoep verworpen; de veroordeling van het Gerechtshof Amsterdam (werkstr
 - The arrest is silent on the clinical or doctrinal vocabulary of ouderverstoting / parental alienation. Comparative cross-links to BVerfG 1 BvR 1076/23, Cassazione 9691/2022, and Re Y [2026] EWFC 38 are made on the basis of comparable underlying conduct (court-ordered contact obstruction by a co-custodial parent), not on shared diagnostic vocabulary.
 - Dutch practitioner consensus, including VBS Advocaten and Rutten x Welling, is that art. 279 Sr should be treated as a last-resort remedy, with civil family-court enforcement of the omgangsregeling normally exhausted first.
 - The arrest operates gender-neutrally and symmetrically: both resident parents who deny contact and contact parents who fail to return the child can be prosecuted under art. 279 Sr (see Stichting KOG and the subsequent Rb Maastricht 2009 / Rb Haarlem 2009 applications).
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official uitspraken.rechtspraak.nl returned HTTP 403 Forbidden (not bypassed); verbatim section also mixes third-party blog/foundation links (pieterdorhout.nl, stichtingkog.info) and 'as consistently quoted in Dutch practitioner literature'.
+- PRIMARY VERIFICATION (2027-01-02): Full judgment text (rov. 3.3, rov. 3.4, panel composition, zaaknr. 01198/04) verified directly against official HTTP 200 Rechtspraak Open Data XML (data.rechtspraak.nl).
 
 *Author: Alan Markson.*
 

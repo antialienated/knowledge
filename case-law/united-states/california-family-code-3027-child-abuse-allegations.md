@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "California Family Code Section 3027 — Allegations of Child Abuse During Custody Proceedings"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - sec-328-wic
 pa_relevance: high
 ---
-
 # California Family Code Section 3027 — Allegations of Child Abuse During Custody Proceedings
 
 **Jurisdiction:** United States (California) · **Citation:** California Family Code § 3027 · **Authoritative source:** [leginfo.legislature.ca.gov — § 3027](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=3027.&lawCode=FAM)

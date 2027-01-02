@@ -1,6 +1,8 @@
 ---
+entry_type: judicial_opinion
 jurisdiction: echr
 decision_date: "2003-07-08"
+date_decided: "2003-07-08"
 verification_status: verified_primary
 last_reviewed: "2027-01-01"
 binding_on: All Member State courts as interpretive authority; Germany as respondent
@@ -14,7 +16,6 @@ hudoc_sommerfeld: https://hudoc.echr.coe.int/eng?i=001-61195
 echr_anchor: Article 8 ECHR + Article 14 ECHR
 related_cases: [Ignaccolo-Zenide v Romania 2000, Zaunegger v Germany 2009, Anayo v Germany 2010]
 ---
-
 # Sahin v Germany [GC] + Sommerfeld v Germany [GC] (8 July 2003) — The Hearing-the-Child Pair
 
 ## TL;DR

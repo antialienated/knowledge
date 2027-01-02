@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: People's Republic of China (Mainland; Hong Kong + Macau + Taiwan separate frameworks)
 binding_on: All courts in Mainland China
 citation_strength: Foundational statute (Civil Code 2021)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — major complication
 brussels_iib: N/A
 related_cases: [SPC Guiding Case No. 109, SPC interpretation 2020 of marriage and family provisions]
 ---
-
 # China Civil Code 2021 — Marriage and Family Book
 
 ## TL;DR
@@ -367,6 +367,5 @@ Disclaimer: Educational summary, not legal advice. PRC family-law cases require 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

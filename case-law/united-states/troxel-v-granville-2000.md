@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Troxel v. Granville
 court: Supreme Court of the United States
 citation: "530 U.S. 57 (2000)"
 date_decided: 2000-06-05
+decision_date: "2000-06-05"
 jurisdiction:
   primary: United States (Federal — constitutional)
   binding_on: All US state and federal courts
@@ -12,7 +14,6 @@ citation_strength: landmark — defines the constitutional framework for non-par
 last_reviewed: 2026-05-16
 location_tags: [united-states, scotus, federal, 14th-amendment, due-process, grandparent-rights, parental-rights]
 ---
-
 # Troxel v. Granville — 530 U.S. 57 (2000)
 
 > **TL;DR.** US Supreme Court 6-3 plurality ruling establishing that **fit parents are presumed to act in their children's best interests**, and that state-court orders compelling a fit parent to permit non-parent (typically grandparent) visitation must give "special weight" to the parent's decision. Troxel narrowed grandparent-visitation statutes nationally — but left targeted non-parent visitation regimes intact when properly structured.
@@ -326,7 +327,6 @@ Wiki entry, not legal advice.
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

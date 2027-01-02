@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: peru
 slug: codigo-ninos-adolescentes-arts-74-88-patria-potestad-tenencia-verbatim
 title: "Peru Código de los Niños y Adolescentes arts. 74 · 81 · 84 · 85 · 86 · 88 — Patria potestad, tenencia y régimen de visitas (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 2000-08-08
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, family-code, patria-potestad, tenencia, tenencia-compartida, regimen-visitas, friendly-parent, latam]
 ---
-
 # Peru Código de los Niños y Adolescentes (Ley 27337, 2000) — Patria potestad, tenencia y régimen de visitas (Verbatim)
 
 ## TL;DR

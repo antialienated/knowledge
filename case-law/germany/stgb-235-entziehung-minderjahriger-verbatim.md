@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "StGB § 235 — Entziehung Minderjähriger (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - ausland
 pa_relevance: high
 ---
-
 # StGB § 235 — Entziehung Minderjähriger (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Strafgesetzbuch* § 235 · **Authoritative source:** [gesetze-im-internet.de — § 235 StGB](https://www.gesetze-im-internet.de/stgb/__235.html)

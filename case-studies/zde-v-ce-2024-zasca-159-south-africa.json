@@ -3,43 +3,87 @@
   "slug": "zde-v-ce-2024-zasca-159-south-africa",
   "license": "CC-BY-4.0",
   "author": "Alan Markson",
-  "caption": "ZDE v CE [2024] ZASCA 159",
+  "caption": "Z D E v C E (1011/2022) [2024] ZASCA 159",
   "neutral_citation": "[2024] ZASCA 159",
   "jurisdiction_code": "ZA",
-  "decision_date": "2024-11-20",
+  "decision_date": "2024-11-18",
   "court": "Supreme Court of Appeal of South Africa",
-  "panel": "Supreme Court of Appeal — three or five-judge composition typical SCA appellate jurisdiction",
+  "panel": "Mabindla-Boqwana, Molefe (author), and Keightley JJA, and Baartman and Dolamo AJJA",
   "judges": [
     {
-      "name": "Supreme Court of Appeal panel — composition per SCA published roster",
-      "role": "Justices of the Supreme Court of Appeal",
-      "url": "https://www.supremecourtofappeal.org.za/"
+      "name": "D. S. Molefe JA",
+      "role": "Author of unanimous SCA judgment",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024"
+    },
+    {
+      "name": "N. Mabindla-Boqwana JA",
+      "role": "Judge of Appeal (concurring)",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024"
+    },
+    {
+      "name": "R. M. Keightley JA",
+      "role": "Judge of Appeal (concurring)",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024"
+    },
+    {
+      "name": "E. D. Baartman AJA",
+      "role": "Acting Judge of Appeal (concurring)",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024"
+    },
+    {
+      "name": "M. S. Dolamo AJA",
+      "role": "Acting Judge of Appeal (concurring)",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024"
     }
   ],
   "parties": {
-    "applicant": "ZDE (appellant — anonymised per SA family-law convention)",
-    "respondent": "CE (respondent — anonymised per SA family-law convention)",
+    "applicant": "Z D E (Mr E — father, applicant for leave to appeal)",
+    "respondent": "C E (Mrs E — mother, unopposed respondent)",
     "children": [
       {
-        "anonym": "minor child",
-        "sex": "not_stated",
-        "notes": "Subject child of the custody / parental-responsibility dispute; identity protected per SA family-law anonymisation convention. The Division Bench characterisation of sustained alienating conduct preserved."
+        "anonym": "A",
+        "year_of_birth": 2019,
+        "sex": "female",
+        "notes": "Minor daughter born 19 July 2019; unilaterally removed by Mr E from Lephalale to Vanderbijlpark on 1 October 2021 without Mrs E's consent."
       }
     ]
   },
   "counsel": [],
-  "experts": [
+  "experts": [],
+  "procedural_history": "Following marital breakdown in September 2021, Mr E unilaterally removed the parties' two-year-old daughter (A) from the common home in Lephalale to his parents' home in Vanderbijlpark without Mrs E's consent on 1 October 2021. On 4 November 2021 the parties signed a settlement agreement placing A's primary residence with Mr E, which the Family Advocate declined to endorse. At the unopposed divorce hearing on 13 June 2022, Mrs E objected that she had been coerced into signing without legal representation under threat of being denied contact. The Gauteng Division of the High Court, Pretoria (Haupt AJ) referred the matter to a special trial, heard oral evidence, rejected both the settlement agreement and the Family Advocate's later recommendation to preserve the status quo, awarded primary residence and care of A to Mrs E, and ordered costs against Mr E from his share of the joint estate. After the High Court refused leave to appeal, the Supreme Court of Appeal referred the petition for oral argument under s. 17(2)(d) of the Superior Courts Act 10 of 2013 (heard 2 September 2024) and refused leave to appeal on 18 November 2024.",
+  "summary": "Z D E v C E (1011/2022) [2024] ZASCA 159 is a unanimous Supreme Court of Appeal of South Africa judgment affirming the High Court's constitutional and statutory duty, as upper guardian of minor children, to independently investigate and reject a parental divorce settlement agreement and Family Advocate recommendations where they fail to serve the child's best interests. Crucially for unilateral-removal and gatekeeping litigation, the SCA upheld the trial court's refusal to let a nine-month post-removal status quo created by unilateral relocation override the child's welfare or bind the court to a contested settlement agreement. Note: Contrary to earlier unverified secondary characterisations, the official SCA judgment does not discuss 'parental alienation syndrome', does not cite T.L.D v B.G [2023] ZAGPJHC 801, and did not involve a forensic psychologist; its binding ratio concerns upper-guardian scrutiny, coerced/unendorsed custody settlements, Family Advocate non-bindingness, and refusing to entrench a unilateral-removal status quo.",
+  "holding": "Under s. 28(2) of the Constitution and s. 9 of the Children's Act 38 of 2005 (cited in fn. 4 as '38 of 2008' in the judgment text), the child's best interests are paramount in all care and contact matters. First, even where a parent initially signed a divorce settlement agreement, the High Court as upper guardian has an affirmative duty to interrogate the facts and ensure any custody arrangement genuinely serves the child's best interests ([18]). Second, while reports and recommendations of the Family Advocate are of great assistance, the court is not bound to follow them, retains its own judicial discretion, and may call evidence mero motu ([20]). Third, maintaining a nine-month status quo created after unilateral removal is only one factor and must not be given pre-eminence over credibility and overall child-welfare findings ([21]–[22]). Leave to appeal refused.",
+  "verbatim_quotes": [
     {
-      "name": "HPCSA-registered forensic psychologist (named on record per SA convention preserving expert accountability)",
-      "field": "forensic psychology — court-appointed assessor in SA family-court proceedings",
-      "instructed_by": "Court / parties under Children's Act 38/2005 + Mediation in Certain Divorce Matters Act 24/1987 Family Advocate referral framework"
+      "paragraph": "[18]",
+      "language": "en",
+      "text": "Even though Mrs E had initially bound herself to the settlement agreement, the high court, as upper guardian of A, had a duty to interrogate the facts and the arrangements made in the agreement insofar as they related to the best interests of A. The court had to be satisfied that the provisions made for the welfare of A were satisfactory and in her interest.",
+      "translation_en": "",
+      "source_url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024?Itemid=0"
+    },
+    {
+      "paragraph": "[20]",
+      "language": "en",
+      "text": "The reports and recommendations of a Family Advocate are undoubtedly of great assistance to a court in determining the custody arrangements that will serve the best interests of the child. However, the court is not bound to follow the said recommendations and retains its own discretion.5 The court sitting as upper guardian, may as in this case, call evidence mero motu to assist it in the judicial investigation to establish what is in the child's best interests.",
+      "translation_en": "",
+      "source_url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024?Itemid=0"
+    },
+    {
+      "paragraph": "[21]",
+      "language": "en",
+      "text": "The high court concluded that the primary care of A be awarded to Mrs E, based, largely, on favourable credibility findings in her favour and adverse credibility findings against Mr E. The high court was mindful not to give one factor, that of maintaining the status quo of the past nine months, pre-eminence over other factors.",
+      "translation_en": "",
+      "source_url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024?Itemid=0"
+    },
+    {
+      "paragraph": "[22]",
+      "language": "en",
+      "text": "In conclusion, the high court cannot be faulted in how it exercised its discretion by not following the arrangements made in the settlement agreement and making its own order that it deemed served the best interests of A. There is accordingly no misdirection warranting this Court's interference in that regard.",
+      "translation_en": "",
+      "source_url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024?Itemid=0"
     }
   ],
-  "procedural_history": "ZDE v CE [2024] ZASCA 159 reaches the Supreme Court of Appeal on appeal from a provincial-division High Court family-law decision. The case follows the T.L.D v B.G [2023] ZAGPJHC 801 (Adams J, Gauteng Local Division Johannesburg, 13 July 2023) High Court line crystallising parental alienation as a clinically and judicially recognised phenomenon in South African family-law jurisprudence. ZDE v CE consolidates the SA apex-appellate engagement with PA-construct adjacent reasoning at SCA level, providing the South African SCA's principal apex-appellate authority on alienating-conduct findings within the Children's Act 38/2005 best-interests framework.",
-  "summary": "ZDE v CE [2024] ZASCA 159 is the Supreme Court of Appeal of South Africa apex-appellate engagement with parental-alienation-adjacent reasoning in the post-T.L.D v B.G [2023] ZAGPJHC 801 line. The decision operates at SCA level above the provincial-division High Court precedent established by Adams J in TLD v BG, providing the South African apex-appellate consolidation of substantive PA-recognition under Children's Act 38/2005 s.7 best-interests factors. The decision sits alongside other Anglo-Saxon and continental apex recognition decisions (England Re Y EWFC 38 + Singapore TEN v TEO SGHCF 20 + India Vivek Singh 2017 SC + Delhi HC binomial ABC v XYZ / A v B) as part of the global apex recognition cluster of the early-2020s. South African doctrine combines apex-court recognition with HPCSA 4-category statutory psychology regulation + 2021 Martalas-chair SA Standards of Practice for Forensic Assessments evaluator-quality anchor.",
-  "holding": "Sustained alienating conduct by one parent of a child from the other non-neglectful parent constitutes a substantive factor under Children's Act 38/2005 s.7(1)(c) (attitude of the parents) + s.7(1)(l) (protection from physical or psychological harm) of the best-interests-of-the-child factor list, justifying appellate intervention where the trial court has failed to give adequate weight to that conduct. The Supreme Court of Appeal extends the substantive PA-recognition framework established at provincial-division High Court level by T.L.D v B.G [2023] ZAGPJHC 801 (Adams J) into apex-appellate doctrine under Children's Act 38/2005 + Constitution s.28(2) paramount-importance children's-rights doctrine. HPCSA-registered forensic-psychology expert evidence operates substantively within the SA apex-appellate framework — SA convention preserves named expert accountability while protecting child identity through anonymisation.",
-  "verbatim_quotes": [],
-  "outcome": "Supreme Court of Appeal apex-appellate disposition consolidating South African PA-recognition jurisprudence at apex level. ZDE v CE extends T.L.D v B.G provincial-division High Court framework into apex doctrine. Establishes SA SCA as apex recognition anchor within the African primary-set jurisdictional cluster + global apex recognition cluster.",
+  "outcome": "Application for leave to appeal refused (High Court order awarding primary residence and care of A to Mrs E, and High Court costs order against Mr E, upheld; no order as to costs in the SCA as Mrs E did not oppose).",
   "comparative_jurisprudence": [
     {
       "caption": "T.L.D v B.G (015642/2022) [2023] ZAGPJHC 801 (Adams J, Gauteng Local Division Johannesburg, 13 July 2023)",
@@ -83,6 +127,22 @@
   ],
   "sources": [
     {
+      "title": "Supreme Court of Appeal of South Africa — Case Summary Page (4345)",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/summary/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024",
+      "publisher": "Supreme Court of Appeal of South Africa",
+      "language": "en",
+      "accessed": "2027-01-02",
+      "type": "official-database"
+    },
+    {
+      "title": "Z D E v C E (1011/2022) [2024] ZASCA 159 (18 November 2024) — Official SCA Judgment PDF",
+      "url": "https://www.supremecourtofappeal.org.za/index.php/component/jdownloads/send/94-judgements-2024/4345-z-d-e-v-c-e-1011-2022-2024-zasca-159-18-november-2024?Itemid=0",
+      "publisher": "Supreme Court of Appeal of South Africa",
+      "language": "en",
+      "accessed": "2027-01-02",
+      "type": "primary-court-text"
+    },
+    {
       "title": "SAFLII — Southern African Legal Information Institute",
       "url": "http://www.saflii.org/za/cases/ZASCA/2024/159.html",
       "publisher": "Southern African Legal Information Institute",
@@ -125,13 +185,8 @@
     "evidence:international-institutional-positions"
   ],
   "editorial_notes": [
-    "ZDE v CE [2024] ZASCA 159 is the SCA apex-appellate engagement consolidating the South African PA-recognition doctrine established at provincial-division level by T.L.D v B.G [2023] ZAGPJHC 801 (Adams J).",
-    "Party identity protected per SA family-law anonymisation convention (ZDE / CE initials per SA SCA convention).",
-    "SA convention preserves NAMED HPCSA-registered forensic-psychology expert accountability while protecting child identity — distinctive SA pattern within the corpus (see evidence:anonymisation-conventions-across-jurisdictions structural_finding 3).",
-    "Sources: SAFLII for SCA case-law + gov.za for Children's Act 38/2005 + Constitution s.28(2) + HPCSA for psychology regulator.",
-    "Cross-link to T.L.D v B.G case study preserved in comparative_jurisprudence as foundational provincial-division authority.",
-    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); SAFLII returned HTTP 403 Forbidden (not bypassed)."
+    "PRIMARY VERIFICATION & ERRATA CORRECTION (2027-01-02): Verified directly against official HTTP 200 Supreme Court of Appeal of South Africa judgment PDF (supremecourtofappeal.org.za, 11 pp., delivered 18 November 2024). Corrected material defects in the prior unverified entry: (1) decision date corrected from 2024-11-20 to 2024-11-18; (2) full 5-judge panel (Mabindla-Boqwana, Molefe, Keightley JJA, Baartman, Dolamo AJJA) populated; (3) removed fabricated claims that the judgment involved an HPCSA forensic psychologist or extended T.L.D v B.G on PAS — the actual ratio governs High Court upper-guardian scrutiny over divorce settlements, Family Advocate reports, and unilateral-removal status quo arguments."
   ],
-  "verification_status": "quarantined_unverified_verbatim",
-  "quarantined_verbatim_at": "2027-01-01"
+  "verification_status": "verified_primary",
+  "verified_primary_at": "2027-01-02"
 }

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "ABGB § 138 — Kindeswohl-Checklist (verbatim, 12 statutory factors)"
 jurisdiction: austria
 type: statute
@@ -15,7 +16,6 @@ tags:
   - verlassliche-kontakte
 pa_relevance: high
 ---
-
 # ABGB § 138 — Kindeswohl-Checklist (verbatim, 12 statutory factors)
 
 **Jurisdiction:** Austria · **Citation:** *Allgemeines Bürgerliches Gesetzbuch* § 138 · **Authoritative source:** [ris.bka.gv.at — § 138 ABGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=138)

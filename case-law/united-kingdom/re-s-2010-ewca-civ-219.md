@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re S (Transfer of Residence) [2010] EWCA Civ 219"
 court: England and Wales Court of Appeal (Civil Division)
 neutral_citation: "[2010] EWCA Civ 219"
 date_decided: 2010-03-04
+decision_date: "2010-03-04"
 jurisdiction:
   primary: England and Wales
   binding_on: All English/Welsh family courts (subject to Supreme Court)
@@ -12,7 +14,6 @@ citation_strength: significant — earliest leading UK appellate authority endor
 last_reviewed: 2026-05-17
 location_tags: [united-kingdom, england, wales, court-of-appeal, transfer-of-residence, intractable-contact, foundational]
 ---
-
 # Re S (Transfer of Residence) [2010] EWCA Civ 219
 
 > **TL;DR.** The earliest leading UK Court of Appeal decision endorsing **transfer of residence** as a remedy in intractable contact-dispute / PA-context cases. Predates *Re W (Children)* [2012] EWCA Civ 999 and provides the foundational doctrinal anchor that transfer is a legitimate court tool, not a draconian extreme. Together with Re W, forms the UK appellate doctrine on residence transfer as PA remedy.
@@ -344,7 +345,6 @@ Wiki entry, not legal advice.
 
 ## Related on antialienate.com
 
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
 - [When To Fire Your Therapist Custody Dispute](https://www.antialienate.com/blog/when-to-fire-your-therapist-custody-dispute)
 - [Why Consistency Beats Intensity Small Contact Often](https://www.antialienate.com/blog/why-consistency-beats-intensity-small-contact-often)

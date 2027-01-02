@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 337-quater — Affidamento ad un solo genitore e opposizione all'affidamento condiviso (Italy — exclusive-custody statute)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/
 licence: Public domain — Italian state statute
 fetched: 2026-06-13
 ---
-
 # Codice Civile art. 337-quater — Affidamento ad un solo genitore
 
 > **TL;DR.** Italian Codice Civile article 337-quater is the **statute governing exclusive custody (affido esclusivo)** — the residual exception to the joint-custody-default established by art. 337-ter. **First paragraph**: the court may order exclusive custody where, with motivated reasoning, it finds that joint custody to the other parent would be contrary to the child's interest. **Second paragraph**: either parent may apply at any time for exclusive custody; if the court grants it, the rights of the child under art. 337-ter first paragraph (balanced and continuous relationship with each parent) are preserved as far as possible. **Critically**, if the application is "manifestly unfounded," the court may **consider the applicant parent's conduct in determining provisions in the children's interest** — a direct anti-strategic-litigation provision. **Third paragraph**: the sole-custody parent exercises parental responsibility exclusively subject to the court's conditions, but **major decisions remain joint**, and the non-custodial parent retains the vigilance role over education and may apply to the court if prejudicial decisions are made. The Cassazione (Cass. civ. 31571/2024) has affirmed that **"super-exclusive custody" (affidamento super-esclusivo)** is a **further residual measure applicable only in situations of extreme gravity** — where one parent may make all decisions without consulting the other, a tier above ordinary affido esclusivo.
@@ -298,7 +298,6 @@ The Italian Cassazione's PA-aware jurisprudence under art. 337-quater is in part
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Narcissistic Personality Disorder Parental Alienation Connection](https://www.antialienate.com/blog/narcissistic-personality-disorder-parental-alienation-connection)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

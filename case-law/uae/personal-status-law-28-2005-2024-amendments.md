@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "UAE — Federal Personal Status Law 28/2005 + 2024 amendments + non-Muslim civil family law"
 jurisdiction: AE
 location_tags: [uae, gulf, gcc, sharia-maliki, non-muslim-civil-track, hague-1980-non-signatory, expat-host, 2024-civil-family-law]
@@ -9,7 +10,6 @@ hague_1996: non-signatory
 religious_codes: [maliki-sunni-primary]
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 The UAE operates a **dual-track family-law framework**: (1) **Federal Personal Status Law 28/2005** based on classical Islamic personal law (Maliki/Sunni school primary) for Muslims; (2) **Civil Family Law for Non-Muslims** (Abu Dhabi Law 14/2021 + Federal Decree-Law 41/2022) introducing **fully secular civil family law** for non-Muslim residents — a major regional innovation. Custody (*hadana* — حضانة) follows traditional age-and-gender presumptions in Muslim track but welfare overlays apply. Non-signatory to Hague 1980/1996. Expat-heavy (~89% of population) creates massive cross-border family-law caseload.
@@ -322,7 +322,6 @@ The UAE operates a **dual-track family-law framework**: (1) **Federal Personal S
 ## Related on antialienate.com
 
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)

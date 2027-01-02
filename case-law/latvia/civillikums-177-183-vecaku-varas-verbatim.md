@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: latvia
 slug: civillikums-177-183-vecaku-varas-verbatim
 title: "Latvia Civillikums arts. 177 · 178 · 178.1 · 178.2 · 179 · 181 · 182 · 183 — Aizgadniba and Saskarsme (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 1993-09-01
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, civil-code, parental-authority, contact, joint-custody, baltic]
 ---
-
 # Latvia Civillikums — Aizgādības and Saskarsmes tiesības (Verbatim)
 
 ## TL;DR

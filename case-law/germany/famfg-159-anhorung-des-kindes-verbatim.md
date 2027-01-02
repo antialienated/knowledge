@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "FamFG § 159 — Persönliche Anhörung des Kindes (verbatim, post-2022 reform)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - personlicher-eindruck
 pa_relevance: high
 ---
-
 # FamFG § 159 — Persönliche Anhörung des Kindes (verbatim, post-2022 reform)
 
 **Jurisdiction:** Germany · **Citation:** *Gesetz über das Verfahren in Familiensachen* § 159 (as amended by KJSG 2021) · **Authoritative source:** [gesetze-im-internet.de — § 159 FamFG](https://www.gesetze-im-internet.de/famfg/__159.html)

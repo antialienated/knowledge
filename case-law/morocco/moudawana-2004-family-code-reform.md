@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Kingdom of Morocco
 binding_on: All Moroccan courts (Family Courts handle personal status)
 citation_strength: Foundational statute (Moudawana — Family Code Law 70-03 of 2004)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2010)
 brussels_iib: N/A
 related_cases: Limited published English summaries; Cour de Cassation family-law rulings
 ---
-
 # Morocco Moudawana 2004 — Family Code Reform
 
 ## TL;DR
@@ -357,7 +357,6 @@ Disclaimer: Educational summary, not legal advice. Morocco family-law cases requ
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 
 <!-- AA-CROSSLINK-END -->

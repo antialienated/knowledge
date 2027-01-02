@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Quebec — Code civil arts. 32 + 33 + 599 + 600 + 604 + 606 — Welfare + autorité parentale (verbatim)"
 jurisdiction: canada-quebec
 type: statute
@@ -15,7 +16,6 @@ tags:
   - quebec-charter
 pa_relevance: high
 ---
-
 # Quebec — Code civil arts. 32 + 33 + 599 + 600 + 604 + 606 — Welfare + autorité parentale (verbatim)
 
 **Jurisdiction:** Canada — Quebec · **Citation:** *Code civil du Québec* (CCQ) arts. 32, 33, 599, 600, 604, 606 · **Authoritative source:** [legisquebec.gouv.qc.ca — CCQ](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991)
