@@ -92,6 +92,7 @@ EXCLUSION_MANIFEST_KEYS = frozenset(
     {
         "excluded",
         "excluded_files",
+        "excluded_from_export",
         "omitted_files",
         "blocked_files",
         "redacted_files",
@@ -125,9 +126,10 @@ HELM_DOMAIN_TERMS: tuple[str, ...] = tuple(
 )
 
 # Precompiled boundary-aware term patterns to prevent substring false positives
-_TERM_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = tuple(
+_TERM_PATTERNS: tuple[tuple[str, str, re.Pattern[str]], ...] = tuple(
     (
         term,
+        term.lower(),
         re.compile(rf"(?<![a-z0-9]){re.escape(term.lower())}(?![a-z0-9])", re.IGNORECASE),
     )
     for term in HELM_DOMAIN_TERMS
@@ -139,7 +141,115 @@ TX_COURT_NAMES: dict[str, str] = {
     "texapp": "Court of Appeals of Texas",
     "texcrimapp": "Court of Criminal Appeals of Texas",
     "texjud": "Texas Judicial Panel",
+    "txctapp1": "Texas Court of Appeals, 1st District (Houston)",
+    "txctapp2": "Texas Court of Appeals, 2nd District (Fort Worth)",
+    "txctapp3": "Texas Court of Appeals, 3rd District (Austin)",
+    "txctapp4": "Texas Court of Appeals, 4th District (San Antonio)",
+    "txctapp5": "Texas Court of Appeals, 5th District (Dallas)",
+    "txctapp6": "Texas Court of Appeals, 6th District (Texarkana)",
+    "txctapp7": "Texas Court of Appeals, 7th District (Amarillo)",
+    "txctapp8": "Texas Court of Appeals, 8th District (El Paso)",
+    "txctapp9": "Texas Court of Appeals, 9th District (Beaumont)",
+    "txctapp10": "Texas Court of Appeals, 10th District (Waco)",
+    "txctapp11": "Texas Court of Appeals, 11th District (Eastland)",
+    "txctapp12": "Texas Court of Appeals, 12th District (Tyler)",
+    "txctapp13": "Texas Court of Appeals, 13th District (Corpus Christi-Edinburg)",
+    "txctapp14": "Texas Court of Appeals, 14th District (Houston)",
+    "txctapp15": "Texas Court of Appeals, 15th District",
 }
+
+_US_FEDERAL_COURT_ID_RE = re.compile(
+    r"^(?:scotus|ca\d{1,2}|cadc|cafc|bap\w*|jpml|cit|uscfc|tax|afcca|acca|nmcca|cgcca|armfor|"
+    r"[a-z]{2}[nsewmc]?[db]|dcd|dcb|prd|prb|vid|gud|nmid)$",
+    re.IGNORECASE,
+)
+
+_US_STATE_NAME_TO_SLUG: tuple[tuple[str, str], ...] = (
+    ("alabama", "us-alabama"),
+    ("alaska", "us-alaska"),
+    ("arizona", "us-arizona"),
+    ("arkansas", "us-arkansas"),
+    ("california", "us-california"),
+    ("colorado", "us-colorado"),
+    ("connecticut", "us-connecticut"),
+    ("delaware", "us-delaware"),
+    ("district of columbia", "us-district-of-columbia"),
+    ("florida", "us-florida"),
+    ("georgia", "us-georgia"),
+    ("hawaii", "us-hawaii"),
+    ("idaho", "us-idaho"),
+    ("illinois", "us-illinois"),
+    ("indiana", "us-indiana"),
+    ("iowa", "us-iowa"),
+    ("kansas", "us-kansas"),
+    ("kentucky", "us-kentucky"),
+    ("louisiana", "us-louisiana"),
+    ("maine", "us-maine"),
+    ("maryland", "us-maryland"),
+    ("massachusetts", "us-massachusetts"),
+    ("michigan", "us-michigan"),
+    ("minnesota", "us-minnesota"),
+    ("mississippi", "us-mississippi"),
+    ("missouri", "us-missouri"),
+    ("montana", "us-montana"),
+    ("nebraska", "us-nebraska"),
+    ("nevada", "us-nevada"),
+    ("new hampshire", "us-new-hampshire"),
+    ("new jersey", "us-new-jersey"),
+    ("new mexico", "us-new-mexico"),
+    ("new york", "us-new-york"),
+    ("north carolina", "us-north-carolina"),
+    ("north dakota", "us-north-dakota"),
+    ("ohio", "us-ohio"),
+    ("oklahoma", "us-oklahoma"),
+    ("oregon", "us-oregon"),
+    ("pennsylvania", "us-pennsylvania"),
+    ("rhode island", "us-rhode-island"),
+    ("south carolina", "us-south-carolina"),
+    ("south dakota", "us-south-dakota"),
+    ("tennessee", "us-tennessee"),
+    ("texas", "us-texas"),
+    ("utah", "us-utah"),
+    ("vermont", "us-vermont"),
+    ("virginia", "us-virginia"),
+    ("washington", "us-washington"),
+    ("west virginia", "us-west-virginia"),
+    ("wisconsin", "us-wisconsin"),
+    ("wyoming", "us-wyoming"),
+)
+
+_NON_TX_COURT_PREFIX_TO_SLUG: tuple[tuple[str, str], ...] = (
+    ("coloctapp", "us-colorado"),
+    ("colo", "us-colorado"),
+    ("orctapp", "us-oregon"),
+    ("illappct", "us-illinois"),
+    ("ill", "us-illinois"),
+    ("indctapp", "us-indiana"),
+    ("lactapp", "us-louisiana"),
+    ("moctapp", "us-missouri"),
+    ("minnctapp", "us-minnesota"),
+    ("minn", "us-minnesota"),
+    ("ncctapp", "us-north-carolina"),
+    ("ohioctapp", "us-ohio"),
+    ("ohio", "us-ohio"),
+    ("iowactapp", "us-iowa"),
+    ("iowa", "us-iowa"),
+    ("fladistctapp", "us-florida"),
+    ("fla", "us-florida"),
+    ("washctapp", "us-washington"),
+    ("wash", "us-washington"),
+    ("kanctapp", "us-kansas"),
+    ("kan", "us-kansas"),
+    ("gactapp", "us-georgia"),
+    ("arizctapp", "us-arizona"),
+    ("ariz", "us-arizona"),
+    ("idaho", "us-idaho"),
+    ("alactapp", "us-alabama"),
+    ("ala", "us-alabama"),
+    ("calctapp", "us-california"),
+    ("cal", "us-california"),
+    ("nyappdiv", "us-new-york"),
+)
 
 _SCRIPT_STYLE_RE = re.compile(r"<(script|style|noscript)\b[^>]*>.*?</\1>", re.IGNORECASE | re.DOTALL)
 _BLOCK_TAG_RE = re.compile(r"</?(?:p|div|br|li|tr|h[1-6]|blockquote|section|article)\b[^>]*>", re.IGNORECASE)
@@ -254,9 +364,16 @@ def _iter_manifest_included_paths(manifest: dict[str, Any]) -> list[str]:
         container = manifest.get(container_key)
         if isinstance(container, dict):
             for k, v in container.items():
-                paths.append(str(k))
-                if isinstance(v, str) and not _SHA256_RE.match(v.strip()):
-                    paths.append(v.strip())
+                key_s = str(k).strip()
+                paths.append(key_s)
+                if isinstance(v, str):
+                    val_s = v.strip()
+                    is_prose_desc = (
+                        ("." in key_s or "/" in key_s)
+                        and any(ch.isspace() for ch in val_s)
+                    )
+                    if val_s and not _SHA256_RE.match(val_s) and not is_prose_desc:
+                        paths.append(val_s)
                 elif isinstance(v, dict):
                     for sub_k in ("path", "file", "filename", "name"):
                         sub_v = v.get(sub_k)
@@ -345,12 +462,16 @@ def extract_cases_spec_from_manifest(manifest: dict[str, Any]) -> tuple[str, str
                     if isinstance(sha, str) and _SHA256_RE.match(sha.strip()):
                         expected_sha = sha.strip().lower()
                 elif isinstance(val, str):
-                    if _SHA256_RE.match(val.strip()):
+                    val_s = val.strip()
+                    if _SHA256_RE.match(val_s):
                         if key_l.endswith(".csv"):
                             cases_path = str(key)
-                        expected_sha = val.strip().lower()
-                    elif val.strip():
-                        cases_path = val.strip()
+                        expected_sha = val_s.lower()
+                    elif key_l.endswith(".csv"):
+                        # Helm 20270102 maps filename keys (e.g. "cases.csv") to prose descriptions
+                        cases_path = str(key)
+                    elif val_s and not any(ch.isspace() for ch in val_s):
+                        cases_path = val_s
     elif isinstance(files, list):
         for item in files:
             if not isinstance(item, dict):
@@ -409,9 +530,10 @@ def match_domain_terms(opinion_text: str) -> list[str]:
     """Return high-signal domain terms matched in verbatim opinion text (priority order)."""
     if not opinion_text:
         return []
+    lowered = opinion_text.lower()
     matched: list[str] = []
-    for term, pattern in _TERM_PATTERNS:
-        if pattern.search(opinion_text):
+    for term, term_lower, pattern in _TERM_PATTERNS:
+        if term_lower in lowered and pattern.search(opinion_text):
             matched.append(term)
     return matched
 
@@ -433,7 +555,7 @@ def extract_verbatim_excerpt(
     # Locate the first match of the highest-signal term
     hit_start = -1
     hit_end = -1
-    pattern_map = dict(_TERM_PATTERNS)
+    pattern_map = {term: pat for term, _, pat in _TERM_PATTERNS}
     for term in matched_terms:
         pat = pattern_map.get(term)
         if pat is None:
@@ -822,13 +944,33 @@ def _parse_first_citation(raw_citation: str, cluster_id: str) -> str:
 
 
 def _derive_jurisdiction(row: dict[str, str], manifest: dict[str, Any]) -> str:
-    """Derive canonical jurisdiction slug (defaulting to 'us-texas' for tex/texapp)."""
+    """Derive canonical jurisdiction slug from row metadata, CourtListener court_id, or court_name."""
     row_jur = clean_whitespace(row.get("jurisdiction") or "").lower()
     if row_jur:
         return row_jur
+
     court_id = clean_whitespace(row.get("court_id") or row.get("court") or "").lower()
-    if court_id in TX_COURT_NAMES or court_id.startswith("tex"):
+    court_name = clean_whitespace(row.get("court_name") or row.get("court") or "").lower()
+
+    if court_id in TX_COURT_NAMES or court_id.startswith(("tex", "txctapp")):
         return "us-texas"
+
+    # Distinguish federal courts (including federal district/bankruptcy courts seated in Texas)
+    if court_id and _US_FEDERAL_COURT_ID_RE.match(court_id) and court_id not in {"nd", "nc", "nh", "nm", "ny", "nj", "nv", "ne", "or", "ok", "oh", "id", "il", "in", "ia", "md", "me", "ma", "mi", "mn", "mo", "ms", "mt", "sc", "sd", "tn", "ut", "va", "vt", "wa", "wi", "wv", "wy", "de", "fl", "ga", "hi", "ky", "la", "pa", "ri", "ak", "al", "ar", "az", "ca", "co", "ct", "ks"}:
+        return "us-federal"
+    if any(tok in court_name for tok in ("united states", "circuit", "bankruptcy court", "district court,")):
+        return "us-federal"
+
+    # Map known non-Texas US state CourtListener slugs and court names accurately
+    if court_id:
+        for prefix, slug in _NON_TX_COURT_PREFIX_TO_SLUG:
+            if court_id == prefix or court_id.startswith(prefix):
+                return slug
+    if court_name:
+        for state_name, slug in _US_STATE_NAME_TO_SLUG:
+            if re.search(rf"\b{re.escape(state_name)}\b", court_name):
+                return slug
+
     man_jur = clean_whitespace(str(manifest.get("jurisdiction") or "")).lower()
     if man_jur:
         return man_jur
@@ -898,6 +1040,7 @@ class HelmBundleSource(BaseSource):
         bundle_url: str | None = None,
         bulk_opinions_path: str | Path | None = None,
         known_cluster_ids: Iterable[str] | None = None,
+        allowed_scopes: Iterable[str] | None = None,
     ) -> None:
         self._bundle_dir_override = Path(bundle_dir) if bundle_dir is not None else None
         self._bundle_url_override = bundle_url
@@ -909,6 +1052,19 @@ class HelmBundleSource(BaseSource):
             for cid in (normalize_cluster_id(x) for x in (known_cluster_ids or ()))
             if cid
         )
+        self._allowed_scopes_override: frozenset[str] | None = (
+            frozenset(s.strip().lower() for s in allowed_scopes if s and s.strip())
+            if allowed_scopes is not None
+            else None
+        )
+
+    def _resolve_allowed_scopes(self) -> frozenset[str]:
+        if self._allowed_scopes_override is not None:
+            return self._allowed_scopes_override
+        raw = os.environ.get("HELM_BUNDLE_SCOPE", "").strip()
+        if not raw:
+            return frozenset()
+        return frozenset(s.strip().lower() for s in raw.split(",") if s.strip())
 
     def _resolve_config(self) -> tuple[Path | None, str, Path | None]:
         bundle_dir_val = (
@@ -1098,15 +1254,28 @@ class HelmBundleSource(BaseSource):
                 if norm:
                     skip_cluster_ids.add(norm)
 
+        allowed_scopes = self._resolve_allowed_scopes()
         eligible_rows: list[tuple[str, str, dict[str, str]]] = []
         seen_in_csv: set[str] = set()
         skipped_dedup = 0
         skipped_window = 0
+        skipped_scope = 0
+        skipped_missing_text = 0
 
-        for raw_row in reader:
+        for row_idx, raw_row in enumerate(reader, start=1):
             row = {str(k).strip(): (str(v).strip() if v is not None else "") for k, v in raw_row.items() if k is not None}
+            if allowed_scopes:
+                row_scope = row.get("scope", "").strip().lower()
+                if row_scope not in allowed_scopes:
+                    skipped_scope += 1
+                    continue
+
             cid = normalize_cluster_id(row.get("cluster_id") or row.get("id"))
-            if not cid or cid in seen_in_csv:
+            if not cid:
+                skipped_missing_text += 1
+                warnings.append(f"missing_primary_text:invalid_cluster_id:row_{row_idx}")
+                continue
+            if cid in seen_in_csv:
                 continue
             seen_in_csv.add(cid)
 
@@ -1182,7 +1351,6 @@ class HelmBundleSource(BaseSource):
 
         cl_token = os.environ.get("COURTLISTENER_API_TOKEN", "").strip()
         collected: list[LegalCandidate] = []
-        skipped_missing_text = 0
         skipped_irrelevant = 0
 
         for iso_date, cid, row in eligible_rows:
@@ -1267,10 +1435,11 @@ class HelmBundleSource(BaseSource):
                 )
             )
 
+        scope_part = f", skipped_scope={skipped_scope}" if skipped_scope else ""
         msg = (
             f"Hydrated {len(collected)} candidate(s) from Helm bundle "
             f"(eligible={len(eligible_rows)}, skipped_dedup={skipped_dedup}, "
-            f"skipped_window={skipped_window}, skipped_missing_text={skipped_missing_text}, "
+            f"skipped_window={skipped_window}{scope_part}, skipped_missing_text={skipped_missing_text}, "
             f"skipped_irrelevant={skipped_irrelevant})"
         )
         return SourceRunResult(

@@ -1033,5 +1033,200 @@ class TestCourtListenerClusterDeduplication(unittest.TestCase):
         self.assertEqual(report.accepted_candidates, [])
 
 
+class TestHelm20270102BundleCompatibility(unittest.TestCase):
+    def test_descriptive_files_mapping_and_excluded_from_export_manifest(self) -> None:
+        cases_bytes = _make_cases_csv(
+            [
+                {
+                    "cluster_id": "910001",
+                    "case_name": "In re A.B.C.",
+                    "citations": "715 S.W.3d 451",
+                    "date_filed": "2025-05-15",
+                    "docket_number": "05-24-00111-CV",
+                    "court_id": "txctapp5",
+                    "court_name": "Texas Court of Appeals, 5th District (Dallas)",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910001/x/",
+                    "has_opinion_text": "true",
+                    "scope": "tx_state_court_family",
+                }
+            ]
+        )
+        manifest = {
+            "schema_version": "helm-legal-bundle/1.0",
+            "build_date": "2027-01-02",
+            "files": {
+                "cases.csv": "bundle contract columns first (cluster_id .. has_opinion_text), then extras",
+                "opinions/<cluster_id>.txt": "verbatim opinion text, HTML stripped, no summarising",
+                "attorneys.csv": "record_tier bar_directory_unvetted; not for practitioners/lawyers/us.json",
+            },
+            "excluded_from_export": [
+                "judges.csv",
+                "trial_judges.csv",
+                "trial_judge_mentions.csv",
+                "trial_courts.csv",
+                "nodes.csv",
+                "edges.csv",
+            ],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp)
+            (bdir / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+            (bdir / "cases.csv").write_bytes(cases_bytes)
+            (bdir / "opinions").mkdir()
+            (bdir / "opinions" / "910001.txt").write_text(
+                "The trial court evaluated whether each parent can encourage and accept a positive relationship under Tex. Fam. Code 153.134.",
+                encoding="utf-8",
+            )
+            with mock.patch.dict(os.environ, {"COURTLISTENER_API_TOKEN": "", "HELM_BUNDLE_SCOPE": ""}, clear=False):
+                res = HelmBundleSource(bundle_dir=bdir).fetch(since_days=0, max_items=10)
+
+        self.assertEqual(res.status, "ok")
+        self.assertEqual(res.warnings, [])
+        self.assertEqual(len(res.candidates), 1)
+        cand = res.candidates[0]
+        self.assertEqual(cand.jurisdiction, "us-texas")
+        self.assertEqual(cand.court_or_body, "Texas Court of Appeals, 5th District (Dallas)")
+        self.assertTrue(validate_candidate(cand).valid)
+
+    def test_descriptive_files_mapping_still_hard_blocks_judges_csv_key(self) -> None:
+        manifest = {
+            "files": {
+                "cases.csv": "bundle contract columns first",
+                "judges.csv": "judicial officers table",
+            },
+        }
+        with self.assertRaises(JudgeAnalyticsForbiddenError):
+            validate_manifest_compliance(manifest)
+
+    def test_txctapp_slugs_blank_court_id_and_non_tx_jurisdictions(self) -> None:
+        cases_bytes = _make_cases_csv(
+            [
+                {
+                    "cluster_id": "910010",
+                    "case_name": "In re Dist Four",
+                    "citations": "690 S.W.3d 10",
+                    "date_filed": "2025-01-10",
+                    "docket_number": "04-24-00010-CV",
+                    "court_id": "txctapp4",
+                    "court_name": "",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910010/x/",
+                    "scope": "tx_state_court_family",
+                },
+                {
+                    "cluster_id": "910011",
+                    "case_name": "In re Blank Court",
+                    "citations": "690 S.W.3d 11",
+                    "date_filed": "2025-01-11",
+                    "docket_number": "05-24-00011-CV",
+                    "court_id": "",
+                    "court_name": "",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910011/x/",
+                    "scope": "tx_state_court_family",
+                },
+                {
+                    "cluster_id": "910012",
+                    "case_name": "In re Colorado Matter",
+                    "citations": "2025 COA 29",
+                    "date_filed": "2025-03-13",
+                    "docket_number": "24CA0012",
+                    "court_id": "coloctapp",
+                    "court_name": "Colorado Court of Appeals",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910012/x/",
+                    "scope": "other_court_tx_attorney_family",
+                },
+                {
+                    "cluster_id": "910013",
+                    "case_name": "Rodriguez v. Respondent",
+                    "citations": "818 F.3d 100",
+                    "date_filed": "2016-03-28",
+                    "docket_number": "15-50001",
+                    "court_id": "ca5",
+                    "court_name": "Court of Appeals for the Fifth Circuit",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910013/x/",
+                    "scope": "other_court_tx_attorney_family",
+                },
+            ]
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp)
+            (bdir / "manifest.json").write_text(
+                json.dumps({"excluded_from_export": ["judges.csv"]}),
+                encoding="utf-8",
+            )
+            (bdir / "cases.csv").write_bytes(cases_bytes)
+            (bdir / "opinions").mkdir()
+            for cid in ("910010", "910011", "910012", "910013"):
+                (bdir / "opinions" / f"{cid}.txt").write_text(
+                    "The appellate court reviewed parental alienation and UCCJEA jurisdiction findings.",
+                    encoding="utf-8",
+                )
+            with mock.patch.dict(os.environ, {"COURTLISTENER_API_TOKEN": "", "HELM_BUNDLE_SCOPE": ""}, clear=False):
+                res_all = HelmBundleSource(bundle_dir=bdir).fetch(since_days=0, max_items=10)
+            with mock.patch.dict(os.environ, {"COURTLISTENER_API_TOKEN": "", "HELM_BUNDLE_SCOPE": "tx_state_court_family"}, clear=False):
+                res_tx = HelmBundleSource(bundle_dir=bdir).fetch(since_days=0, max_items=10)
+
+        self.assertEqual(res_all.status, "ok")
+        self.assertEqual(len(res_all.candidates), 4)
+        by_title = {c.title: c for c in res_all.candidates}
+        self.assertEqual(by_title["In re Dist Four"].jurisdiction, "us-texas")
+        self.assertEqual(
+            by_title["In re Dist Four"].court_or_body,
+            "Texas Court of Appeals, 4th District (San Antonio)",
+        )
+        self.assertEqual(by_title["In re Blank Court"].jurisdiction, "us-texas")
+        self.assertEqual(by_title["In re Blank Court"].court_or_body, "Texas Appellate Court")
+        self.assertEqual(by_title["In re Colorado Matter"].jurisdiction, "us-colorado")
+        self.assertEqual(by_title["Rodriguez v. Respondent"].jurisdiction, "us-federal")
+        for c in res_all.candidates:
+            self.assertTrue(validate_candidate(c).valid)
+
+        # Scope filter restricts cleanly to tx_state_court_family only
+        self.assertEqual(len(res_tx.candidates), 2)
+        self.assertTrue(all(c.jurisdiction == "us-texas" for c in res_tx.candidates))
+        self.assertIn("skipped_scope=2", res_tx.message)
+
+    def test_malformed_non_numeric_cluster_rows_skip_with_missing_primary_text(self) -> None:
+        cases_bytes = _make_cases_csv(
+            [
+                {
+                    "cluster_id": "<attorneys>APPELLEE ATTORNEY: Example",
+                    "case_name": "Child Support Division",
+                    "date_filed": "TX 78711-",
+                    "court_id": "",
+                    "has_opinion_text": "false",
+                },
+                {
+                    "cluster_id": "910020",
+                    "case_name": "In re Valid Case",
+                    "citations": "700 S.W.3d 1",
+                    "date_filed": "2025-02-01",
+                    "docket_number": "01-24-00020-CV",
+                    "court_id": "texapp",
+                    "courtlistener_url": "https://www.courtlistener.com/opinion/910020/x/",
+                    "has_opinion_text": "true",
+                },
+            ]
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            bdir = Path(tmp)
+            (bdir / "manifest.json").write_text(
+                json.dumps({"excluded_from_export": ["judges.csv"]}),
+                encoding="utf-8",
+            )
+            (bdir / "cases.csv").write_bytes(cases_bytes)
+            (bdir / "opinions").mkdir()
+            (bdir / "opinions" / "910020.txt").write_text(
+                "The court addressed gatekeeping and denial of possession.",
+                encoding="utf-8",
+            )
+            with mock.patch.dict(os.environ, {"COURTLISTENER_API_TOKEN": ""}, clear=False):
+                res = HelmBundleSource(bundle_dir=bdir).fetch(since_days=0, max_items=10)
+
+        self.assertEqual(res.status, "ok")
+        self.assertEqual(len(res.candidates), 1)
+        self.assertIn("missing_primary_text:invalid_cluster_id:row_1", res.warnings)
+        self.assertIn("skipped_missing_text=1", res.message)
+
+
 if __name__ == "__main__":
     unittest.main()
