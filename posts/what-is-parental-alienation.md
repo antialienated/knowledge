@@ -323,7 +323,7 @@ This distinction is **critical** — both legally and psychologically.
 - **AntiAlienate** — Evidence documentation platform with forensic timestamping, AI analysis, and court-ready exports
 - **OurFamilyWizard** — Court-approved co-parenting communication platform
 - **TalkingParents** — Documented communication with unalterable records
-- **National Parents Organization** (nationalparentsorganization.org) — Advocacy and legislative tracking
+- **National Parents Organization** (sharedparenting.org) — Advocacy and legislative tracking
 - **Parental Alienation Study Group** (pasg.info) — Research database and professional directory
 - **Dr. Amy Baker's research** — Published studies on the effects of alienation on children and adults
 - **AFCC (Association of Family and Conciliation Courts)** — Professional guidelines for evaluating alienation

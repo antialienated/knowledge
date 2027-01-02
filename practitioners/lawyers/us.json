@@ -4,7 +4,7 @@
   "country_code": "US",
   "type": "lawyers",
   "license": "CC-BY-4.0",
-  "generated": "2026-09-10",
+  "generated": "2027-01-02",
   "jurisdictional_context": "The United States has no federal family-court jurisdiction: divorce, custody, and parental alienation (PA) litigation are governed almost entirely by state codes (California Family Code §§ 3010-3048, Texas Family Code Chapter 153, New York Domestic Relations Law § 240, Florida Statutes Chapter 61, Illinois Marriage and Dissolution of Marriage Act 750 ILCS 5/, Massachusetts G.L. c. 208 § 31, Michigan Child Custody Act 722.23, and analogous codes in the remaining states). This fragments PA practice into 50+ doctrinal envelopes with substantial variation in best-interest standards, the treatment of intimate-partner-violence findings, and the admissibility of PA-related expert testimony under each state's Daubert or Frye analogue. The only federal anchor is the Violence Against Women Act (VAWA) 2022 reauthorization, which incorporated the Keeping Children Safe from Family Violence Act (Kayden's Law) as a state-incentive grant programme conditioning federal funding on adoption of specified evidentiary and expert-witness reforms.\n\nState bar associations are the regulators (admission, discipline, MCLE); the American Bar Association (ABA) sets non-binding model rules and publishes the practitioner literature (most notably Joshi's Litigating Parental Alienation, ABA Publishing 2021, the ABA's only book-length PA litigation manual). The two specialty professional bodies that anchor US family-law PA practice are the Association of Family and Conciliation Courts (AFCC) — interdisciplinary, AFCC Model Standards for Child Custody Evaluations (2006) and AFCC Guidelines for Examining Intimate Partner Violence (2016) function as de facto national practice standards — and the American Academy of Matrimonial Lawyers (AAML), a fellowship limited to ~1,650 board-certified family-law specialists nationally. AAML Fellow status is the highest US family-law credential and is correlated with the recognition-axis position (PA as legitimate litigation construct) because AAML's CLE programming and Journal of the American Academy of Matrimonial Lawyers have historically platformed the PASG-aligned literature.\n\nThe PA practitioner-axis structure in US legal practice runs along the same recognition-vs-DV-survivor-aligned fault line as the German BVerfG 1 BvR 1076/23 (2023) and Italian Cassazione 9691/2022 case-law axis: PASG / AAML-aligned attorneys (Joshi, Lorandos, Leving, Jamieson) frame PA as a discrete diagnosable phenomenon worth litigating to outcome; DV / family-violence-aligned attorneys (Meier at GW Law's National Family Violence Law Center, Kleinman at Adler & Kleinman, Griffin at Child Justice Inc., Drew at UMass Law) frame the PA construct as systematically misused against domestic-violence survivors in custody proceedings. AFCC-aligned middle-camp practitioners (Tabashneck dual-credentialed PsyD/JD, Eddy at High Conflict Institute) operate the high-conflict / differential-diagnosis vocabulary that the family bench most often defaults to when neither pure-recognition nor pure-critique framing controls the case."
   ,
   "structural_findings": [
@@ -110,17 +110,16 @@
       "stance": "recognition",
       "stance_notes": "Florida Bar Board Certification in Marital & Family Law is the highest FL family-law credential and a high-credential signal for any directory that vets credentials. Multiple firm publications take the recognition-axis position ('Is Parental Alienation a Form of Child Abuse?' and 'Select a Parental Alienation Expert for Your Divorce'). Reports lead counsel or consultant role in 20+ states on PA matters per firm bio.",
       "publications": [
-        {"title": "Is Parental Alienation a Form of Child Abuse? (firm publication)", "year": 2018, "venue": "cjamiesonlaw.com", "url": "https://cjamiesonlaw.com/blog/is-parental-alienation-a-form-of-child-abuse/"},
-        {"title": "Select a Parental Alienation Expert for Your Divorce (firm publication)", "year": 2019, "venue": "cjamiesonlaw.com", "url": "https://cjamiesonlaw.com/blog/select-a-parental-alienation-expert-for-your-divorce/"},
+        {"title": "Is Parental Alienation a Form of Child Abuse? (firm publication)", "year": 2018, "venue": "Firm website (archived — former domain parked as of 2027-01-02)"},
+        {"title": "Select a Parental Alienation Expert for Your Divorce (firm publication)", "year": 2019, "venue": "Firm website (archived — former domain parked as of 2027-01-02)"},
         {"title": "How to Select an Expert in Parental Alienation for Your Divorce Case", "year": 2019, "venue": "LinkedIn long-form", "url": "https://www.linkedin.com/pulse/how-select-expert-parental-alienation-your-divorce-case-d-jamieson"}
       ],
       "urls": [
-        "https://cjamiesonlaw.com/",
-        "https://cjamiesonlaw.com/blog/is-parental-alienation-a-form-of-child-abuse/",
-        "https://profiles.superlawyers.com/florida/west-palm-beach/lawyer/charles-d-jamieson/960608bf-de0f-4803-9861-f9c4b5b0a138.html"
+        "https://profiles.superlawyers.com/florida/west-palm-beach/lawyer/charles-d-jamieson/960608bf-de0f-4803-9861-f9c4b5b0a138.html",
+        "https://www.linkedin.com/pulse/how-select-expert-parental-alienation-your-divorce-case-d-jamieson"
       ],
-      "contact": "https://cjamiesonlaw.com/contact-us/",
-      "verification_notes": "Bar admissions ME (1978), FL (1990) per firm bio; Florida Bar Board Certified Marital & Family Law verifiable via The Florida Bar member search. Specific named appellate cases not publicly confirmed on firm site; PA work documented via firm publications and LinkedIn long-form articles.",
+      "contact": "Not publicly confirmed (former firm domain verified parked on GoDaddy lander on 2027-01-02 — verify current practice details via The Florida Bar member search)",
+      "verification_notes": "Bar admissions ME (1978), FL (1990) per prior firm bio; Florida Bar Board Certified Marital & Family Law verifiable via The Florida Bar member search. Former firm domain was verified parked (GoDaddy /lander redirect) on 2027-01-02 and removed from urls/contact; verify active website via The Florida Bar before any contact. Specific named appellate cases not publicly confirmed; PA work documented via LinkedIn long-form article and archived firm publications.",
       "references": [
         "jurisdiction:united-states",
         "case-study:bverfg-1-bvr-1076-23-germany-2023"
@@ -167,12 +166,11 @@
         {"title": "Chapters in The Broken Family Court anthology", "year": 2021, "venue": "anthology"}
       ],
       "urls": [
-        "https://psychology.nova.edu/adjuncts/kleinman-toby.html",
         "https://www.amazon.com/Domestic-Abuse-Child-Custody-Visitation/dp/0190641576",
         "https://pview.findlaw.com/view/1419178_1"
       ],
       "contact": "toby@adlerkleinman.com ; 732-309-5952 ; firm 732-878-1170 (988 River Road, Piscataway, NJ 08854)",
-      "verification_notes": "NJ bar admission verifiable via NJ Judiciary attorney search. Nova Southeastern adjunct faculty verifies academic affiliation. Oxford UP authorship is the apex critique-camp practitioner manual anchor.",
+      "verification_notes": "NJ bar admission verifiable via NJ Judiciary attorney search. Oxford UP authorship is the apex critique-camp practitioner manual anchor. Legacy Nova Southeastern adjunct URL returned HTTP 404 and firm website failed DNS/TLS on 2027-01-02 (adlerkleinman.com MX remained active; re-verify NJ Bar active status and inbox before contact).",
       "references": [
         "jurisdiction:united-states",
         "case-study:cassazione-9691-2022-italy",
@@ -218,11 +216,10 @@
         {"title": "Challenging Parental Alienation: New Directions for Professionals and Parents", "year": 2022, "venue": "Routledge (Drew & Mercer eds.)", "url": "https://www.amazon.com/Challenging-Parental-Alienation-Directions-Professionals/dp/0367559773"}
       ],
       "urls": [
-        "https://www.umassd.edu/law/faculty/profiles/margaret-drew.html",
         "https://www.amazon.com/Challenging-Parental-Alienation-Directions-Professionals/dp/0367559773"
       ],
-      "contact": "UMass Law faculty contact form; institutional email via UMass Law directory not publicly confirmed at faculty page URL",
-      "verification_notes": "MA bar admission inferred from institutional faculty role and prior MA trial / appellate practice in DV cases; specific state bar enumeration not publicly confirmed at provided URL. Routledge co-editorship with Mercer is the academic-press counterweight to Lorandos/Bernet (2020).",
+      "contact": "UMass Law faculty contact form; institutional email via UMass Law directory not publicly confirmed",
+      "verification_notes": "MA bar admission inferred from institutional faculty role and prior MA trial / appellate practice in DV cases; specific state bar enumeration not publicly confirmed. Routledge co-editorship with Mercer is the academic-press counterweight to Lorandos/Bernet (2020). Legacy UMass Law faculty profile URL returned HTTP 404 on 2027-01-02 and was removed.",
       "references": [
         "jurisdiction:united-states",
         "case-study:cassazione-9691-2022-italy",
@@ -422,7 +419,7 @@
         "https://www.manhattan-law.com/parental-alienation-lawyer-nyc/",
         "https://data.ny.gov/resource/eqw2-r5nb.json?registration_number=2645505"
       ],
-      "contact": "https://www.manhattan-law.com/parental-alienation-lawyer-nyc/",
+      "contact": "admin@manhattan-law.com ; https://www.manhattan-law.com/how-to-contact-chaim-steinberger-p-c/",
       "verification_notes": "NYS Unified Court System attorney registration record (public dataset on data.ny.gov), re-checked 2026-09-10: registration #2645505, Currently registered, admitted 1995 (Second Department), Chaim Steinberger, P.C., New York. The UCS online attorney search, which also displays public discipline, was not reachable by automated access; no public discipline was found in web searches. Publication, admissions and ABA/NYSBA roles from the firm-hosted CV and article pages. The firm's statement that courts have cited the article was not independently verified and is not relied on.",
       "references": [
         "jurisdiction:us-new-york"
@@ -445,7 +442,7 @@
         "https://lawjaw.com/attorneys/jordan-e-trager/",
         "https://data.ny.gov/resource/eqw2-r5nb.json?registration_number=2666071"
       ],
-      "contact": "https://lawjaw.com/attorneys/jordan-e-trager/",
+      "contact": "info@lawjaw.com ; https://lawjaw.com/contact/ ; https://lawjaw.com/attorneys/jordan-e-trager/",
       "verification_notes": "NYS Unified Court System attorney registration record (public dataset on data.ny.gov), re-checked 2026-09-10: registration #2666071, Currently registered, admitted 1995 (Second Department), Wisselman Harounian Family Law, Carle Place. The UCS online attorney search, which also displays public discipline, was not reachable by automated access; no public discipline was found in web searches. Parental-alienation roles and presentations are from the firm bio and were not independently verified. The 2025 practice article carries no explicit byline; attribution rests on its reference to him. A 2019 New York Law Journal article listed in his bio is omitted because its title could not be confirmed.",
       "references": [
         "jurisdiction:us-new-york"

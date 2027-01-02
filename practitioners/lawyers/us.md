@@ -102,18 +102,17 @@ West Palm Beach · FL · The Law Firm of Charles D. Jamieson, P.A. (West Palm Be
 **Stance:** Florida Bar Board Certification in Marital & Family Law is the highest FL family-law credential and a high-credential signal for any directory that vets credentials. Multiple firm publications take the recognition-axis position ('Is Parental Alienation a Form of Child Abuse?' and 'Select a Parental Alienation Expert for Your Divorce'). Reports lead counsel or consultant role in 20+ states on PA matters per firm bio.
 
 **Publications:**
-- Is Parental Alienation a Form of Child Abuse? (firm publication) (2018) — *cjamiesonlaw.com* — <https://cjamiesonlaw.com/blog/is-parental-alienation-a-form-of-child-abuse/>
-- Select a Parental Alienation Expert for Your Divorce (firm publication) (2019) — *cjamiesonlaw.com* — <https://cjamiesonlaw.com/blog/select-a-parental-alienation-expert-for-your-divorce/>
+- Is Parental Alienation a Form of Child Abuse? (firm publication) (2018) — *Firm website (archived — former domain parked as of 2027-01-02)*
+- Select a Parental Alienation Expert for Your Divorce (firm publication) (2019) — *Firm website (archived — former domain parked as of 2027-01-02)*
 - How to Select an Expert in Parental Alienation for Your Divorce Case (2019) — *LinkedIn long-form* — <https://www.linkedin.com/pulse/how-select-expert-parental-alienation-your-divorce-case-d-jamieson>
 
 **Verification:**
-- <https://cjamiesonlaw.com/>
-- <https://cjamiesonlaw.com/blog/is-parental-alienation-a-form-of-child-abuse/>
 - <https://profiles.superlawyers.com/florida/west-palm-beach/lawyer/charles-d-jamieson/960608bf-de0f-4803-9861-f9c4b5b0a138.html>
+- <https://www.linkedin.com/pulse/how-select-expert-parental-alienation-your-divorce-case-d-jamieson>
 
-**Contact:** https://cjamiesonlaw.com/contact-us/
+**Contact:** Not publicly confirmed (former firm domain verified parked on GoDaddy lander on 2027-01-02 — verify current practice details via The Florida Bar member search)
 
-*Notes: Bar admissions ME (1978), FL (1990) per firm bio; Florida Bar Board Certified Marital & Family Law verifiable via The Florida Bar member search. Specific named appellate cases not publicly confirmed on firm site; PA work documented via firm publications and LinkedIn long-form articles.*
+*Notes: Bar admissions ME (1978), FL (1990) per prior firm bio; Florida Bar Board Certified Marital & Family Law verifiable via The Florida Bar member search. Former firm domain was verified parked (GoDaddy /lander redirect) on 2027-01-02 and removed from urls/contact; verify active website via The Florida Bar before any contact. Specific named appellate cases not publicly confirmed; PA work documented via LinkedIn long-form article and archived firm publications.*
 
 **See also:** `jurisdiction:united-states`, `case-study:bverfg-1-bvr-1076-23-germany-2023`
 
@@ -156,7 +155,7 @@ New York · NY · Principal, Chaim Steinberger, P.C.; former Chair, ABA Family L
 - <https://www.manhattan-law.com/parental-alienation-lawyer-nyc/>
 - <https://data.ny.gov/resource/eqw2-r5nb.json?registration_number=2645505>
 
-**Contact:** https://www.manhattan-law.com/parental-alienation-lawyer-nyc/
+**Contact:** admin@manhattan-law.com ; https://www.manhattan-law.com/how-to-contact-chaim-steinberger-p-c/
 
 *Notes: NYS Unified Court System attorney registration record (public dataset on data.ny.gov), re-checked 2026-09-10: registration #2645505, Currently registered, admitted 1995 (Second Department), Chaim Steinberger, P.C., New York. The UCS online attorney search, which also displays public discipline, was not reachable by automated access; no public discipline was found in web searches. Publication, admissions and ABA/NYSBA roles from the firm-hosted CV and article pages. The firm's statement that courts have cited the article was not independently verified and is not relied on.*
 
@@ -177,7 +176,7 @@ Carle Place · NY · Partner, Wisselman Harounian Family Law
 - <https://lawjaw.com/attorneys/jordan-e-trager/>
 - <https://data.ny.gov/resource/eqw2-r5nb.json?registration_number=2666071>
 
-**Contact:** https://lawjaw.com/attorneys/jordan-e-trager/
+**Contact:** info@lawjaw.com ; https://lawjaw.com/contact/ ; https://lawjaw.com/attorneys/jordan-e-trager/
 
 *Notes: NYS Unified Court System attorney registration record (public dataset on data.ny.gov), re-checked 2026-09-10: registration #2666071, Currently registered, admitted 1995 (Second Department), Wisselman Harounian Family Law, Carle Place. The UCS online attorney search, which also displays public discipline, was not reachable by automated access; no public discipline was found in web searches. Parental-alienation roles and presentations are from the firm bio and were not independently verified. The 2025 practice article carries no explicit byline; attribution rests on its reference to him. A 2019 New York Law Journal article listed in his bio is omitted because its title could not be confirmed.*
 
@@ -268,13 +267,12 @@ Piscataway · NJ · Adler & Kleinman (Piscataway, NJ); adjunct, Nova Southeaster
 - Chapters in The Broken Family Court anthology (2021) — *anthology*
 
 **Verification:**
-- <https://psychology.nova.edu/adjuncts/kleinman-toby.html>
 - <https://www.amazon.com/Domestic-Abuse-Child-Custody-Visitation/dp/0190641576>
 - <https://pview.findlaw.com/view/1419178_1>
 
 **Contact:** toby@adlerkleinman.com ; 732-309-5952 ; firm 732-878-1170 (988 River Road, Piscataway, NJ 08854)
 
-*Notes: NJ bar admission verifiable via NJ Judiciary attorney search. Nova Southeastern adjunct faculty verifies academic affiliation. Oxford UP authorship is the apex critique-camp practitioner manual anchor.*
+*Notes: NJ bar admission verifiable via NJ Judiciary attorney search. Oxford UP authorship is the apex critique-camp practitioner manual anchor. Legacy Nova Southeastern adjunct URL returned HTTP 404 and firm website failed DNS/TLS on 2027-01-02 (adlerkleinman.com MX remained active; re-verify NJ Bar active status and inbox before contact).*
 
 **See also:** `jurisdiction:united-states`, `case-study:cassazione-9691-2022-italy`, `practitioner:us.meier-joan-s`
 
@@ -313,12 +311,11 @@ North Dartmouth · MA · Associate Professor of Law, University of Massachusetts
 - Challenging Parental Alienation: New Directions for Professionals and Parents (2022) — *Routledge (Drew & Mercer eds.)* — <https://www.amazon.com/Challenging-Parental-Alienation-Directions-Professionals/dp/0367559773>
 
 **Verification:**
-- <https://www.umassd.edu/law/faculty/profiles/margaret-drew.html>
 - <https://www.amazon.com/Challenging-Parental-Alienation-Directions-Professionals/dp/0367559773>
 
-**Contact:** UMass Law faculty contact form; institutional email via UMass Law directory not publicly confirmed at faculty page URL
+**Contact:** UMass Law faculty contact form; institutional email via UMass Law directory not publicly confirmed
 
-*Notes: MA bar admission inferred from institutional faculty role and prior MA trial / appellate practice in DV cases; specific state bar enumeration not publicly confirmed at provided URL. Routledge co-editorship with Mercer is the academic-press counterweight to Lorandos/Bernet (2020).*
+*Notes: MA bar admission inferred from institutional faculty role and prior MA trial / appellate practice in DV cases; specific state bar enumeration not publicly confirmed. Routledge co-editorship with Mercer is the academic-press counterweight to Lorandos/Bernet (2020). Legacy UMass Law faculty profile URL returned HTTP 404 on 2027-01-02 and was removed.*
 
 **See also:** `jurisdiction:united-states`, `case-study:cassazione-9691-2022-italy`, `practitioner:us.meier-joan-s`
 

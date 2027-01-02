@@ -936,7 +936,7 @@ You didn't leave. You were pushed out. Now it's time to push back — with facts
 ### Professional Organizations
 - [Parental Alienation Study Group (PASG)](https://www.pasg.info/) — International research consortium
 - [Association of Family and Conciliation Courts (AFCC)](https://www.afccnet.org/) — Professional resources
-- [National Parents Organization](https://www.nationalparentsorganization.org/) — Advocacy and state law tracking
+- [National Parents Organization](https://www.sharedparenting.org/) — Advocacy and state law tracking
 - [Family Court Review Journal](https://onlinelibrary.wiley.com/journal/17441617) — Peer-reviewed research
 
 ### International Resources

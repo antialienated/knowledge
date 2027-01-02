@@ -276,7 +276,7 @@ Multi-state (national) · AU (national) · Peak Australian PA-recognition NGO; A
 - <https://www.acnc.gov.au/charity/charities/4135fc80-3aaf-e811-a963-000d3ad244fd>
 - <https://www.alrc.gov.au/wp-content/uploads/2019/08/family-law-231._eeny_meeny_miney_mo_foundation_submission_amended_for_website.pdf>
 
-**Contact:** Via https://emmm.org.au/ contact form (no direct email displayed on About page); ACNC public register holds registered office details
+**Contact:** amanda.sillars@emmm.org.au (Founder/CEO, listed on homepage); contact form at https://emmm.org.au/; ACNC public register holds registered office details
 
 *Notes: ACNC charity ID verified via ACNC public register. Board composition verified via EMMM About page. Peer-support groups (Sydney + online, >1000 members per Sillars LinkedIn).*
 

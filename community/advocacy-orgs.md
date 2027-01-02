@@ -1,8 +1,16 @@
 ---
 title: "Advocacy Organisations — Parental Alienation & Family-Court Reform"
 slug: advocacy-orgs
-last_verified: "2026-05-25"
+last_verified: "2027-01-02"
 license: "CC BY 4.0"
+do_not_outreach:
+  - name: "Parents Beyond Breakup / Dads in Distress"
+    domain: "parentsbeyondbreakup.com"
+    helpline: "1300 853 437"
+    reason: "Australian suicide-prevention crisis helpline — resource for parents in distress only; never include in outreach"
+    tags:
+      - do-not-outreach
+      - crisis-helpline
 ---
 
 # Advocacy Organisations — Parental Alienation & Family-Court Reform
@@ -19,52 +27,57 @@ Independent advocacy organisations doing policy work, research dissemination, an
 
 ### International Council on Shared Parenting (ICSP)
 - **URL:** https://www.twohomes.org/
+- **Contact:** https://www.twohomes.org/impressum/ (`gs@twohomes.org` — General Secretariat)
 - **Founded:** 2013 (Edward Kruk founding president)
 - **What it does:** Cross-jurisdictional research and policy network promoting equal shared parenting as the post-separation default. Tracks legislative reform globally.
 
 ## United States
 
 ### National Parents Organization (NPO)
-- **URL:** https://nationalparentsorganization.org/
+- **URL:** https://www.sharedparenting.org/
 - **What it does:** US 501(c)(3) advocating for shared-parenting legal reforms at state level. Publishes state-by-state report cards on shared-parenting laws. Active in state-legislature lobbying.
 
 ### Center for Judicial Excellence (CJE)
 - **URL:** https://centerforjudicialexcellence.org/
+- **Contact:** `info@centerforjudicialexcellence.org`
 - **What it does:** US-based; tracks family-court outcomes and child fatalities related to family-court decisions. Strong on safeguarding-side reform. Note framing: not always aligned with PA-as-construct community, but worth knowing both perspectives.
 
-### American Coalition for Fathers and Children (ACFC)
-- **URL:** https://acfc.org/
-- **What it does:** US fathers'-rights advocacy organisation. Legislative lobbying, state-by-state organising.
+### American Coalition for Fathers and Children (ACFC) *(Historical / Defunct)*
+- **Status:** Inactive — former domain hijacked/repurposed into unrelated product-review spam (live hyperlink removed 2027-01-02; do not visit former domain).
+- **What it did:** Historically a US fathers'-rights advocacy organisation focused on legislative lobbying and state-by-state organising. Retained here for historical reference only.
 
 ## United Kingdom
 
-### Families Need Fathers (FNF)
-- **URL:** https://fnf.org.uk/
-- **What it does:** UK charity supporting parents and grandparents (regardless of gender) maintain relationships with their children after separation. Support groups, legal-procedure guidance, advocacy.
+### Both Parents Matter (formerly Families Need Fathers / FNF UK)
+- **URL:** https://www.bothparentsmatter.org.uk/
+- **Contact:** `admin@bothparentsmatter.org.uk`
+- **What it does:** UK charity (officially rebranded from Families Need Fathers) supporting parents and grandparents (regardless of gender) to maintain relationships with their children after separation. Support groups, legal-procedure guidance, advocacy.
 
 ### Fathers 4 Justice
 - **URL:** https://www.fathers-4-justice.org/
-- **What it does:** UK direct-action fathers'-rights advocacy. High public profile; framing more activist than FNF.
+- **What it does:** UK direct-action fathers'-rights advocacy. High public profile; framing more activist than Both Parents Matter (formerly FNF).
 
-### Both Parents Matter Cymru
-- **URL:** https://www.bothparentsmatter.org.uk/
-- **What it does:** Welsh charity supporting separated parents maintain meaningful relationships with their children.
+### Both Parents Matter Cymru *(Closed — December 2025)*
+- **Status:** Closed in December 2025 (former Welsh branch site inactive with expired TLS certificate — broken link removed 2027-01-02). For UK-wide support, see **Both Parents Matter** above.
+- **What it did:** Historically a Welsh charity supporting separated parents to maintain meaningful relationships with their children.
 
 ## Canada
 
-### Canadian Equal Parenting Council
-- **URL:** https://canadianequalparenting.com/
-- **What it does:** Canadian advocacy for equal-shared-parenting legal reform.
+### Canadian Equal Parenting Council *(Inactive / Domain Defunct)*
+- **Status:** Domain defunct (DNS NXDOMAIN verified 2027-01-02 — dead link removed).
+- **What it did:** Historically a Canadian advocacy group for equal-shared-parenting legal reform. Retained for historical reference only.
 
 ## Australia
 
-### Dads in Distress / Parents Beyond Breakup
+### Dads in Distress / Parents Beyond Breakup *(Crisis Helpline — `do-not-outreach`)*
 - **URL:** https://www.parentsbeyondbreakup.com/
-- **What it does:** Australian support organisation for parents experiencing relationship breakdown, including those facing PA. Peer-support model with national coverage.
+- **Crisis Helpline (Australia):** Call `1300 853 437`
+- **Outreach Policy:** `do-not-outreach` — Registered Australian suicide-prevention crisis charity. Listed strictly as a support resource for parents in distress; **never** include in partner, press, or promotional outreach.
+- **What it does:** Australian suicide-prevention charity supporting parents experiencing relationship breakdown and severe distress, including peer-support groups and a national helpline.
 
-### National Council for Children Post-Separation (NCCPS)
-- **URL:** https://nccps.org.au/
-- **What it does:** Australian advocacy for children's post-separation outcomes.
+### National Council for Children Post-Separation (NCCPS) *(Inactive / Domain Defunct)*
+- **Status:** Domain defunct (DNS NXDOMAIN verified 2027-01-02 — dead link removed).
+- **What it did:** Historically an Australian advocacy body focused on children's post-separation outcomes. Retained for historical reference only.
 
 ## Europe & International
 
@@ -79,14 +92,14 @@ Various national chapters across EU member states. Loose federation.
 
 For most parents, the highest-value engagement is:
 1. **Join one organisation's mailing list** for your jurisdiction.
-2. **Attend one local support meeting** (FNF and PBB both run them regularly).
+2. **Attend one local support meeting** (Both Parents Matter in the UK and Parents Beyond Breakup / Dads in Distress in Australia both run peer-support groups regularly; parents in Australia in immediate distress can call `1300 853 437`).
 3. **Track legislative reform efforts** in your jurisdiction — equal-parenting / PA-recognition bills come up periodically.
 
 For practitioners and researchers: [PASG](https://pasg.info/) and ICSP are the international networks worth joining.
 
 ## Note on framing
 
-Different organisations frame parental alienation differently — some lean clinical ([PASG](https://pasg.info/), Family Separation Clinic), some lean fathers'-rights advocacy (NPO, ACFC, F4J), some lean child-safeguarding-first (CJE). Multiple framings exist for a reason; the framings aren't always aligned with each other. Read across rather than picking one.
+Different organisations frame parental alienation differently — some lean clinical ([PASG](https://pasg.info/), Family Separation Clinic), some lean fathers'-rights advocacy (NPO, F4J; historically ACFC), some lean child-safeguarding-first (CJE). Multiple framings exist for a reason; the framings aren't always aligned with each other. Read across rather than picking one.
 
 The AntiAlienate framing is **empathy-first, evidence-anchored, jurisdiction-agnostic, both-gender-targeted**. We catalogue all credible perspectives without endorsement of any single advocacy orientation.
 

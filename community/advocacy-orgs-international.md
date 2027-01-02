@@ -17,9 +17,9 @@ Founded 2016; one of the UK's largest free PA support communities. Runs a public
 - 🌐 [papaorg.co.uk](https://www.papaorg.co.uk)
 - Facebook group is the active channel
 
-### Good Egg Safety CIC / Parental Alienation UK
+### Good Egg Safety CIC / Parental Alienation UK *(Site Unreachable — HTTP 401)*
 Gender-inclusive UK Community Interest Company; ran the 2020 UK PA Study with 2,000+ responses. Research-flavoured rather than peer-support oriented.
-- 🌐 [parentalalienationuk.info](https://parentalalienationuk.info)
+- Status: Former site returned HTTP 401 Unauthorized on 2027-01-02 (broken link removed; retained for historical citation of the 2020 UK PA Study).
 
 ---
 
@@ -28,6 +28,7 @@ Gender-inclusive UK Community Interest Company; ran the 2020 UK PA Study with 2,
 ### Eeny Meeny Miney Mo Foundation (EMMM)
 Registered Australian charity (Parental Alienation Australia Ltd) acting as the country's peak PA awareness body. Gender-neutral and child-focused; provides self-help resources, parliamentary submissions, and education for legal/health professionals.
 - 🌐 [emmm.org.au](https://emmm.org.au)
+- ✉️ amanda.sillars@emmm.org.au *(Founder/CEO, listed on homepage)*
 - Contact form on site
 - Listed on Australian Charities and Not-for-profits Commission register
 
@@ -37,8 +38,8 @@ Registered Australian charity (Parental Alienation Australia Ltd) acting as the 
 
 ### Väteraufbruch für Kinder e.V. (VAfK)
 Germany's largest fathers/shared-parenting NGO (federation of regional chapters). Active litigant and amicus voice in German PA jurisprudence, including in cases reaching the ECHR and the [Bundesverfassungsgericht](https://www.bundesverfassungsgericht.de/). Publishes accessible explainers on German PA case law.
-- 🌐 [vaeteraufbruch.de](https://vaeteraufbruch.de)
-- ✉️ info@vafk.de
+- 🌐 [vaeteraufbruch.de](https://vaeteraufbruch.de) · [Impressum](https://vaeteraufbruch.de/impressum)
+- ✉️ bgs@vafk.de *(Bundesgeschäftsstelle / federal office, verified via Impressum)*
 
 ---
 
@@ -75,8 +76,8 @@ Argentina-based, Spanish-language clearinghouse covering SAP across Latin Americ
 
 ### International Council on Shared Parenting (ICSP)
 Academic-practitioner council founded by Edward Kruk that runs the biennial International Conference on Shared Parenting (Bonn, Strasbourg, Málaga, Vancouver). PA recognition is a standing theme; consensus statements from ICSP conferences are cited in EU policy submissions.
-- 🌐 [twohomes.org](https://www.twohomes.org)
-- Contact form + secretariat email listed publicly
+- 🌐 [twohomes.org](https://www.twohomes.org) · [Impressum](https://www.twohomes.org/impressum/)
+- ✉️ gs@twohomes.org *(General Secretariat, verified via `/impressum/`)*
 
 ---
 
@@ -112,7 +113,7 @@ PRs from contributors with on-the-ground verification welcome.
 
 ---
 
-*Maintained by the [AntiAlienate.com](https://www.antialienate.com) knowledge collective. Last expanded 2026-05-25. Missing an org you rely on? [Open a PR.](https://github.com/AntiAlienate/knowledge/pulls)*
+*Maintained by the [AntiAlienate.com](https://www.antialienate.com) knowledge collective. Last verified 2027-01-02. Missing an org you rely on? [Open a PR.](https://github.com/AntiAlienate/knowledge/pulls)*
 
 
 

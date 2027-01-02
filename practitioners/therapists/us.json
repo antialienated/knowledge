@@ -4,7 +4,7 @@
   "country_code": "US",
   "type": "therapists",
   "license": "CC-BY-4.0",
-  "generated": "2026-05-31",
+  "generated": "2027-01-02",
   "jurisdictional_context": "The United States has no federal family-court jurisdiction: parental alienation (PA) is litigated and clinically practiced almost entirely at the state level, producing wide variation in evidentiary standards, custody-evaluation frameworks, and licensing oversight. California Family Code §§ 3010 et seq. and 3011 (best-interest standard, including a history of family violence factor), Texas Family Code Chapters 153 and 263, and analogous codes in New York, Florida, and Massachusetts each frame the doctrinal envelope in which PA claims are made. State psychology boards (e.g. California Board of Psychology, Texas State Board of Examiners of Psychologists, New York Office of the Professions) regulate clinical practice; AFCC (Association of Family and Conciliation Courts) Model Standards for Child Custody Evaluations (2006, updated) and AFCC Guidelines for Examining Intimate Partner Violence (2016) function as the de facto national practice standard absent a federal regulator.\n\nThe institutional clinical anchor is the DSM-5-TR entry CAPRD — Child Affected by Parental Relationship Distress (V995.51 / Z62.898) — codified through the Bernet, Wamboldt & Narrow (2016) JAACAP framework paper, which is the most-cited US institutional reference in the PA debate. DSM-5-TR CAPRD is not a diagnosis of the child as 'alienated' but a relational V/Z-code; the international parallel is ICD-11 QE52.0 (Caregiver-child relationship problem) and the contested QE52.01 framing of psychological abuse. The American Psychological Association (APA) Resolution on Male Violence (1996, reaffirmed) and APA 2019 Resolution on Maltreatment of Children and APA 2022 Guidelines on Psychological Practice in Health Care Delivery Systems together produce an APA posture that recognises relational distress and child maltreatment frameworks but has not endorsed PA as a stand-alone diagnostic entity. The American Academy of Child and Adolescent Psychiatry (AACAP) Practice Parameter for Child Custody Evaluation (2011) similarly engages alienation behaviours within a differential-diagnosis frame without endorsing PAS-as-syndrome.\n\nRegulatory disclosure: Randy Rand, EdD (co-developer of Family Bridges with Richard Warshak) is excluded from the active directory and preserved in excluded[]. The California Board of Psychology (CABOP) recorded his psychology license as inactive since 2009 following disciplinary action (gross negligence, unprofessional conduct, dishonesty). The Family Bridges / Family Workshop programme subsequently operated as an 'educational workshop' outside CABOP oversight, which is the canonical US regulatory disclosure for any reader auditing reunification-camp credentials. License status can be verified at the CA DCA license search (https://search.dca.ca.gov/)."
   ,
   "structural_findings": [
@@ -306,7 +306,7 @@
         {"title": "Parents Acting Badly: How Institutions and Societies Promote the Alienation of Children from Their Loving Families", "year": 2020, "venue": "Familization Press (with Matthewson)"}
       ],
       "urls": [
-        "https://www.libarts.colostate.edu/people/jharman/",
+        "https://psychology.colostate.edu/person/?id=F4B587A6EB37650023C89D42FAEA82B7&sq=t",
         "https://psycnet.apa.org/record/2018-54258-001"
       ],
       "contact": "jennifer.harman@colostate.edu",
@@ -532,7 +532,7 @@
       "id": "us.hardman-jennifer",
       "name": "Jennifer Hardman, LMFT (purported)",
       "exclusion_reason": "Unverifiable: no such person publicly verifiable in the PA literature. The closest verifiable name is Jennifer J. Harman, PhD (Colorado State University, PASG Board, recognition camp) — included in entries[] as us.harman-jennifer-j as the corrected canonical entry. Original v1.0 source brief categorised 'Hardman' under critique camp, which is inconsistent with Harman's recognition-camp record.",
-      "primary_source_url": "https://www.libarts.colostate.edu/people/jharman/",
+      "primary_source_url": "https://psychology.colostate.edu/person/?id=F4B587A6EB37650023C89D42FAEA82B7&sq=t",
       "references": [
         "jurisdiction:united-states",
         "practitioner:us.harman-jennifer-j"
