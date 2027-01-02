@@ -2,7 +2,7 @@
   "manifest_version": "1.2",
   "repository": "antialienated/knowledge",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T01:03:29Z",
+  "generated": "2027-01-02T01:07:16Z",
   "schemas": {
     "practitioner": "https://knowledge.antialienate.com/schemas/practitioner.schema.json",
     "case-study": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
@@ -43,15 +43,15 @@
     "case_studies": 37,
     "case_law": 295,
     "judicial_opinions_count": 29,
-    "statutes_count": 250,
-    "statutes_top_level": 5,
+    "statutes_count": 251,
+    "statutes_top_level": 6,
     "statutes_in_case_law": 245,
     "comparative_count": 20,
     "guidance_count": 1,
-    "jurisdictions": 334,
+    "jurisdictions": 358,
     "evidence_pages": 29,
     "playbooks": 20,
-    "statutes": 5,
+    "statutes": 6,
     "clinical": 5,
     "templates": 9
   },
@@ -1244,16 +1244,40 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/uruguay/"
     },
     {
+      "id": "us-alabama",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-alabama/"
+    },
+    {
       "id": "us-alaska",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-alaska/"
+    },
+    {
+      "id": "us-arizona",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-arizona/"
+    },
+    {
+      "id": "us-arkansas",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-arkansas/"
     },
     {
       "id": "us-california",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-california/"
     },
     {
+      "id": "us-colorado",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-colorado/"
+    },
+    {
       "id": "us-connecticut",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-connecticut/"
+    },
+    {
+      "id": "us-delaware",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-delaware/"
+    },
+    {
+      "id": "us-district-of-columbia",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-district-of-columbia/"
     },
     {
       "id": "us-florida",
@@ -1268,6 +1292,10 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-hawaii/"
     },
     {
+      "id": "us-idaho",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-idaho/"
+    },
+    {
       "id": "us-illinois",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-illinois/"
     },
@@ -1276,8 +1304,16 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-indiana/"
     },
     {
+      "id": "us-iowa",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-iowa/"
+    },
+    {
       "id": "us-kansas",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-kansas/"
+    },
+    {
+      "id": "us-kentucky",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-kentucky/"
     },
     {
       "id": "us-maine",
@@ -1286,6 +1322,10 @@
     {
       "id": "us-maryland",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-maryland/"
+    },
+    {
+      "id": "us-massachusetts",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-massachusetts/"
     },
     {
       "id": "us-michigan",
@@ -1304,6 +1344,22 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-missouri/"
     },
     {
+      "id": "us-montana",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-montana/"
+    },
+    {
+      "id": "us-nebraska",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-nebraska/"
+    },
+    {
+      "id": "us-nevada",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-nevada/"
+    },
+    {
+      "id": "us-new-hampshire",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-new-hampshire/"
+    },
+    {
       "id": "us-new-jersey",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-new-jersey/"
     },
@@ -1320,6 +1376,10 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-north-carolina/"
     },
     {
+      "id": "us-north-dakota",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-north-dakota/"
+    },
+    {
       "id": "us-ohio",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-ohio/"
     },
@@ -1332,6 +1392,22 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-oregon/"
     },
     {
+      "id": "us-pennsylvania",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-pennsylvania/"
+    },
+    {
+      "id": "us-rhode-island",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-rhode-island/"
+    },
+    {
+      "id": "us-south-carolina",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-south-carolina/"
+    },
+    {
+      "id": "us-south-dakota",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-south-dakota/"
+    },
+    {
       "id": "us-tennessee",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-tennessee/"
     },
@@ -1340,16 +1416,36 @@
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-texas/"
     },
     {
+      "id": "us-utah",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-utah/"
+    },
+    {
+      "id": "us-vermont",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-vermont/"
+    },
+    {
       "id": "us-virgin-islands",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-virgin-islands/"
+    },
+    {
+      "id": "us-virginia",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-virginia/"
     },
     {
       "id": "us-washington",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-washington/"
     },
     {
+      "id": "us-west-virginia",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-west-virginia/"
+    },
+    {
       "id": "us-wisconsin",
       "html_url": "https://knowledge.antialienate.com/jurisdictions/us-wisconsin/"
+    },
+    {
+      "id": "us-wyoming",
+      "html_url": "https://knowledge.antialienate.com/jurisdictions/us-wyoming/"
     },
     {
       "id": "uzbekistan",
@@ -1728,6 +1824,12 @@
       "title": "Spain — LO 8/2021 (LOPIVI) proposed hardening reform (2026)",
       "path": "statutes/spain-lo-8-2021-hardening-reform-2026.md",
       "html_url": "https://knowledge.antialienate.com/statutes/spain-lo-8-2021-hardening-reform-2026/"
+    },
+    {
+      "id": "us-kaydens-law-vawa-2022-state-tracker",
+      "title": "United States — Kayden's Law / VAWA 2022 Title XV State-by-State Legislative Tracker (2022–2026)",
+      "path": "statutes/us-kaydens-law-vawa-2022-state-tracker.md",
+      "html_url": "https://knowledge.antialienate.com/statutes/us-kaydens-law-vawa-2022-state-tracker/"
     }
   ],
   "clinical": [
