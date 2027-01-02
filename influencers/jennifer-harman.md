@@ -2,7 +2,7 @@
 name: "Dr. Jennifer Harman, PhD"
 affiliation: "Colorado State University (Associate Professor of Psychology)"
 role: "Sociological & prevalence research on parental alienation"
-last_verified: "2026-05-25"
+last_verified: "2027-01-02"
 license: "CC BY 4.0"
 ---
 
@@ -19,7 +19,7 @@ Social psychologist whose work has established population-level prevalence estim
 
 ## Where to find her work
 
-- CSU faculty page: https://psychology.colostate.edu/faculty/jennifer-harman/
+- CSU faculty page: https://psychology.colostate.edu/person/?id=F4B587A6EB37650023C89D42FAEA82B7&sq=t
 - [Google Scholar](https://scholar.google.com/): https://scholar.google.com/citations?user=harman+jennifer+parental+alienation
 - [PubMed](https://pubmed.ncbi.nlm.nih.gov/): https://pubmed.ncbi.nlm.nih.gov/?term=Harman+Jennifer+parental+alienation
 

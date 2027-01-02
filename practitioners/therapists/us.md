@@ -210,7 +210,7 @@ Fort Collins · CO · Associate Professor, Department of Psychology, Colorado St
 - Parents Acting Badly: How Institutions and Societies Promote the Alienation of Children from Their Loving Families (2020) — *Familization Press (with Matthewson)*
 
 **Verification:**
-- <https://www.libarts.colostate.edu/people/jharman/>
+- <https://psychology.colostate.edu/person/?id=F4B587A6EB37650023C89D42FAEA82B7&sq=t>
 - <https://psycnet.apa.org/record/2018-54258-001>
 
 **Contact:** jennifer.harman@colostate.edu
@@ -463,7 +463,7 @@ Palo Alto · CA · Independent forensic/clinical psychology practice (Palo Alto,
 - **Steven Pumphrey, PhD** — Unverifiable at directory standard: no practice site, no court records, and no peer-reviewed PA publication surfaced via primary-source search. Excluded for absence of verifiable footprint, not for regulatory reason.
   - Primary source: <https://www.google.com/search?q=%22Steven+Pumphrey%22+%22parental+alienation%22>
 - **Jennifer Hardman, LMFT (purported)** — Unverifiable: no such person publicly verifiable in the PA literature. The closest verifiable name is Jennifer J. Harman, PhD (Colorado State University, PASG Board, recognition camp) — included in entries[] as us.harman-jennifer-j as the corrected canonical entry. Original v1.0 source brief categorised 'Hardman' under critique camp, which is inconsistent with Harman's recognition-camp record.
-  - Primary source: <https://www.libarts.colostate.edu/people/jharman/>
+  - Primary source: <https://psychology.colostate.edu/person/?id=F4B587A6EB37650023C89D42FAEA82B7&sq=t>
 - **William G. Austin, PhD** — Borderline category fit: verified active practitioner (Lakewood, CO; child-custody-services.com) but his published stance is parental-gatekeeping research / methodologically middle without strong public PA-specific positioning. Excluded as borderline; eligible for re-inclusion in a future revision if a clearer primary-source PA stance is documented.
   - Primary source: <https://www.child-custody-services.com/>
 - **Steven Miller, MD** — Deceased (2022). Excluded from active directory; not a regulatory exclusion.

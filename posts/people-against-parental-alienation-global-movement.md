@@ -62,7 +62,7 @@ Brazil criminalised alienation in 2010. Italy strengthened penalties in 2023. Be
 ### North America
 
 - **National Parents Organization (NPO)** — US-based advocacy for shared parenting. Tracks custody legislation in all 50 states.
-- **Canadian Equal Parenting Council** — Advocates for equal parenting time and alienation awareness in Canadian courts.
+- **Canadian Equal Parenting Council** *(historical — former website defunct)* — Advocated for equal parenting time and alienation awareness in Canadian courts.
 - **Parental Alienation Study Group (PASG)** — Founded by Dr. William Bernet. Brings together 900+ mental health professionals and researchers across 65 countries.
 
 ### Europe
