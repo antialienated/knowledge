@@ -109,6 +109,9 @@ nav:
     - Child-Preference & Lincoln / In-Camera Hearings: playbooks/child-preference-lincoln-in-camera-hearings.md
     - Therapist, GAL & Evaluator Capture Remediation: playbooks/therapist-gal-evaluator-capture-remediation.md
     - US Contempt, Make-Up Time & Custody Reversal: playbooks/us-contempt-makeup-time-custody-reversal.md
+    - Digital Evidence & Wiretap Consent Matrix: playbooks/digital-evidence-wiretap-recording-matrix.md
+    - School & Medical Gatekeeping (FERPA / HIPAA / GDPR): playbooks/school-medical-gatekeeping-ferpa-hipaa-gdpr.md
+    - Relocation ("Move-Away") Ambush Defense: playbooks/relocation-move-away-ambush-defense.md
 
   - Knowledge Base:
     - Overview: case-law/README.md
@@ -128,7 +131,10 @@ nav:
     - Overview: resources/README.md
     - Research Databases: resources/research-databases.md
     - Key Books: resources/key-books.md
-    - Templates: templates/README.md
+    - Templates:
+      - Overview: templates/README.md
+      - US FERPA School Records Demand: templates/us-ferpa-school-records-demand.md
+      - US HIPAA Pediatric Records Demand: templates/us-hipaa-pediatric-records-demand.md
     - Clinical Materials: clinical/README.md
     - Comparative Analyses: comparative/README.md
     - Infographics: infographics/README.md
