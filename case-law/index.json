@@ -1,15 +1,15 @@
 {
   "type": "case-law",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T01:03:29Z",
-  "count": 295,
-  "judicial_opinions_count": 29,
+  "generated": "2027-01-02T02:52:26Z",
+  "count": 300,
+  "judicial_opinions_count": 34,
   "statutes_count": 245,
   "comparative_count": 20,
   "guidance_count": 1,
   "counts_by_entry_type": {
     "statute": 245,
-    "judicial_opinion": 29,
+    "judicial_opinion": 34,
     "comparative": 20,
     "guidance": 1
   },
@@ -514,6 +514,14 @@
     "echr": [
       {
         "jurisdiction": "echr",
+        "slug": "a-and-others-v-slovakia-2026",
+        "title": "A and Others v. Slovakia — ECHR (2026), App. no. 22716/25",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/a-and-others-v-slovakia-2026/",
+        "decision_date": "2026-12-17"
+      },
+      {
+        "jurisdiction": "echr",
         "slug": "bondavalli-v-italy-2015",
         "title": "Bondavalli v. Italy — ECHR (2015), App. no. 35532/12",
         "entry_type": "judicial_opinion",
@@ -590,6 +598,14 @@
         "entry_type": "judicial_opinion",
         "html_url": "https://knowledge.antialienate.com/case-law/echr/pisica-v-moldova-2019/",
         "decision_date": "2019-10-29"
+      },
+      {
+        "jurisdiction": "echr",
+        "slug": "q-v-croatia-2026",
+        "title": "Q v. Croatia — ECHR (2026), App. no. 38496/21",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/echr/q-v-croatia-2026/",
+        "decision_date": "2026-12-10"
       },
       {
         "jurisdiction": "echr",
@@ -1890,6 +1906,14 @@
     "united-kingdom": [
       {
         "jurisdiction": "united-kingdom",
+        "slug": "b-v-g-2026-ewhc-2668-fam",
+        "title": "B v G (Test for Appeal) — [2026] EWHC 2668 (Fam)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-kingdom/b-v-g-2026-ewhc-2668-fam/",
+        "decision_date": "2026-10-22"
+      },
+      {
+        "jurisdiction": "united-kingdom",
         "slug": "children-act-1989-section-1",
         "title": "Children Act 1989 section 1 — Welfare of the child",
         "entry_type": "statute",
@@ -2037,6 +2061,14 @@
       },
       {
         "jurisdiction": "united-kingdom",
+        "slug": "dl-v-na-2026-ewhc-3151-fam",
+        "title": "DL v NA — [2026] EWHC 3151 (Fam)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-kingdom/dl-v-na-2026-ewhc-3151-fam/",
+        "decision_date": "2026-11-02"
+      },
+      {
+        "jurisdiction": "united-kingdom",
         "slug": "domestic-abuse-act-2021-section-1-definition",
         "title": "Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse",
         "entry_type": "statute",
@@ -2062,6 +2094,14 @@
         "title": "Matrimonial and Family Proceedings Act 1984, Part 4B — Prohibition of Cross-Examination in Person (ss.31Q–31U)",
         "entry_type": "statute",
         "html_url": "https://knowledge.antialienate.com/case-law/united-kingdom/mfpa-1984-part-4b-cross-examination-ban/"
+      },
+      {
+        "jurisdiction": "united-kingdom",
+        "slug": "qr-v-st-2026-ewfc-300-b",
+        "title": "QR v ST — [2026] EWFC 300 (B)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-kingdom/qr-v-st-2026-ewfc-300-b/",
+        "decision_date": "2026-10-14"
       },
       {
         "jurisdiction": "united-kingdom",
