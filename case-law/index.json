@@ -1,15 +1,15 @@
 {
   "type": "case-law",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T02:52:26Z",
-  "count": 300,
-  "judicial_opinions_count": 34,
+  "generated": "2027-01-02T08:22:31Z",
+  "count": 313,
+  "judicial_opinions_count": 47,
   "statutes_count": 245,
   "comparative_count": 20,
   "guidance_count": 1,
   "counts_by_entry_type": {
     "statute": 245,
-    "judicial_opinion": 34,
+    "judicial_opinion": 47,
     "comparative": 20,
     "guidance": 1
   },
@@ -2268,6 +2268,110 @@
         "entry_type": "judicial_opinion",
         "html_url": "https://knowledge.antialienate.com/case-law/united-states/troxel-v-granville-2000/",
         "decision_date": "2000-06-05"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-cunningham-v-waymire-2019",
+        "title": "Cunningham v. Waymire — 612 S.W.3d 47 (Tex. App.—Houston [14th Dist.] 2019)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-cunningham-v-waymire-2019/",
+        "decision_date": "2019-10-22"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-acs-2004",
+        "title": "In the Interest of A.C.S. — 157 S.W.3d 9 (Tex. App.—Waco 2004)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-acs-2004/",
+        "decision_date": "2004-12-15"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-arm-2018",
+        "title": "In the Interest of A.R.M. — 593 S.W.3d 358 (Tex. App.—Dallas 2018)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-arm-2018/",
+        "decision_date": "2018-03-30"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-bgd-2011",
+        "title": "In the Interest of B.G.D., A.J.D., and J.B.D. — 351 S.W.3d 131 (Tex. App.—Fort Worth 2011)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-bgd-2011/",
+        "decision_date": "2011-08-25"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-cjs-2024",
+        "title": "In re C.J.S. — 702 S.W.3d 573 (Tex. App.—Houston [1st Dist.] 2024)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-cjs-2024/",
+        "decision_date": "2024-05-31"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-cs-2008",
+        "title": "In the Interest of C.S. — 264 S.W.3d 864 (Tex. App.—Waco 2008)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-cs-2008/",
+        "decision_date": "2008-07-30"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-erd-2023",
+        "title": "In the Interest of E.R.D. and H.J.D. — 671 S.W.3d 682 (Tex. App.—Eastland 2023)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-erd-2023/",
+        "decision_date": "2023-06-29"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-jkf-2011",
+        "title": "In the Interest of J.K.F. — 345 S.W.3d 706 (Tex. App.—Dallas 2011)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-jkf-2011/",
+        "decision_date": "2011-07-14"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-sek-2009",
+        "title": "In the Interest of S.E.K. — 294 S.W.3d 926 (Tex. App.—Dallas 2009)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-sek-2009/",
+        "decision_date": "2009-08-28"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-tmp-2013",
+        "title": "In the Interest of T.M.P. and J.C.P. — 417 S.W.3d 557 (Tex. App.—El Paso 2013)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-tmp-2013/",
+        "decision_date": "2013-08-28"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-in-re-walters-2001",
+        "title": "In the Interest of Walters — 39 S.W.3d 280 (Tex. App.—Texarkana 2001)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-in-re-walters-2001/",
+        "decision_date": "2001-01-11"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-marriage-of-bryant-2025",
+        "title": "In the Matter of the Marriage of Bryant — 715 S.W.3d 451 (Tex. App.—Corpus Christi–Edinburg 2025)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-marriage-of-bryant-2025/",
+        "decision_date": "2025-05-15"
+      },
+      {
+        "jurisdiction": "united-states",
+        "slug": "tx-marriage-of-robinson-2000",
+        "title": "In re Marriage of Robinson — 16 S.W.3d 451 (Tex. App.—Waco 2000)",
+        "entry_type": "judicial_opinion",
+        "html_url": "https://knowledge.antialienate.com/case-law/united-states/tx-marriage-of-robinson-2000/",
+        "decision_date": "2000-03-29"
       },
       {
         "jurisdiction": "united-states",

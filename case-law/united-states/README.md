@@ -1,6 +1,6 @@
 # United States — Case Law and Statutes
 
-14 verbatim statute and judgment entries for United States, each with its primary-source citation, binding scope and parental-alienation relevance. JSON siblings are the source of truth; each `.md` is rendered.
+27 verbatim statute and judgment entries for United States, each with its primary-source citation, binding scope and parental-alienation relevance. JSON siblings are the source of truth; each `.md` is rendered.
 
 ## Entries
 
@@ -17,6 +17,19 @@
 - [Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)](tennessee-tca-36-6-101-best-interests-verbatim.md)
 - [Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)](texas-family-code-153-001-153-002-153-134-verbatim.md)
 - [Troxel v. Granville](troxel-v-granville-2000.md)
+- [Cunningham v. Waymire — 612 S.W.3d 47 (Tex. App.—Houston [14th Dist.] 2019)](tx-cunningham-v-waymire-2019.md)
+- [In the Interest of A.C.S. — 157 S.W.3d 9 (Tex. App.—Waco 2004)](tx-in-re-acs-2004.md)
+- [In the Interest of A.R.M. — 593 S.W.3d 358 (Tex. App.—Dallas 2018)](tx-in-re-arm-2018.md)
+- [In the Interest of B.G.D., A.J.D., and J.B.D. — 351 S.W.3d 131 (Tex. App.—Fort Worth 2011)](tx-in-re-bgd-2011.md)
+- [In re C.J.S. — 702 S.W.3d 573 (Tex. App.—Houston [1st Dist.] 2024)](tx-in-re-cjs-2024.md)
+- [In the Interest of C.S. — 264 S.W.3d 864 (Tex. App.—Waco 2008)](tx-in-re-cs-2008.md)
+- [In the Interest of E.R.D. and H.J.D. — 671 S.W.3d 682 (Tex. App.—Eastland 2023)](tx-in-re-erd-2023.md)
+- [In the Interest of J.K.F. — 345 S.W.3d 706 (Tex. App.—Dallas 2011)](tx-in-re-jkf-2011.md)
+- [In the Interest of S.E.K. — 294 S.W.3d 926 (Tex. App.—Dallas 2009)](tx-in-re-sek-2009.md)
+- [In the Interest of T.M.P. and J.C.P. — 417 S.W.3d 557 (Tex. App.—El Paso 2013)](tx-in-re-tmp-2013.md)
+- [In the Interest of Walters — 39 S.W.3d 280 (Tex. App.—Texarkana 2001)](tx-in-re-walters-2001.md)
+- [In the Matter of the Marriage of Bryant — 715 S.W.3d 451 (Tex. App.—Corpus Christi–Edinburg 2025)](tx-marriage-of-bryant-2025.md)
+- [In re Marriage of Robinson — 16 S.W.3d 451 (Tex. App.—Waco 2000)](tx-marriage-of-robinson-2000.md)
 - [Washington RCW 26.09.187 — Criteria for establishing permanent parenting plan (Washington State)](washington-rcw-26-09-187-parenting-plan-criteria.md)
 
 ## Related
