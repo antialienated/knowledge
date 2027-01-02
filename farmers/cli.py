@@ -2,8 +2,8 @@
 
 Usage:
     python3 -m farmers run \\
-      --sources all|free|uk_tna,uk_leg,hudoc,eurlex,juportal,courtlistener,legiscan,openstates,canlii,fcfcoa \\
-      --dry-run --since-days 30 --max-per-source 10
+      --sources all|free|uk_tna,uk_leg,hudoc,eurlex,juportal,courtlistener,legiscan,openstates,canlii,fcfcoa,helm_bundle \\
+      --dry-run --since-days 30 --max-per-source 10 --dedup
 
     python3 -m farmers validate --queue-dir review-queue
 """
@@ -77,6 +77,7 @@ def execute_run(
     since_days: int = 30,
     max_per_source: int = 10,
     dry_run: bool = False,
+    pre_dedup: bool = True,
     http_client: PoliteHttpClient | None = None,
 ) -> RunReport:
     """Run all selected official connectors through validation, dedup, and staging queue."""
@@ -93,11 +94,19 @@ def execute_run(
     )
 
     for source in sources:
-        result = source.fetch(
-            since_days=since_days,
-            max_items=max_per_source,
-            http_client=client,
-        )
+        if pre_dedup and getattr(source, "supports_cluster_pre_dedup", False):
+            result = source.fetch(  # type: ignore[call-arg]
+                since_days=since_days,
+                max_items=max_per_source,
+                http_client=client,
+                known_cluster_ids=dedup.courtlistener_cluster_ids,
+            )
+        else:
+            result = source.fetch(
+                since_days=since_days,
+                max_items=max_per_source,
+                http_client=client,
+            )
         report.source_results.append(result)
 
         for cand in result.candidates:
@@ -175,6 +184,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--dry-run",
         action="store_true",
         help="Run live queries, validation, and dedup without writing review-queue files",
+    )
+    run_p.add_argument(
+        "--dedup",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Pre-filter known CourtListener cluster IDs before text hydration (default: enabled)",
     )
     run_p.add_argument(
         "--repo-root",
@@ -264,6 +279,7 @@ def main(argv: list[str] | None = None) -> int:
         since_days=args.since_days,
         max_per_source=args.max_per_source,
         dry_run=args.dry_run,
+        pre_dedup=args.dedup,
     )
     _print_run_summary(report)
 

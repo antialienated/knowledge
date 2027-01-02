@@ -39,6 +39,8 @@ jobs:
       LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
       OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
       CANLII_API_KEY: ${{ secrets.CANLII_API_KEY }}
+      HELM_BUNDLE_URL: ${{ vars.HELM_BUNDLE_URL }}
+      COURTLISTENER_BULK_OPINIONS_PATH: ${{ vars.COURTLISTENER_BULK_OPINIONS_PATH }}
 
     steps:
       - name: Checkout repository
@@ -52,7 +54,7 @@ jobs:
           python-version: '3.12'
 
       - name: Run unit tests for legal farmers
-        run: python3 -m unittest discover -s farmers/tests -p 'test_*.py' -v
+        run: python3 -W error -m unittest discover -s farmers/tests -p 'test_*.py' -v
 
       - name: Prepare staging branch (never pushes to main)
         run: |
