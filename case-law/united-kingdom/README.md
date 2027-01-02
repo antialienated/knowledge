@@ -1,9 +1,10 @@
 # United Kingdom — Case Law and Statutes
 
-34 verbatim statute and judgment entries for United Kingdom, each with its primary-source citation, binding scope and parental-alienation relevance. JSON siblings are the source of truth; each `.md` is rendered.
+37 verbatim statute and judgment entries for United Kingdom, each with its primary-source citation, binding scope and parental-alienation relevance. JSON siblings are the source of truth; each `.md` is rendered.
 
 ## Entries
 
+- [B v G (Test for Appeal) — [2026] EWHC 2668 (Fam)](b-v-g-2026-ewhc-2668-fam.md)
 - [Children Act 1989 section 1 — Welfare of the child (United Kingdom — England and Wales)](children-act-1989-section-1.md)
 - [Children Act 1989 section 11 — General principles and supplementary provisions (United Kingdom — England and Wales)](children-act-1989-section-11.md)
 - [Children Act 1989, s. 11J — Enforcement orders (verbatim)](children-act-1989-section-11J-enforcement-orders-verbatim.md)
@@ -25,10 +26,12 @@
 - [Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement](children-and-families-act-2014-section-11-parental-involvement.md)
 - [Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings](children-and-families-act-2014-section-13-expert-evidence.md)
 - [Children and Families Act 2014, Section 14 — 26-Week Time Limit for Care, Supervision and Family Proceedings](children-and-families-act-2014-section-14-26-week-time-limit.md)
+- [DL v NA — [2026] EWHC 3151 (Fam)](dl-v-na-2026-ewhc-3151-fam.md)
 - [Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse](domestic-abuse-act-2021-section-1-definition.md)
 - [Domestic Abuse Act 2021, Section 2 — Definition of 'Personally Connected](domestic-abuse-act-2021-section-2-personally-connected.md)
 - [Domestic Abuse Act 2021, Section 63 — Special Measures in Family Proceedings: Victims of Domestic Abuse](domestic-abuse-act-2021-section-63-special-measures-family.md)
 - [Matrimonial and Family Proceedings Act 1984, Part 4B — Prohibition of Cross-Examination in Person (ss.31Q–31U)](mfpa-1984-part-4b-cross-examination-ban.md)
+- [QR v ST — [2026] EWFC 300 (B)](qr-v-st-2026-ewfc-300-b.md)
 - [Re C (Parental Alienation: Instruction of Expert)](re-c-2023-ewhc-345-fam.md)
 - [Re D (A Child) (Abduction: Rights of Custody) [2007] UKHL 51](re-d-2007-ukhl-51.md)
 - [Re GB (Parental Alienation: Factual Findings) — [2024] EWFC 75 (B)](re-gb-2024-ewfc-75-b.md)
