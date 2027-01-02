@@ -17,6 +17,18 @@ What to actually do, in order, when you're in the middle of it.
 - **[PA and Domestic Violence](pa-and-domestic-violence.md)** — navigating the overlap from both directions
 - **[Step-Parent Dynamics](step-parent-dynamics.md)** — when a new partner enters the PA picture (four scenarios)
 
+### Counter-Narrative & Litigation Defense Playbooks
+
+Primary-source verified litigation guides anchored on observable conduct, statutory best-interest factors, and court-safe framing (without relying on "PAS" diagnostic claims):
+
+- **[DARVO & False-Allegation / CPS Weaponization Defense](darvo-false-allegations-cps-defense.md)** — alibi/metadata preservation, CPS/DCFS file access, chronological Claim-vs.-Record matrices, statutory fee/sanction remedies (`Cal. Fam. Code § 3027.1`, `Fla. Stat. § 57.105`, `Tex. Fam. Code § 156.005`, NY `22 NYCRR § 130-1.1`, UK `s.91(14)`/`s.91A`), Fifth Amendment traps, and *Solarino v. Italy*
+- **[Defending Strategic Ex Parte, TRO & DVRO Abuse](ex-parte-tro-dvro-abuse-defense.md)** — 14-to-21-day return-hearing sprint distinguishing emergency custody *ex parte* orders from DVROs (CA, FL, NY, TX), contesting boilerplate child-inclusion clauses, avoiding technical contempt traps, and defeating coercive-control reframing of BIFF communication
+- **[The Parental Gatekeeping Continuum (Austin / Pruett Framework)](parental-gatekeeping-continuum-austin-pruett.md)** — the court-accepted non-PAS behavioral framework (Facilitative, Protective/Justified, Restrictive, Unjustified Restrictive) surviving UK FJC Dec 2024 Guidance, *Re Y* `[2026] EWFC 38`, *OLG Frankfurt* `7 UF 88/25`, and Kayden's Law
+- **[UCCJEA & PKPA Interstate Forum-Shopping Defense](uccjea-pkpa-interstate-forum-shopping.md)** — beating the 6-month home-state clock (`§ 201`), exclusive continuing jurisdiction (`§ 202`), limiting temporary emergency orders (`§ 204`), unjustifiable-conduct declination & fee-shifting (`§ 208`), recorded inter-court conferences (`§ 110`), expedited enforcement/warrants (`§§ 305–312`), Massachusetts `M.G.L. c. 209B`, and federal PKPA (`28 U.S.C. § 1738A`)
+- **[Weaponized Child-Preference & *Lincoln* / In-Camera Hearings](child-preference-lincoln-in-camera-hearings.md)** — *Lincoln v. Lincoln* (NY), `Cal. Fam. Code § 3042` / `Rule 5.250`, `Tex. Fam. Code § 153.009`, `Fla. Stat. § 61.13(3)(i)` / `Rule 12.407`, UK Children Act `s.1(3)(a)`, distinguishing authentic preference from rehearsed adult scripts, and preserving sealed transcripts
+- **[Post-Appointment Therapist, GAL & Custody-Evaluator Capture Remediation](therapist-gal-evaluator-capture-remediation.md)** — joint-custody consent enforcement, AFCC/APA professional boundaries, HIPAA `45 C.F.R. § 164.501` vs. psychotherapy-notes rules, raw test-data subpoenas, *Daubert* / `Fed. R. Evid. 702` / *Frye* / UK PD 25B / *Re C* / *Re Y* challenges, and licensing-board timing
+- **[US Multi-State Contempt, Make-Up Parenting Time & Custody-Reversal Standards](us-contempt-makeup-time-custody-reversal.md)** — statutory enforcement & modification matrix across Florida (`§ 61.13(4)(c)`, CS/HB 1301, *Schutz*), Texas (`ch. 157` pleading traps), California (`§ 3028`, `§ 3193` Piqui's Law, *Coursey*/*Ciganovich*/*Moffat*), Colorado (`§ 14-10-129.5` vs. `§ 14-10-131`, *Humphries*), New York (*Young v. Young*), and federal Hague/ICARA (*Abbott*, *Golan v. Saada*)
+
 ## Coming soon
 
 - The successful reunification case study — anonymised composite stories

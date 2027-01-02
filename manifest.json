@@ -2,7 +2,7 @@
   "manifest_version": "1.1",
   "repository": "antialienated/knowledge",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-01T18:02:55Z",
+  "generated": "2027-01-02T00:44:33Z",
   "schemas": {
     "practitioner": "https://knowledge.antialienate.com/schemas/practitioner.schema.json",
     "case-study": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
@@ -43,7 +43,7 @@
     "case_law": 295,
     "jurisdictions": 359,
     "evidence_pages": 29,
-    "playbooks": 13,
+    "playbooks": 20,
     "statutes": 5,
     "clinical": 5,
     "templates": 9
@@ -1676,6 +1676,12 @@
       "html_url": "https://knowledge.antialienate.com/playbooks/accused-of-alienation/"
     },
     {
+      "id": "child-preference-lincoln-in-camera-hearings",
+      "title": "Weaponized Child-Preference & Lincoln / In-Camera Hearings",
+      "path": "playbooks/child-preference-lincoln-in-camera-hearings.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/child-preference-lincoln-in-camera-hearings/"
+    },
+    {
       "id": "court-prep-checklist",
       "title": "Court Prep Checklist — What to Bring, What to Say, What to Leave Out",
       "path": "playbooks/court-prep-checklist.md",
@@ -1688,6 +1694,12 @@
       "html_url": "https://knowledge.antialienate.com/playbooks/cross-border-hague/"
     },
     {
+      "id": "darvo-false-allegations-cps-defense",
+      "title": "DARVO & False-Allegation / CPS Weaponization Defense",
+      "path": "playbooks/darvo-false-allegations-cps-defense.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/darvo-false-allegations-cps-defense/"
+    },
+    {
       "id": "documentation-system",
       "title": "Documentation System — What to Capture, Where to Store It, How to Retain It",
       "path": "playbooks/documentation-system.md",
@@ -1698,6 +1710,12 @@
       "title": "Evaluator Selection — How to Pick (or Object to) the Forensic Psychologist Who Will Shape Your Case",
       "path": "playbooks/evaluator-selection.md",
       "html_url": "https://knowledge.antialienate.com/playbooks/evaluator-selection/"
+    },
+    {
+      "id": "ex-parte-tro-dvro-abuse-defense",
+      "title": "Defending Strategic Ex Parte, TRO & DVRO Abuse",
+      "path": "playbooks/ex-parte-tro-dvro-abuse-defense.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/ex-parte-tro-dvro-abuse-defense/"
     },
     {
       "id": "first-90-days",
@@ -1716,6 +1734,12 @@
       "title": "PA and Domestic Violence Allegations — Navigating the Overlap",
       "path": "playbooks/pa-and-domestic-violence.md",
       "html_url": "https://knowledge.antialienate.com/playbooks/pa-and-domestic-violence/"
+    },
+    {
+      "id": "parental-gatekeeping-continuum-austin-pruett",
+      "title": "The Parental Gatekeeping Continuum (Austin / Pruett Framework)",
+      "path": "playbooks/parental-gatekeeping-continuum-austin-pruett.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/parental-gatekeeping-continuum-austin-pruett/"
     },
     {
       "id": "reunification-therapy",
@@ -1740,6 +1764,24 @@
       "title": "Teenage Alienation — Why Ages 12–17 Need a Different Approach",
       "path": "playbooks/teen-alienation.md",
       "html_url": "https://knowledge.antialienate.com/playbooks/teen-alienation/"
+    },
+    {
+      "id": "therapist-gal-evaluator-capture-remediation",
+      "title": "Post-Appointment Therapist, GAL & Custody-Evaluator Capture Remediation",
+      "path": "playbooks/therapist-gal-evaluator-capture-remediation.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/therapist-gal-evaluator-capture-remediation/"
+    },
+    {
+      "id": "uccjea-pkpa-interstate-forum-shopping",
+      "title": "UCCJEA & PKPA Interstate Forum-Shopping Defense",
+      "path": "playbooks/uccjea-pkpa-interstate-forum-shopping.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/uccjea-pkpa-interstate-forum-shopping/"
+    },
+    {
+      "id": "us-contempt-makeup-time-custody-reversal",
+      "title": "US Multi-State Contempt, Make-Up Parenting Time & Custody-Reversal Standards",
+      "path": "playbooks/us-contempt-makeup-time-custody-reversal.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/us-contempt-makeup-time-custody-reversal/"
     },
     {
       "id": "working-with-lawyer",
