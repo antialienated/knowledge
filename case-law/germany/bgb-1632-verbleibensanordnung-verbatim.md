@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1632 — Herausgabe des Kindes; Verbleibensanordnung bei Familienpflege (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - dauerverbleib
 pa_relevance: medium
 ---
-
 # BGB § 1632 — Herausgabe des Kindes; Bestimmung des Umgangs; Verbleibensanordnung bei Familienpflege (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1632 · **Authoritative source:** [gesetze-im-internet.de — § 1632 BGB](https://www.gesetze-im-internet.de/bgb/__1632.html)

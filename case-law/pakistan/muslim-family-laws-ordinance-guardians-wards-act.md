@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Islamic Republic of Pakistan
 binding_on: All Pakistan courts (Family Courts + Sharia framework for Muslim parties)
 citation_strength: Foundational statute (MFLO 1961 + GWA 1890 + provincial Family Court Acts)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — major complication
 brussels_iib: N/A
 related_cases: [Supreme Court rulings; Federal Shariat Court family-law rulings]
 ---
-
 # Pakistan Muslim Family Laws Ordinance 1961 + Guardians and Wards Act 1890
 
 ## TL;DR

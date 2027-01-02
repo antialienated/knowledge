@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Republic of the Philippines
 binding_on: All Philippine courts
 citation_strength: Foundational statute (Family Code 1987 — Executive Order 209)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — major complication
 brussels_iib: N/A
 related_cases: [Supreme Court Personal Status rulings; Pulido v Pulido custody jurisprudence]
 ---
-
 # Philippines Family Code 1987 — Custody Framework + No-Divorce Context
 
 ## TL;DR

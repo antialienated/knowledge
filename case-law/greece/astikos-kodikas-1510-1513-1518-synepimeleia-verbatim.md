@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Αστικός Κώδικας arts. 1510 + 1513 + 1518 — Γονική μέριμνα + συνεπιμέλεια + επικοινωνία (verbatim, post Ν. 4800/2021)"
 jurisdiction: greece
 type: statute
@@ -15,7 +16,6 @@ tags:
   - n-4800-2021
 pa_relevance: high
 ---
-
 # Αστικός Κώδικας arts. 1510 + 1513 + 1518 — Γονική μέριμνα + συνεπιμέλεια + επικοινωνία (verbatim, post Ν. 4800/2021)
 
 **Jurisdiction:** Greece · **Citation:** *Αστικός Κώδικας* (Civil Code) arts. 1510, 1513, 1518 (as amended by N. 4800/2021) · **Authoritative source:** [et.gr — N. 4800/2021](https://www.et.gr/api/DownloadFeksApi/?fek_pdf=20210100081)

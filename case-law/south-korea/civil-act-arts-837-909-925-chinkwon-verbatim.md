@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: south-korea
 slug: civil-act-arts-837-909-925-chinkwon-verbatim
 title: "South Korea Civil Act arts. 837 · 837-2 · 909 · 909-2 · 912 · 913 · 924 · 924-2 — Chinkwon and Right of Visitation (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 2015-10-16
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, civil-act, chinkwon, joint-parental-authority, visitation, welfare-of-child, joint-exercise, northeast-asia, diaspora]
 ---
-
 # South Korea Civil Act — Chinkwon (Parental Authority) and Right of Visitation (Verbatim)
 
 ## TL;DR

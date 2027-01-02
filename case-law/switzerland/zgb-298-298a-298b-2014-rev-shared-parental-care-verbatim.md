@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Switzerland — ZGB arts. 298 + 298a + 298b — Joint parental care post-2014 reform (verbatim)"
 jurisdiction: switzerland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - 2014-reform
 pa_relevance: high
 ---
-
 # Switzerland — ZGB arts. 298 + 298a + 298b — Joint parental care post-2014 reform (verbatim)
 
 **Jurisdiction:** Switzerland · **Citation:** *Schweizerisches Zivilgesetzbuch* (ZGB) arts. 298, 298a, 298b, 298d (as amended by *Federal Act of 21 June 2013*, effective 2014-07-01) · **Authoritative source:** [fedlex.admin.ch — ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de)

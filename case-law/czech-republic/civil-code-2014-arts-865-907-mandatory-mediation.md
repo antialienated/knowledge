@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Czech Republic — Občanský zákoník 2014 (arts. 865–907) + mandatory mediation"
 jurisdiction: CZ
 location_tags: [czech-republic, central-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, mandatory-mediation]
@@ -9,7 +10,6 @@ hague_1996: signatory-2000
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Czech Republic's **Občanský zákoník** (Civil Code, OZ — Law 89/2012, in force 1 Jan 2014) arts. 865–907 governs *rodičovská odpovědnost* (parental responsibility), *péče o dítě* (child care), and *styk s dítětem* (contact). Joint parental responsibility is the default post-divorce. Czech family courts apply **mandatory mediation** in custody disputes (2017 reform). Hague 1980 (1998) + Hague 1996 (2000) + Brussels IIb. Active corridors with Slovakia (cultural-linguistic neighbor) + Germany + Austria.
@@ -351,7 +351,6 @@ Czech Republic's **Občanský zákoník** (Civil Code, OZ — Law 89/2012, in fo
 ## Related on antialienate.com
 
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

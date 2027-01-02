@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Family Law Act 1975 s. 60CC — Best interests of the child (verbatim, post FLAA 2023 / 6 May 2024)"
 jurisdiction: australia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - safety-paramountcy
 pa_relevance: high
 ---
-
 # Family Law Act 1975 s. 60CC — Best interests of the child (verbatim, post FLAA 2023 / 6 May 2024)
 
 **Jurisdiction:** Australia · **Citation:** *Family Law Act 1975* (Cth) s. 60CC (as amended by *Family Law Amendment Act 2023*, effective 2024-05-06) · **Authoritative source:** [legislation.gov.au — Family Law Act 1975](https://www.legislation.gov.au/C2004A02366/latest/text)

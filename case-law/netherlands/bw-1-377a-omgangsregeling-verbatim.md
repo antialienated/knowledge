@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Burgerlijk Wetboek 1:377a — Recht op omgang (verbatim)"
 jurisdiction: netherlands
 type: statute
@@ -15,7 +16,6 @@ tags:
   - voortgezet-ouderschap
 pa_relevance: high
 ---
-
 # Burgerlijk Wetboek 1:377a — Recht op omgang (verbatim)
 
 **Jurisdiction:** Netherlands · **Citation:** *Burgerlijk Wetboek* Boek 1, art. 377a · **Authoritative source:** [wetten.overheid.nl — art. 1:377a BW](https://wetten.overheid.nl/BWBR0002656/2024-01-01/0/Boek1/Titeldeel15/Afdeling2/Artikel377a)

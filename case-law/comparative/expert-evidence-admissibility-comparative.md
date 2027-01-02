@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Expert evidence in PA cases — admissibility + evidential standards comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - admissibility
 pa_relevance: high
 ---
-
 # Expert evidence in PA cases — admissibility + evidential standards comparative
 
 A comparative-law map of **how each domestic system handles psychological / forensic expert evidence in alienating-conduct cases**. This is doctrinally critical because PA litigation typically turns on expert assessment — of the child, of the parents, of the family system — and admissibility standards differ structurally between common-law and civil-law traditions.

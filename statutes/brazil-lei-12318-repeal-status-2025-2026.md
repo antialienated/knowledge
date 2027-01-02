@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Brazil — Lei nº 12.318/2010 repeal movement (2025-2026)"
 court: Congresso Nacional do Brasil — Câmara dos Deputados
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: active-legislative-process — corpus reputation-risk if left
 last_reviewed: 2026-07-31
 location_tags: [brazil, latin-america, federal-statute, lei-alienacao-parental, repeal, un-alsalem, ccj-camara, 12318]
 ---
-
 # Brazil — Lei nº 12.318/2010 Repeal Movement (2025-2026)
 
 > **TL;DR.** Brazil's 2010 Parental Alienation Law — internationally cited as the archetype for statutory codification of PA — is **actively under repeal** as of December 2025. The Câmara dos Deputados' Constitution and Justice Commission (CCJ) approved the repeal bill on 3 December 2025 with unusual cross-partisan support. The move is driven by (a) UN Special Rapporteur Reem Alsalem's September 2025 call for repeal, framing the statute as harmful to domestic-violence survivors, and (b) an established Brazilian record of the law being invoked by alleged abusers against protective mothers. **Companion note to `statutes/brazil-lei-12318-2010.md`.** Any content on the corpus that continues to treat Lei 12.318 as stable law without acknowledging the repeal process is factually out of date.

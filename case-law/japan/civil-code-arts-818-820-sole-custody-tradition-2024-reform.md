@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Japan — Civil Code arts. 818-820 + 2024 joint-custody reform (Reiwa 6, first since 1898)"
 jurisdiction: JP
 location_tags: [japan, east-asia, civil-law, hague-1980-signatory-2014, sole-custody-tradition-pre-2024, abduction-haven-historical, 2024-major-reform]
@@ -9,7 +10,6 @@ hague_1996: signatory-2024
 custody_regime: post-2024-joint-custody-option
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Japan operated **sole-custody-only** framework from the 1898 Meiji Civil Code through the **2024 joint-custody reform** — the most significant family-law change in 126 years. The reform (Law 33/2024, enacted 17 May 2024, effective 2026) introduces *kyōdō shinken* (joint custody — 共同親権) as an OPTION post-divorce, breaking the long-standing single-parent-default tradition. Japan was a Hague 1980 latecomer (signatory 2014) and has historically been classified as a "non-compliant" Hague partner. The 2024 reform partially addresses international criticism. Heavy international scrutiny ongoing.
@@ -366,7 +366,6 @@ Japan operated **sole-custody-only** framework from the 1898 Meiji Civil Code th
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)

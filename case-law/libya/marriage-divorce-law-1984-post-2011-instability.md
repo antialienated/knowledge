@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: State of Libya (politically contested post-2011)
 binding_on: All Libyan courts (where functional); regional variations under instability
 citation_strength: Foundational statute (Marriage and Divorce Law 1984 Law 10/1984 + 1973 Personal Status Law)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory
 brussels_iib: N/A
 related_cases: Limited published case-law; post-2011 jurisprudence fragmented
 ---
-
 # Libya Marriage and Divorce Law 1984 — Post-2011 Instability Context
 
 ## TL;DR

@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 type: case-law
 court: European Court of Human Rights (First Section)
 case_name: "Solarino v. Italy"
@@ -17,7 +18,6 @@ last_reviewed: "2027-01-01"
 location_tags: ["europe", "italy", "echr", "strasbourg", "article-8", "unfounded-allegations", "supervised-contact", "expert-evidence"]
 citation_strength: "landmark — ECHR Article 8 violation where domestic court restricted contact for 4 years on unsubstantiated abuse suspicions despite dismissal and favorable expert report"
 ---
-
 # Solarino v. Italy — ECHR (2017), App. no. 76171/13
 
 > **TL;DR.** Unanimous First Section judgment of **9 February 2017** (final **9 May 2017**, French authoritative text) holding that Italy violated **Article 8** by restricting a father's contact to once-weekly supervised visits (and barring contact with paternal grandparents) from September 2009 to November 2013 on the basis of the mother's unsubstantiated sexual-abuse suspicions—**despite** the criminal complaint having been archived by the investigating judge (GIP) in May 2009 and a 2011 court-appointed expert report excluding abuse and recommending father-child rapprochement. Direct Strasbourg authority against maintaining restrictive supervised-contact orders on "mere suspicions" (*simples soupçons*) once investigations and expert assessments clear the targeted parent.

@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re S (Parental Alienation: Cult)"
 court: Court of Appeal (Civil Division), England & Wales
 citation: "[2020] EWCA Civ 568"
 date_decided: 2020-04-30
+decision_date: "2020-04-30"
 jurisdiction:
   primary: England & Wales
   binding_on: lower courts in England & Wales; persuasive across UK + Commonwealth
@@ -11,7 +13,6 @@ citation_strength: landmark — first explicit Court of Appeal recognition of PA
 last_reviewed: 2026-05-15
 location_tags: [united-kingdom, england, wales, court-of-appeal, parental-alienation, cult-context, mother-targeted]
 ---
-
 # Re S (Parental Alienation: Cult) — [2020] EWCA Civ 568
 
 > **TL;DR.** The first explicit Court of Appeal recognition of parental alienation in English law. The Court of Appeal upheld the trial judge's findings that the father had alienated the children from the mother in the context of his involvement with a high-control religious group (the cult dimension was the unusual feature; the alienation framework was the substantive holding). **The case is gender-neutral authority** — the targeted parent here was the mother. Operationalized further by *Re C* [2023] EWHC 345 (Fam).
@@ -311,7 +312,6 @@ Wiki entry, not legal advice. Verify BAILII text before citing.
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

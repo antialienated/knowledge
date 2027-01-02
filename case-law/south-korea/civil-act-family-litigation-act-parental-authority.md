@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: South Korea
 binding_on: All Korean civil + family courts
 citation_strength: Foundational statute (Civil Act + Family Litigation Act)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2012)
 brussels_iib: N/A (non-EU)
 related_cases: [Supreme Court 2019Meu12777, Constitutional Court 2008Hun-Ma1226]
 ---
-
 # South Korea Civil Act + Family Litigation Act — Parental Authority
 
 ## TL;DR
@@ -339,7 +339,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Korean fa
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)

@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Enforcement of contact orders — sanctions and compulsion comparative"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - fines
 pa_relevance: high
 ---
-
 # Enforcement of contact orders — sanctions and compulsion comparative
 
 A comparative-law map of **how each domestic system enforces contact orders breached by the resident parent**. Enforcement is the operational endpoint of PA litigation: a court order requiring the resident parent to make the child available for contact is only as effective as the enforcement mechanism behind it. Where enforcement is weak, alienating parents can flout orders with impunity; where enforcement is robust, behavioural change is induced.
@@ -253,10 +253,8 @@ Cross-border enforcement of contact orders is governed by Brussels IIb Arts. 36-
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
 - [Why Consistency Beats Intensity Small Contact Often](https://www.antialienate.com/blog/why-consistency-beats-intensity-small-contact-often)
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 
 <!-- AA-CROSSLINK-END -->

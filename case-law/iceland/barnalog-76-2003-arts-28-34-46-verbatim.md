@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Barnalög nr. 76/2003 — arts. 28 + 34 + 46 (verbatim)"
 jurisdiction: iceland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - parental-responsibility
 pa_relevance: medium
 ---
-
 # Barnalög nr. 76/2003 — arts. 28 + 34 + 46 (verbatim)
 
 **Jurisdiction:** Iceland · **Citation:** *Barnalög* nr. 76/2003, arts. 28, 34, 46 · **Authoritative source:** [althingi.is](https://www.althingi.is/lagas/nuna/2003076.html)
@@ -193,7 +193,6 @@ The *Hæstiréttur* has not issued a leading judgment expressly framed around *f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

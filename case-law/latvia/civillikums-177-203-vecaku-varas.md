@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Latvia
 binding_on: All Latvian courts (national civil code)
 citation_strength: Foundational statute (Civillikums 1937, restored 1993)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [AT SKC-153/2019, ST 2018-12-01]
 ---
-
 # Latvija Civillikums — Pirma Dala (Vecaku Varas, Bernu Tiesibas)
 
 ## TL;DR
@@ -334,9 +334,7 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Latvian f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Syndrome Complete Guide](https://www.antialienate.com/blog/parental-alienation-syndrome-complete-guide)
 - [Parental Alienation Uk Complete Guide](https://www.antialienate.com/blog/parental-alienation-uk-complete-guide)
 

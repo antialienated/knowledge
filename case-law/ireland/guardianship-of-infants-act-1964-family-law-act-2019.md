@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Ireland — Guardianship of Infants Act 1964 + Family Law Act 2019"
 jurisdiction: IE
 location_tags: [ireland, western-europe, common-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, anglo-celtic-corridor]
@@ -9,7 +10,6 @@ hague_1996: signatory-2010
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Ireland's **Guardianship of Infants Act 1964** (as amended) governs guardianship, custody, and access. The 2015 **Children and Family Relationships Act** and 2019 **Family Law Act** modernised the framework. Best interest of child is paramount (s.3 GIA 1964). Hague 1980 (1991) + Hague 1996 (2010) + Brussels IIb. Active corridors with UK (Northern Ireland border + Brexit-era complexity), USA, Australia, Poland, Lithuania.

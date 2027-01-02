@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Forældreansvarsloven §§ 4 + 11 + 21 — Barnets ret + fælles forældremyndighed + samvær (verbatim)"
 jurisdiction: denmark
 type: statute
@@ -15,7 +16,6 @@ tags:
   - familieretshuset
 pa_relevance: high
 ---
-
 # Forældreansvarsloven §§ 4 + 11 + 21 — Barnets ret + fælles forældremyndighed + samvær (verbatim)
 
 **Jurisdiction:** Denmark · **Citation:** *Forældreansvarsloven* (LBK nr 1768 af 30/11/2020) §§ 4, 11, 21 · **Authoritative source:** [retsinformation.dk — Forældreansvarsloven](https://www.retsinformation.dk/eli/lta/2020/1768)
@@ -183,7 +183,6 @@ Denmark is doctrinally distinctive among the Nordic jurisdictions because Foræl
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [20 Parental Alienation Strategies](https://www.antialienate.com/blog/20-parental-alienation-strategies)
 
 <!-- AA-CROSSLINK-END -->

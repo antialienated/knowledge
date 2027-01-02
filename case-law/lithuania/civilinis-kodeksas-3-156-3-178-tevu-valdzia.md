@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Lithuania
 binding_on: All Lithuanian courts (national civil code)
 citation_strength: Foundational statute (Civilinis kodeksas 2000)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [LAT 3K-3-122/2018, LAT 3K-3-310/2020]
 ---
-
 # Lietuva Civilinis Kodeksas — Trecioji Knyga (Family Law)
 
 ## TL;DR
@@ -335,7 +335,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Lithuania
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

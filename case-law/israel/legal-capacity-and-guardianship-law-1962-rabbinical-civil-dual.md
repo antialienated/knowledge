@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Israel — Legal Capacity and Guardianship Law 1962 + dual rabbinical/civil framework"
 jurisdiction: IL
 location_tags: [israel, middle-east, common-law-with-religious-courts, hague-1980-signatory, dual-court-system, religious-personal-law]
@@ -8,7 +9,6 @@ hague_1980: signatory-1991
 hague_1996: signed-not-ratified
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Israel operates a **dual-track court system** for family matters: civil **Family Courts** (established 1995) and religious courts (**Rabbinical Courts** for Jews, **Sharia Courts** for Muslims, **Christian Religious Courts** for Christians, **Druze Religious Courts**). The **Legal Capacity and Guardianship Law 1962** is foundational. Jurisdiction concurrent — first court to seize the case typically holds it (race to the courthouse). Hague 1980 (1991). Hague 1996 signed not ratified. Active corridors with USA (massive diaspora), Russia/FSU, Ethiopia, France, Argentina.
@@ -349,7 +349,6 @@ Israel operates a **dual-track court system** for family matters: civil **Family
 
 ## Related on antialienate.com
 
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [The Legal Landscape Parental Alienation 2025](https://www.antialienate.com/blog/the-legal-landscape-parental-alienation-2025)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)

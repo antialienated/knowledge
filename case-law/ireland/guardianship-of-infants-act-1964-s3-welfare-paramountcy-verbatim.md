@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Guardianship of Infants Act 1964, s. 3 — Welfare paramountcy (verbatim, post-CFRA 2015)"
 jurisdiction: ireland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - irish-family-law
 pa_relevance: high
 ---
-
 # Guardianship of Infants Act 1964, s. 3 — Welfare paramountcy (verbatim, post-CFRA 2015)
 
 **Jurisdiction:** Ireland · **Citation:** *Guardianship of Infants Act 1964*, s. 3 (as substituted by *Children and Family Relationships Act 2015* s. 9) · **Authoritative source:** [revisedacts.lawreform.ie — s. 3 revised](https://revisedacts.lawreform.ie/eli/1964/act/7/section/3/revised/en/html)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Nigeria — Matrimonial Causes Act 1970 + Child's Rights Act 2003"
 jurisdiction: NG
 location_tags: [nigeria, west-africa, anglophone-africa, common-law, sharia, customary, diaspora-uk, diaspora-us]
@@ -9,7 +10,6 @@ hague_1996: non-signatory
 religious_codes: [sharia-north, christian-customary-south]
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Nigeria operates a **tripartite legal system**: statutory law (Matrimonial Causes Act 1970, Child's Rights Act 2003) for civil marriages; **Sharia (Maliki)** in 12 northern states; **customary law** in southern/eastern states. Welfare-of-the-child standard codified federally — but only 24 of 36 states have domesticated the Child's Rights Act. Non-signatory to Hague 1980/1996. Diaspora-heavy: ~3M Nigerians abroad (UK, US, Canada), generating frequent cross-border custody disputes routed through foreign courts rather than Nigerian recognition.

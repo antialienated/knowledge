@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Norway
 binding_on: All Norwegian courts (national family law)
 citation_strength: Foundational statute (Lov om barn og foreldre)
@@ -11,7 +12,6 @@ hague_1980: Signatory
 brussels_iib: Non-EU; Lugano Convention applies
 related_cases: [Strand Lobben v Norway 2019, K.O. v Norway 2021, Pedersen v Norway 2022]
 ---
-
 # Norway Barnelova — Lov om barn og foreldre (1981)
 
 ## TL;DR
@@ -340,6 +340,5 @@ Held that *tvangsmulkt* (coercive fines) under § 65 must be applied with real t
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

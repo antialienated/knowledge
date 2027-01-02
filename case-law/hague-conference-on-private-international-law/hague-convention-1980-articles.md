@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Hague Convention 1980 — Convention on the Civil Aspects of International Child Abduction (full text of Articles 1-20)"
 court: All national courts of Contracting States; coordination via HCCH Permanent Bureau
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://assets.hcch.net/docs/e86d9f72-dc8d-46f3-b3bf-e102911c8532.pd
 licence: Public (international treaty text; HCCH publishes official text without copyright restriction)
 fetched: 2026-06-13
 ---
-
 # Hague Convention 1980 — Civil Aspects of International Child Abduction
 
 > **TL;DR.** The Hague Convention 1980 is the **global standard for cross-border child-return remedies**. Concluded 25 October 1980, in force 1 December 1983, 103 Contracting States as at 2026. **Article 3** defines "wrongful removal/retention" as breach of custody rights actually exercised under the law of the State of habitual residence. **Article 12** requires prompt return within 1 year (and even after 1 year unless the child is settled in the new environment). **Article 13** sets the narrow exception framework — the respondent must establish (a) non-exercise/consent/acquiescence, (b) grave risk of harm or intolerable situation, or that the child objects with sufficient maturity. **Article 13(b) "grave risk"** is the most-litigated provision globally — requires high-bar respondent proof. **Article 15** allows the requested State to require a wrongfulness determination from the habitual-residence State. **Article 20** preserves the fundamental-principles-of-human-rights override.

@@ -1,6 +1,8 @@
 ---
+entry_type: judicial_opinion
 jurisdiction: echr
 decision_date: "2000-01-25"
+date_decided: "2000-01-25"
 verification_status: verified_primary
 last_reviewed: "2027-01-01"
 binding_on: All Member State courts as interpretive authority; Romania as respondent
@@ -13,7 +15,6 @@ hudoc: https://hudoc.echr.coe.int/eng?i=001-58448
 echr_anchor: Article 8 ECHR
 related_cases: [Maire v France 2003, Improta v Italy 2017, Strand Lobben v Norway 2019]
 ---
-
 # Ignaccolo-Zenide v. Romania, no. 31679/96 (25 January 2000)
 
 ## TL;DR

@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 type: case-law
 court: European Court of Human Rights (Second Section)
 case_name: "Pisică v. the Republic of Moldova"
@@ -17,7 +18,6 @@ location_tags: ["europe", "moldova", "echr", "strasbourg", "article-8", "2019-ru
 citation_strength: "landmark — ECHR Article 8 violation for state failure to address parental alienation and enforce mother's custody judgment"
 supersedes: "case-law/echr/pisica-v-moldova-2024.md"
 ---
-
 # Pisică v. the Republic of Moldova — ECHR (2019), App. no. 23641/17
 
 > **TL;DR.** Unanimous Second Section judgment of **29 October 2019** (final **29 January 2020**) holding that the Republic of Moldova violated **Article 8** of the European Convention on Human Rights by failing to react promptly to a mother's repeated complaints that the father was alienating their sons from her, delaying custody proceedings for a year and a half, and failing to take adequate preparatory psychological measures to enforce the final custody judgment of 24 June 2015. The Court expressly confirmed that children's right to express their views does **not** give them an unconditional veto power (§ 65) and that state inaction during emerging alienation substantially contributes to later enforcement failure (§ 79).

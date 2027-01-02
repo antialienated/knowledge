@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Pakistan — Guardians and Wards Act 1890 + Family Courts Act 1964"
 jurisdiction: PK
 location_tags: [pakistan, south-asia, common-law, sharia, hanafi, diaspora-uk, diaspora-us, diaspora-canada, diaspora-gulf]
@@ -9,7 +10,6 @@ hague_1996: non-signatory
 religious_codes: [hanafi-sunni-majority, jafari-shia-minority]
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Pakistan's child-custody framework combines **Guardians and Wards Act 1890** (procedural — colonial holdover applied across South Asia), **West Pakistan Family Courts Act 1964** (exclusive jurisdiction), and **Hanafi Sunni personal law** (substantive — *hadana* rules). Welfare-of-the-minor is statutory standard but interpreted through religious-school presumptions. Non-signatory to Hague 1980/1996, but Lahore High Court and Supreme Court have developed **doctrine of comity** for genuine foreign custody orders. ~9M-strong diaspora (UK 1.6M, Saudi 2.5M, Canada, US, Gulf) drives heavy cross-border caseload.
@@ -337,6 +337,5 @@ Pakistan's child-custody framework combines **Guardians and Wards Act 1890** (pr
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

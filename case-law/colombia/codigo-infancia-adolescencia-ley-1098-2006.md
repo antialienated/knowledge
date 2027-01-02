@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Colombia
 binding_on: All Colombian courts; ICBF (national child welfare agency) administrative orders
 citation_strength: Foundational statute (Codigo de la Infancia y la Adolescencia, Ley 1098/2006)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [CC T-587/2017, CC T-396/2019, CSJ Sala Civil Rad. 11001-22-10-000-2020]
 ---
-
 # Colombia Codigo de Infancia y Adolescencia + Codigo Civil — Patria Potestad y Custodia
 
 ## TL;DR
@@ -344,7 +344,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Colombian
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

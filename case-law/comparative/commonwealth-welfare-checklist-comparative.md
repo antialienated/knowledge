@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Commonwealth welfare-checklist comparative — UK, IE, AU, NZ, CA"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - friendly-parent
 pa_relevance: high
 ---
-
 # Commonwealth welfare-checklist comparative — UK, IE, AU, NZ, CA
 
 **Jurisdiction:** Comparative · **Coverage:** United Kingdom · Ireland · Australia · New Zealand · Canada

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Hungary
 binding_on: All Hungarian courts (national civil code)
 citation_strength: Foundational statute (Polgari Torvenykonyv Act V of 2013)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [BH 2018.4, Pfv.II.21.834/2018, Kovacs and Others v Hungary]
 ---
-
 # Magyarorszag Polgari Torvenykonyv (Ptk 2013) — Csaladjog (Book IV)
 
 ## TL;DR

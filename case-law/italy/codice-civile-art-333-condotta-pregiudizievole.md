@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 333 — Condotta del genitore pregiudizievole ai figli"
 jurisdiction: italy
 type: statute
@@ -15,7 +16,6 @@ tags:
   - tribunale-per-i-minorenni
 pa_relevance: high
 ---
-
 # Codice Civile, art. 333 — Condotta del genitore pregiudizievole ai figli
 
 **Jurisdiction:** Italy · **Citation:** Codice Civile, art. 333 · **Authoritative source:** [brocardi.it — art. 333](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-i/art333.html)

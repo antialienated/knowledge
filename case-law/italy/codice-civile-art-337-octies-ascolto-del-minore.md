@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 337-octies — Poteri del giudice e ascolto del minore (Italy — abrogated 28 February 2023 by Riforma Cartabia; replaced by c.p.c. arts. 473-bis 4 + 473-bis 5)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/
 licence: Public domain — Italian state statute
 fetched: 2026-06-13
 ---
-
 # Codice Civile art. 337-octies — Poteri del giudice e ascolto del minore
 
 > **TL;DR.** Italian Codice Civile article 337-octies was the **canonical listening-of-the-minor (ascolto del minore) and mediation-referral statute** from 2013 to 2023. **First paragraph**: before adopting provisions under art. 337-ter (joint-custody-default + bigenitoriality + non-compliance modification), the court must order the **hearing of the minor child aged 12+** — and also of a minor under 12 **if capable of discernment** (se capace di discernimento). In proceedings where the court is approving a parental agreement on custody, hearing is dispensed only where it would be contrary to the child's interest or manifestly superfluous. **Second paragraph**: where appropriate, the court may, with party consent, defer adopting art. 337-ter provisions to allow the spouses, with expert assistance, to attempt mediation focused on the child's moral and material interest.
@@ -306,6 +306,5 @@ Both the old art. 337-octies and the new art. 473-bis 4-5 c.p.c. operationalise 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Narcissistic Personality Disorder Parental Alienation Connection](https://www.antialienate.com/blog/narcissistic-personality-disorder-parental-alienation-connection)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

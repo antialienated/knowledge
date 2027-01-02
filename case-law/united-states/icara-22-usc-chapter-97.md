@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "ICARA — International Child Abduction Remedies Act, 22 U.S.C. §§ 9001-9011 (United States federal)"
 court: US District Courts (concurrent original jurisdiction) + US Courts of Appeals + State courts of concurrent jurisdiction + US Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.law.cornell.edu/uscode/text/22/chapter-97
 licence: Public domain — US federal statute (US Code, no copyright)
 fetched: 2026-06-13
 ---
-
 # ICARA — International Child Abduction Remedies Act (22 U.S.C. §§ 9001-9011)
 
 > **TL;DR.** ICARA is the **US federal implementing statute for the Hague Convention 1980 on the Civil Aspects of International Child Abduction**. Enacted as Pub. L. 100-300 of 29 April 1988, codified at 22 U.S.C. Chapter 97 (§§ 9001-9011). **§ 9003** is the operative provision — it grants concurrent original jurisdiction to US federal district courts AND state courts to hear return petitions, sets the burdens of proof (petitioner: preponderance; respondent invoking Article 13(b) "grave risk" or Article 20 "fundamental principles" defences: clear and convincing; respondent invoking Article 12 or other Article 13 defences: preponderance), and establishes full faith and credit between US courts on return orders. The petitioner files in the place where the child is located.
@@ -381,6 +381,5 @@ ICARA is the **operative cause-of-action statute** in every US Hague Convention 
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

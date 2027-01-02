@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Federal Democratic Republic of Ethiopia
 binding_on: Federal courts + Regional State Family Courts; Sharia + Customary courts for opt-in parties
 citation_strength: Foundational statute (Revised Family Code 2000 Proclamation 213/2000)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory
 brussels_iib: N/A
 related_cases: [Federal Supreme Court Cassation Division family-law rulings; regional variation]
 ---
-
 # Ethiopia Revised Family Code 2000 — Federal + Regional Framework
 
 ## TL;DR
@@ -354,6 +354,5 @@ Disclaimer: Educational summary, not legal advice. Ethiopia family-law cases req
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

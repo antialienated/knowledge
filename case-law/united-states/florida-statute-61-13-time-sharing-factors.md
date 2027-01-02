@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Florida Statutes § 61.13(3) — Time-sharing factors (Florida — Support of children; parenting and time-sharing; powers of court)"
 court: Florida Circuit Courts (Family Division) + District Courts of Appeal + Supreme Court of Florida
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: http://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statu
 licence: Public domain — Florida state statute
 fetched: 2026-06-13
 ---
-
 # Florida Statute § 61.13(3) — Time-sharing Factors
 
 > **TL;DR.** Florida Statute § 61.13(3) codifies the **20-paragraph statutory factor list** Florida courts apply in determining parental responsibility, parenting plans, and time-sharing schedules. The factor list is non-exhaustive ("including, but not limited to") and includes both a **friendly-parent factor at (a)** ("The demonstrated capacity and disposition of each parent to facilitate and encourage a close and continuing parent-child relationship") and — most notably — an **explicit anti-disparagement / litigation-protection factor at (r)** ("The capacity and disposition of each parent to protect the child from the ongoing litigation as demonstrated by not discussing the litigation with the child, not sharing documents or electronic media related to the litigation with the child, and refraining from disparaging comments about the other parent to the child"). The anti-disparagement factor at (r) is one of the most directly PA-relevant statutory provisions in any US state.
@@ -324,7 +324,6 @@ Florida also has the explicit **paragraph (m) safeguarding clause** requiring th
 
 - [How To Get Lost Time Back Alienated Parent](https://www.antialienate.com/blog/how-to-get-lost-time-back-alienated-parent)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Parental Alienation Laws By Country](https://www.antialienate.com/blog/parental-alienation-laws-by-country)
 

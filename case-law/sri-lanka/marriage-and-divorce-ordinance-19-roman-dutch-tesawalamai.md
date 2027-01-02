@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Sri Lanka — Marriage and Divorce Ordinance + Roman-Dutch + Tesawalamai + Muslim personal laws"
 jurisdiction: LK
 location_tags: [sri-lanka, south-asia, mixed-legal-system, common-law-roman-dutch, customary-tesawalamai-jaffna, muslim-marriage-divorce-act, non-hague]
@@ -8,7 +9,6 @@ hague_1980: non-signatory
 hague_1996: non-signatory
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Sri Lanka operates a **plural family-law system** combining colonial Roman-Dutch general law (Marriage and Divorce Ordinance), the Tamil-region **Tesawalamai** (Jaffna customary law for Sri Lankan Tamils), and the **Muslim Marriage and Divorce Act** for Sri Lankan Muslims. Hague 1980 + Hague 1996 **non-signatory**. Substantial diaspora in UK (~250k Tamil + Sinhalese), Canada (~150k), Australia, India creates frequent cross-border custody issues with no Hague framework.

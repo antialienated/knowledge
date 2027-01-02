@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: BGH XII ZB 565/15 (German Federal Court of Justice on child wishes + alienation)
 court: Bundesgerichtshof, XII. Zivilsenat (German Federal Court of Justice, 12th Civil Senate)
 case_number: "XII ZB 565/15"
 date_decided: 2018-05-30
+decision_date: "2018-05-30"
 jurisdiction:
   primary: Germany (Federal — civil)
   binding_on: All German family courts on points of law
@@ -12,7 +14,6 @@ citation_strength: significant — leading German appellate authority on weighin
 last_reviewed: 2026-05-16
 location_tags: [europe, germany, bgh, bundesgerichtshof, family-court, child-wishes, alienation-influence]
 ---
-
 # BGH XII ZB 565/15 — German Federal Court of Justice on Coached Child Wishes
 
 > **TL;DR.** German Federal Court of Justice ruling addressing how family courts must evaluate a child's stated wishes when there is evidence of **alienating influence** by one parent. The Court held that the child's hearing right under FamFG § 159 cannot be the sole basis for decisions when documented patterns of one-parent influence suggest the wishes may not be authentic. Aligns Germany with the ECHR Solarino line.

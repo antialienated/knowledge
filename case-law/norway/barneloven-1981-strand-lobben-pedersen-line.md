@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Norway — Barneloven 1981 + Barnevernloven 2021 + ECHR Strand Lobben/Pedersen line"
 jurisdiction: NO
 location_tags: [norway, nordic, civil-law-mixed, hague-1980-signatory, hague-1996-signatory, echr-jurisdiction, child-welfare-system-international-scrutiny]
@@ -9,7 +10,6 @@ hague_1996: signatory-2016
 echr_jurisdiction: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Norway's family-law framework comprises **Barneloven 1981** (Children Act) governing parental responsibility and contact, plus **Barnevernloven 2021** (revised Child Welfare Act, replacing 1992 act) governing state intervention. Norway has been the subject of the most significant ECHR Article 8 jurisprudence on child-welfare overreach — the **Strand Lobben v Norway [GC] (2019)** ruling and subsequent **Pedersen and 36 follow-up cases** (2019-2024) found Norwegian *barnevern* (child welfare service) systematically violated parental rights through inadequate reunification efforts. Hague 1980 (1989) + Hague 1996 (2016). Reformed 2021 Barnevernloven and 2023 procedural amendments respond to ECHR criticism.

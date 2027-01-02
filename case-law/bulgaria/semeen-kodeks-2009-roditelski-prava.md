@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Bulgaria
 binding_on: All Bulgarian courts (national family code)
 citation_strength: Foundational statute (Semeen kodeks 2009)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [VKS Resh 245/2018-IV g.o., VKS Resh 33/2021-IV g.o., Bevacqua and S. v Bulgaria HUDOC]
 ---
-
 # Balgariya Semeen Kodeks (2009)
 
 ## TL;DR
@@ -329,7 +329,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Bulgarian
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Abuse Criminal Offense](https://www.antialienate.com/blog/parental-alienation-abuse-criminal-offense)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)

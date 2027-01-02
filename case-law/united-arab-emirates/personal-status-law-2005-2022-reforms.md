@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: United Arab Emirates (federal Personal Status Law + Emirate-level variations + expat-civil framework)
 binding_on: All UAE federal courts; expat parties may opt for civil/foreign-law framework in some Emirates
 citation_strength: Foundational statute (Personal Status Law Federal Law No. 28 of 2005 + 2022 Federal Decree-Law)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — complication for cross-border PA
 brussels_iib: N/A
 related_cases: [Federal Court of Cassation rulings; Dubai DIFC + ADGM specialized framework]
 ---
-
 # UAE Personal Status Law — Custody Framework + Expat Complexity
 
 ## TL;DR

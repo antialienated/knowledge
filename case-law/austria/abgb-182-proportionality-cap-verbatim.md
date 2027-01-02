@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "ABGB § 182 — Proportionality cap on § 181 measures (verbatim)"
 jurisdiction: austria
 type: statute
@@ -15,7 +16,6 @@ tags:
   - graduated-remedy
 pa_relevance: medium
 ---
-
 # ABGB § 182 — Proportionality cap on § 181 measures (verbatim)
 
 **Jurisdiction:** Austria · **Citation:** *Allgemeines Bürgerliches Gesetzbuch* § 182 · **Authoritative source:** [ris.bka.gv.at — § 182 ABGB](https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=182)

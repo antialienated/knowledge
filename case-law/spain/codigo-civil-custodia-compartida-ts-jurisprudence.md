@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Spain
 binding_on: All Spanish courts (national civil code + autonomous community laws)
 citation_strength: Foundational statute (Codigo Civil + LO 8/2021)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [TS Sentencia 257/2013, TS 654/2018, TS 95/2020, TS 446/2022]
 ---
-
 # Espana Codigo Civil — Custodia Compartida + Sindrome de Alienacion Parental
 
 ## TL;DR
@@ -339,7 +339,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Spanish f
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Global Crackdown Parental Alienation Laws](https://www.antialienate.com/blog/global-crackdown-parental-alienation-laws)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "BGB §§ 1626 & 1684 — Elterliche Sorge & Umgang des Kindes mit den Eltern (Germany — Bürgerliches Gesetzbuch verbatim text + English translation)"
 court: Bundesgerichtshof (BGH) + Oberlandesgerichte + Amtsgerichte (Familiengerichte) + Bundesverfassungsgericht
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.gesetze-im-internet.de/bgb/__1626.html
 licence: Public domain — German federal statute (Bundesgesetz; freely reproducible)
 fetched: 2026-06-13
 ---
-
 # BGB §§ 1626 & 1684 — Elterliche Sorge & Umgang des Kindes mit den Eltern
 
 > **TL;DR.** Two of the most-cited provisions of the German Civil Code in PA-relevant litigation:
@@ -334,6 +334,5 @@ The German Bundesgerichtshof (BGH) and the Bundesverfassungsgericht (BVerfG) hav
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

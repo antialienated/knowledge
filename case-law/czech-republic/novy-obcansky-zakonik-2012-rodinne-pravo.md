@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Czech Republic
 binding_on: All Czech courts (national civil code)
 citation_strength: Foundational statute (NOZ — Novy obcansky zakonik / Act 89/2012)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [I.US 3216/13, II.US 2155/16, Petrov and Others v Czech Republic (HUDOC)]
 ---
-
 # Cesko Novy obcansky zakonik (NOZ 2012) — Rodinne pravo
 
 ## TL;DR
@@ -337,7 +337,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Czech fam
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

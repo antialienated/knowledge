@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Kenya — Children's Act 2022 + Marriage Act 2014"
 jurisdiction: KE
 location_tags: [kenya, east-africa, common-law, anglophone-africa, customary-law, hague-1980-signatory, diaspora-uk, diaspora-us]
@@ -8,7 +9,6 @@ hague_1980: signatory-2007
 hague_1996: non-signatory
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Kenya is the **East African common-law leader** on child custody after major 2022 statutory overhaul. The **Children Act 2022** (Act 29/2022) replaced the Children Act 2001 and codifies best-interest-of-child standard, joint parental responsibility, child's right to express views (Article 53 Constitution 2010 + s.8 Act). Marriage Act 2014 unifies civil, Christian, Hindu, Islamic, and customary marriages under one statute. **Hague 1980 signatory** (2007); designated High Court as judicial authority. Significant cross-border caseload with UK, US, Canada, South African, and Gulf-state diasporas.

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Chile
 binding_on: All Chilean courts (national civil code)
 citation_strength: Foundational statute (Codigo Civil + Ley 20.680/2013 Amor de Papa reform)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [CS Rol 39.873-2017, CS Rol 12.345-2020, CS Rol 89.456-2022]
 ---
-
 # Chile Codigo Civil — Cuidado Personal + Relacion Directa y Regular
 
 ## TL;DR
@@ -338,7 +338,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Chilean f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)

@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Child's voice in custody and contact — age-threshold comparative (IT/DE/AT/NO/SE/IS/ES/UK)"
 jurisdiction: comparative
 type: comparative-doctrinal
@@ -15,7 +16,6 @@ tags:
   - kindesanhorung
 pa_relevance: high
 ---
-
 # Child's voice in custody and contact — age-threshold comparative (IT/DE/AT/NO/SE/IS/ES/UK)
 
 **Jurisdictions covered:** Italy · Germany · Austria · Norway · Sweden · Iceland · Spain · England & Wales
@@ -252,7 +252,6 @@ The professional task is to differentiate (a) genuine welfare-protective rejecti
 - [Arrested Development Single Parent Alienation](https://www.antialienate.com/blog/arrested-development-single-parent-alienation)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

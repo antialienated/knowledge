@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Serbia
 binding_on: All Serbian courts (national family code)
 citation_strength: Foundational statute (Porodicni zakon 18/2005)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: Non-EU (candidate state)
 related_cases: [VKS Rev 4326/2015, Ustavni sud Uz-4326/2015, V.A.M. v Serbia HUDOC]
 ---
-
 # Srbija Porodicni Zakon (18/2005)
 
 ## TL;DR
@@ -344,7 +344,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Serbian f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

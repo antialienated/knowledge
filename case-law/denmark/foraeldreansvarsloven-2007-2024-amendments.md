@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Denmark — Forældreansvarsloven 2007 + 2024 amendments + Familieretshuset"
 jurisdiction: DK
 location_tags: [denmark, nordic, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib-opt-out, familieretshuset-2019-reform]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: opt-out
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Denmark's **Forældreansvarsloven** (Parental Responsibility Act 2007, in force 1 Oct 2007) governs *forældremyndighed* (parental authority), residence, and contact. The 2019 establishment of **Familieretshuset** (Family Court House) consolidated family-court matters into a one-stop system. 2024 amendments strengthened anti-violence framework. Hague 1980 (1991) + Hague 1996 (2011). **Brussels IIb opt-out** (Denmark not bound by EU justice regulations). Nordic Cooperation framework applies with Nordic neighbors.

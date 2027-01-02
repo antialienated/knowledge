@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Cass. civ. 1ère, 22 mars 2023, n° 22-20.064 (French Cour de cassation on coached child refusal)"
 court: Cour de cassation (1ère chambre civile)
 case_number: "n° 22-20.064"
 date_decided: 2023-03-22
+decision_date: "2023-03-22"
 jurisdiction:
   primary: France (Cour de cassation — supreme civil court)
   binding_on: All French civil courts on points of law
@@ -12,7 +14,6 @@ citation_strength: significant — French supreme-court anchor on duty to invest
 last_reviewed: 2026-05-16
 location_tags: [europe, france, cour-de-cassation, civil-1ere, child-refusal, alienation-influence]
 ---
-
 # Cass. civ. 1ère, 22 mars 2023, n° 22-20.064 — French Cour de cassation on Coached Child Refusal
 
 > **TL;DR.** French Cour de cassation ruling addressing how family courts must evaluate a child's refusal of contact when there are signs of **alienating influence** by the resident parent. The Court held that the *juge aux affaires familiales* has an affirmative duty to investigate the origin of the child's stated refusal — including ordering expertise where appropriate — rather than treating the refusal as dispositive. Aligns France with the ECHR Solarino line + the German BGH XII ZB 565/15 doctrine.

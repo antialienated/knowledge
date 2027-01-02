@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Federation of Malaysia
 binding_on: All Malaysian civil courts (non-Muslim parties) + state Syariah Courts (Muslim parties)
 citation_strength: Foundational statutes (LRA 1976 + state Syariah Enactments + Guardianship of Infants Act 1961)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory — Malaysia has not acceded
 brussels_iib: N/A
 related_cases: [Indira Gandhi v Pengarah Jabatan Agama Islam Perak [2018] 1 MLJ 545 — landmark Federal Court ruling on dual jurisdiction]
 ---
-
 # Malaysia LRA 1976 + Syariah Courts — Dual-System Family Framework
 
 ## TL;DR

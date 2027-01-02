@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 section 16 — Family assistance orders (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/16
 licence: Open Government Licence v3.0 (Crown copyright)
 fetched: 2026-06-13
 ---
-
 # Children Act 1989 section 16 — Family assistance orders
 
 > **TL;DR.** Section 16 empowers the court — in any family proceedings where it has power to make a Part II section 8 order — to make a **"family assistance order" (FAO)** requiring a Cafcass officer (or, in Wales, a Welsh family proceedings officer), or a local authority officer, **"to advise, assist and (where appropriate) befriend"** named persons. Maximum duration is **12 months** (subsection (5)). Consent of named persons (other than the child) is required (subsection (3)(b)). Critically for PA-context cases, **subsection (4A)** provides that where the FAO runs alongside a contact provision in a child arrangements order, the officer may be directed to **"give advice and assistance as regards establishing, improving and maintaining contact"** — the canonical statutory route for ongoing Cafcass support during contact rebuilding. Subsection (6) also permits direction to the officer **to report to the court on whether the section 8 order ought to be varied or discharged** — the operational hook for judicial monitoring of CAO compliance.

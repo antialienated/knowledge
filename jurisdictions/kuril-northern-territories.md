@@ -61,8 +61,6 @@ Kuril Islands decisions are anonymised per Russian court practice using initials
 
 - `jurisdiction:russia`
 - `jurisdiction:japan`
-- `jurisdiction:senkaku-diaoyu-islands`
-- `jurisdiction:liancourt-rocks`
 - `jurisdiction:crimea`
 - `jurisdiction:russian-annexed-ukrainian-oblasts-2022`
 - `evidence:cross-border-parental-abduction-and-pa-intersection`

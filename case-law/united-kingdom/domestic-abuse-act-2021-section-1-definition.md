@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - children-witnessing-abuse
 pa_relevance: high
 ---
-
 # Domestic Abuse Act 2021, Section 1 — Statutory Definition of Domestic Abuse
 
 **Jurisdiction:** England & Wales · **Citation:** Domestic Abuse Act 2021 (c. 17), section 1 · **Authoritative source:** [legislation.gov.uk — s.1](https://www.legislation.gov.uk/ukpga/2021/17/section/1)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Föräldrabalken 6 kap. 2a § — Barnets bästa (verbatim)"
 jurisdiction: sweden
 type: statute
@@ -15,7 +16,6 @@ tags:
   - risk-skada
 pa_relevance: high
 ---
-
 # Föräldrabalken 6 kap. 2a § — Barnets bästa (verbatim)
 
 **Jurisdiction:** Sweden · **Citation:** *Föräldrabalken* 6 kap. 2a § · **Authoritative source:** [riksdagen.se — Föräldrabalken 6 kap.](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/foraldrabalk-1949381_sfs-1949-381/)
@@ -163,7 +163,6 @@ Sweden is doctrinally distinctive in European welfare-paramountcy law because th
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 
 <!-- AA-CROSSLINK-END -->

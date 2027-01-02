@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Singapore — Women's Charter arts. 122–129 + Guardianship of Infants Act"
 jurisdiction: SG
 location_tags: [singapore, southeast-asia, common-law-mixed, hague-1980-signatory-2010, family-justice-act-2014, multilingual]
@@ -8,7 +9,6 @@ hague_1980: signatory-2010
 hague_1996: signatory-2017
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Singapore's family-law framework combines **Women's Charter** (Cap. 353) arts. 122–129 for divorce-related custody, **Guardianship of Infants Act** (Cap. 122) for general guardianship matters, and **Administration of Muslim Law Act** for Muslim parties. The **Family Justice Act 2014** restructured courts into specialized Family Justice Courts. Welfare of child paramount. Hague 1980 (2010) + Hague 1996 (2017). Active corridors with Malaysia, Indonesia, China, India, Philippines, Australia, UK.
@@ -334,7 +334,6 @@ Singapore's family-law framework combines **Women's Charter** (Cap. 353) arts. 1
 
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 

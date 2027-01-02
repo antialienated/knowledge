@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Improta v. Italy
 court: European Court of Human Rights (First Section)
 application_no: 66396/14
 date_decided: 2017-05-04
+decision_date: "2017-05-04"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: landmark — established that administrative delay alone cons
 last_reviewed: 2026-05-16
 location_tags: [europe, italy, echr, strasbourg, article-8, administrative-delay, italian-line, enforcement]
 ---
-
 # Improta v. Italy — ECHR (2017), App. no. 66396/14
 
 > **TL;DR.** ECHR ruling that **administrative delay alone** in enforcing contact rights constitutes an Article 8 violation — even without bad faith or active obstruction by the State. Italy was held responsible for the cumulative effect of slow social-services processing, slow expert appointments, slow scheduling. The doctrine: enforcement must be *prompt and effective*; chronic procedural delay is itself the violation.

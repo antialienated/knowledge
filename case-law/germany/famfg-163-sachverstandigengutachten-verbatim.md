@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "FamFG § 163 — Sachverständigengutachten (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - mindestanforderungen
 pa_relevance: high
 ---
-
 # FamFG § 163 — Sachverständigengutachten (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Gesetz über das Verfahren in Familiensachen* § 163 · **Authoritative source:** [gesetze-im-internet.de — § 163 FamFG](https://www.gesetze-im-internet.de/famfg/__163.html)

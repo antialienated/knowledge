@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - friendly-parent-factor
 pa_relevance: high
 ---
-
 # Tennessee — TCA § 36-6-101 + § 36-6-106 + § 36-6-404 — Best interests + parenting plan (verbatim, post-2018 amendments)
 
 **Jurisdiction:** United States — Tennessee · **Citation:** *Tenn. Code Ann.* §§ 36-6-101, 36-6-106, 36-6-404 · **Authoritative source:** [LexisNexis — Tennessee Code](https://advance.lexis.com/) · See also [Tennessee Code Online — Title 36](https://www.tncode.gov/)

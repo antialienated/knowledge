@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: "Re D (A Child) (Abduction: Rights of Custody) [2007] UKHL 51"
 court: House of Lords (UK — now Supreme Court)
 neutral_citation: "[2007] UKHL 51; [2007] 1 AC 619"
 date_decided: 2007-11-16
+decision_date: "2007-11-16"
 jurisdiction:
   primary: United Kingdom (House of Lords — now Supreme Court)
   binding_on: All UK courts on points of law
@@ -12,7 +14,6 @@ citation_strength: landmark — UK House of Lords parallel to Abbott v Abbott (U
 last_reviewed: 2026-05-17
 location_tags: [united-kingdom, house-of-lords, hague-convention, ne-exeat, international-abduction, custody-rights]
 ---
-
 # Re D (A Child) (Abduction: Rights of Custody) — [2007] UKHL 51
 
 > **TL;DR.** UK House of Lords ruling that **ne exeat rights constitute "rights of custody"** under the 1980 Hague Convention — three years before *Abbott v. Abbott* (US, 2010) reached the same conclusion. This is the foundational UK authority for the principle that a parent's right to consent to a child's removal from the jurisdiction is itself a Hague-protected custody right. Together with Abbott, forms the **transatlantic doctrinal alignment** on Hague abduction in PA-context cases.

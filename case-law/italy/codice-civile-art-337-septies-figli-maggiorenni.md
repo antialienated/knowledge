@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 337-septies — Disposizioni in favore dei figli maggiorenni"
 jurisdiction: italy
 type: statute
@@ -14,7 +15,6 @@ tags:
   - figli-economicamente-non-autosufficienti
 pa_relevance: medium
 ---
-
 # Codice Civile, art. 337-septies — Disposizioni in favore dei figli maggiorenni
 
 **Jurisdiction:** Italy · **Citation:** Codice Civile, art. 337-septies · **Authoritative source:** [brocardi.it — art. 337-septies](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337septies.html)

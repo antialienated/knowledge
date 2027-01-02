@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codul civil arts. 262 + 264 + 396 + 401 + 487 + 505 — Autoritatea părintească + relațiile personale (verbatim)"
 jurisdiction: romania
 type: statute
@@ -15,7 +16,6 @@ tags:
   - interesul-superior-al-copilului
 pa_relevance: high
 ---
-
 # Codul civil arts. 262 + 264 + 396 + 401 + 487 + 505 — Autoritatea părintească + relațiile personale (verbatim)
 
 **Jurisdiction:** Romania · **Citation:** *Legea nr. 287/2009 — Codul civil* arts. 262, 264, 396, 401, 487, 505 · **Authoritative source:** [legislatie.just.ro — Codul civil](https://legislatie.just.ro/Public/DetaliiDocument/109884)

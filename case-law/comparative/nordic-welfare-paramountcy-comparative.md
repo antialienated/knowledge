@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Nordic welfare-paramountcy comparative — SE, NO, DK, FI, IS"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - welfare-paramountcy
 pa_relevance: high
 ---
-
 # Nordic welfare-paramountcy comparative — SE, NO, DK, FI, IS
 
 **Jurisdiction:** Comparative · **Coverage:** Sweden · Norway · Denmark · Finland · Iceland

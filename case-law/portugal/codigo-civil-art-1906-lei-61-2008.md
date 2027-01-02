@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Portugal
 binding_on: All Portuguese courts (national civil code)
 citation_strength: Foundational statute (Codigo Civil + Lei 61/2008)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [STJ 2018-02-08, STJ Ac. de 06-12-2018, Improta v Italy (cited)]
 ---
-
 # Portugal Codigo Civil art. 1906 + Lei 61/2008
 
 ## TL;DR
@@ -330,8 +330,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Portugues
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 
 <!-- AA-CROSSLINK-END -->

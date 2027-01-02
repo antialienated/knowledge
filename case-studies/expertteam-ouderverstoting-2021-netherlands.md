@@ -22,6 +22,32 @@ Het Expertteam Ouderverstoting / Complexe Omgangsproblematiek werd in 2019 inges
 
 Niet-judicieel — adviesrapport van een door de minister voor Rechtsbescherming ingesteld Expertteam. KERNAANBEVELINGEN: (i) versterking van het feitenonderzoek door de Raad voor de Kinderbescherming (RvdK) in zaken van complexe omgangsproblematiek / vermeende ouderverstoting; (ii) introductie van de Methode Scheidings Advies Team (SAT) als gestructureerd interdisciplinair interventie-instrument; (iii) erkenning van 'parental alienation' / 'ouderverstoting' als institutioneel relevant fenomeen mét methodologische voorbehouden — niet als klinisch syndroom maar als relationele dynamiek in complexe scheiding; (iv) institutionele aanbeveling om bij gebruik van de terminologie de wetenschappelijke discussie over de constructvaliditeit expliciet te markeren. De beleidsreactie van minister Dekker (februari 2021) heeft het rapport overgenomen als beleidskader voor Scheiden zonder Schade implementatie.
 
+## Verbatim
+
+**Samenvatting — Inleiding (PDF p. 8)** (nl):
+
+> Omdat een veelvoud aan dynamieken ten grondslag kan liggen aan (dreigend) contactverlies, heeft het Expertteam 'complexe omgangsproblematiek' aan zijn naam toegevoegd. Onderhavig rapport is dan ook een breder onderzoek daarnaar, inclusief de meest ernstige, specifieke vorm die in de volksmond veelal ouderverstoting wordt genoemd.
+
+*Translation:* Because a multitude of dynamics can underlie (impending) loss of contact, the Expert Team added 'complex contact problems' (complexe omgangsproblematiek) to its name. The present report is therefore a broader inquiry into this phenomenon, including the most severe, specific form commonly referred to as parental alienation (ouderverstoting).
+
+<https://www.huiselijkgeweld.nl/site/binaries/site-content/collections/documents/2021/02/04/adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021/bijlage-1-adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021.pdf>
+
+**Samenvatting — 4. De stem van het kind (PDF p. 11)** (nl):
+
+> Een zorgverdeling die tegemoetkomt aan de wensen van beide ouders én het kind heeft de voorkeur en de meeste kans op succesvol naleven van de afspraken. Het kind heeft een belangrijke stem hierin, maar geen doorslaggevende, tenzij er sprake is van aantoonbare onveiligheid.
+
+*Translation:* A care arrangement that accommodates the wishes of both parents and the child is preferable and has the greatest chance of successful compliance. The child has an important voice in this, but not a decisive one, unless there is demonstrable unsafety.
+
+<https://www.huiselijkgeweld.nl/site/binaries/site-content/collections/documents/2021/02/04/adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021/bijlage-1-adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021.pdf>
+
+**Samenvatting — 4. De stem van het kind (PDF p. 11)** (nl):
+
+> Bij ernstige PA, wanneer contactbreuk gepaard gaat met een langdurige slechte verhouding tussen de ouders, uitblijven van effect van ingezette hulp en machtsongelijkheid tussen ouders (bijv. door geld, onderkomen, zorgtijd, kennis, psychische of cognitieve mogelijkheden, gezondheid, etc.), mag het kind geen voorkeur worden gevraagd tussen zijn ouders, omdat het complexe, vastgelopen gezinspatroon is ingegroeid in het bewustzijn van het kind, waardoor het niet op goede gronden kan besluiten.
+
+*Translation:* In severe PA, where contact breakdown is accompanied by a long-standing poor relationship between the parents, lack of effect of deployed assistance, and power imbalance between the parents (e.g., through money, housing, care time, knowledge, psychological or cognitive capacities, health, etc.), the child must not be asked to state a preference between parents, because the complex, entrenched family pattern has become ingrained in the child's consciousness, preventing the child from deciding on sound grounds.
+
+<https://www.huiselijkgeweld.nl/site/binaries/site-content/collections/documents/2021/02/04/adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021/bijlage-1-adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021.pdf>
+
 ## Outcome
 
 Adviesrapport aangeboden januari 2021; beleidsreactie minister Dekker (VVD) voor Rechtsbescherming februari 2021 — rapport overgenomen als beleidskader. Onderdeel van Scheiden zonder Schade uitvoeringsprogramma. Methode SAT introductie aanbevolen; feitenonderzoek-versterking RvdK aanbevolen. Geen statutaire of judiciële uitspraak.
@@ -55,11 +81,13 @@ Adviesrapport aangeboden januari 2021; beleidsreactie minister Dekker (VVD) voor
 
 ## Sources
 
-1. **Rijksoverheid — Scheiden zonder Schade uitvoeringsprogramma + Expertteam Ouderverstoting Adviesrapport** — <https://www.rijksoverheid.nl/> (Ministerie van Justitie en Veiligheid + Ministerie van VWS) [nl]
-2. **Universiteit Utrecht — prof. dr. Catrin Finkenauer staff page (Department of Interdisciplinary Social Science)** — <https://www.uu.nl/medewerkers/CFinkenauer> (Universiteit Utrecht) [nl]
-3. **Raad voor de Kinderbescherming (RvdK)** — <https://www.kinderbescherming.nl/> (Ministerie van Justitie en Veiligheid) [nl]
-4. **Nederlands Jeugdinstituut (NJI) — Richtlijn Scheiding en problemen van jeugdigen (2020)** — <https://richtlijnenjeugdhulp.nl/scheiding/> (Nederlands Jeugdinstituut) [nl]
-5. **Kinderombudsman — Adviesrapport KOM003/2014 'Vechtende ouders, het kind in de knel'** — <https://www.dekinderombudsman.nl/> (Kinderombudsman) [nl]
+1. **Adviesrapport Expertteam Ouderverstoting/Complexe omgangsproblematiek — Official Government Publication Page** — <https://www.huiselijkgeweld.nl/documenten/2021/02/04/adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021> (Rijksoverheid / Huiselijkgeweld.nl) [nl] — accessed 2027-01-02
+2. **Adviesrapport Expertteam Ouderverstoting/Complexe omgangsproblematiek (januari 2021) — Official PDF (154 pp.)** — <https://www.huiselijkgeweld.nl/site/binaries/site-content/collections/documents/2021/02/04/adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021/bijlage-1-adviesrapport-expertteam-ouderverstoting-complexe-omgangsproblematiek-januari-2021.pdf> (Rijksoverheid / Huiselijkgeweld.nl (Ministries of JenV & VWS)) [nl] — accessed 2027-01-02
+3. **Rijksoverheid — Scheiden zonder Schade uitvoeringsprogramma + Expertteam Ouderverstoting Adviesrapport** — <https://www.rijksoverheid.nl/> (Ministerie van Justitie en Veiligheid + Ministerie van VWS) [nl]
+4. **Universiteit Utrecht — prof. dr. Catrin Finkenauer staff page (Department of Interdisciplinary Social Science)** — <https://www.uu.nl/medewerkers/CFinkenauer> (Universiteit Utrecht) [nl]
+5. **Raad voor de Kinderbescherming (RvdK)** — <https://www.kinderbescherming.nl/> (Ministerie van Justitie en Veiligheid) [nl]
+6. **Nederlands Jeugdinstituut (NJI) — Richtlijn Scheiding en problemen van jeugdigen (2020)** — <https://richtlijnenjeugdhulp.nl/scheiding/> (Nederlands Jeugdinstituut) [nl]
+7. **Kinderombudsman — Adviesrapport KOM003/2014 'Vechtende ouders, het kind in de knel'** — <https://www.dekinderombudsman.nl/> (Kinderombudsman) [nl]
 
 ## Editorial notes
 
@@ -68,7 +96,7 @@ Adviesrapport aangeboden januari 2021; beleidsreactie minister Dekker (VVD) voor
 - Aanbeveling Methode Scheidings Advies Team (SAT) + RvdK feitenonderzoek-versterking overgenomen door minister Dekker beleidsreactie februari 2021.
 - Methodologische middle-stance: erkenning van het fenomeen 'ouderverstoting' met voorbehouden — niet recognition-leaning, niet kritisch-afwijzend.
 - Cross-link naar Lorentzhuis Kinderen uit de Knel-team (Van Lawick + Visser) preserved — hun consistente keuze voor 'contactverlies' / 'geblokkeerde ouder-kindrelaties' terminologie is een methodologisch onderscheid van de Expertteam-middle-stance.
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); non-judicial expert-team government report requiring primary Rijksoverheid/Tweede Kamer PDF verification before verbatim publication.
+- PRIMARY VERIFICATION (2027-01-02): Exact verbatim Dutch excerpts (Samenvatting pp. 8 and 11) verified character-for-character against the official HTTP 200 154-page Dutch government Adviesrapport PDF (huiselijkgeweld.nl / Rijksoverheid).
 
 *Author: Alan Markson.*
 

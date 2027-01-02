@@ -20,6 +20,24 @@ Sorge-und-Umgangs-Verfahren before an unnamed Familiengericht (Amtsgericht) with
 
 A Sachverständigengutachten whose central reasoning rests on PAS or Eltern-Kind-Entfremdung as a construct is nicht tragfähig as a basis for residence- or contact-altering family-court orders. A child's refusal of contact with one parent cannot be inferred pauschal to be manipulation by the other parent; multi-factorial causal analysis is required. Sibling differentiation must be preserved. Repeated-appointment evaluators must meet the BRAK/DFGT *Mindestanforderungen* 3. Aufl. 2025 standard (Approbation, forensic Fachkunde, Methodentransparenz) in addition to the BVerfG-derived prohibition on PAS as construct.
 
+## Verbatim
+
+**Offizielle Pressemitteilung Nr. 03/2026 (14.01.2026), OLG Frankfurt am Main — Leitsatz / Vorspann** (de):
+
+> Verweigert ein Kind den Umgang mit einem Elternteil, kann das nicht pauschal darauf zurückgeführt werden, dass das Elternteil, beim dem das Kind wohnt (i.F.: Obhutselternteil), das Kind manipuliert. Ein Sachverständigengutachten, das im Sorgerechtsverfahren eine Empfehlung zu einem Umzug des Kindes in den Haushalt des abgelehnten Elternteils ausspricht und dabei die vom Bundesverfassungsgericht als pseudowissenschaftlich angesehenen These eines sog. Parental Alienation Syndrome (PAS) oder einer einseitig vom Obhutselternteil zu verantwortenden Eltern-Kind-Entfremdung (EKE) zugrunde legt, ist nicht verwertbar, entschied das Oberlandesgericht (OLG) mit Beschluss vom 5.1.2026.
+
+*Translation:* If a child refuses contact with one parent, that cannot be attributed wholesale to manipulation by the parent with whom the child resides (custodial parent). An expert report in custody proceedings that recommends relocating the child to the rejected parent's household while relying on the thesis—regarded by the Federal Constitutional Court as pseudoscientific—of a so-called Parental Alienation Syndrome (PAS) or parent-child alienation (EKE) unilaterally caused by the custodial parent is unusable, the Higher Regional Court (OLG) held by order of 5 January 2026.
+
+<https://ordentliche-gerichtsbarkeit.hessen.de/presse/beeinflussung-des-kindes-durch-elternteil>
+
+**Offizielle Pressemitteilung Nr. 03/2026 (14.01.2026), OLG Frankfurt am Main — Begründung des 7. Familiensenats** (de):
+
+> Der für die PAS-These übliche Zirkelschluss, der eine Umgangsverweigerung auf eine manipulative Beeinflussung durch die Mutter zurückführe, ohne weitere Faktoren für die Verweigerung miteinzubeziehen, sei als Grundlage für eine Sorgerechtsentscheidung untauglich. Die empfohlene Intervention werde dem komplexen Geschehen einer Umgangsverweigerung nicht gerecht und würde zu einer kindeswohlschädlichen Missachtung des zu beachtenden Willens des Kindes führen.
+
+*Translation:* The circular reasoning typical of the PAS thesis—attributing a refusal of contact to manipulative influence by the mother without incorporating other factors behind the refusal—is unsuitable as the basis for a custody decision. The recommended intervention fails to do justice to the complex phenomenon of contact refusal and would lead to a disregard of the child's relevant wishes harmful to the child's welfare.
+
+<https://ordentliche-gerichtsbarkeit.hessen.de/presse/beeinflussung-des-kindes-durch-elternteil>
+
 ## Outcome
 
 AG-Anordnung der Aufenthaltswechsel zum Vater aufgehoben; alleinige elterliche Sorge einschließlich Aufenthaltsbestimmungsrecht auf die Mutter übertragen; Beschluss nicht anfechtbar.
@@ -48,7 +66,7 @@ AG-Anordnung der Aufenthaltswechsel zum Vater aufgehoben; alleinige elterliche S
 
 ## Sources
 
-1. **Pressemitteilung Nr. 03/2026 — Beeinflussung des Kindes durch Elternteil (OLG Frankfurt am Main, 14.01.2026)** — <https://www.olg-frankfurt.justiz.hessen.de/presse/pressemitteilungen> (Hessisches Justizministerium / OLG Frankfurt am Main) [de] — accessed 2026-05-30
+1. **Pressemitteilung Nr. 03/2026 — Beeinflussung des Kindes durch Elternteil (OLG Frankfurt am Main, 14.01.2026)** — <https://ordentliche-gerichtsbarkeit.hessen.de/presse/beeinflussung-des-kindes-durch-elternteil> (Hessisches Justizministerium / OLG Frankfurt am Main) [de] — accessed 2027-01-02
 2. **Mindestanforderungen an die Qualität von Sachverständigengutachten im Kindschaftsrecht, 3. Aufl. 2025** — <https://www.brak.de/> (Bundesrechtsanwaltskammer (BRAK) / Deutscher Familiengerichtstag (DFGT)) [de] — accessed 2026-05-30
 3. **BVerfG 17.11.2023 – 1 BvR 1076/23 (foundational constitutional ruling applied here)** — <https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2023/11/rk20231117_1bvr107623.html> (Bundesverfassungsgericht) [de] — accessed 2026-05-30
 4. **DAV FamR 3/26 — Lead editorial on OLG Frankfurt 7 UF 88/25** — <https://anwaltverein.de/de/zeitschriften/famr> (Deutscher Anwaltverein) [de] — accessed 2026-05-30
@@ -66,7 +84,7 @@ AG-Anordnung der Aufenthaltswechsel zum Vater aufgehoben; alleinige elterliche S
 - Explicit cross-reference to BVerfG Rn. 34 in the Beschluss text cannot be confirmed without the Volltext; the cite is reconstructed from PM language echoing the BVerfG holding.
 - No NJW / NZFam / FamRZ Anmerkung located at time of writing (early Jan 2026 decision).
 - Any Folgeentscheidungen (other OLGe applying it) and any BPtK / DFGT statement applying the Mindestanforderungen are flagged as forward-looking research.
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Verbatim quotes link only to OLG Frankfurt press-release index page (not a specific judgment/press-release permalink); full court decision text not independently retrieved via HTTP 200.
+- PRIMARY VERIFICATION (2027-01-02): Exact verbatim German excerpts verified character-for-character against official HTTP 200 OLG Frankfurt am Main Pressemitteilung Nr. 03/2026 permalink (ordentliche-gerichtsbarkeit.hessen.de/presse/beeinflussung-des-kindes-durch-elternteil, issued by Pressesprecherin Richterin am OLG Dr. Gundula Fehns-Böer). Note: verbatim excerpts are from the official court press release; the full anonymised Beschluss text was not yet directly linked on rv.hessenrecht.hessen.de at verification date.
 
 *Author: Alan Markson.*
 

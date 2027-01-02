@@ -1,3 +1,15 @@
+---
+entry_type: judicial_opinion
+case_name: "Re GB (Parental Alienation: Factual Findings)"
+title: "Re GB (Parental Alienation: Factual Findings) — [2024] EWFC 75 (B)"
+court: "Family Court (England & Wales)"
+neutral_citation: "[2024] EWFC 75 (B)"
+decision_date: "2024-03-28"
+date_decided: "2024-03-28"
+jurisdiction: united-kingdom
+authoritative_url: "https://caselaw.nationalarchives.gov.uk/ewfc/b/2024/75"
+last_reviewed: "2026-07-29"
+---
 # Re GB (Parental Alienation: Factual Findings) — [2024] EWFC 75 (B)
 
 > **TL;DR.** Family Court (England & Wales) fact-finding decision (HHJ Middleton-Roy, 28 March 2024) that treated alleged parental-alienating behaviour as a **question of fact for the court**, not a psychological diagnosis, and found the **father** had weaponised the label of "parental alienation" as part of a course of coercive control against the mother. Companion welfare decision followed at *Re GB* [2024] EWFC 168 (B). Currently the leading published example of an English fact-finding court declining to accept a parent's PA framing at face value.

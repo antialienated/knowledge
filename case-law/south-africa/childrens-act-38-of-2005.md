@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "South Africa — Children's Act 38 of 2005 (Care, Contact + Parental Responsibilities)"
 court: South African High Courts (Family Division) + Children's Courts + Constitutional Court
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary South African statutory framework fo
 last_reviewed: 2026-05-17
 location_tags: [south-africa, africa, childrens-act, parental-responsibilities, ubuntu, hague-signatory, constitutional]
 ---
-
 # South Africa — Children's Act 38 of 2005
 
 > **TL;DR.** South Africa's Children's Act 38 of 2005 modernized the country's family-law framework, replacing fragmented prior statutes. Notable for moving away from "custody" + "access" terminology to **"parental responsibilities and rights"** + **"care" and "contact"**. Section 7 establishes the best-interests standard; Section 18 frames parental responsibilities. The Act sits within the Constitutional framework (Section 28 children's rights) — giving it unusually strong rights-based grounding. Foundational for any African-continent PA case + cross-border SA cases.

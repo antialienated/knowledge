@@ -6,14 +6,24 @@
   "caption": "Williamson v. Williamson, 2016 BCCA 87",
   "neutral_citation": "2016 BCCA 87",
   "jurisdiction_code": "CA",
-  "decision_date": "2016-03-01",
+  "decision_date": "2016-02-19",
   "court": "British Columbia Court of Appeal",
-  "panel": "British Columbia Court of Appeal — three-judge panel composition typical BC CofA appellate jurisdiction",
+  "panel": "Bennett, Stromberg-Stein (author), and Savage JJ.A. (Docket CA42895)",
   "judges": [
     {
-      "name": "British Columbia Court of Appeal three-judge panel — composition per BCCA published roster",
-      "role": "Justices of the British Columbia Court of Appeal",
-      "url": "https://www.bccourts.ca/Court_of_Appeal/"
+      "name": "Madam Justice Stromberg-Stein",
+      "role": "Author of Oral Reasons for Judgment",
+      "url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
+    },
+    {
+      "name": "Madam Justice Bennett",
+      "role": "Justice of Appeal (concurring)",
+      "url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
+    },
+    {
+      "name": "Mr. Justice Savage",
+      "role": "Justice of Appeal (concurring)",
+      "url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
     }
   ],
   "parties": {
@@ -35,11 +45,33 @@
       "instructed_by": "Court-ordered referral per provincial family-court direction"
     }
   ],
-  "procedural_history": "Williamson v Williamson 2016 BCCA 87 reaches the British Columbia Court of Appeal on appeal from a BC Supreme Court family-law decision. The case engages questions of custody modification and the deployment of structured reunification-programme intervention in the context of sustained parental-alienation-adjacent fact-patterns under the BC Family Law Act 2011 + federal Divorce Act framework. The decision is the canonical Canadian citation for residential-reunification-programme litigation in Canadian family-court jurisprudence — particularly engaging Family Reflections Reunification Program (Kathleen Reay, BC) as the only Canadian-based residential reunification programme regularly named in Canadian custody judgments.",
-  "summary": "Williamson v Williamson 2016 BCCA 87 is the canonical Canadian appellate citation for residential-reunification-programme intervention in PA-adjacent custody-modification fact-patterns. The decision engages Family Reflections Reunification Program (Kathleen Reay, BC) — the only Canadian-based residential reunification programme regularly named in Canadian custody jurisprudence — alongside US extra-regulator programmes (Family Bridges Warshak + Overcoming Barriers AFCC). The decision operates at provincial-Court-of-Appeal level under BC Family Law Act 2011 + federal Divorce Act framework. Together with L.A.G. v. D.K.B. 2009 CanLII 6452 (ON SC) (canonical Ontario PA decision) Williamson v Williamson establishes the Canadian appellate jurisprudence on PA-adjacent custody-modification + reunification-programme intervention.",
-  "holding": "Where sustained alienating conduct by one parent causes substantive harm to the child's relationship with the other non-custodial parent, the court may consider deploying structured reunification-programme intervention as part of custody-modification disposition under the BC Family Law Act 2011 + federal Divorce Act framework. The appellate court engages the substantive welfare considerations under provincial best-interests standard and federal s.16 best-interests considerations (pre-Bill C-78 reform; Bill C-78 in force March 2021 subsequently rewrote s.16). Family Reflections Reunification Program (Reay BC) is engaged as Canadian-based residential reunification provider — the decision establishes appellate-court engagement with reunification-programme disposition in Canadian family-law jurisprudence.",
-  "verbatim_quotes": [],
-  "outcome": "BC Court of Appeal disposition engaging structured reunification-programme intervention in PA-adjacent custody-modification context. Williamson v Williamson establishes Canadian appellate jurisprudence on reunification-programme deployment. Subsequent Canadian custody decisions cite Williamson as canonical authority for residential-reunification-programme intervention.",
+  "procedural_history": "Appeal by the father (Darin Mark Williamson, self-represented) from a May 29, 2015 chambers order of the Supreme Court of British Columbia (New Westminster Registry No. E22689) compelling two children to attend the Family Reflections Reunification Program (FRRP), granting the mother interim sole guardianship, cutting off father-child contact during and after the program until the father completed counselling, and ordering the father to pay the program's costs. An identical application by the mother had been dismissed by Armstrong J. in January 2015. On February 19, 2016, the British Columbia Court of Appeal allowed the appeal and set aside the chambers order.",
+  "summary": "Williamson v. Williamson, 2016 BCCA 87 is the leading Canadian appellate authority setting strict evidentiary, procedural, and judicial-supervision limits on forced residential reunification orders in parental-alienation disputes. The British Columbia Court of Appeal allowed the father's appeal and set aside a chambers order compelling attendance at Kathleen Reay's Family Reflections Reunification Program (FRRP) and severing father-child contact. The Court held that a drastic transfer-and-reunification order requires (1) a threshold material change in circumstances under s. 47 of the BC Family Law Act, (2) a proper finding of alienation supported by admissible expert evidence meeting the Mohan / White Burgess gatekeeping standard, (3) careful consideration of less drastic alternative remedies, and (4) continuing judicial supervision rather than abdication to a private program.",
+  "holding": "Appeal allowed and chambers order set aside. First, varying a parenting-arrangements order under s. 47 of the BC Family Law Act requires a threshold material change in circumstances per Gordon v. Goertz, [1996] 2 S.C.R. 27; neither a trial adjournment nor a generic affidavit describing the FRRP satisfied that threshold. Second, a drastic order changing guardianship, transferring custody, severing contact, and mandating a residential reunification program ('a last resort', 'drastic', 'draconian remedy') cannot be made without an actual finding of alienation against the targeted parent and careful consideration of alternative remedies. Third, where alienation and its root cause are disputed, both the finding of alienation and any proposed therapeutic response must be supported by admissible expert evidence screened under R. v. Mohan and White Burgess Langille Inman v. Abbott and Haliburton Co., 2015 SCC 23. Fourth, courts must not abdicate their ongoing supervisory role over the children's best interests.",
+  "verbatim_quotes": [
+    {
+      "paragraph": "[46]",
+      "language": "en",
+      "text": "Here, the chambers judge made what amounts to draconian orders, changing custody, guardianship and parental rights to access to the children, and cutting off contact with one parent, the father, without finding him 'guilty' of alienation. In fact, the judge said he could not say which parent was 'guilty' of alienation. In my view, such a drastic order should never have been considered absent a finding of alienation on the part of the father, and absent careful consideration of alternative remedies besides the FRRP, which has been described as a \"last resort\" (M. v. M., 2015 BCSC 1297 at para. 153), \"drastic\" (N.R.G. at para. 322), and a \"draconian remedy\" (L.D.K. v. M.A.K., 2015 BCSC 226 at para. 106).",
+      "translation_en": "",
+      "source_url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
+    },
+    {
+      "paragraph": "[47]",
+      "language": "en",
+      "text": "Alienation is a serious allegation. In this case, its existence and its root cause were hotly disputed by the parties. Further, as described above, there is a range of mechanisms available to a court to address alienation. Some of these responses could have a long term impact on the child involved. Therefore, in a case such as this, alienation should be proved. Proposed responses should be supported with admissible expert evidence.",
+      "translation_en": "",
+      "source_url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
+    },
+    {
+      "paragraph": "[51]",
+      "language": "en",
+      "text": "Courts determining these issues should not abdicate their role of overseeing the best interests of children, or willingly relinquish their supervisory role over children and their parents, without appropriate mechanisms in place.",
+      "translation_en": "",
+      "source_url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm"
+    }
+  ],
+  "outcome": "Appeal allowed; chambers order of May 29, 2015 set aside; expedited trial recommended; costs of the appeal and chambers application awarded to the appellant father.",
   "comparative_jurisprudence": [
     {
       "caption": "L.A.G. v. D.K.B., 2009 CanLII 6452 (ON SC)",
@@ -84,6 +116,14 @@
   ],
   "sources": [
     {
+      "title": "Williamson v. Williamson, 2016 BCCA 87 — Official BC Court of Appeal Judgment",
+      "url": "https://www.bccourts.ca/jdb-txt/ca/16/00/2016BCCA0087.htm",
+      "publisher": "Courts of British Columbia",
+      "language": "en",
+      "accessed": "2027-01-02",
+      "type": "primary-court-text"
+    },
+    {
       "title": "CanLII — Canadian Legal Information Institute",
       "url": "https://www.canlii.org/en/bc/bcca/doc/2016/2016bcca87/2016bcca87.html",
       "publisher": "Canadian Legal Information Institute",
@@ -124,8 +164,8 @@
     "Sources: CanLII for case-law (2016 BCCA 87) + bclaws.gov.bc.ca for BC Family Law Act 2011 + laws-lois.justice.gc.ca for federal Divorce Act.",
     "Cross-link to L.A.G. v. D.K.B. 2009 CanLII 6452 (ON SC) preserved as Ontario provincial-level companion canonical decision.",
     "Cross-jurisdictional reunification-programme engagement (US Family Bridges + Overcoming Barriers + Canadian Family Reflections + UK Cafcass + AU FRW + NZ Goldson + SG CAPS + HK SWD Centres) documented in companion evidence page reunification-programmes-and-regulation.",
-    "VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: No verbatim quotes present (verbatim_quotes: []); CanLII returned HTTP 403 Forbidden (not bypassed)."
+    "PRIMARY VERIFICATION (2027-01-02): Full judgment text, panel (Bennett, Stromberg-Stein, Savage JJ.A.), judgment date (corrected from 2016-03-01 to 2016-02-19), appellate disposition (appeal allowed; FRRP order set aside), and verbatim paragraphs [46], [47], [51] verified directly from official HTTP 200 BC Court of Appeal HTML (bccourts.ca)."
   ],
-  "verification_status": "quarantined_unverified_verbatim",
-  "quarantined_verbatim_at": "2027-01-01"
+  "verification_status": "verified_primary",
+  "verified_primary_at": "2027-01-02"
 }

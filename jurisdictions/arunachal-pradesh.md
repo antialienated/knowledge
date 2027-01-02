@@ -66,7 +66,6 @@ Arunachal Pradesh family-court decisions are anonymised per Indian court practic
 - `jurisdiction:china`
 - `jurisdiction:bhutan`
 - `jurisdiction:myanmar`
-- `jurisdiction:aksai-chin`
 - `jurisdiction:nagaland`
 - `jurisdiction:mizoram`
 - `evidence:cross-border-parental-abduction-and-pa-intersection`

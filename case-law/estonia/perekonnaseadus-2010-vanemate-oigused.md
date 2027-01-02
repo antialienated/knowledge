@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Estonia
 binding_on: All Estonian courts (national family code)
 citation_strength: Foundational statute (Perekonnaseadus 2010)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [RKTKo 2-19-3845, Estonia jurisprudence developing]
 ---
-
 # Eesti Perekonnaseadus (2010) — Vanemate Oigused
 
 ## TL;DR
@@ -339,7 +339,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Estonian 
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Digital Gatekeeping Parental Alienation](https://www.antialienate.com/blog/digital-gatekeeping-parental-alienation)
 - [Stop Digital Gatekeeping Parental Alienation](https://www.antialienate.com/blog/stop-digital-gatekeeping-parental-alienation)

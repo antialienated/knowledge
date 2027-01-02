@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Croatia
 binding_on: All Croatian courts
 citation_strength: Foundational statute (Obiteljski zakon NN 103/2015)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [VSRH Rev 1612/2019-2, Croatian Constitutional Court U-III-3168/2020]
 ---
-
 # Hrvatska Obiteljski Zakon (NN 103/2015)
 
 ## TL;DR
@@ -341,7 +341,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Croatian 
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Prove Psychological Damage From Parental Alienation](https://www.antialienate.com/blog/how-to-prove-psychological-damage-from-parental-alienation)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 

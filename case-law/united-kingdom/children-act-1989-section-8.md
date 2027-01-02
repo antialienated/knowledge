@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Children Act 1989 section 8 — Child arrangements orders and other orders with respect to children (United Kingdom — England and Wales)"
 court: Family Court (England and Wales) + Court of Appeal (Civil Division) + UK Supreme Court
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.legislation.gov.uk/ukpga/1989/41/section/8
 licence: Open Government Licence v3.0 (Crown copyright)
 fetched: 2026-06-13
 ---
-
 # Children Act 1989 section 8 — Child arrangements orders and other orders with respect to children
 
 > **TL;DR.** Section 8 is the **orders-toolkit statute** for the England-and-Wales family court system. It defines three types of "section 8 orders": (i) **child arrangements orders** ("CAOs" — regulating with whom a child is to live, spend time, or otherwise have contact, and when), which replaced the prior residence-and-contact-order regime via Children and Families Act 2014; (ii) **prohibited steps orders** (preventing a parent from taking a specified action without court consent); and (iii) **specific issue orders** (giving directions on a specific question about parental responsibility). All three are subject to the section 1 welfare paramountcy + welfare checklist framework when contested. Section 8(3)-(4) defines "family proceedings" for the purposes of triggering the court's residual section 8 jurisdiction across a long list of related family-law statutes (the Matrimonial Causes Act 1973, Domestic Abuse Act 2021 Part 3, Adoption and Children Act 2002, etc.).

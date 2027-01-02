@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Brazilian Lei nº 12.318, de 26 de agosto de 2010 — Lei da Alienação Parental (as amended by Lei nº 14.340, de 18 de maio de 2022)"
 court: All Brazilian family courts (varas de família); Tribunais de Justiça dos Estados (state appellate); Superior Tribunal de Justiça (STJ); Supremo Tribunal Federal (STF — constitutional review)
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12318.
 licence: Public domain — Brazilian federal law (Planalto.gov.br official text)
 fetched: 2026-06-14
 ---
-
 # Brazilian Lei nº 12.318/2010 — Lei da Alienação Parental
 
 > **TL;DR.** Brazil's Lei nº 12.318/2010 (Parental Alienation Law) is the **most comprehensive statutory codification of parental alienation as a legal concept anywhere in the world**. Enacted 26 August 2010, substantially amended by Lei nº 14.340 of 18 May 2022. Article 2 defines "ato de alienação parental" (act of parental alienation) and enumerates 7 exemplary forms including (I) denigration campaign, (II) obstruction of parental authority, (III) obstruction of contact, (IV) obstruction of family-coexistence right, (V) deliberate withholding of information, (VI) **false denunciations against the other parent to obstruct contact**, and (VII) **abusive change of domicile to obstruct contact**. Article 3 declares PA a **violation of the child's fundamental right to healthy family coexistence and "abuso moral" (moral abuse) against the child**. Articles 4-8 set out the procedural and substantive framework: priority case-handling, urgent provisional measures, biopsicossocial expert evaluation (Art. 5 — 90-day deadline), judicial measures including **alteration of custody, change to or inversion of joint custody, suspension of parental authority, and inversion of obligation to transport child** (Art. 6). The 2022 reform (Lei 14.340) introduced mandatory child-hearing protocol (Art. 8-A), revoked the original Art. 6(VII) suspension-of-parental-authority remedy, and added flexibility for expert appointment. The Brazilian law is internationally referenced as the leading example of explicit PA statutory codification.
@@ -371,10 +371,8 @@ The Brazilian PA Law has been internationally controversial. Recognition-camp co
 
 ## Related on antialienate.com
 
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [The Legal Landscape Parental Alienation 2025](https://www.antialienate.com/blog/the-legal-landscape-parental-alienation-2025)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 
 <!-- AA-CROSSLINK-END -->

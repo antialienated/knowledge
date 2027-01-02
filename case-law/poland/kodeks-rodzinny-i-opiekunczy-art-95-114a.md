@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Poland — Kodeks rodzinny i opiekuńczy (KRO) arts. 95–114a + 2023 alienation amendments"
 jurisdiction: PL
 location_tags: [poland, central-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, 2023-pa-amendments]
@@ -9,7 +10,6 @@ hague_1996: signatory-2010
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Poland's **Kodeks rodzinny i opiekuńczy** (KRO — Family and Guardianship Code 1964, extensively amended) arts. 95–114a governs parental authority (*władza rodzicielska*) and contact (*kontakty*). The **2023 amendment package** (effective late 2023) strengthened anti-alienation provisions — art. 113⁶ KRO now explicitly authorises sanctions for parents obstructing contact, including fines and authority restrictions. Hague 1980 (1992) + Hague 1996 (2010) + Brussels IIb. Major source-country for EU mobility (UK, Germany, Netherlands, Ireland have largest Polish communities).

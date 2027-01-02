@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Code civil art. 373-2-11 — Critères du JAF (verbatim, 6 statutory factors)"
 jurisdiction: france
 type: statute
@@ -15,7 +16,6 @@ tags:
   - pressions-violences
 pa_relevance: high
 ---
-
 # Code civil art. 373-2-11 — Critères du JAF (verbatim, 6 statutory factors)
 
 **Jurisdiction:** France · **Citation:** *Code civil* art. 373-2-11 · **Authoritative source:** [legifrance.gouv.fr — art. 373-2-11 Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006426849)

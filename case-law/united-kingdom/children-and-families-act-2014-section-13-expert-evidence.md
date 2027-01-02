@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - re-c-2023
 pa_relevance: high
 ---
-
 # Children and Families Act 2014, Section 13 — Control of Expert Evidence and Assessments in Children Proceedings
 
 **Jurisdiction:** England & Wales · **Citation:** Children and Families Act 2014 (c. 6), section 13 · **Authoritative source:** [legislation.gov.uk — s.13](https://www.legislation.gov.uk/ukpga/2014/6/section/13)

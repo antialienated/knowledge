@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Hong Kong SAR (Special Administrative Region of PRC; separate legal system under "one country, two systems")
 binding_on: All Hong Kong courts under Common Law framework
 citation_strength: Foundational statutes (Matrimonial Causes Ordinance Cap. 179 + Guardianship of Minors Ordinance Cap. 13)
@@ -10,7 +11,6 @@ hague_1980: Signatory (since 1997 via UK pre-handover; continues post-handover)
 brussels_iib: N/A
 related_cases: [SPH v SA (2014) 17 HKCFAR 364, KO v KO [2022] HKCA 1041]
 ---
-
 # Hong Kong Matrimonial Causes Ordinance + Guardianship of Minors Ordinance
 
 ## TL;DR

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "BGB §§ 1666 & 1671 — Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls + Übertragung der Alleinsorge bei Getrenntleben (Germany — endangerment + sole custody)"
 court: Bundesgerichtshof (BGH) + Oberlandesgerichte + Amtsgerichte (Familiengerichte) + Bundesverfassungsgericht
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.gesetze-im-internet.de/bgb/__1666.html
 licence: Public domain — German federal statute
 fetched: 2026-06-13
 ---
-
 # BGB §§ 1666 & 1671 — Welfare endangerment + sole custody during separation
 
 > **TL;DR.** **§ 1666 (Gerichtliche Maßnahmen bei Gefährdung des Kindeswohls)** is the foundational German judicial-intervention statute where parents are unwilling or unable to avert endangerment of the child's bodily, mental or emotional welfare or the child's property — the Family Court must take such measures as are necessary to avert the danger. **§ 1666(3)** sets out the non-exhaustive measure list including orders to use public services, school-attendance orders, contact-prohibition orders, and **partial or complete deprivation of parental responsibility** (Sorgerechtsentzug). **§ 1671 (Übertragung der Alleinsorge bei Getrenntleben der Eltern)** governs sole-custody (Alleinsorge) applications during separation. **§ 1671(1)** sets the two-track test: either (1) the other parent consents (with the 14-year-old child veto rule), OR (2) the court finds that "the cessation of joint custody and transfer to the applicant **corresponds best to the welfare of the child**" (dem Wohl des Kindes am besten entspricht). **§ 1671(2)** adapts the test for unmarried-parent cases where the mother holds custody under § 1626a(3). Together with § 1684(2) (Wohlverhaltensgebot, anti-alienation duty), these provisions form the operative architecture for displacing joint custody where PA-pattern conduct rises to welfare-endangerment.
@@ -362,7 +362,6 @@ Sections 1666 and 1671 together provide the **two principal mechanisms by which 
 ## Related on antialienate.com
 
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Narcissistic Personality Disorder Parental Alienation Connection](https://www.antialienate.com/blog/narcissistic-personality-disorder-parental-alienation-connection)

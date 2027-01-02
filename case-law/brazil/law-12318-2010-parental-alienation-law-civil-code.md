@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Brazil — Law 12.318/2010 (first explicit Parental Alienation statute worldwide)"
 jurisdiction: BR
 location_tags: [brazil, south-america, civil-law, lusophone, hague-1980-signatory, hague-1996-signatory, pa-statutory-recognition-pioneer]
@@ -9,7 +10,6 @@ hague_1996: signatory-2015
 pa_statutory_recognition: explicit
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Brazil enacted the world's **first explicit Parental Alienation statute** with **Law 12.318/2010** (Lei da Alienação Parental). The statute defines alienation, lists examples, gives courts a graduated remedy hierarchy (warning → fine → supervised contact → transfer of custody → suspension of authority), and creates the statutory expert-evaluation mechanism (*estudo psicossocial*). Operating within the Civil Code 2002 + Child and Adolescent Statute (ECA, 1990) framework. Hague 1980 (2000) + Hague 1996 (2015). Universal post-2010 reference point for PA jurisprudence worldwide.
@@ -378,7 +378,6 @@ Law 12.318/2010 is the global reference for PA statutory recognition:
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)

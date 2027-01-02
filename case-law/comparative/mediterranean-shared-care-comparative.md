@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "Mediterranean shared-care + alternating-residence comparative — IT, FR, ES, PT, GR"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - synepimeleia
 pa_relevance: high
 ---
-
 # Mediterranean shared-care + alternating-residence comparative — IT, FR, ES, PT, GR
 
 **Jurisdiction:** Comparative · **Coverage:** Italy · France · Spain · Portugal · Greece

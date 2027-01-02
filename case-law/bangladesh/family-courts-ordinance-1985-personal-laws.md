@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: People's Republic of Bangladesh
 binding_on: All Bangladesh courts; religious-personal-law tribunals (Muslim/Hindu/Christian)
 citation_strength: Foundational statutes (Family Courts Ordinance 1985 + Muslim Family Laws Ordinance 1961 + Guardians and Wards Act 1890)
@@ -10,7 +11,6 @@ hague_1980: NOT a signatory
 brussels_iib: N/A
 related_cases: [High Court Division custody jurisprudence; Appellate Division landmark personal-status cases]
 ---
-
 # Bangladesh Family Courts Ordinance 1985 + Personal Laws
 
 ## TL;DR

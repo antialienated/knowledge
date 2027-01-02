@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Care of Children Act 2004 ss. 4 + 5 + 6 — Welfare and best interests + principles + child's views (verbatim, post-2025 amendments)"
 jurisdiction: new-zealand
 type: statute
@@ -15,7 +16,6 @@ tags:
   - family-justice-reform
 pa_relevance: high
 ---
-
 # Care of Children Act 2004 ss. 4 + 5 + 6 — Welfare and best interests + principles + child's views (verbatim, post-2025 amendments)
 
 **Jurisdiction:** New Zealand · **Citation:** *Care of Children Act 2004* (NZ) ss. 4, 5, 6 · **Authoritative source:** [legislation.govt.nz — COCA 2004](https://www.legislation.govt.nz/act/public/2004/0090/latest/DLM317233.html)

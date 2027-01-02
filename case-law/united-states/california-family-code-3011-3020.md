@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "California Family Code §§ 3011, 3020, 3040 — Best Interests + Custody Determinations"
 court: California Superior Courts (Family Law Division) + California Courts of Appeal
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — most influential US state-level family-court
 last_reviewed: 2026-05-17
 location_tags: [united-states, california, family-code, best-interests, custody, fc-3011, fc-3020, lamusga, relocation]
 ---
-
 # California Family Code §§ 3011, 3020, 3040 — Best Interests + Custody Framework
 
 > **TL;DR.** California Family Code §§ 3011 + 3020 + 3040 form the **most influential US state-level best-interests-of-the-child + custody-determination framework**. Widely cited as persuasive authority by other US states. Section 3011 lists the factors courts must consider; 3020 sets public policy; 3040 establishes order-of-preference. Together with *In re Marriage of LaMusga* [2004] (California Supreme Court on relocation), this is the foundational California statutory + appellate stack for PA-context custody cases.
@@ -358,6 +358,5 @@ Wiki entry, not legal advice. California family-law matters require qualified Ca
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

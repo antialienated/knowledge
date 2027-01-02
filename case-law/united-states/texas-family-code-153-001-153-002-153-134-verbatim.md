@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)"
 jurisdiction: united-states
 type: statute
@@ -15,7 +16,6 @@ tags:
   - sole-vs-joint-managing-conservator
 pa_relevance: high
 ---
-
 # Texas — Family Code §§ 153.001 + 153.002 + 153.134 — Best interests + conservatorship (verbatim)
 
 **Jurisdiction:** United States — Texas · **Citation:** *Tex. Fam. Code* §§ 153.001, 153.002, 153.134 · **Authoritative source:** [statutes.capitol.texas.gov — Family Code Ch. 153](https://statutes.capitol.texas.gov/Docs/FA/htm/FA.153.htm)

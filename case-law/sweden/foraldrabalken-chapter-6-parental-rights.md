@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Sweden
 binding_on: All Swedish courts
 citation_strength: Foundational statute
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [NJA 2017 s. 557, NJA 2019 s. 668]
 ---
-
 # Sverige Foraldrabalken Chapter 6
 
 ## TL;DR
@@ -322,7 +322,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Swedish f
 ## Related on antialienate.com
 
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

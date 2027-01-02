@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Russian Federation
 binding_on: All Russian courts
 citation_strength: Foundational statute (Semeyniy Kodeks 1995 — Family Code)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2011)
 brussels_iib: N/A
 related_cases: [Pre-2022 ECHR cases against Russia; SC plenum guidance on family matters]
 ---
-
 # Russia Semeyniy Kodeks 1995 — Post-2022 Framework
 
 ## TL;DR
@@ -357,7 +357,6 @@ Disclaimer: Educational summary, not legal advice. Russia family-law cases post-
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

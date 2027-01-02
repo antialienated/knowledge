@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Israel
 binding_on: All Israeli courts (Family Courts + Rabbinical Courts on personal-status matters)
 citation_strength: Foundational statute (Capacity and Guardianship Law 5722-1962)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [BSh 5710/09 Anonymous v Anonymous, FamA 5072/10, HCJ 7395/07]
 ---
-
 # Israel Capacity and Guardianship Law 1962 + Rabbinical-Civil Interplay
 
 ## TL;DR
@@ -333,7 +333,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Israeli f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "South Africa — Children's Act 38 of 2005 + Section 7 best-interest factors"
 jurisdiction: ZA
 location_tags: [south-africa, southern-africa, mixed-legal-system, hague-1980-signatory, hague-1996-pending, customary-law-integration, 11-official-languages]
@@ -9,7 +10,6 @@ hague_1996: signed-not-ratified
 constitutional_framework: 1996-constitution-section-28
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 South Africa's **Children's Act 38 of 2005** (in force 1 Apr 2010) integrates Roman-Dutch common law, English law, indigenous African customary law, and the post-apartheid constitutional framework. Section 7 enumerates **14 best-interest factors**. Section 28(2) of the Constitution makes child's best interest **paramount** in every matter concerning the child. Hague 1980 (1997). Hague 1996 signed but not ratified. Constitutional Court (ConCourt) jurisprudence framework includes *Sonderup v Tondelli* (2001) on Hague + *S v M* (2007) on parental imprisonment.

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Canada (federal + provincial; this entry focuses on federal Divorce Act framework)
 binding_on: All Canadian courts hearing divorce cases under federal Divorce Act; provincial family law statutes apply for non-divorce contexts
 citation_strength: Foundational statute (Divorce Act + 2021 An Act to amend the Divorce Act)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [Gordon v Goertz [1996] 2 SCR 27, Young v Young [1993] 4 SCR 3, Barendregt v Grebliunas 2022 SCC 22]
 ---
-
 # Canada Divorce Act 2021 Amendments — Parenting Orders
 
 ## TL;DR

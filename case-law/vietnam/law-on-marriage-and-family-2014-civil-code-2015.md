@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Vietnam — Law on Marriage and Family 2014 + Civil Code 2015"
 jurisdiction: VN
 location_tags: [vietnam, southeast-asia, socialist-civil-law, diaspora-us, diaspora-australia, diaspora-france]
@@ -8,7 +9,6 @@ hague_1980: signatory-2024
 hague_1996: non-signatory
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Vietnam's **Law on Marriage and Family 2014** (Law 52/2014/QH13) plus **Civil Code 2015** governs child custody after parental separation. Welfare-of-child principle codified at Article 81; children 7+ have right to express preference. Vietnam **acceded to Hague 1980** in 2024 (entry into force 1 February 2025) — major shift for the ~4.5M Vietnamese diaspora (US 2.2M, France 350k, Australia 320k, Germany 200k). Not yet a 1996 Convention party.
@@ -326,6 +326,5 @@ Vietnam's **Law on Marriage and Family 2014** (Law 52/2014/QH13) plus **Civil Co
 - [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
 - [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
 - [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 
 <!-- AA-CROSSLINK-END -->

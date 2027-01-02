@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Singapore
 binding_on: All Singapore civil courts; Syariah Court for Muslim parties on personal status
 citation_strength: Foundational statute (Women's Charter Cap. 353 + Guardianship of Infants Act Cap. 122)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2010)
 brussels_iib: N/A (non-EU)
 related_cases: [BNS v BNT [2017] SGCA 22, UYK v UYJ [2020] SGHCF 9, ABW v ABV [2014] SGHC 29]
 ---
-
 # Singapore Women's Charter + Guardianship of Infants Act
 
 ## TL;DR

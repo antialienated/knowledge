@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Codice Civile art. 337-quinquies — Revisione delle disposizioni concernenti l'affidamento dei figli (Italy — revision of custody arrangements)"
 court: Tribunale Ordinario (sezione famiglia) + Corte d'Appello + Corte di Cassazione + Corte Costituzionale
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/
 licence: Public domain — Italian state statute
 fetched: 2026-06-14
 ---
-
 # Codice Civile art. 337-quinquies — Revisione delle disposizioni
 
 > **TL;DR.** Italian Codice Civile article 337-quinquies is the **revision-at-any-time provision**. Parents have the right to request, **at any time** (in ogni tempo), revision of the provisions concerning: (i) custody of the children (affidamento), (ii) the attribution of the exercise of parental responsibility, and (iii) any provisions relating to the measure and modality of the maintenance contribution. The Cassazione has consistently held that revision requires a **sopravvenuto mutamento** (supervening change) of circumstances since the prior arrangement — including changes in the parents' economic situation, the child's needs, or relationally — that materially justifies the modification. In PA-context cases, sustained or worsening alienating conduct can constitute the supervening change that triggers a 337-quinquies revision in favour of the target parent.
@@ -285,7 +285,6 @@ This linkage means that revision-denial decisions that defeat the bigenitorialit
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

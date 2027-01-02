@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "K.S.A. 23-3203 — Factors considered in determination of legal custody, residency and parenting time of a child (Kansas)"
 court: Kansas District Courts (Family Law Division) + Kansas Court of Appeals + Supreme Court of Kansas
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://www.kslegislature.gov/li_2022/b2021_22/statute/023_000_0000_
 licence: Public domain — Kansas state statute
 fetched: 2026-06-13
 ---
-
 # K.S.A. 23-3203 — Kansas Custody, Residency and Parenting Time Factors
 
 > **TL;DR.** K.S.A. 23-3203 codifies the **statutory factors a Kansas court must consider** in determining legal custody, residency, and parenting time of a minor child. The factor list is **non-exhaustive** ("including, but not limited to") and includes a **friendly-parent factor** at subsection (a)(8): "the willingness and ability of each parent to respect and appreciate the bond between the child and the other parent and to allow for a continuing relationship between the child and the other parent" — the canonical Kansas statutory anchor for parental-alienation-relevant analysis.
@@ -319,10 +319,8 @@ The **explicit domestic-abuse provisions** at (a)(9) (including the pattern-of-e
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)
 
 <!-- AA-CROSSLINK-END -->

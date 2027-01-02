@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "India — Guardians and Wards Act 1890 + Hindu Minority and Guardianship Act 1956"
 jurisdiction: IN
 location_tags: [india, south-asia, common-law, hindu-personal-law, muslim-personal-law, diaspora-uk, diaspora-us, diaspora-canada]
@@ -8,7 +9,6 @@ hague_1980: non-signatory
 hague_1996: non-signatory
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 India operates a **pluralist family-law system**: Guardians and Wards Act 1890 (procedural, universal) plus religion-specific substantive laws — Hindu Minority and Guardianship Act 1956, Muslim Personal Law (Shariat) Application Act 1937, Indian Christian Marriage Act 1872, Parsi Marriage and Divorce Act 1936, Special Marriage Act 1954 (civil). Welfare-of-minor is paramount across all schemes per Supreme Court doctrine (*Gaurav Nagpal v Sumedha Nagpal* 2009, *Roxann Sharma v Arun Sharma* 2015). Non-signatory to Hague 1980/1996, but the 2024 India-UK Memorandum of Understanding on judicial cooperation in family matters is operational. ~32M diaspora — largest in world.

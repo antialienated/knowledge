@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Argentina
 binding_on: All Argentine federal + provincial courts (national civil and commercial code)
 citation_strength: Foundational statute (Codigo Civil y Comercial de la Nacion 2014)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [CSJN Fallos 333:1376 (2010 SAP), CSJN Fallos 339:1571 (2016), Camara Nacional Civil Sala B 2020]
 ---
-
 # Argentina Codigo Civil y Comercial — Responsabilidad Parental (arts. 638-660)
 
 ## TL;DR
@@ -345,7 +345,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Argentine
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Parental Alienation Vs Estrangement How Courts Tell The Difference](https://www.antialienate.com/blog/parental-alienation-vs-estrangement-how-courts-tell-the-difference)

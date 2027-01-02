@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Finland
 binding_on: All Finnish courts
 citation_strength: Foundational statute (Laki lapsen huollosta ja tapaamisoikeudesta)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [KKO 2018:30, KKO 2021:74]
 ---
-
 # Suomi Lapsenhuoltolaki (Child Custody Act 1983 + 2019 reform)
 
 ## TL;DR
@@ -320,7 +320,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Finnish f
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)

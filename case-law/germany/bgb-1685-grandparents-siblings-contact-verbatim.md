@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1685 — Umgang des Kindes mit anderen Bezugspersonen (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - third-party-contact
 pa_relevance: medium
 ---
-
 # BGB § 1685 — Umgang des Kindes mit anderen Bezugspersonen (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1685 · **Authoritative source:** [gesetze-im-internet.de — § 1685 BGB](https://www.gesetze-im-internet.de/bgb/__1685.html)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Hong Kong — Guardianship of Minors Ordinance (Cap. 13) + post-handover framework"
 jurisdiction: HK
 location_tags: [hong-kong, east-asia, common-law-post-handover, hague-1980-signatory, special-administrative-region]
@@ -8,7 +9,6 @@ hague_1980: signatory-1997
 hague_1996: not-extended
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Hong Kong's family-law framework continues the **English common-law tradition** post-1997 handover. The **Guardianship of Minors Ordinance** (Cap. 13) governs guardianship + custody. **Matrimonial Proceedings and Property Ordinance** (Cap. 192) governs divorce-related custody. Welfare of child paramount (statutory). Hague 1980 signatory (1997 — UK accession extended). Hong Kong's distinctive Special Administrative Region status creates cross-border framework with mainland China + traditional international corridors.

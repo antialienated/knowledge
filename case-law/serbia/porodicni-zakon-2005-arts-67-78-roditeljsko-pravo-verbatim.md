@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: serbia
 slug: porodicni-zakon-2005-arts-67-78-roditeljsko-pravo-verbatim
 title: "Serbia Porodični zakon arts. 60 · 67 · 68 · 71 · 76 · 77 · 78 — Roditeljsko pravo and lični odnosi (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 2005-07-01
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, family-law, parental-authority, contact, joint-exercise, anti-obstruction, southeast-europe, balkans]
 ---
-
 # Serbia Porodični zakon (Family Act 2005) — Roditeljsko pravo i lični odnosi (Verbatim)
 
 ## TL;DR

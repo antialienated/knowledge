@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, s. 12 — Residence and parental responsibility (verbatim)"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - childrens-act-1989
 pa_relevance: high
 ---
-
 # Children Act 1989, s. 12 — Residence and parental responsibility (verbatim)
 
 **Jurisdiction:** England & Wales · **Citation:** *Children Act 1989*, s. 12 · **Authoritative source:** [legislation.gov.uk — s. 12](https://www.legislation.gov.uk/ukpga/1989/41/section/12)

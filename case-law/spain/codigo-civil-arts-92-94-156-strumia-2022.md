@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Spain — Código Civil arts. 92-94, 156 + Tribunal Supremo PA jurisprudence"
 jurisdiction: ES
 location_tags: [spain, southern-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, autonomous-communities, diaspora-latin-america]
@@ -9,7 +10,6 @@ hague_1996: signatory-2010
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Spain's **Código Civil** arts. 92-94 (parental authority — *patria potestad*) and art. 156 (joint exercise) govern post-separation custody. The 2005 Catalan and 2010 Aragonese / 2011 Valencian autonomous-community reforms introduced shared-custody (*custodia compartida*) presumption ahead of the national framework. Tribunal Supremo Sentencia 257/2013 (29 Apr 2013) established shared custody as **preferred regime** nationally. Hague 1980 (1987) + Hague 1996 (2011) + Brussels IIb. Major Latin American diaspora destination + active EU corridors.
@@ -358,8 +358,6 @@ Spain's **Código Civil** arts. 92-94 (parental authority — *patria potestad*)
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 - [When Child Refuses Contact Pace Needs Structure](https://www.antialienate.com/blog/when-child-refuses-contact-pace-needs-structure)
 - [Custody Evaluators What To Expect Prepare](https://www.antialienate.com/blog/custody-evaluators-what-to-expect-prepare)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

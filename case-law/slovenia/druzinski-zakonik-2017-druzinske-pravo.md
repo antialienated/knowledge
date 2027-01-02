@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Slovenia
 binding_on: All Slovenian courts (national family code)
 citation_strength: Foundational statute (Druzinski zakonik / Family Code Act 2017)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: EU member
 related_cases: [VS RS II Ips 234/2020, Up-383/22 Constitutional Court]
 ---
-
 # Slovenija Druzinski Zakonik (DZ) 2017
 
 ## TL;DR
@@ -332,7 +332,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Slovenian
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)

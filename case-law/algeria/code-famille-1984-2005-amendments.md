@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: People's Democratic Republic of Algeria
 binding_on: All Algerian courts (Family Courts)
 citation_strength: Foundational statute (Code de la Famille 1984 Law 84-11 + 2005 Ordonnance 05-02)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2008)
 brussels_iib: N/A
 related_cases: Cour Supreme family-law jurisprudence; limited published English summaries
 ---
-
 # Algeria Code de la Famille 1984 + 2005 Reform
 
 ## TL;DR
@@ -361,9 +361,7 @@ Disclaimer: Educational summary, not legal advice. Algeria family-law cases requ
 ## Related on antialienate.com
 
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [How To File Police Report Custody Dispute Belgium](https://www.antialienate.com/blog/how-to-file-police-report-custody-dispute-belgium)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1696 — Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - kindeswohl
 pa_relevance: medium
 ---
-
 # BGB § 1696 — Abänderung gerichtlicher Entscheidungen und gerichtlich gebilligter Vergleiche (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1696 · **Authoritative source:** [gesetze-im-internet.de — § 1696 BGB](https://www.gesetze-im-internet.de/bgb/__1696.html)

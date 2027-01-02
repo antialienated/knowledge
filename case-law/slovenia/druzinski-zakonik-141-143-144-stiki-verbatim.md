@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Družinski zakonik arts. 141 + 143 + 144 — Skupna starševska skrb + stiki (verbatim)"
 jurisdiction: slovenia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - druzinsko-pravo
 pa_relevance: high
 ---
-
 # Družinski zakonik arts. 141 + 143 + 144 — Skupna starševska skrb + stiki (verbatim)
 
 **Jurisdiction:** Slovenia · **Citation:** *Družinski zakonik* (DZ; Uradni list RS, št. 15/17) arts. 141, 143, 144 · **Authoritative source:** [pisrs.si — Družinski zakonik](http://www.pisrs.si/Pis.web/pregledPredpisa?id=ZAKO7556)

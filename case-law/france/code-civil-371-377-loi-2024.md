@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "France — Code civil arts. 371–377 + Loi 2024-873 (violence intrafamiliale)"
 jurisdiction: FR
 location_tags: [france, western-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, diaspora-source-mass]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 France's **Code civil arts. 371–377** governs *autorité parentale* — joint by default for married and unmarried parents alike (since 2002 reform). The 2024 **Loi 2024-873** (renforcement de la protection des victimes de violences intrafamiliales) introduces automatic suspension of parental authority in severe domestic violence convictions, and creates dedicated *pôles spécialisés* (specialized chambers) for violence-affected family cases. **Hague 1980** signatory since 1983; **Hague 1996** since 2011; Brussels IIb member. Cour de cassation jurisprudence increasingly recognizes *aliénation parentale* as welfare-endangering conduct.

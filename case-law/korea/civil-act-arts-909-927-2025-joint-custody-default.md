@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "South Korea — Civil Act arts. 909–927 + 2025 joint-custody default reform"
 jurisdiction: KR
 location_tags: [korea, east-asia, civil-law-with-confucian-influence, hague-1980-signatory-2012, family-court-2008-reform, 2025-joint-custody-reform]
@@ -8,7 +9,6 @@ hague_1980: signatory-2012
 hague_1996: signed-not-ratified
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 South Korea's **Civil Act** (민법) arts. 909–927 governs *chinkwon* (친권 — parental authority) and *yangyukgwon* (양육권 — child custody/care). The 2025 reform (in force 2026) establishes joint parental authority as POST-DIVORCE DEFAULT, replacing prior sole-authority tradition. Hague 1980 signatory since 2012. Specialized **Family Courts** (introduced 2008) handle all family matters. Active US, China, Japan, Vietnam, Philippines corridors via substantial diaspora and inbound marriage migration.
@@ -344,7 +344,6 @@ South Korea's **Civil Act** (민법) arts. 909–927 governs *chinkwon* (친권 
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [The Legal Landscape Parental Alienation 2025](https://www.antialienate.com/blog/the-legal-landscape-parental-alienation-2025)

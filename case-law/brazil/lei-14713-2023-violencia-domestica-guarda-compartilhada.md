@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Lei nº 14.713 de 2023 — Risco de violência doméstica como impedimento à guarda compartilhada"
 jurisdiction: brazil
 type: statute
@@ -15,7 +16,6 @@ tags:
   - 2023-reform
 pa_relevance: high
 ---
-
 # Lei nº 14.713 de 2023 — Risco de violência doméstica como impedimento à guarda compartilhada
 
 **Jurisdiction:** Brazil · **Citation:** Lei nº 14.713, de 30 de outubro de 2023 · **Authoritative source:** [planalto.gov.br](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14713.htm)

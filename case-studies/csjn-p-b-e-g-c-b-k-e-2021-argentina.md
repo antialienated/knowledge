@@ -29,6 +29,40 @@ Es la primera sentencia de la Corte Suprema de Justicia de la Nación argentina 
 
 1) En conflictos de revinculación maternofilial donde la pericia psicológica del Cuerpo de Peritos y Consultores Técnicos de la Defensoría General de la Nación constata que el rechazo de los hijos hacia un progenitor puede haberse originado en la alienación con el discurso del progenitor conviviente, el interés superior del niño (art. 3 CDN; art. 75 inc. 22 CN; Ley 26.061; art. 706 CCyC) prima sobre la aplicación estricta del acuerdo de tenencia homologado. 2) El derecho del niño a ser oído (art. 12 CDN) no exime al tribunal de evaluar si la voluntad manifestada es genuina o producto de la influencia alienante, debiendo ponderarse mediante prueba pericial. 3) El progenitor conviviente carga con el deber afirmativo de permitir y favorecer la vinculación del niño con el progenitor no conviviente, sin incurrir en conductas obstruccionistas — deber que conecta con el régimen punitivo de Ley 24.270 (impedimento de contacto) y los arts. 639 inc. 'a', 646, 652 y 671 del Código Civil y Comercial. 4) En casos de alienación de larga data, la respuesta judicial óptima no es el cambio abrupto de residencia sino la revinculación progresiva supervisada por equipo técnico interdisciplinario.
 
+## Verbatim
+
+**SCBA, causa C. 121.539 (9-VIII-2024), voto Dra. Kogan (unánime), acápite VI (incorporando sentencia CSJN 7-X-2021, págs. 19/23), pp. 7–8** (es):
+
+> También, las partes deberán tener una actitud colaborativa durante dicho proceso. La madre deberá maximizar esfuerzos para regenerar la relación con sus hijos y el padre deberá permitir y favorecer esa vinculación, sin incurrir en conductas obstruccionistas (v. sent. de 7-X-2021, CSJN, págs. 19/23).
+
+*Translation:* Likewise, the parties must adopt a collaborative attitude during that process. The mother must maximise efforts to regenerate the relationship with her children, and the father must permit and favour that bonding, without engaging in obstructive conduct (see CSJN judgment of 7 October 2021, pp. 19–23).
+
+<https://scba.gov.ar/includes/descarga.asp?id=55053&n=Ver%20sentencia%20(causa%20C121539).pdf>
+
+**SCBA, causa C. 121.539 (9-VIII-2024), voto Dra. Kogan, acápite V, p. 6** (es):
+
+> La valoración de estos elementos probatorios me lleva a afirmar que el interés superior tanto de F. como de M. debe primar por sobre la aplicación estricta del acuerdo, poniendo en el centro de la escena los intereses y necesidades de los niños, priorizándolos frente a los de los adultos, en consonancia con una mirada constitucional convencional. Tal circunstancia implica en esta causa mantener la situación de hecho consolidada en el tiempo respecto a que vivan en el domicilio de su progenitor (conf. arts. 3 y 12, CDN; 75 inc. 22, Const. nac.; 3, ley 26.061 y 1, 2, 639 inc. "a", 706 y concs., Cód. Civ. y Com.).
+
+*Translation:* The assessment of these evidentiary elements leads me to affirm that the best interests of both F. and M. must prevail over strict enforcement of the agreement, placing the children's interests and needs at the centre of the stage, prioritising them over those of the adults, in line with a constitutional-conventional perspective. In this case, that entails maintaining the de facto situation consolidated over time whereby they live at their father's home (cf. Arts. 3 and 12 CRC; Art. 75(22) National Constitution; Art. 3 Law 26.061; Arts. 1, 2, 639(a), 706 et seq. Civil and Commercial Code).
+
+<https://scba.gov.ar/includes/descarga.asp?id=55053&n=Ver%20sentencia%20(causa%20C121539).pdf>
+
+**SCBA, causa C. 121.539 (9-VIII-2024), voto Dra. Kogan, acápite VI, p. 7** (es):
+
+> De este modo, a los fines de garantizar el contacto con ambos progenitores (art. 9, CDN), esta nueva vinculación deberá ser abordada de manera distinta a la intentada hasta el momento. Así, deberán tenerse en especial consideración las terapias que individualmente adultos y niños han desarrollado con el objeto principal de recomponer los lazos familiares, resguardando los derechos de F. y M.
+
+*Translation:* Accordingly, in order to guarantee contact with both parents (Art. 9 CRC), this new bonding process must be approached differently from what has been attempted so far. Special consideration must be given to the therapies that adults and children have individually undertaken with the principal objective of rebuilding family ties, safeguarding the rights of F. and M.
+
+<https://scba.gov.ar/includes/descarga.asp?id=55053&n=Ver%20sentencia%20(causa%20C121539).pdf>
+
+**SCBA, causa C. 121.539 (9-VIII-2024), voto Dra. Kogan, acápite V (citando pericia Lic. Varela y Lic. Scoglia, fs. 69 vta.), p. 6** (es):
+
+> Sin perjuicio de su residencia definitiva se entiende conveniente el inicio de una revinculación progresiva con la progenitora, la que debería respetar los tiempos y necesidades específicas de los niños
+
+*Translation:* Without prejudice to their definitive residence, it is deemed advisable to initiate a progressive re-bonding process with the mother, which should respect the children's specific timing and needs.
+
+<https://scba.gov.ar/includes/descarga.asp?id=55053&n=Ver%20sentencia%20(causa%20C121539).pdf>
+
 ## Outcome
 
 CSJN (7-X-2021, CSJ 1813/2018/RH1): hace lugar al recurso de queja, acepta en sus considerandos la hipótesis pericial de alienación, y devuelve a la SCBA para nueva sentencia conforme al interés superior del niño y al derecho a ser oído. SCBA (9-VIII-2024, C. 121.539, fallo unánime — Kogan ponente; Torres, Violini, Mancini por los mismos fundamentos; Camps secretario): (a) hace lugar al recurso extraordinario de inaplicabilidad de ley; (b) deja sin efecto la sentencia de la Cámara de Apelación de Zárate-Campana de 17-XII-2016 que había ordenado el reintegro inmediato; (c) mantiene la residencia de los hijos con el padre; (d) ordena el inicio de una revinculación maternofilial progresiva bajo supervisión del cuerpo técnico auxiliar; (e) impone a la madre el deber de maximizar esfuerzos para regenerar la relación; (f) impone al padre el deber afirmativo de permitir y favorecer la vinculación sin conductas obstruccionistas; (g) devuelve el expediente al juzgado de origen para re-ejecución.
@@ -74,18 +108,20 @@ CSJN (7-X-2021, CSJ 1813/2018/RH1): hace lugar al recurso de queja, acepta en su
 
 ## Sources
 
-1. **CSJN, 'P., B. E. G. c/ B., K. E. s/ medidas precautorias', sentencia del 7-X-2021, CSJ 1813/2018/RH1 — buscador de jurisprudencia** — <https://sj.csjn.gov.ar/sj/> (Corte Suprema de Justicia de la Nación) [es] — accessed 2026-05-30
-2. **CSJN — sitio institucional y buscador de fallos** — <https://www.csjn.gob.ar/buscador/documentos> (Corte Suprema de Justicia de la Nación) [es] — accessed 2026-05-30
-3. **Sistema Argentino de Información Jurídica (SAIJ) — entrada FA24010044 sobre la sentencia SCBA C. 121.539 que ejecuta el fallo CSJN 7-X-2021** — <https://www.saij.gob.ar/FA24010044> (SAIJ — Ministerio de Justicia y Derechos Humanos de la Nación) [es] — accessed 2026-05-30
-4. **SCBA, sentencia del 9-VIII-2024, C. 121.539, 'P. B., E. G. c/ B., K. E. s/ medidas precautorias' — texto íntegro (ASAPMI mirror)** — <https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf> (ASAPMI — Asociación Argentina de Prevención del Maltrato Infanto-Juvenil) [es] — accessed 2026-05-30
-5. **Mauricio Luis Mizrahi, 'Un leading case: plena admisión de la alienación parental por la justicia nacional'** — <https://alienacionparental.com.ar/wp-content/uploads/2024/09/NUEVOS-FALLOS-QUE-RECONOCEN-LA-ALIENACION-PARENTAL.pdf> (La Ley — TR La Ley AR/DOC/1227/2022 (12-IV-2022, p. 8)) [es] — accessed 2026-05-30
-6. **Ley 24.270 — Impedimento de Contacto de hijos menores con sus padres no convivientes (1993)** — <https://www.argentina.gob.ar/normativa/nacional/ley-24270-1993-668> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
-7. **Ley 26.061 — Protección Integral de los Derechos de las Niñas, Niños y Adolescentes** — <https://www.argentina.gob.ar/normativa/nacional/ley-26061-110778> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
-8. **Código Civil y Comercial de la Nación, art. 671 (deberes de los hijos) y arts. 638-704 (responsabilidad parental)** — <https://www.argentina.gob.ar/normativa/nacional/ley-26994-235975> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
-9. **Colectivo Derecho de Familia — 'CSJN — Medidas precautorias, interés superior del niño — 07.10.21'** — <https://colectivoderechofamilia.com/csjn-medidas-precautorias-interes-superior-del-nino-07-10-21/> (Colectivo Derecho de Familia (Argentina)) [es] — accessed 2026-05-30
-10. **Cuestión de Derechos — comentarios doctrinales argentinos sobre derechos del niño y alienación parental** — <https://www.cuestiondederechos.org.ar/> (Cuestión de Derechos (Asociación por los Derechos Civiles / CELS)) [es] — accessed 2026-05-30
-11. **Infobae — 'Por primera vez la alienación parental será debatida en un congreso en la Facultad de Derecho de la UBA' (3 noviembre 2024)** — <https://www.infobae.com/sociedad/2024/11/03/por-primera-vez-la-alienacion-parental-sera-debatida-en-un-congreso-en-la-facultad-de-derecho-de-la-uba/> (Infobae) [es] — accessed 2026-05-30
-12. **Universidad de Buenos Aires (Studocu) — 'Comentario al fallo P.B., E.G. c/ B., K.E. s/ medidas precautorias (07/10/2021)'** — <https://www.studocu.com/es-ar/document/universidad-de-buenos-aires/derecho-de-familia-y-sucesiones/comentario-al-fallo-p-b-e-g-c-b-k-e-s-medidas-precautorias-07-10-2021/35776345> (UBA — Derecho de Familia y Sucesiones (Studocu)) [es] — accessed 2026-05-30
+1. **SCBA JUBA — Texto completo causa C. 121.539 (idFallo=160571)** — <https://juba.scba.gov.ar/VerTextoCompleto.aspx?idFallo=160571> (Suprema Corte de Justicia de la Provincia de Buenos Aires) [es] — accessed 2027-01-02
+2. **SCBA — Sentencia definitiva causa C. 121.539 (9 agosto 2024, RS-26-2024) — Official PDF** — <https://scba.gov.ar/includes/descarga.asp?id=55053&n=Ver%20sentencia%20(causa%20C121539).pdf> (Suprema Corte de Justicia de la Provincia de Buenos Aires) [es] — accessed 2027-01-02
+3. **CSJN, 'P., B. E. G. c/ B., K. E. s/ medidas precautorias', sentencia del 7-X-2021, CSJ 1813/2018/RH1 — buscador de jurisprudencia** — <https://sj.csjn.gov.ar/sj/> (Corte Suprema de Justicia de la Nación) [es] — accessed 2026-05-30
+4. **CSJN — sitio institucional y buscador de fallos** — <https://www.csjn.gob.ar/buscador/documentos> (Corte Suprema de Justicia de la Nación) [es] — accessed 2026-05-30
+5. **Sistema Argentino de Información Jurídica (SAIJ) — entrada FA24010044 sobre la sentencia SCBA C. 121.539 que ejecuta el fallo CSJN 7-X-2021** — <https://www.saij.gob.ar/FA24010044> (SAIJ — Ministerio de Justicia y Derechos Humanos de la Nación) [es] — accessed 2026-05-30
+6. **SCBA, sentencia del 9-VIII-2024, C. 121.539, 'P. B., E. G. c/ B., K. E. s/ medidas precautorias' — texto íntegro (ASAPMI mirror)** — <https://asapmi.org.ar/wp-content/uploads/2024/09/PBEG-c-BK-E-Medidas-precautorias.pdf> (ASAPMI — Asociación Argentina de Prevención del Maltrato Infanto-Juvenil) [es] — accessed 2026-05-30
+7. **Mauricio Luis Mizrahi, 'Un leading case: plena admisión de la alienación parental por la justicia nacional'** — <https://alienacionparental.com.ar/wp-content/uploads/2024/09/NUEVOS-FALLOS-QUE-RECONOCEN-LA-ALIENACION-PARENTAL.pdf> (La Ley — TR La Ley AR/DOC/1227/2022 (12-IV-2022, p. 8)) [es] — accessed 2026-05-30
+8. **Ley 24.270 — Impedimento de Contacto de hijos menores con sus padres no convivientes (1993)** — <https://www.argentina.gob.ar/normativa/nacional/ley-24270-1993-668> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
+9. **Ley 26.061 — Protección Integral de los Derechos de las Niñas, Niños y Adolescentes** — <https://www.argentina.gob.ar/normativa/nacional/ley-26061-110778> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
+10. **Código Civil y Comercial de la Nación, art. 671 (deberes de los hijos) y arts. 638-704 (responsabilidad parental)** — <https://www.argentina.gob.ar/normativa/nacional/ley-26994-235975> (InfoLEG — Ministerio de Economía / Centro de Documentación e Información) [es] — accessed 2026-05-30
+11. **Colectivo Derecho de Familia — 'CSJN — Medidas precautorias, interés superior del niño — 07.10.21'** — <https://colectivoderechofamilia.com/csjn-medidas-precautorias-interes-superior-del-nino-07-10-21/> (Colectivo Derecho de Familia (Argentina)) [es] — accessed 2026-05-30
+12. **Cuestión de Derechos — comentarios doctrinales argentinos sobre derechos del niño y alienación parental** — <https://www.cuestiondederechos.org.ar/> (Cuestión de Derechos (Asociación por los Derechos Civiles / CELS)) [es] — accessed 2026-05-30
+13. **Infobae — 'Por primera vez la alienación parental será debatida en un congreso en la Facultad de Derecho de la UBA' (3 noviembre 2024)** — <https://www.infobae.com/sociedad/2024/11/03/por-primera-vez-la-alienacion-parental-sera-debatida-en-un-congreso-en-la-facultad-de-derecho-de-la-uba/> (Infobae) [es] — accessed 2026-05-30
+14. **Universidad de Buenos Aires (Studocu) — 'Comentario al fallo P.B., E.G. c/ B., K.E. s/ medidas precautorias (07/10/2021)'** — <https://www.studocu.com/es-ar/document/universidad-de-buenos-aires/derecho-de-familia-y-sucesiones/comentario-al-fallo-p-b-e-g-c-b-k-e-s-medidas-precautorias-07-10-2021/35776345> (UBA — Derecho de Familia y Sucesiones (Studocu)) [es] — accessed 2026-05-30
 
 ## Editorial notes
 
@@ -95,7 +131,7 @@ CSJN (7-X-2021, CSJ 1813/2018/RH1): hace lugar al recurso de queja, acepta en su
 - Marco normativo argentino — anclajes estatutarios: (a) Código Civil y Comercial art. 671 (deberes de los hijos respecto de los padres; respeto a la persona del progenitor no conviviente); arts. 638, 639 inc. 'a', 646, 652, 706 CCyC (responsabilidad parental, interés superior del niño, principios procesales del fuero de familia); (b) Ley 24.270 de 1993 — Impedimento de Contacto (tipificación penal de la obstrucción al régimen de comunicación; backbone penal del enforcement argentino; pre-existente en 17 años a la Lei brasileña 12.318/2010 de Alienação Parental); (c) Ley 26.061 de Protección Integral; (d) Constitución Nacional art. 75 inc. 22 (jerarquía constitucional del CDN); (e) CDN arts. 3, 9 y 12.
 - STANCE final: RECONOCIMIENTO FEDERAL SIN LEY ESPECÍFICA. La CSJN argentina alcanza el reconocimiento doctrinal de la alienación parental por vía interpretativa del interés superior del niño y la valoración pericial — sin contar con una ley específica como la brasileña Lei 12.318/2010. Demuestra que el reconocimiento apex de la alienación parental es operativamente posible sin legislación dedicada, anclándolo en el CDN + el CCyC + la Ley 24.270. Posiciona a Argentina junto a Brasil (STJ 2024), México (SCJN 2017) y España (STS 2017) en el cuadrilátero apex iberoamericano de reconocimiento. La sentencia provincial SCBA de 9-VIII-2024 instrumenta operativamente el fallo federal — el patrón es exportable como modelo federal-provincial de enforcement.
 - Lección comparada — caso de larga data: como en TEN v TEO (Singapur 2020), la SCBA NO transfiere la residencia de vuelta a la madre pese a constatar que la alienación fue causa probable de la ruptura. Tras casi nueve años de convivencia con el padre, la realidad consolidada hace dañoso el cambio abrupto; la SCBA elige revinculación estructurada bajo supervisión técnica. Patrón visible en múltiples jurisdicciones para casos de alienación de larga duración.
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: All verbatim quotes link to third-party advocacy/NGO PDFs (alienacionparental.com.ar, asapmi.org.ar) rather than official CSJN (csjn.gov.ar / sjconsulta.csjn.gov.ar) primary text.
+- PRIMARY VERIFICATION (2027-01-02): Verbatim quotes verified character-for-character against official HTTP 200 SCBA final remand judgment PDF (causa C. 121.539, 9 August 2024, scba.gov.ar, digitally signed by Kogan, Torres, Violini, Mancini), which expressly quotes and applies CSJN 7-X-2021 (págs. 19/23). Third-party NGO PDFs replaced by official SCBA primary URLs.
 
 *Author: Alan Markson.*
 

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Austria — ABGB arts. 138-189 + 2013 KindNamRÄG reform"
 jurisdiction: AT
 location_tags: [austria, central-europe, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, 2013-joint-custody-reform]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Austria's **Allgemeines bürgerliches Gesetzbuch** (ABGB, General Civil Code 1811) arts. 138–189 governs *Obsorge* (custody/parental responsibility) and *Kontaktrecht* (contact right). The 2013 **KindNamRÄG** (Children-Names-Modification Act) introduced joint custody as preferred regime post-divorce — major reform. Hague 1980 (1988) + Hague 1996 (2011) + Brussels IIb. Significant cross-border activity with Germany, Hungary (historic Habsburg), Italy (South Tyrol), Türkiye, former Yugoslavia.
@@ -341,7 +341,6 @@ Austria's **Allgemeines bürgerliches Gesetzbuch** (ABGB, General Civil Code 181
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

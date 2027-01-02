@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Občanský zákoník §§ 865-928 — Rodičovská odpovědnost + styk s dítětem (verbatim selections)"
 jurisdiction: czech-republic
 type: statute
@@ -15,7 +16,6 @@ tags:
   - zajem-ditete
 pa_relevance: high
 ---
-
 # Občanský zákoník §§ 865-928 — Rodičovská odpovědnost + styk s dítětem (verbatim selections)
 
 **Jurisdiction:** Czech Republic · **Citation:** *Zákon č. 89/2012 Sb., občanský zákoník* (NOZ) §§ 865, 875, 884, 887, 888, 891, 906, 907, 908, 909, 911, 920, 924 · **Authoritative source:** [zakonyprolidi.cz — NOZ](https://www.zakonyprolidi.cz/cs/2012-89)

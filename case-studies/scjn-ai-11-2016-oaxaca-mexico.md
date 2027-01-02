@@ -1,7 +1,7 @@
 # Suprema Corte de Justicia de la Nación, Acción de Inconstitucionalidad 11/2016
 
 **Court:** Suprema Corte de Justicia de la Nación, Tribunal Pleno (en banc)  
-**Decided:** 2017-10-26  
+**Decided:** 2017-10-24  
 **Panel:** Aguilar Morales (Pte.) / Cossío Díaz / Franco González Salas / Gutiérrez Ortiz Mena / Laynez Potisek / Luna Ramos / Medina Mora I. / Pardo Rebolledo / Piña Hernández (Pte. ponente) / Pérez Dayán / Zaldívar Lelo de Larrea  
 
 ## Why this case matters
@@ -15,6 +15,40 @@ Acción de inconstitucionalidad bajo el artículo 105, fracción II, de la Const
 ## Holding
 
 El reconocimiento legislativo de la alienación parental como conducta jurídicamente relevante en derecho de familia es constitucionalmente permisible, pese a la ausencia de consenso científico sobre su carácter de síndrome clínico. Sin embargo, la suspensión o pérdida de la patria potestad NO PUEDE APLICARSE DE FORMA AUTOMÁTICA por conducta alienadora: debe ser medida de último recurso, ponderada por el juez familiar bajo el principio del interés superior del menor (art. 4 CPEUM y art. 3 CDN) y el principio de proporcionalidad, agotando previamente medidas menos gravosas. La definición legal que condiciona la alienación parental a la 'transformación de la conciencia' del menor es impermisiblemente vaga y viola la seguridad jurídica (art. 14 CPEUM). En cambio, el deber afirmativo del progenitor custodio de 'promover el respeto y contacto constante entre los menores y el otro progenitor' es constitucionalmente válido. La sentencia distingue, por tanto, entre LA FIGURA (subsiste) y EL AUTOMATISMO SANCIONATORIO (declarado inconstitucional).
+
+## Verbatim
+
+**Engrose § 110 (p. 71)** (es):
+
+> Entonces, es dable concluir que la separación de los niños de sus padres, per se, no es inconstitucional, pero sí es excepcional y debe atender exclusivamente al interés superior del menor.
+
+*Translation:* Accordingly, it may be concluded that the separation of children from their parents is not unconstitutional per se, but it is exceptional and must attend exclusively to the best interests of the minor.
+
+<https://www2.scjn.gob.mx/juridica/engroses/3/2016/19/3_193848_3583_firmado.pdf>
+
+**Engrose § 329 (pp. 150–151)** (es):
+
+> De lo anterior, este Tribunal Pleno llega a la convicción de que dicha medida adoptada por el legislador en los artículos que se analizan, como consecuencia de la actualización de conductas de alienación parental, vulnera su derecho a vivir en familia y a mantener relaciones afectivas con ambos progenitores. Esto, no porque la medida sea inconstitucional en sí misma, sino porque efectivamente resulta desproporcionada porque los preceptos aludidos no dan cabida a que el juzgador haga esa ponderación del interés superior del menor conforme a las circunstancias del caso concreto, y decida si efectivamente aplicarla, resultará en beneficio del niño, niña o adolescente involucrado.
+
+*Translation:* From the foregoing, this Plenary Court reaches the conviction that the measure adopted by the legislature in the articles under review, as a consequence of acts of parental alienation, infringes the child's right to live in a family and maintain affective relationships with both parents. This is not because the measure is unconstitutional in itself, but because it is in fact disproportionate, inasmuch as the impugned provisions leave no room for the judge to weigh the best interests of the minor according to the concrete circumstances of the case and decide whether applying it will actually benefit the child or adolescent involved.
+
+<https://www2.scjn.gob.mx/juridica/engroses/3/2016/19/3_193848_3583_firmado.pdf>
+
+**Engrose § 330 (p. 151)** (es):
+
+> Las normas controvertidas no permiten al Juez hacer la ponderación de la idoneidad, necesidad y eficacia de la medida allí prevista en el caso concreto, atendiendo a sus circunstancias y a los diversos derechos del niño que se vean involucrados, con la potestad de decidir su no aplicación de estimarlo conveniente y optar por alguna otra providencia que se estime más adecuada para ese fin, y ello, es suficiente para considerar que la norma impide al Juez salvaguardar el interés superior de los menores.
+
+*Translation:* The challenged provisions do not allow the judge to weigh the suitability, necessity, and effectiveness of the measure prescribed therein in the concrete case, having regard to its circumstances and the various rights of the child involved, with authority to decline to apply it where appropriate and opt for another measure better suited to that end; and that suffices to hold that the statute prevents the judge from safeguarding the best interests of minors.
+
+<https://www2.scjn.gob.mx/juridica/engroses/3/2016/19/3_193848_3583_firmado.pdf>
+
+**Engrose § 339 (p. 154)** (es):
+
+> En otras palabras, la proporcionalidad de la medida de suspensión o pérdida de la patria potestad respecto de conductas de alienación parental, sólo puede ser objetivamente juzgada a la luz del caso concreto conforme al ejercicio de ponderación de derechos que haga el Juez en beneficio de los niños acorde a su interés superior; pero si las normas que se analizan no permiten al juzgador tal ponderación, en tanto no establecen la posibilidad de que se pueda prescindir de aplicar las medidas legislativas de suspensión o pérdida de la patria potestad allí previstas y adoptar otras medidas alternativas en un asunto concreto, se impone estimarla violatoria del principio de proporcionalidad.
+
+*Translation:* In other words, the proportionality of suspending or terminating parental authority (patria potestad) in respect of parental alienation conduct can only be objectively assessed in light of the concrete case through the judge's balancing of rights for the benefit of the children in accordance with their best interests; where the provisions under review do not allow the judge such balancing—by failing to allow the judge to dispense with suspension or loss of parental authority and adopt alternative measures in a given case—they must be held to violate the principle of proportionality.
+
+<https://www2.scjn.gob.mx/juridica/engroses/3/2016/19/3_193848_3583_firmado.pdf>
 
 ## Outcome
 
@@ -86,7 +120,7 @@ DECLARACIÓN DE INVALIDEZ PARCIAL por mayoría calificada del Tribunal Pleno (8/
 - DEROGACIÓN CDMX 323 SEPTIMUS (4 de agosto de 2017, ALDF 36-0) — confirmada como precedente legislativo coetáneo que precede en aproximadamente once semanas la decisión del Pleno SCJN (23-26 de octubre de 2017). Documentada en el informe CELIG 2024. No es subsiguiente a AI 11/2016 stricto sensu, sino concurrente en el mismo ciclo de reforma; se incluye en subsequent_reception como contexto legislativo del campo.
 - AI 74/2024 (TLAXCALA) — confirmada como aplicación posterior directa de la doctrina 11/2016 por la propia SCJN en abril de 2025 (Comunicado 119/2025). Confirma que AI 11/2016 sigue siendo derecho vigente en 2025 y precedente vinculante para reformas estatales subsiguientes.
 - PANEL — composición del Tribunal Pleno reconstruida a partir del expediente SCJN. Los 11 ministros listados (Aguilar Morales, Cossío Díaz, Franco González Salas, Gutiérrez Ortiz Mena, Laynez Potisek, Luna Ramos, Medina Mora I., Pardo Rebolledo, Piña Hernández, Pérez Dayán, Zaldívar Lelo de Larrea) corresponden al Pleno operativo en octubre de 2017. Conteos de votos artículo-por-artículo disponibles en el engrose; no transcritos integralmente en esta ficha.
-- VERBATIM QUARANTINE (2027-01-01): Unverified/secondary verbatim excerpts stripped (verbatim_quotes set to [], archived in quarantine/unverified-case-studies.json). Reason: Official SCJN Crónica PDF (cr-NLPH-0011-16.pdf, HTTP 200) was downloaded and checked: ALL FOUR quotes in ## Verbatim failed verbatim text match against the official PDF (they are synthesized Spanish paraphrases rather than exact verbatim excerpts from the Crónica or Engrose). Must strip synthesized quotes.
+- PRIMARY VERIFICATION (2027-01-02): Synthesized secondary paraphrases replaced with exact verbatim paragraphs (§§ 110, 329, 330, 339) verified character-for-character against the official HTTP 200 signed SCJN Engrose PDF (179 pp., www2.scjn.gob.mx). Decision date corrected to 2017-10-24 per signed Engrose p. 1 (sesión del 24 de octubre de 2017).
 
 *Author: Alan Markson.*
 

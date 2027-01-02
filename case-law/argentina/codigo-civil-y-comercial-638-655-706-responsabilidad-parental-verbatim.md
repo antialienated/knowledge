@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Código Civil y Comercial arts. 638 + 641 + 651 + 652 + 655 + 706 — Responsabilidad parental + cuidado personal compartido (verbatim)"
 jurisdiction: argentina
 type: statute
@@ -15,7 +16,6 @@ tags:
   - coparentalidad
 pa_relevance: high
 ---
-
 # Código Civil y Comercial arts. 638 + 641 + 651 + 652 + 655 + 706 — Responsabilidad parental + cuidado personal compartido (verbatim)
 
 **Jurisdiction:** Argentina · **Citation:** *Ley 26.994 — Código Civil y Comercial de la Nación* arts. 638, 641, 651, 652, 655, 706 · **Authoritative source:** [infoleg.gob.ar — CCyC](https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm)

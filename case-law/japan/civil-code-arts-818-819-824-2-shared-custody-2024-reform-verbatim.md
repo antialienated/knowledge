@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "民法 (Civil Code) arts. 818 + 819 + 824-2 — Joint custody + alternation framework (verbatim, 2024 reform)"
 jurisdiction: japan
 type: statute
@@ -15,7 +16,6 @@ tags:
   - alternation-framework
 pa_relevance: high
 ---
-
 # 民法 (Civil Code) arts. 818 + 819 + 824-2 — Joint custody + alternation framework (verbatim, 2024 reform)
 
 **Jurisdiction:** Japan · **Citation:** *民法* (Minpō — Civil Code) arts. 818, 819, 824-2 (as amended by *Reiwa 6 Law No. 33 of 2024*) · **Authoritative source:** [e-Gov 法令検索 — 民法](https://elaws.e-gov.go.jp/document?lawid=129AC0000000089)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Kodeks rodzinny i opiekuńczy art. 113 + 113¹-113⁶ — Kontakty z dzieckiem (verbatim)"
 jurisdiction: poland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - prawo-obowiazek-utrzymywania
 pa_relevance: high
 ---
-
 # Kodeks rodzinny i opiekuńczy art. 113 + 113¹-113⁶ — Kontakty z dzieckiem (verbatim)
 
 **Jurisdiction:** Poland · **Citation:** *Kodeks rodzinny i opiekuńczy* (KRO) art. 113, 113¹-113⁶ · **Authoritative source:** [isap.sejm.gov.pl — KRO](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640090059)

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, Section 34 — Parental Contact with Children in Care"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - section-34-order
 pa_relevance: high
 ---
-
 # Children Act 1989, Section 34 — Parental Contact with Children in Care
 
 **Jurisdiction:** England & Wales · **Citation:** Children Act 1989 (c. 41), section 34 · **Authoritative source:** [legislation.gov.uk — s.34](https://www.legislation.gov.uk/ukpga/1989/41/section/34)

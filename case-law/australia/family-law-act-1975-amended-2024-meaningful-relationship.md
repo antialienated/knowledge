@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Australia — Family Law Act 1975 amended 2024 (meaningful relationship duty)"
 jurisdiction: AU
 location_tags: [australia, oceania, common-law, hague-1980-signatory, hague-1996-signatory, federal-jurisdiction, family-court-2021-reform]
@@ -8,7 +9,6 @@ hague_1980: signatory-1987
 hague_1996: signatory-2003
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Australia's **Family Law Act 1975** (Cth) — substantially amended by **Family Law Amendment Act 2023** (effective 6 May 2024) — governs parenting arrangements. The 2024 reform removed the presumption of equal shared parental responsibility but **retained the meaningful relationship duty** under reformed s.60CC. Federal Circuit and Family Court of Australia (FCFCOA, merged 2021) is exclusive jurisdiction. Hague 1980 (1987) + Hague 1996 (2003). Major diaspora destination for UK, NZ, China, India, Philippines, Vietnam — heavy cross-border caseload.

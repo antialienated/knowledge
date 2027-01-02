@@ -1,4 +1,5 @@
 ---
+entry_type: judicial_opinion
 type: case-law
 court: European Court of Human Rights (Fifth Section)
 case_name: "Pedersen and Others v. Norway"
@@ -16,7 +17,6 @@ location_tags: ["europe", "norway", "echr", "strasbourg", "article-8", "strand-l
 citation_strength: "significant — post-Strand Lobben Article 8 violation where severely restricted contact undermined family reunification prior to adoption authorization"
 supersedes: "case-law/council-of-europe-echr/pedersen-others-v-norway-2022-follow-up.md"
 ---
-
 # Pedersen and Others v. Norway — ECHR (2020), App. no. 39710/15
 
 > **TL;DR.** Unanimous Chamber judgment of **10 March 2020** (not 2022) holding that Norway violated **Article 8** in child-welfare proceedings authorizing foster-parent adoption of the third applicant (`X`). Following *Strand Lobben and Others v. Norway* [GC] (2019), the Court held that early decisions severely restricting biological parents' contact effectively foreclosed family reunification and left domestic authorities with scarce experience from which to evaluate reunification when the parents later sought to lift the care order (§§ 68–72).

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Peru
 binding_on: All Peruvian courts (national civil + child code)
 citation_strength: Foundational statute (Codigo Civil + CNA Ley 27337)
@@ -10,7 +11,6 @@ hague_1980: Signatory
 brussels_iib: N/A (non-EU)
 related_cases: [CSJR Cas. 4664-2010, Tribunal Constitucional Exp. 01817-2009-PHC/TC, CSJR Cas. 234-2018]
 ---
-
 # Peru Codigo Civil + Codigo de los Ninos y Adolescentes
 
 ## TL;DR
@@ -331,7 +331,6 @@ Disclaimer: Educational summary, not legal advice. Consult a qualified Peruvian 
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [International Custody Battles Your Rights](https://www.antialienate.com/blog/international-custody-battles-your-rights)
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)

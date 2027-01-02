@@ -1,0 +1,154 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/antialienated/knowledge/main/schemas/statute.schema.json",
+  "title": "Statute File",
+  "description": "Structured representation of a binding statute, statutory provision, EU regulation, or international convention relevant to custody, contact, and parental alienation. Enforces effective_date, last_amended, repeal_status, jurisdiction_code, and an official government, parliamentary, judicial, or treaty primary URL.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "slug",
+    "title",
+    "citation",
+    "jurisdiction_code",
+    "effective_date",
+    "last_amended",
+    "repeal_status",
+    "primary_url",
+    "license"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "entry_type": {
+      "const": "statute"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "URL-safe slug matching the .md/.json filename stem"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Official statute or provision title"
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Formal statutory citation, e.g. 'Children Act 1989 (c. 41), s. 1' or 'Lei nº 12.318/2010'"
+    },
+    "jurisdiction_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(-[A-Z0-9]{2,4})?$",
+      "description": "ISO 3166-1 alpha-2/3 with optional subdivision (e.g. UK-EWS, US-CA, DE, BR, EU, INT)"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO 8601 date (YYYY-MM-DD) when the statute or provision entered into force"
+    },
+    "last_amended": {
+      "description": "ISO 8601 date (YYYY-MM-DD) of the most recent enacted amendment, or null if never amended since enactment",
+      "oneOf": [
+        {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "repeal_status": {
+      "type": "string",
+      "enum": [
+        "in_force",
+        "amended",
+        "repeal_pending",
+        "partially_repealed",
+        "repealed",
+        "superseded"
+      ],
+      "description": "Current legislative status verified against the official gazette or statutory consolidation portal"
+    },
+    "primary_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://([^/]+\\.(gov|gouv|gob|govt|jus|leg|parl|parliament|bund|recht|ris|justiz|overheid|boletin|boe|normattiva|gesetze-im-internet|legislation|lovdata|riksdagen|finlex|retsinformation|althingi|riigiteataja|likumi|e-tar|sejm|isap|zakonyprolidi|slov-lex|njt|pisrs|narodne-novine|kodiko|mevzuat|zakon|pravo|planalto|diputados|senado|camara|bcn|infoleg|suin-juriscol|elperuano|e-gov|law\\.go|sso\\.agc|elegislation|indiacode|fedlex|admin\\.ch|europa\\.eu|coe\\.int|ohchr\\.org|treaties\\.un\\.org|hcch\\.net|gc\\.ca|justice\\.gc\\.ca|ontario\\.ca|legisquebec\\.gouv\\.qc\\.ca|bclaws\\.gov\\.bc\\.ca|canlii\\.org|austlii\\.edu\\.au|legislation\\.govt\\.nz|irishstatutebook\\.ie|legifrance\\.gouv\\.fr|ejustice\\.just\\.fgov\\.be|wetten\\.overheid\\.nl|dre\\.pt|diariodarepublica\\.pt|legislatie\\.just\\.ro|cdep\\.ro|knesset\\.gov\\.il|nevo\\.co\\.il)(?:\\.[a-z]{2,3})?)(/|$)",
+      "description": "Official government, parliamentary, statutory consolidation, gazette, or treaty repository URL (HTTPS only; no secondary blogs)"
+    },
+    "language": {
+      "type": "string",
+      "description": "ISO 639-1 language code of the authoritative statutory text"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Plain-language overview of statutory operation and relevance to custody/contact/alienation proceedings"
+    },
+    "pa_relevance": {
+      "enum": ["high", "medium", "low", "indirect"],
+      "description": "Degree of relevance to parental alienation / contact obstruction proceedings"
+    },
+    "verbatim_text": {
+      "type": "string",
+      "description": "Exact verbatim statutory text copied from primary_url"
+    },
+    "translation_en": {
+      "type": "string",
+      "description": "English translation if verbatim_text is non-English"
+    },
+    "amendment_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "description"],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "citation": {"type": "string"},
+          "description": {"type": "string"},
+          "url": {"type": "string", "format": "uri"}
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(case-study|practitioner|jurisdiction|evidence|statute):[a-z0-9./-]+$"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "properties": {
+          "title": {"type": "string"},
+          "url": {"type": "string", "format": "uri"},
+          "publisher": {"type": "string"},
+          "language": {"type": "string"},
+          "accessed": {"type": "string", "format": "date"}
+        }
+      }
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "status": {
+      "enum": ["active", "draft", "quarantined"],
+      "description": "Publication status; entries marked 'quarantined' are excluded from manifest.json and live indexes."
+    }
+  }
+}

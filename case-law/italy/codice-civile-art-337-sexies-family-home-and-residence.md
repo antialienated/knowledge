@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Codice Civile, art. 337-sexies — Assegnazione della casa familiare e prescrizioni in tema di residenza"
 jurisdiction: italy
 type: statute
@@ -15,7 +16,6 @@ tags:
   - opponibilita-terzi
 pa_relevance: high
 ---
-
 # Codice Civile, art. 337-sexies — Assegnazione della casa familiare e prescrizioni in tema di residenza
 
 **Jurisdiction:** Italy · **Citation:** Codice Civile, art. 337-sexies · **Authoritative source:** [brocardi.it — art. 337-sexies](https://www.brocardi.it/codice-civile/libro-primo/titolo-ix/capo-ii/art337sexies.html)

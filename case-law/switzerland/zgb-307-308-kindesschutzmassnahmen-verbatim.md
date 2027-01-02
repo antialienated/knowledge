@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "ZGB arts. 307 + 308 — Kindesschutzmaßnahmen + Beistandschaft (verbatim)"
 jurisdiction: switzerland
 type: statute
@@ -15,7 +16,6 @@ tags:
   - umgangsbeistandschaft
 pa_relevance: high
 ---
-
 # ZGB arts. 307 + 308 — Kindesschutzmaßnahmen + Beistandschaft (verbatim)
 
 **Jurisdiction:** Switzerland · **Citation:** *Schweizerisches Zivilgesetzbuch* arts. 307, 308 · **Authoritative source:** [fedlex.admin.ch — ZGB](https://www.fedlex.admin.ch/eli/cc/24/233_245_233/de)

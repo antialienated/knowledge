@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 type: statute
 title: "Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement (Repeal Pending)"
 status: "in-force-repeal-pending"
@@ -7,13 +8,12 @@ jurisdiction: united-kingdom
 last_amended: "in force pending Courts and Tribunals Bill (Clause 17) repeal"
 pa_relevance: high
 date_in_force: "2014-10-22"
-decision_date: "2014-10-22"
+effective_date: "2014-10-22"
 authoritative_url: "https://www.legislation.gov.uk/ukpga/2014/6/section/11"
 verification_status: verified_primary
 last_reviewed: "2027-01-01"
 tags: ["united-kingdom", "england-and-wales", "children-act-1989", "presumption-of-parental-involvement", "repeal", "courts-and-tribunals-bill"]
 ---
-
 # Children and Families Act 2014, Section 11 — Welfare of the Child: Parental Involvement
 
 **Jurisdiction:** England & Wales · **Citation:** Children and Families Act 2014 (c. 6), section 11 · **Statutory Status (as of 2027-01-01):** **In force, subject to pending statutory repeal** under the **Courts and Tribunals Bill** (Bill 4083, Clause 17 — Commons Consideration of Lords Amendments scheduled for 6 January 2027; repeal will take effect upon Royal Assent and commencement order).  

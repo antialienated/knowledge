@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Italy — Codice Civile Art. 337-bis to 337-octies (Affidamento + Provvedimenti)"
 court: Italian Tribunali Ordinari (Family Division) + Tribunali per i Minorenni + Corte di Cassazione
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Italian substantive framework for pa
 last_reviewed: 2026-05-17
 location_tags: [italy, europe, eu, codice-civile, affidamento, riforma-diritto-famiglia, italian-line]
 ---
-
 # Italy — Codice Civile Art. 337-bis to 337-octies (Affidamento + Family Court Powers)
 
 > **TL;DR.** Italy's primary substantive framework for parental responsibility post-separation. Introduced by the 2012 family-law reform (Riforma del Diritto di Famiglia) + 2013 amendments. Establishes **affidamento condiviso** (shared custody) as default, with **affidamento esclusivo** (sole custody) as exception. Article 337-octies gives courts broad authority to adopt "i provvedimenti opportuni" — appropriate measures, including modification, supervision, financial penalties, expert evaluation. This is the substantive Italian framework that the Italian-line ECHR cases (Bondavalli, Improta, Solarino, etc.) sit on top of.

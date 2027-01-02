@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Children Act 1989, s. 11J — Enforcement orders (verbatim)"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - contact-breach
 pa_relevance: high
 ---
-
 # Children Act 1989, s. 11J — Enforcement orders (verbatim)
 
 **Jurisdiction:** England & Wales · **Citation:** *Children Act 1989*, s. 11J · **Authoritative source:** [legislation.gov.uk — s. 11J](https://www.legislation.gov.uk/ukpga/1989/41/section/11J)
@@ -191,7 +191,6 @@ Together these provisions form the integrated enforcement regime — s. 11J the 
 
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [The Psychological Destruction Of Alienated Children](https://www.antialienate.com/blog/the-psychological-destruction-of-alienated-children)
 - [Why Children Always Need Both Parents Alienation Is Abuse](https://www.antialienate.com/blog/why-children-always-need-both-parents-alienation-is-abuse)
 

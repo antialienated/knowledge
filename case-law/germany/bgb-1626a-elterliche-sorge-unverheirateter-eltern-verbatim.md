@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "BGB § 1626a — Elterliche Sorge nicht miteinander verheirateter Eltern (verbatim)"
 jurisdiction: germany
 type: statute
@@ -15,7 +16,6 @@ tags:
   - kindeswohl
 pa_relevance: high
 ---
-
 # BGB § 1626a — Elterliche Sorge nicht miteinander verheirateter Eltern (verbatim)
 
 **Jurisdiction:** Germany · **Citation:** *Bürgerliches Gesetzbuch* § 1626a · **Authoritative source:** [gesetze-im-internet.de — § 1626a BGB](https://www.gesetze-im-internet.de/bgb/__1626a.html)
@@ -180,7 +180,6 @@ The **operative provision** for parental responsibility allocation between unmar
 - [Military Parents Guide Parental Alienation Deployment](https://www.antialienate.com/blog/military-parents-guide-parental-alienation-deployment)
 - [Step Parents Parental Alienation Blended Families](https://www.antialienate.com/blog/step-parents-parental-alienation-blended-families)
 - [What Alienating Parents Tell New Partners](https://www.antialienate.com/blog/what-alienating-parents-tell-new-partners)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

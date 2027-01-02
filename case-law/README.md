@@ -1,6 +1,17 @@
-# Case Law
+# Case Law & Statutory Corpus
 
-Cross-jurisdiction reference for parental-alienation and custody case law.
+Cross-jurisdiction reference for parental-alienation judicial decisions, statutory provisions, comparative analyses, and authoritative international guidance.
+
+## Taxonomy (`entry_type`)
+
+Every entry under `case-law/<jurisdiction>/` declares an explicit YAML frontmatter field `entry_type` so machine indexes (`case-law/index.json`, `statutes/index.json`, `manifest.json`) never conflate statutory codes with judicial decisions:
+
+- `judicial_opinion` — court judgments and consolidated judicial doctrine lines (with normalized `decision_date`)
+- `statute` — national codes, statutory provisions, EU regulations, and binding international treaties (also aggregated in [`statutes/index.json`](../statutes/index.json) alongside top-level `statutes/`)
+- `comparative` — cross-jurisdictional comparative syntheses under `case-law/comparative/`
+- `guidance` — authoritative non-binding interpretive instruments (e.g., UN CRC General Comment No. 14)
+
+Existing `/case-law/<jurisdiction>/<slug>/` paths are preserved unchanged for external-link and SEO stability.
 
 ## Index
 
@@ -19,213 +30,6 @@ Every citation in `/case-law/` and `/landmark-cases/` should ideally link to a p
 ---
 
 — Curated by Alan Markson · [AntiAlienate.com](https://www.antialienate.com) · CC BY 4.0
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <!-- AA-CITE-START -->
 
@@ -252,7 +56,6 @@ Every citation in `/case-law/` and `/landmark-cases/` should ideally link to a p
 ## Related on antialienate.com
 
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
 - [Filing Ethics Charges Therapists Parental Alienation](https://www.antialienate.com/blog/filing-ethics-charges-therapists-parental-alienation)
 - [Parental Alienation Against Father](https://www.antialienate.com/blog/parental-alienation-against-father)

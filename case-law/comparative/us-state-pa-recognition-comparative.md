@@ -1,4 +1,5 @@
 ---
+entry_type: comparative
 title: "US state PA-recognition comparative — CA, TX, NY, FL, TN + 50-state survey"
 jurisdiction: comparative
 type: comparative
@@ -14,7 +15,6 @@ tags:
   - state-by-state
 pa_relevance: high
 ---
-
 # US state PA-recognition comparative — CA, TX, NY, FL, TN + 50-state survey
 
 **Jurisdiction:** Comparative · **Coverage:** United States — 50-state survey with 7 verbatim entries

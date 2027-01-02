@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "China — Civil Code 2021 arts. 1058–1086 + 2024 reforms + non-Hague status"
 jurisdiction: CN
 location_tags: [china, east-asia, civil-law-socialist, non-hague-1980, non-hague-1996, abduction-haven-historical, large-diaspora]
@@ -8,7 +9,6 @@ hague_1980: non-signatory
 hague_1996: non-signatory
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 China's **Civil Code 2021** (in force 1 Jan 2021) consolidated family law into Book 5 (Marriage and Family) arts. 1041–1118, replacing the prior 1980 Marriage Law and 2001 amendments. Arts. 1058–1086 govern parental rights, custody (*fuyangquan* 抚养权), and visitation (*tanwangquan* 探望权). Joint parental authority is the norm during marriage; post-divorce, courts determine custody based on child's welfare. **NON-signatory to Hague 1980/1996** — major source-country for international abduction cases. ~50M+ Chinese diaspora worldwide generates substantial cross-border family-law activity, often with limited enforcement framework.
@@ -344,7 +344,6 @@ China is **NOT a party** to Hague 1980 or Hague 1996. This creates significant c
 
 ## Related on antialienate.com
 
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 - [Stockholm Syndrome And Parental Alienation The Captive Child](https://www.antialienate.com/blog/stockholm-syndrome-and-parental-alienation-the-captive-child)

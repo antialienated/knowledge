@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Finland — Marriage Act 234/1929 + Child Custody and Right of Access Act 361/1983"
 jurisdiction: FI
 location_tags: [finland, nordic, civil-law, hague-1980-signatory, hague-1996-signatory, brussels-iib, nordic-cooperation]
@@ -9,7 +10,6 @@ hague_1996: signatory-2011
 brussels_iib: yes
 last_reviewed: 2026-05-18
 ---
-
 ## TL;DR
 
 Finland's family-law framework comprises the **Marriage Act 234/1929** (amended extensively) plus the **Child Custody and Right of Access Act 361/1983** (Laki lapsen huollosta ja tapaamisoikeudesta). Joint custody is the strong post-divorce default. 2019 reform strengthened shared-residence framework. Hague 1980 (1994) + Hague 1996 (2011) + Brussels IIb. Nordic Cooperation Convention framework simplifies bilateral with Sweden, Norway, Denmark, Iceland.
@@ -307,7 +307,6 @@ Finland's family-law framework comprises the **Marriage Act 234/1929** (amended 
 - [Child Alienation Understanding Impact Children](https://www.antialienate.com/blog/child-alienation-understanding-impact-children)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
 
 <!-- AA-CROSSLINK-END -->

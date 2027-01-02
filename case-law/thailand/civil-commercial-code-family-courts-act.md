@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Kingdom of Thailand
 binding_on: All Thai courts; specialized Juvenile and Family Courts
 citation_strength: Foundational statute (Civil and Commercial Code Family Book + Juvenile and Family Court Act 2010)
@@ -10,7 +11,6 @@ hague_1980: Signatory (acceded 2002, in force 2002)
 brussels_iib: N/A
 related_cases: [Supreme Court (Dika) family-law rulings; family-court guidance]
 ---
-
 # Thailand Civil and Commercial Code + Family Courts Act
 
 ## TL;DR

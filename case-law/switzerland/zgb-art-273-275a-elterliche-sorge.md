@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: Switzerland
 binding_on: All Swiss cantons (federal civil code)
 citation_strength: Foundational statute (Schweizerisches Zivilgesetzbuch / Code civil suisse / Codice civile svizzero)
@@ -10,7 +11,6 @@ echr_anchor: Article 8 ECHR (Switzerland party since 1974)
 hague_1980: Signatory
 brussels_iib: Non-EU; Lugano Convention applies
 ---
-
 # Schweizerisches Zivilgesetzbuch — Art. 273-275a: Personal Relations & Parental Alienation
 
 ## TL;DR
@@ -333,7 +333,6 @@ Switzerland is a Hague 1980 signatory. Cross-border PA cases involving Swiss-res
 ## Related on antialienate.com
 
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Belgium Parental Alienation Equal Custody Enforcement](https://www.antialienate.com/blog/belgium-parental-alienation-equal-custody-enforcement)
 - [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
 - [Why You Should Not Call It Parental Alienation In Court](https://www.antialienate.com/blog/why-you-should-not-call-it-parental-alienation-in-court)
 - [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)

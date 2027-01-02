@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 jurisdiction: taiwan
 slug: civil-code-1055-1055-1-1084-1090-parental-rights-verbatim
 title: "Taiwan Minfa arts. 1055 · 1055-1 · 1055-2 · 1084 · 1086 · 1089 · 1089-1 · 1090 — Parental Rights and Meeting-Interaction (Verbatim)"
@@ -9,7 +10,6 @@ date_effective: 1996-09-25
 last_reviewed: 2026-07-13
 tags: [statute, verbatim, civil-code, parental-rights, hui-mian-jiao-wang, best-interests, friendly-parent, non-hague, northeast-asia, taiwan-diaspora]
 ---
-
 # Taiwan Minfa (Civil Code) — Parental Rights and Meeting-Interaction (Verbatim)
 
 ## TL;DR

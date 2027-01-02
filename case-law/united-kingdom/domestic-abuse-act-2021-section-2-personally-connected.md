@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Domestic Abuse Act 2021, Section 2 — Definition of 'Personally Connected'"
 jurisdiction: united-kingdom
 type: statute
@@ -15,7 +16,6 @@ tags:
   - civil-partnership
 pa_relevance: high
 ---
-
 # Domestic Abuse Act 2021, Section 2 — Definition of "Personally Connected"
 
 **Jurisdiction:** England & Wales · **Citation:** Domestic Abuse Act 2021 (c. 17), section 2 · **Authoritative source:** [legislation.gov.uk — s.2](https://www.legislation.gov.uk/ukpga/2021/17/section/2)

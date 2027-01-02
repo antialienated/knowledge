@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Lombardo v. Italy
 court: European Court of Human Rights (Second Section)
 application_no: 25704/11
 date_decided: 2013-01-29
+decision_date: "2013-01-29"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: landmark — established the "irreversibility of time" princi
 last_reviewed: 2026-05-15
 location_tags: [europe, italy, echr, strasbourg, article-8, time-doctrine, irreversibility]
 ---
-
 # Lombardo v. Italy — ECHR (2013), App. no. 25704/11
 
 > **TL;DR.** Earlier Italian-line ECHR case (predates Bondavalli 2015). Held that **inadequate measures to maintain father-child relationship over 7 years** = Article 8 violation. The Court emphasized that *passage of time has irreversible consequences* for parent-child bonds — the principle later expanded in Bondavalli (2015), Strumia (2016), Improta (2017).

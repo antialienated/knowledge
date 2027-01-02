@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Ley Orgánica 8/2021 (LOPIVI), Artículo 11 — Derecho de las víctimas a ser escuchadas (inadmissió del 'Síndrome de Alienación Parental')"
 jurisdiction: spain
 type: statute
@@ -15,7 +16,6 @@ tags:
   - testimonio-menores-edad
 pa_relevance: high
 ---
-
 # Ley Orgánica 8/2021 (LOPIVI), Artículo 11 — Derecho de las víctimas a ser escuchadas (inadmissió del "Síndrome de Alienación Parental")
 
 > **📌 Update (2026-08-02): Spain is proposing to harden this prohibition.** On 5 May 2026 the Consejo de Ministros approved in first reading a draft reform of LO 8/2021 that would extend the SAP-inadmission language to cover "SAP or any of its reformulations" and bar reports based on such approaches. See the companion file [Spain LO 8/2021 hardening reform 2026](../../statutes/spain-lo-8-2021-hardening-reform-2026.md) for the timeline and sourcing. The 2021 text below remains in force pending the reform.
@@ -215,7 +215,6 @@ The complete statutory rejection is reinforced by Article 26.1.a) (within the *p
 - [Parental Alienation Syndrome Complete Guide](https://www.antialienate.com/blog/parental-alienation-syndrome-complete-guide)
 - [Adult Children Of Parental Alienation](https://www.antialienate.com/blog/adult-children-of-parental-alienation)
 - [Echr Article 8 Parental Alienation Weapon](https://www.antialienate.com/blog/echr-article-8-parental-alienation-weapon)
-- [Parental Alienation Belgium Complete Legal Guide](https://www.antialienate.com/blog/parental-alienation-belgium-complete-legal-guide)
 - [Parental Alienation Uk Complete Guide](https://www.antialienate.com/blog/parental-alienation-uk-complete-guide)
 
 <!-- AA-CROSSLINK-END -->

@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Código Civil arts. 92 + 94 + 156 — Patria potestad + custodia + régimen de visitas (verbatim, post LO 8/2021)"
 jurisdiction: spain
 type: statute
@@ -15,7 +16,6 @@ tags:
   - interes-superior-del-menor
 pa_relevance: high
 ---
-
 # Código Civil arts. 92 + 94 + 156 — Patria potestad + custodia + régimen de visitas (verbatim, post LO 8/2021)
 
 **Jurisdiction:** Spain · **Citation:** *Código Civil español* arts. 92, 94, 156 (post LO 8/2021 + Ley 8/2021) · **Authoritative source:** [boe.es — Código Civil](https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763)

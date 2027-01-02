@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Семеен кодекс чл. 122 + 124 + 127 + 128 — Родителски права и задължения + лични отношения (verbatim)"
 jurisdiction: bulgaria
 type: statute
@@ -15,7 +16,6 @@ tags:
   - semeino-pravo
 pa_relevance: high
 ---
-
 # Семеен кодекс чл. 122 + 124 + 127 + 128 — Родителски права и задължения + лични отношения (verbatim)
 
 **Jurisdiction:** Bulgaria · **Citation:** *Семеен кодекс* (ДВ, бр. 47/2009) чл. 122, 124, 127, 128 · **Authoritative source:** [lex.bg — Семеен кодекс](https://lex.bg/laws/ldoc/2135637484)

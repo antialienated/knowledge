@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Family Law Act 1975 (Cth), Section 60CC — Best Interests of the Child"
 court: Federal Circuit and Family Court of Australia (FCFCOA)
 jurisdiction:
@@ -10,7 +11,6 @@ citation_strength: foundational — primary Australian statutory framework for b
 last_reviewed: 2026-05-16
 location_tags: [australia, federal, family-law-act, s60cc, best-interests, fcfcoa, post-2024-amendments]
 ---
-
 # Family Law Act 1975 (Cth), Section 60CC — Best Interests Framework
 
 > **TL;DR.** Section 60CC of the Australian Family Law Act 1975 is the **primary statutory test** Australian family courts apply when determining what arrangements serve a child's best interests. The 2023 amendments (in force 6 May 2024) significantly restructured the test — removed the "equal shared parental responsibility" presumption, simplified the considerations, and re-centered safety. PA-relevant analysis happens through s60CC(2)(a) (safety) and s60CC(2)(b) (developmentally-appropriate views considering coaching).

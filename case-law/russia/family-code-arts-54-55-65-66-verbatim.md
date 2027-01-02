@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 title: "Russia — Family Code arts. 54 + 55 + 65 + 66 — Child's rights + parental rights + access (verbatim)"
 jurisdiction: russia
 type: statute
@@ -15,7 +16,6 @@ tags:
   - dispossessed-parent
 pa_relevance: high
 ---
-
 # Russia — Family Code arts. 54 + 55 + 65 + 66 — Child's rights + parental rights + access (verbatim)
 
 **Jurisdiction:** Russian Federation · **Citation:** *Семейный кодекс РФ* (Family Code of the Russian Federation) arts. 54, 55, 65, 66 · **Authoritative source:** [pravo.gov.ru — Family Code](http://pravo.gov.ru/proxy/ips/?docbody=&nd=102039582)

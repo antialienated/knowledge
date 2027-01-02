@@ -1,8 +1,10 @@
 ---
+entry_type: judicial_opinion
 case_name: Mincheva v. Bulgaria
 court: European Court of Human Rights (Fifth Section)
 application_no: 21558/03
 date_decided: 2010-09-02
+decision_date: "2010-09-02"
 jurisdiction:
   primary: ECHR (Strasbourg)
   binding_on: 46 Council of Europe member states
@@ -12,7 +14,6 @@ citation_strength: landmark — the "state cannot rely on the consequences of it
 last_reviewed: 2026-05-15
 location_tags: [europe, bulgaria, echr, strasbourg, article-8, state-inaction, child-refusal]
 ---
-
 # Mincheva v. Bulgaria — ECHR (2010), App. no. 21558/03
 
 > **TL;DR.** 7-year delay in enforcing the applicant's contact rights with her child = Article 8 violation. Crucially, the Court rejected Bulgaria's defense that "the child no longer wishes contact" — *because the state's own inaction caused that result.* This established the principle that **a state cannot invoke the consequences of its own enforcement failure as a justification for further inaction.**

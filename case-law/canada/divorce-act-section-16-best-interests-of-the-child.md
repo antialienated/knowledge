@@ -1,4 +1,5 @@
 ---
+entry_type: statute
 statute_name: "Divorce Act (Canada) section 16 — Best interests of the child (as amended by Bill C-78, in force 1 March 2021)"
 court: All Canadian superior courts hearing divorce proceedings + provincial Courts of Appeal + Supreme Court of Canada
 jurisdiction:
@@ -13,7 +14,6 @@ source_url: https://laws-lois.justice.gc.ca/eng/acts/d-3.4/section-16.html
 licence: Crown copyright — Reproduction permitted under federal Reproduction of Federal Law Order (free reproduction of federal statutes without further permission)
 fetched: 2026-06-13
 ---
-
 # Divorce Act (Canada) section 16 — Best interests of the child
 
 > **TL;DR.** Canada's federal Divorce Act section 16 (as substantially rewritten by Bill C-78, in force 1 March 2021) is the **federal statutory anchor for best-interests-of-the-child analysis in divorce-based parenting and contact decisions across Canada**. **Subsection (1)** mandates that "the court shall take into consideration ONLY the best interests of the child" — exclusive welfare framework. **Subsection (2)** establishes the **primary-consideration safety-security-and-well-being principle**. **Subsection (3)** sets out the 11-paragraph factor list (a)-(k), including the **friendly-parent factor at (3)(c)** ("each spouse's willingness to support the development and maintenance of the child's relationship with the other spouse"), the **family-violence factor at (3)(j)**, and the relevant-criminal-civil-proceedings factor at (3)(k). **Subsection (4)** sets out the 8-paragraph family-violence assessment framework. **Subsection (5)** is the past-conduct relevance limitation. **Subsection (6)** sets out the maximum-contact-with-each-spouse principle, replacing the prior "maximum contact" language with welfare-bounded framing.
