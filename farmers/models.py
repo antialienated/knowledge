@@ -141,7 +141,7 @@ class SourceRunResult:
 
     source_id: str
     display_name: str
-    status: str  # ok | missing_api_key | robots_disallowed | upstream_unavailable | error
+    status: str  # ok | missing_api_key | missing_config | compliance_blocked | robots_disallowed | upstream_unavailable | error
     candidates: list[LegalCandidate] = field(default_factory=list)
     message: str = ""
     http_status: int | None = None

@@ -6,7 +6,7 @@ Automatically scans:
   - Persistent staging index: `review-queue/seen-index.json`
 
 Deduplicates on normalized citation, docket/application number, canonical official URL,
-and content SHA-256 hash.
+CourtListener cluster ID, and content SHA-256 hash.
 """
 
 from __future__ import annotations
@@ -49,8 +49,11 @@ CA_NCN_RE = re.compile(
     re.IGNORECASE,
 )
 ECHR_APPNO_RE = re.compile(r"\b\d{3,6}/\d{2}\b")
+CL_OPINION_URL_RE = re.compile(r"https?://(?:www\.)?courtlistener\.com/opinion/(\d+)(?:/|\b)", re.IGNORECASE)
+CL_CLUSTER_CITATION_RE = re.compile(r"\bCourtListener\s+Cluster\s+(\d+)\b", re.IGNORECASE)
+CL_CANDIDATE_ID_RE = re.compile(r"(?:^|[-_:\s])cl-(\d+)(?:$|[-_:\s])", re.IGNORECASE)
 FRONTMATTER_KV_RE = re.compile(
-    r"^(official_citation|citation|neutral_citation|docket_or_app_no|application_no|docket|primary_url|source_url|url|content_sha256)\s*:\s*(.+)$",
+    r"^(official_citation|citation|neutral_citation|docket_or_app_no|application_no|docket|primary_url|source_url|url|content_sha256|courtlistener_cluster_id|candidate_id)\s*:\s*(.+)$",
     re.IGNORECASE | re.MULTILINE,
 )
 
@@ -97,6 +100,59 @@ def normalize_url(url: str) -> str:
     return urllib.parse.urlunparse(("https", host, path, "", query, ""))
 
 
+def normalize_cluster_id(cluster_id: Any) -> str:
+    """Normalize a CourtListener cluster ID to a positive integer string."""
+    raw = str(cluster_id or "").strip()
+    if raw.lower().startswith("cl-"):
+        raw = raw[3:].strip()
+    return raw if raw.isdigit() and int(raw) > 0 else ""
+
+
+def extract_courtlistener_cluster_ids(
+    *,
+    cluster_id: Any = None,
+    candidate_id: Any = None,
+    citation: Any = None,
+    url: Any = None,
+    docket: Any = None,
+    text: str | None = None,
+) -> set[str]:
+    """Extract normalized CourtListener cluster IDs from URLs, citations, IDs, or text."""
+    found: set[str] = set()
+
+    norm_direct = normalize_cluster_id(cluster_id)
+    if norm_direct:
+        found.add(norm_direct)
+
+    for raw_id in (candidate_id, docket):
+        if raw_id:
+            for match in CL_CANDIDATE_ID_RE.findall(str(raw_id)):
+                norm = normalize_cluster_id(match)
+                if norm:
+                    found.add(norm)
+
+    if citation:
+        for match in CL_CLUSTER_CITATION_RE.findall(str(citation)):
+            norm = normalize_cluster_id(match)
+            if norm:
+                found.add(norm)
+
+    if url:
+        for match in CL_OPINION_URL_RE.findall(str(url)):
+            norm = normalize_cluster_id(match)
+            if norm:
+                found.add(norm)
+
+    if text:
+        for pat in (CL_OPINION_URL_RE, CL_CLUSTER_CITATION_RE):
+            for match in pat.findall(text):
+                norm = normalize_cluster_id(match)
+                if norm:
+                    found.add(norm)
+
+    return found
+
+
 @dataclass(frozen=True)
 class DuplicateMatch:
     is_duplicate: bool
@@ -118,6 +174,7 @@ class RepoDeduplicator:
         self.dockets: set[str] = set()
         self.urls: set[str] = set()
         self.hashes: set[str] = set()
+        self.courtlistener_cluster_ids: set[str] = set()
         self.scanned_dirs: list[str] = []
         self.indexed_files: int = 0
         self._load_all()
@@ -148,6 +205,7 @@ class RepoDeduplicator:
             norm = normalize_citation(str(c))
             if norm:
                 self.citations.add(norm)
+            self.courtlistener_cluster_ids.update(extract_courtlistener_cluster_ids(citation=c))
         for d in data.get("dockets", []):
             norm = normalize_docket(str(d))
             if norm:
@@ -156,10 +214,15 @@ class RepoDeduplicator:
             norm = normalize_url(str(u))
             if norm:
                 self.urls.add(norm)
+            self.courtlistener_cluster_ids.update(extract_courtlistener_cluster_ids(url=u))
         for h in data.get("hashes", []):
             cleaned = str(h).strip().lower()
             if len(cleaned) == 64:
                 self.hashes.add(cleaned)
+        for cid in data.get("courtlistener_cluster_ids", []):
+            norm = normalize_cluster_id(cid)
+            if norm:
+                self.courtlistener_cluster_ids.add(norm)
 
     def _index_json_file(self, path: Path) -> None:
         if path.name == "seen-index.json":
@@ -176,6 +239,8 @@ class RepoDeduplicator:
             docket=data.get("docket_or_app_no") or data.get("application_no") or data.get("docket"),
             url=data.get("primary_url") or data.get("source_url") or data.get("url"),
             content_hash=data.get("content_sha256"),
+            candidate_id=data.get("candidate_id"),
+            cluster_id=data.get("courtlistener_cluster_id") or data.get("cluster_id"),
         )
 
     def _index_markdown_file(self, path: Path) -> None:
@@ -202,6 +267,9 @@ class RepoDeduplicator:
                 norm = normalize_citation(val)
                 if len(norm) >= 4:
                     self.citations.add(norm)
+                self.courtlistener_cluster_ids.update(
+                    extract_courtlistener_cluster_ids(citation=val)
+                )
             elif key in ("docket_or_app_no", "application_no", "docket"):
                 norm = normalize_docket(val)
                 if len(norm) >= 3:
@@ -210,8 +278,17 @@ class RepoDeduplicator:
                 norm = normalize_url(val)
                 if norm:
                     self.urls.add(norm)
+                self.courtlistener_cluster_ids.update(extract_courtlistener_cluster_ids(url=val))
             elif key == "content_sha256" and len(val) == 64:
                 self.hashes.add(val.lower())
+            elif key == "courtlistener_cluster_id":
+                norm_cid = normalize_cluster_id(val)
+                if norm_cid:
+                    self.courtlistener_cluster_ids.add(norm_cid)
+            elif key == "candidate_id":
+                self.courtlistener_cluster_ids.update(
+                    extract_courtlistener_cluster_ids(candidate_id=val)
+                )
 
         # 2. Extract canonical identifiers from header + first 4000 chars of body
         head = text[:4000]
@@ -225,6 +302,8 @@ class RepoDeduplicator:
             # Only treat nn/yy as an ECHR app number if file mentions ECHR/HUDOC/Strasbourg/App
             if re.search(r"\b(echr|hudoc|strasbourg|app\.?\s*no|application\s+no)\b", head, re.IGNORECASE):
                 self.dockets.add(normalize_docket(found))
+
+        self.courtlistener_cluster_ids.update(extract_courtlistener_cluster_ids(text=head))
 
         for raw_url in URL_RE.findall(head):
             cleaned_url = raw_url.rstrip(".,;:)]}")
@@ -244,6 +323,8 @@ class RepoDeduplicator:
         docket: Any = None,
         url: Any = None,
         content_hash: Any = None,
+        candidate_id: Any = None,
+        cluster_id: Any = None,
     ) -> None:
         if citation:
             norm_c = normalize_citation(str(citation))
@@ -259,12 +340,31 @@ class RepoDeduplicator:
                 self.urls.add(norm_u)
         if content_hash and len(str(content_hash).strip()) == 64:
             self.hashes.add(str(content_hash).strip().lower())
+        self.courtlistener_cluster_ids.update(
+            extract_courtlistener_cluster_ids(
+                cluster_id=cluster_id,
+                candidate_id=candidate_id,
+                citation=citation,
+                url=url,
+                docket=docket,
+            )
+        )
 
     def check(self, candidate: LegalCandidate) -> DuplicateMatch:
         """Check whether a candidate already exists in the repo or seen-index."""
         norm_hash = candidate.content_sha256.strip().lower()
         if norm_hash and norm_hash in self.hashes:
             return DuplicateMatch(True, "content_sha256", norm_hash)
+
+        cluster_ids = extract_courtlistener_cluster_ids(
+            candidate_id=candidate.candidate_id,
+            citation=candidate.official_citation,
+            url=candidate.primary_url,
+            docket=candidate.docket_or_app_no,
+        )
+        for cid in sorted(cluster_ids):
+            if cid in self.courtlistener_cluster_ids:
+                return DuplicateMatch(True, "courtlistener_cluster_id", cid)
 
         norm_url = normalize_url(candidate.primary_url)
         if norm_url and norm_url in self.urls:
@@ -287,6 +387,7 @@ class RepoDeduplicator:
             docket=candidate.docket_or_app_no,
             url=candidate.primary_url,
             content_hash=candidate.content_sha256,
+            candidate_id=candidate.candidate_id,
         )
 
     def save_seen_index(self) -> None:
@@ -294,6 +395,7 @@ class RepoDeduplicator:
         self.seen_index_path.parent.mkdir(parents=True, exist_ok=True)
         existing: dict[str, list[str]] = {
             "citations": [],
+            "courtlistener_cluster_ids": [],
             "dockets": [],
             "urls": [],
             "hashes": [],
@@ -308,6 +410,9 @@ class RepoDeduplicator:
 
         payload = {
             "citations": sorted(set(existing["citations"]) | self.citations),
+            "courtlistener_cluster_ids": sorted(
+                set(existing["courtlistener_cluster_ids"]) | self.courtlistener_cluster_ids
+            ),
             "dockets": sorted(set(existing["dockets"]) | self.dockets),
             "urls": sorted(set(existing["urls"]) | self.urls),
             "hashes": sorted(set(existing["hashes"]) | self.hashes),

@@ -7,6 +7,7 @@ from farmers.sources.canlii import CanLiiSource
 from farmers.sources.courtlistener import CourtListenerSource
 from farmers.sources.eurlex import EurLexSource
 from farmers.sources.fcfcoa import FcfcoaSource
+from farmers.sources.helm_bundle import HelmBundleSource
 from farmers.sources.hudoc import HudocSource
 from farmers.sources.juportal import JuportalSource
 from farmers.sources.legiscan import LegiScanSource
@@ -27,6 +28,8 @@ SOURCE_CLASSES: dict[str, type[BaseSource]] = {
     "legiscan": LegiScanSource,
     "openstates": OpenStatesSource,
     "canlii": CanLiiSource,
+    # Config-gated curated legal bundles (skip gracefully with "missing_config" when unset)
+    "helm_bundle": HelmBundleSource,
 }
 
 FREE_SOURCE_IDS: tuple[str, ...] = (
@@ -45,7 +48,9 @@ KEYED_SOURCE_IDS: tuple[str, ...] = (
     "canlii",
 )
 
-ALL_SOURCE_IDS: tuple[str, ...] = FREE_SOURCE_IDS + KEYED_SOURCE_IDS
+BUNDLE_SOURCE_IDS: tuple[str, ...] = ("helm_bundle",)
+
+ALL_SOURCE_IDS: tuple[str, ...] = FREE_SOURCE_IDS + KEYED_SOURCE_IDS + BUNDLE_SOURCE_IDS
 
 
 def resolve_sources(spec: str) -> list[BaseSource]:
