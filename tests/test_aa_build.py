@@ -293,7 +293,9 @@ class TestLiveRepoCanonicalContract(unittest.TestCase):
         self.assertEqual(cl_index["guidance_count"], 1)
         st_index = json.loads((REPO_ROOT / "statutes" / "index.json").read_text(encoding="utf-8"))
         self.assertEqual(m["counts"]["statutes_count"], st_index["count"])
-        self.assertEqual(st_index["count"], 250)
+        self.assertEqual(st_index["count"], 251)
+        st_top_ids = {e.get("id") or e.get("slug") for e in st_index.get("top_level", [])}
+        self.assertIn("us-kaydens-law-vawa-2022-state-tracker", st_top_ids)
 
         # Verify quarantined non-jurisdictions are absent from manifest.json
         jur_ids = {j["id"] for j in m["jurisdictions"]}

@@ -2,9 +2,9 @@
   "schema": "https://knowledge.antialienate.com/schemas/statute.schema.json",
   "type": "statutes",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T01:03:29Z",
-  "count": 250,
-  "top_level_count": 5,
+  "generated": "2027-01-02T01:07:16Z",
+  "count": 251,
+  "top_level_count": 6,
   "case_law_statutes_count": 245,
   "top_level": [
     {
@@ -56,6 +56,16 @@
       "source_collection": "statutes",
       "path": "statutes/spain-lo-8-2021-hardening-reform-2026.md",
       "html_url": "https://knowledge.antialienate.com/statutes/spain-lo-8-2021-hardening-reform-2026/"
+    },
+    {
+      "id": "us-kaydens-law-vawa-2022-state-tracker",
+      "jurisdiction": "primary: United States (federal incentive framework + state enactments)",
+      "slug": "us-kaydens-law-vawa-2022-state-tracker",
+      "title": "United States — Kayden's Law / VAWA 2022 Title XV State-by-State Legislative Tracker (2022–2026)",
+      "entry_type": "statute",
+      "source_collection": "statutes",
+      "path": "statutes/us-kaydens-law-vawa-2022-state-tracker.md",
+      "html_url": "https://knowledge.antialienate.com/statutes/us-kaydens-law-vawa-2022-state-tracker/"
     }
   ],
   "jurisdictions": {

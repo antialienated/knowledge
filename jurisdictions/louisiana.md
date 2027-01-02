@@ -2,60 +2,62 @@
 
 **Jurisdiction code:** `US-LA` · **Legal system:** civil-law  
 **Language(s):** en, fr  
+**Last verified:** 2027-01-02  
 
-Louisiana is a North American civil-law constituent state of the United States — structurally distinctive globally as the only civil-law jurisdiction in the United States (all other 49 states operate common-law systems) and as the only civil-law jurisdiction in North America aligned with French-Spanish-Roman civil-law tradition (alongside Quebec's French-civil-law and Puerto Rico's Spanish-civil-law/common-law hybrid). Louisiana's civil-law tradition derives from French colonial law (1699-1762, 1800-1803), Spanish colonial law (1762-1800), and the 1808 Digest of the Civil Laws and 1825 Civil Code modelled on the Napoleonic Code 1804. The Louisiana Civil Code (current version 1870 with extensive subsequent amendments and 1987 obligations revision) governs family law, property law, obligations, and successions in distinctively civil-law terms (community property regime instead of common-law marital property; usufruct; forced heirship in succession), distinct from the common-law framework of all 49 other states. Family-law framework operates under Louisiana Civil Code Title V (Parents and Children) Articles 215-245 and Title VIII (Tutorship) Articles 246-303, supplemented by the 1986 Children's Code. Parental authority and child custody operate under Louisiana Civil Code Articles 131-140 (Custody) and 215-245 (Parental Authority) — operating under best-interests-of-the-child standard with civil-law structural framework. The Louisiana Supreme Court is the apex appellate court for civil and criminal matters from Louisiana; final appellate jurisdiction on federal constitutional questions lies with the [US Supreme Court](https://www.supremecourt.gov/). Louisiana is silent on 'parental alienation' as a statutory label, though Louisiana courts have considered the concept substantively in case law including Calogero v Calogero (2003) and recent appellate cases. The United States is a [Hague Convention 1980](https://www.hcch.net/en/instruments/conventions/full-text/?cid=24) party (acceded 1 July 1988) — Louisiana Hague applicability via US federal extension.
+Louisiana is a North American civil-law constituent state of the United States — structurally distinctive globally as the **only civil-law jurisdiction in the United States** (all other 49 states and D.C. operate common-law systems) and aligned with the French-Spanish-Roman civil-law tradition (alongside Quebec's French civil law and Puerto Rico's hybrid civil/common-law framework). Child custody, visitation, modification, and domestic-violence protections are governed by **Louisiana Civil Code Articles 131–137** and **Louisiana Revised Statutes Title 9 (§§ 9:335, 9:346, 9:361–369)** and **Title 13 (§§ 13:1801–13:1842, UCCJEA)**, adjudicated in Louisiana District Courts (and Parish Family Courts such as East Baton Rouge Family Court).
 
 ## PA recognition status
 
-- **Statutory:** silent
-- **Apex court position:** no-apex-position
+- **Statutory:** silent (addresses interference via Civil Code Art. 134(A)(12) and La. R.S. 9:346)
+- **Apex court position:** no-apex-position (Louisiana appellate courts apply Art. 134 best-interest factors and *Bergeron* modification rules in interference disputes)
 - **Professional regulator position:** silent
 
-## Statutory framework
+## Best-Interests Statute & "Friendly Parent" / Interference Factor
 
-- **Louisiana Civil Code 1870 (as amended)** — Louisiana Civil Code (1870) — <https://www.legis.la.gov/>
-  - Louisiana Civil Code governing family law, property law, obligations, and successions in distinctively civil-law terms — modelled on Napoleonic Code 1804.
-- **Louisiana Children's Code 1986** — Louisiana Children's Code (1986) — <https://www.legis.la.gov/>
-  - Louisiana Children's Code governing child-protection, juvenile-justice, and child-welfare matters supplementing the Civil Code.
-- **Louisiana Civil Code Articles 131-140 (Custody)** — Louisiana Civil Code Articles 131-140 (1992) — <https://www.legis.la.gov/>
-  - Louisiana Civil Code articles governing child custody under best-interests-of-the-child standard with civil-law structural framework.
-- **United States Constitution Article VI Supremacy Clause + Hague International Child Abduction Remedies Act ([ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97)) 1988** — [ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97) + Supremacy Clause (1988) — <https://www.uscourts.gov/>
-  - US federal [Hague Convention 1980](https://www.hcch.net/en/instruments/conventions/full-text/?cid=24) accession 1 July 1988 + [ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97) 1988 — federal Hague Convention applicability binding on Louisiana courts.
+- **Primary Statute — Best Interests (`La. C.C. Art. 131` & `Art. 134`):** **[Louisiana Civil Code Art. 131](https://www.legis.la.gov/legis/Law.aspx?d=108733)** mandates that custody be awarded strictly in accordance with the **best interest of the child**. **[Louisiana Civil Code Art. 134(A)](https://www.legis.la.gov/legis/Law.aspx?d=108736)** enumerates **14 non-exhaustive best-interest factors**, with **Factor 1 explicitly prioritizing the potential for the child to be abused**, alongside love/affection, capacity to provide care and guidance, length of time in a stable environment, permanence of the family unit, moral fitness, history of substance abuse/violence/criminal activity, mental/physical health, home/school/community history, reasonable preference of the child, distance between residences, and prior caretaking responsibility.
+- **Explicit Friendly-Parent & Interference Hook (`La. C.C. Art. 134(A)(12)`):** Expressly weighs **the willingness and ability of each party to facilitate and encourage a close and continuing relationship between the child and the other party**, *except* when objectively substantial evidence of specific abusive, reckless, or illegal conduct has caused one party to have reasonable concerns for the child's safety or well-being while in the care of the other party.
 
-## Apex courts
+## Joint Custody / Shared Parenting Presumption Status
 
-### Louisiana Supreme Court
-<https://www.lasc.org/>
+- **Strong Statutory Preference for Joint Custody (`La. C.C. Art. 132`):** Under **[La. C.C. Art. 132](https://www.legis.la.gov/legis/Law.aspx?d=108734)**, if parents agree on custody, the court shall award custody in accordance with their agreement unless contrary to the child's best interest. In the absence of agreement (or if the agreement is not in the child's best interest), **the court SHALL award custody jointly to the parents** — unless custody in one parent is shown by **clear and convincing evidence** to serve the best interest of the child.
+- **Implementation, Domiciliary Parent & Physical Sharing (`La. R.S. 9:335`):** Under **[La. R.S. 9:335](https://www.legis.la.gov/legis/Law.aspx?d=107510)**, in a joint-custody decree, the court enters a **Joint Custody Implementation Order** designating a **domiciliary parent** (unless good cause is shown or a shared-custody order specifies otherwise) and directing that **to the extent it is feasible and in the best interest of the child, physical custody of the children should be shared equally** (**La. R.S. 9:335(A)(2)(b)**) — stopping short of a rigid 50/50 mandate while affirming substantial, frequent, and continuing contact.
 
-### United States Supreme Court
-<https://www.supremecourt.gov/>
+## Modification Standard
 
-## Professional regulators
+- **Considered Decree — The *Bergeron* Heavy Burden:** Under the Louisiana Supreme Court's landmark ruling in ***Bergeron v. Bergeron*, 492 So. 2d 1193 (La. 1986)**, once a **considered decree** of permanent custody (rendered after a contested evidentiary trial) is entered, the party seeking modification bears a heavy burden of proving that continuing the present custody is **so deleterious to the child as to justify a modification**, or proving by **clear and convincing evidence** that the harm likely to be caused by a change of environment is **substantially outweighed by its advantages to the child**.
+- **Consent / Stipulated Decree (*Evans v. Lungrin*, 708 So. 2d 731 (La. 1998)):** Where the prior custody order was entered by **consent/stipulation** without an adversarial trial on parental fitness, modification requires only proving (1) a **material change in circumstances** affecting the child's welfare since the original decree, and (2) that modification is in the **best interest of the child** under **Art. 134**.
 
-- **Louisiana State Board of Examiners of Psychologists (LSBEP)** — <https://www.lsbep.org/>
+## Enforcement, Contempt & Make-Up Parenting Time
 
-## Anonymisation convention
+- **Dedicated Action for Failure to Exercise or Allow Visitation (`La. R.S. 9:346`):** Under **[La. R.S. 9:346](https://www.legis.la.gov/legis/Law.aspx?d=107521)**, an action for failure to exercise or to allow child visitation, custody, or time rights pursuant to a court-ordered schedule may be instituted against a parent. If the defendant has failed to comply **without good cause**, the court **shall** hold the party in **contempt** and may order:
+  - **Additional (make-up) visitation or custody time** equal to the missed periods;
+  - **All attorney's fees and court costs** incurred by the aggrieved parent (**La. R.S. 9:346(C)**);
+  - Mandatory counseling, mediation, or a compliance bond; and
+  - **Contempt fines (up to $500) and/or imprisonment (up to 3 months)** under **La. R.S. 13:4611(1)(d)**.
 
-Louisiana family-court decisions are generally not anonymised in published opinions per Louisiana court practice — distinct from most civil-law jurisdictions globally.
+## Domestic Violence, Safety-First & Kayden's Law / VAWA Reforms
 
-## Key developments
+- **Post-Separation Family Violence Relief Act (`La. R.S. 9:361`–`9:369`):** Under **[La. R.S. 9:364](https://www.legis.la.gov/legis/Law.aspx?d=107537)** and **La. C.C. Art. 134(B)**, there is a strict **rebuttable presumption that no parent who has a history of perpetrating family violence** (defined as one incident resulting in serious bodily injury or more than one incident of family violence) **or domestic abuse shall be awarded sole or joint custody of children**.
+- **Strict Rebuttal & Supervised Visitation (`La. R.S. 9:364(A)–(E)`):** Overcoming the presumption requires proving by a **preponderance of the evidence** completion of a court-monitored **domestic abuse intervention program**, abstinence from alcohol/drug abuse, and that the child's best interest requires the perpetrator's custodial participation because of the other parent's absence, mental illness, substance abuse, or other extraordinary circumstances. Until proven safe, visitation is strictly **supervised** (**§ 9:364(E)**).
+- **Kayden's Law / VAWA 2022 Status:** Louisiana's safety-first domestic-violence protections are codified in the **Post-Separation Family Violence Relief Act (`La. R.S. 9:361–369`)** and **La. C.C. Art. 134(A)(1), (B)**; it has not enacted a separate state Kayden's Law statute. See the [Kayden's Law / VAWA 2022 State-by-State Tracker](../statutes/us-kaydens-law-vawa-2022-state-tracker.md).
 
-- **1699** — French colonisation of Louisiana commenced — beginning of French civil-law tradition in territory.
-- **1762** — Treaty of Fontainebleau ceded Louisiana from France to Spain — Spanish civil-law tradition supplemented French tradition (1762-1800).
-- **1803** — Louisiana Purchase of 30 April 1803 transferred Louisiana from France (which had regained from Spain in 1800) to the United States — establishment of civil-law tradition within US federal framework.
-- **1808** — Digest of the Civil Laws of the Territory of Orleans adopted 31 March 1808 — first codification of Louisiana civil law, drawing on French Napoleonic Code 1804 and Spanish colonial law.
-- **1825** — First comprehensive Louisiana Civil Code adopted 1825, modelled on Napoleonic Code 1804.
-- **1870** — Current Louisiana Civil Code adopted 14 March 1870 — has been extensively amended including 1987 obligations revision.
+## Child's Preference & Interstate Jurisdiction (UCCJEA)
 
-## Structural findings
+- **Child's Preference (`La. C.C. Art. 134(A)(11)`):** The court considers the **reasonable preference of the child**, if the court deems the child to be of **sufficient age to express a preference**. Louisiana sets no fixed chronological age.
+- **Interstate Jurisdiction (UCCJEA):** Louisiana enacted the **Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA)** at **[La. R.S. 13:1801–13:1842](https://www.legis.la.gov/legis/Laws_Toc.aspx?folder=75&level=Parent)**, establishing six-month home-state initial jurisdiction (**§ 13:1813**), exclusive continuing jurisdiction (**§ 13:1814**), temporary emergency jurisdiction (**§ 13:1816**), and interstate enforcement (**Subpart C**). Federal **Hague Convention 1980** / **[ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97)** obligations apply via the U.S. Constitution's Supremacy Clause.
 
-- Louisiana operates a civil-law framework — places Louisiana in the unique civil-law-US-state cluster.
-- Only civil-law jurisdiction in the United States is structurally distinctive globally — all other 49 states operate common-law systems.
-- Only civil-law jurisdiction in North America aligned with French-Spanish-Roman civil-law tradition (alongside Quebec French-civil-law and Puerto Rico Spanish-civil-law/common-law hybrid) is structurally distinctive within North American cluster.
-- Louisiana Civil Code modelled on Napoleonic Code 1804 is structurally distinctive globally — only US state jurisdiction with Napoleonic Code lineage.
-- Community property regime, forced heirship in succession, and usufruct are structurally distinctive within US state cluster.
-- Louisiana Civil Code Articles 131-140 (Custody) operating under best-interests-of-the-child standard with civil-law structural framework is structurally distinctive globally.
-- Federal US [Hague Convention 1980](https://www.hcch.net/en/instruments/conventions/full-text/?cid=24) accession 1988 + [ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97) federal framework binding on Louisiana civil-law family courts is structurally distinctive — civil-law jurisdiction subject to federally-binding common-law-treaty-implementation framework.
+## Apex courts & professional regulators
+
+- **Louisiana Supreme Court:** <https://www.lasc.org/> (final state appellate court; *Bergeron v. Bergeron*, 492 So. 2d 1193 (La. 1986); *Evans v. Lungrin*, 708 So. 2d 731 (La. 1998)).
+- **United States Supreme Court:** <https://www.supremecourt.gov/> (federal constitutional and Hague/ICARA questions).
+- **Louisiana State Board of Examiners of Psychologists (LSBEP):** <https://www.lsbep.org/> (silent on PA as a diagnostic label).
+- **Anonymisation convention:** Louisiana appellate family-court decisions routinely publish adult party surnames (e.g., *Bergeron*, *Evans*, *Calogero*), while often using initials for minor children.
+
+## Verified Official Government Resources
+
+- **Louisiana State Legislature — Civil Code Arts. 131–137 & Revised Statutes Title 9 / Title 13:** <https://www.legis.la.gov/>
+- **Louisiana Supreme Court — Self-Represented Litigants & Family Resources:** <https://www.lasc.org/>
+- **Related Corpus Entries:** [United States Overview](./united-states.md) · [US 50-State + DC Index](./README.md) · [Kayden's Law / VAWA 2022 State-by-State Tracker](../statutes/us-kaydens-law-vawa-2022-state-tracker.md)
 
 ## See also
 
@@ -67,260 +69,10 @@ Louisiana family-court decisions are generally not anonymised in published opini
 - `evidence:cross-border-parental-abduction-and-pa-intersection`
 - `evidence:childrens-rights-paramountcy-doctrine`
 
-## Sources
+## Disclaimer
 
-1. **Louisiana Supreme Court** — <https://www.lasc.org/> (Louisiana Government) [en]
-2. **Louisiana State Legislature** — <https://www.legis.la.gov/> (Louisiana Government) [en]
-
-## Editorial notes
-
-- Louisiana jurisdiction sidecar — civil-law North American US state (Louisiana Civil Code 1870 + Louisiana Children's Code 1986 + Civil Code Articles 131-140 Custody + Federal US [Hague Convention 1980](https://www.hcch.net/en/instruments/conventions/full-text/?cid=24) accession 1988 + [ICARA](https://www.law.cornell.edu/uscode/text/22/chapter-97) federal extension). Only civil-law jurisdiction in the United States globally + only civil-law jurisdiction in North America aligned with French-Spanish-Roman civil-law tradition alongside Quebec and Puerto Rico + Napoleonic Code lineage + community property/forced heirship/usufruct civil-law structural framework + civil-law-state subject to federally-binding common-law-treaty-implementation framework.
-- PA-recognition: silent statutory + no-apex-position + silent regulator.
-- Joins North American + civil-law + US-constituent-state cluster + only-civil-law-US-state-globally-distinctive + Napoleonic-Code-lineage + community-property-forced-heirship-usufruct + civil-law-state-subject-to-federal-Hague-extension + Louisiana-Purchase-1803-civil-law-preservation clusters within the corpus.
-
+This guide is a primary-source statutory reference for educational purposes, not legal advice. Verify current Louisiana Civil Code and Revised Statutes text with a licensed Louisiana family-law attorney.
 
 ---
 
-*Licensed CC BY 4.0 — [AntiAlienate Knowledge](https://github.com/AntiAlienate/knowledge). Source of truth is the sibling `.json`; this `.md` is rendered. Do not hand-edit.*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- AA-CITE-START -->
-
----
-
-## Sources & authoritative references
-
-**Referenced in this page:**
-
-- [HCCH — 1980 Convention](https://www.hcch.net/en/instruments/conventions/full-text/?cid=24)
-- [ICARA — Cornell LII](https://www.law.cornell.edu/uscode/text/22/chapter-97)
-
-**Topic baseline (independently verifiable):**
-
-- [HCCH — Hague Conference on Private International Law](https://www.hcch.net/)
-- [UN Treaty Collection — international treaties](https://treaties.un.org/)
-- [OHCHR — UN Human Rights Office](https://www.ohchr.org/)
-- [Council of Europe Treaties](https://www.coe.int/en/web/conventions/)
-- [UNICEF CRC — Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention)
-
-<!-- AA-CITE-END -->
-
-<!-- AA-CROSSLINK-START -->
-
----
-
-## Related on antialienate.com
-
-- [Are Fathers Discriminated Against In Family Court](https://www.antialienate.com/blog/are-fathers-discriminated-against-in-family-court)
-- [False Accusations The Weaponization Of Abuse In Family Court](https://www.antialienate.com/blog/false-accusations-the-weaponization-of-abuse-in-family-court)
-- [How To Win Against Narcissist In Court Custody Alienation](https://www.antialienate.com/blog/how-to-win-against-narcissist-in-court-custody-alienation)
-- [Narcissistic Alienator Family Court](https://www.antialienate.com/blog/narcissistic-alienator-family-court)
-- [Parental Alienation Is Child Abuse Clinical Legal Consensus](https://www.antialienate.com/blog/parental-alienation-is-child-abuse-clinical-legal-consensus)
-
-<!-- AA-CROSSLINK-END -->
+— Curated by Alan Markson · [AntiAlienate.com](https://www.antialienate.com) · Licensed CC BY 4.0
