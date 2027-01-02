@@ -1,0 +1,22 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11243128-5a1f4eda65",
+  "content_sha256": "000eda85ea179ad5cbeb89014128c0c6c33f1bea4680db5478fefb2617676d44",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2024-05-31",
+  "docket_or_app_no": "01-22-00396-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "encourage and accept a positive relationship",
+    "153.134",
+    "holley"
+  ],
+  "official_citation": "702 S.W.3d 573",
+  "primary_excerpt": "and Enforcement Act and further because Texas was the home state of the child. Victoria argued that Texas was the home state of the child because C.J.S. was born in Texas, C.J.S.'s pediatrician was in Texas, and, at the time she filed suit, C.J.S. had spent more time in Texas than in Louisiana. The trial court denied Zach's Plea, stating: The Court finds that we did try to follow the UCCJEA and tried to make contact with the Louisiana court. We tried numerous times over several weeks, the Louisiana court just apparently thumbed their nose at us and did not reply. So because of that and based on what the Court has previously heard about where the child was born, where the child's doctors have been, the Court is going to take jurisdiction over this case[.]\" After denying Zach's Plea,",
+  "primary_url": "https://www.courtlistener.com/opinion/11243128/x/",
+  "source_api": "helm_bundle",
+  "title": "In re C.J.S.",
+  "verification_status": "pending_human_review"
+}

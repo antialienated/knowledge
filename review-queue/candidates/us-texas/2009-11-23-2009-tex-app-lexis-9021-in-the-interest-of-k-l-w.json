@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5280892-64dc17c7d4",
+  "content_sha256": "2e6662befce795dfe6ae60db3db6c4981e1f2c7ed5cb55e1a628b0a0da3e8f72",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2009-11-23",
+  "docket_or_app_no": "No. 05-08-001298-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "153.134",
+    "holley",
+    "shared parenting"
+  ],
+  "official_citation": "2009 Tex. App. LEXIS 9021",
+  "primary_excerpt": "2008, no pet.). Discussion When the trial court appoints joint managing conservators, the court must designate the conservator who has the exclusive right to determine the primary residence of the child and must either establish a geographic area within which the conservator shall maintain the child’s primary residence or specify that there are no geographic restrictions. Tex. Fam.Code Ann. § 153.134(b)(1) (Vernon Supp. 2009). In this case, the trial court ordered David has the right to designate KL.W.’s primary residence without regard to geographic location. See Tex. Fam.Code Ann. § 153.134(b)(1)(B). “The best interest of the child shall always be the primary consideration of the court in determining issues of conservator-ship and possession of and access to the child.” Tex. Fam.Code Ann.",
+  "primary_url": "https://www.courtlistener.com/opinion/5280892/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of K.L.W.",
+  "verification_status": "pending_human_review"
+}

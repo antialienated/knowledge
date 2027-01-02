@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5281087-9286d940c7",
+  "content_sha256": "4dc2faf386109175023daac5261f29df9aa3172723b7cfe3a070de12d0708ce9",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2010-03-17",
+  "docket_or_app_no": "No. 08-07-00356-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "interference with possessory right"
+  ],
+  "official_citation": "2010 Tex. App. LEXIS 1855",
+  "primary_excerpt": "Interference with Child Custody, and Intentional Infliction of Emotional Distress. The Holders challenge the trial court’s judgment on the basis of factual insufficiency. We affirm. Ms. Thompson is the mother of S.K.H., T.P.T., and N.A.T. The Holders are the grandparents of S.K.H., T.P.T., and N.A.T. Ms. Thompson filed a Petition for Permanent Restraining Order and Petition for Liability for Interference with Possessory Right in October 2003. The trial court subsequently entered an Interim Restraining Order to restrain the Holders from removing the children from Ms. Thompson. In June 2004, Ms. Thompson filed an Amended Petition for Interference with Possessory Interest in Child, Interference with Child Custody, and Intentional Infliction of Emotional Distress specifically alleging the Holders had taken or retained",
+  "primary_url": "https://www.courtlistener.com/opinion/5281087/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of S.K.H.",
+  "verification_status": "pending_human_review"
+}

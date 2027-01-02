@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11092469-c3f6f10cc0",
+  "content_sha256": "f7533cfe0964e26633ebc0016d2c7c05cbbfa74b2a1c675b8bd5fcce049123ef",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2019-09-25",
+  "docket_or_app_no": "08-18-00023-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "holley",
+    "denial of possession"
+  ],
+  "official_citation": "587 S.W.3d 484",
+  "primary_excerpt": "a preponderance of the evidence that the nonparent's appointment as sole managing conservator or joint managing conservator would be in the child's best interest. TEX.FAM.CODE ANN. §§ 105.005; 153.002.2 The best interest of the child is always the primary consideration in determining issues of conservatorship and possession. TEX.FAM.CODE ANN. § 153.002. Courts may use the non-exhaustive list of Holley factors to determine the child's best interest. See Holley v. Adams, 544 S.W.2d 367, 371-72 (Tex. 1976); see also In re Doe 2, 19 S.W.3d 278, 282 n.20 (Tex. 2000) (recognizing that intermediate courts employ the Holley factors to ascertain best interest in conservatorship cases); Howe v. Howe, 551 S.W.3d 236, 259 (Tex.App.—El Paso 2018, no pet.). Those factors include, but are not limited to:",
+  "primary_url": "https://www.courtlistener.com/opinion/11092469/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of S.D.A.",
+  "verification_status": "pending_human_review"
+}

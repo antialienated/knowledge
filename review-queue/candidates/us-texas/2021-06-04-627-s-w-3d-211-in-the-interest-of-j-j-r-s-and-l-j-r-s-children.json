@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-4889376-b0a0a5583e",
+  "content_sha256": "2479b6bd45af7ffc5070a4cb0dc396441fe0c46b7382b162aef41c39f32a3cd7",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "2021-06-04",
+  "docket_or_app_no": "20-0175",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "156.101",
+    "access rights"
+  ],
+  "official_citation": "627 S.W.3d 211",
+  "primary_excerpt": "facts of the case did not rise to the level of an extreme circumstance.14 Finally, Mother is not without a remedy. If Mother, Aunt, and Uncle are unable to reach any agreement for access, Mother can move for a modification of the original order if the circumstances have materially or substantially changed and if a modification would be in the best interest of the children. See TEX. FAM. CODE § 156.101(1). *225III In her second issue, Mother mounts both facial and as-applied constitutional challenges to section 262.201(o) of the Family Code. When a governmental entity takes possession of a child without prior notice or a hearing under Texas Family Code section 262.101—as was done here—a court generally must hold a full adversary hearing within fourteen days. TEX. FAM. CODE § 262.201(a). At",
+  "primary_url": "https://www.courtlistener.com/opinion/4889376/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of J.J.R.S. and L.J.R.S., Children",
+  "verification_status": "pending_human_review"
+}

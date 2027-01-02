@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11236889-55edff2bed",
+  "content_sha256": "d19985235960865df9d5701c2225a7c1ffca431242d4707f6916f355ca1392a0",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2022-08-30",
+  "docket_or_app_no": "08-21-00058-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "shared parenting"
+  ],
+  "official_citation": "657 S.W.3d 549",
+  "primary_excerpt": "but since same-sex marriages were not yet legal in Texas, they could not list Cristina as the other parent on the birth certificate; only Andrea's name appears on it. However, at Andrea's request, the child's surname, as it appears on the birth certificate, is a combination of the two spouse's last names. Over the next two years, Andrea and Cristina raised the child together in the same home, shared parenting duties, represented to others that the child belonged to both of them, and encouraged the creation of a bond between the child and their extended families. However, the spouses separated in November 2015, with Cristina remaining in the family home, while Andrea first moved out with a family member. Shortly before the separation, Cristina began suffering from depression, and began counseling. And",
+  "primary_url": "https://www.courtlistener.com/opinion/11236889/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of D.A.A.-B.",
+  "verification_status": "pending_human_review"
+}

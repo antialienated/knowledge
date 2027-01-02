@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2911188-86bcb38801",
+  "content_sha256": "bbca3dcdea1597b6becc2404376f069c68348cb2e0f89dfcc82bae0947f20ab5",
+  "court_or_body": "Texas Court of Appeals, 10th District (Waco)",
+  "decision_or_action_date": "2008-07-30",
+  "docket_or_app_no": "10-07-00276-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation"
+  ],
+  "official_citation": "2008 Tex. App. LEXIS 5751",
+  "primary_excerpt": "the order did not conform to the settlement agreement. In addition, James alleged that Appellees: (1) refused to give documentation of medical expenses, (2) refused to revise visitation days so he could take a better paying job, and (3) made disparaging remarks about him in front of the child, “the contents of which statements potentially constitute emotional abuse of the child by promoting parental alienation.” He further alleged that Appellees “do not have standing to possess the child” because they are not related to the child within the third degree of consanguinity. James supported his motion with affidavits signed by himself, and by the child’s godfather and godmother. Appellees filed a “Motion to Determine Sufficiency of Affidavits Pursuant to Texas Family Code § 156.102” on August 6, 2007.",
+  "primary_url": "https://www.courtlistener.com/opinion/2911188/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of C.S., a Child",
+  "verification_status": "pending_human_review"
+}

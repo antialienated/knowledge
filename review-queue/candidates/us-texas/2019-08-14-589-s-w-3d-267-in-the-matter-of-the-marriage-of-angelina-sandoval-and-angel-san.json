@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11093291-6697ae3139",
+  "content_sha256": "f988e8844c314fb0033f984c738e8e5b1ca67c2e94bcc3178a0fa6b28030d2c8",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2019-08-14",
+  "docket_or_app_no": "10-17-00108-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "hague convention"
+  ],
+  "official_citation": "589 S.W.3d 267",
+  "primary_excerpt": "| author Davis | text field html_with_citations] REX D. DAVIS, Justice In four issues, Appellant Angel Sandoval challenges the trial court's denial of his motion for new trial. Angel argues that: (1) the trial court erred when it refused to consider the affidavits submitted in support of his motion for new trial; (2) the trial court erred in failing to find that lack of compliance with the Hague Convention deprived it of personal jurisdiction over Angel; (3) the trial court erred in determining that the Rule 106 affidavit demonstrated that substitute service was justified; and (4) the trial court erred in not granting Angel's motion for new trial under the principles of Craddock v. Sunshine Bus Lines, Inc., 134 Tex. 388, 133 S.W.2d 124, 126 (Tex. 1939). We will affirm. I. Background Angel and",
+  "primary_url": "https://www.courtlistener.com/opinion/11093291/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Matter of the Marriage of Angelina Sandoval and Angel Sandoval and in the Interest of A.M.S.",
+  "verification_status": "pending_human_review"
+}

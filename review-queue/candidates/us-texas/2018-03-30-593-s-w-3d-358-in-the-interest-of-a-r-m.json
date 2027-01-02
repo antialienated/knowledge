@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11091948-c00d5315b6",
+  "content_sha256": "d7cfac7d99cf913e2a9b75cc8dedc03885be05ee2357b43827b2a8c77f29f212",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2018-03-30",
+  "docket_or_app_no": "05-17-00539-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "holley",
+    "coaching"
+  ],
+  "official_citation": "593 S.W.3d 358",
+  "primary_excerpt": "abilities of those seeking custody, (v) the programs available to help those individuals promote the child's best interest, (vi) those individuals' plans for the child, (vii) the home's or proposed placement's stability, (viii) the parent's acts or omissions indicating that the existing parent-child relationship is not a proper one, and (ix) any excuse for the parent's acts or omissions. Holley v. Adams, 544 S.W.2d 367, 371-72 (Tex. *3641976). An absence of evidence of some Holley factors does not preclude a finding that termination is in the child's best interest, particularly if undisputed evidence shows that the parental relationship endangered the child's safety. In re N.T., 474 S.W.3d at 477. The jury was instructed that it could consider the Holley factors in making its findings.",
+  "primary_url": "https://www.courtlistener.com/opinion/11091948/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A.R.M.",
+  "verification_status": "pending_human_review"
+}

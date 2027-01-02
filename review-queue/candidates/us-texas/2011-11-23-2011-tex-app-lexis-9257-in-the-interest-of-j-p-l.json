@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3126724-a1514f43c4",
+  "content_sha256": "60e95baf1ee91bd32bb97c0ac44d8192dc5f6ee5bb56eb3d3f269926cca0b0be",
+  "court_or_body": "Texas Court of Appeals, 4th District (San Antonio)",
+  "decision_or_action_date": "2011-11-23",
+  "docket_or_app_no": "04-10-00646-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "2011 Tex. App. LEXIS 9257",
+  "primary_excerpt": "Family Code; (2) the trial court had no jurisdiction to enforce a Mexican custody determination because at the time of filing Diaz’s action the child was not in Texas; (3) the courts in Mexico had exclusive subject matter jurisdiction over matters relating to the child; and (4) Diaz failed to provide a sworn, true account of the rulings of the Mexican courts and other information required by the UCCJEA. E. The Trial Court Denies Lacombe’s Special Appearance and Plea to the Jurisdiction The trial court held an evidentiary hearing on Lacombe’s special appearance and plea to the jurisdiction. At this hearing, Lacombe argued the trial court lacked personal jurisdiction and subject matter jurisdiction to render its August 17, 2010, order. Lacombe called an expert, David Lopez, to testify about",
+  "primary_url": "https://www.courtlistener.com/opinion/3126724/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of J.P.L.",
+  "verification_status": "pending_human_review"
+}

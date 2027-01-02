@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2902437-cfa6bdb001",
+  "content_sha256": "d549d9b92889de35df5a603c21222d81d9f7ffe620615f70f3bdf6cdceccf7dd",
+  "court_or_body": "Texas Court of Appeals, 8th District (El Paso)",
+  "decision_or_action_date": "2006-01-19",
+  "docket_or_app_no": "08-05-00096-CV",
+  "fetched_at": "2027-01-02T02:34:41Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2006 Tex. App. LEXIS 501",
+  "primary_excerpt": "UIFSA, as codified in Chapter 159 of the Texas Family Code. A proceeding filed under Chapter 159 (UIFSA) to establish, enforce, or modify child support is not a Suit Affecting the Parent-Child Relationship (SAPCR). See tex.Fam.Code Ann. § 101.032(b)(Vernon 2002). Although the same parties may be involved, there are separate and independent jurisdictional requirements that must be met under the UCCJEA and the UIF-SA in order to modify an out-of-state order. See Tex.Fam.Code Ann. §§ 152.201-210, 159.601-615; see also In re Brilliant, 86 S.W.3d 680, 685 (Tex.App.-El Paso 2002, no pet.) (discussing the jurisdictional bases for determining whether a state has jurisdiction to make an initial child custody determination). A court in which a suit is filed may exercise its jurisdiction over those",
+  "primary_url": "https://www.courtlistener.com/opinion/2902437/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of V.L.C., a Child",
+  "verification_status": "pending_human_review"
+}

@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3090690-e54f1bb09c",
+  "content_sha256": "699912a3215c3b597a27c826e4e569691d0163d2f60e61ea52ccaa4a5f0b51ff",
+  "court_or_body": "Texas Court of Appeals, 7th District (Amarillo)",
+  "decision_or_action_date": "2013-03-25",
+  "docket_or_app_no": "07-12-0481-CV, 07-12-0482-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "reunification therapy",
+    "holley"
+  ],
+  "official_citation": "2013 WL 1197803",
+  "primary_excerpt": "related to Michael’s history with sexual abuse; nor did she express any “great concerns” that had arisen during their marriage. She went on to characterize Michael as a good father with a strong relationship with the girls. Bethany testified that she and Michael had no contact but did remain married at the time of trial. She admitted that she had made some inquiries into possible couple’s reunification therapy. Removal of the Children, N.K’s Behavioral Needs and Current Placement At the time of the removal, the Department investigated placement of the sisters with family members but were unable to approve either of the two proposed placements for a variety of reasons dealing generally with those parties’ involvement in either other Department proceedings or criminal matters. Both girls were placed in",
+  "primary_url": "https://www.courtlistener.com/opinion/3090690/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of N. K., a Child",
+  "verification_status": "pending_human_review"
+}

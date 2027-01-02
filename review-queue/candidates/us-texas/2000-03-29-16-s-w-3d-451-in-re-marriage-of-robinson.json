@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-1448504-14b85334b9",
+  "content_sha256": "608bab145fcfbcfc263858e7848068f652bb2663fa0a0d06ed6a281feb131d6b",
+  "court_or_body": "Texas Court of Appeals, 10th District (Waco)",
+  "decision_or_action_date": "2000-03-29",
+  "docket_or_app_no": "10-98-076-CV",
+  "fetched_at": "2027-01-02T02:34:44Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "encourage and accept a positive relationship",
+    "153.134"
+  ],
+  "official_citation": "16 S.W.3d 451",
+  "primary_excerpt": "interest of the *455 child, the fact finder considers the following factors: (1) whether the physical, psychological, or emotional needs and development of the child will benefit from the appointment of joint managing conservators; (2) the ability of the parents to give first priority to the welfare of the child and reach shared decisions in the child’s best interest; (3) whether each parent can encourage and accept a positive relationship between the child and the other parent; (4) whether both parents participated in child rearing before the filing of the suit; (5) the geographical proximity of the parents’ residences; and (6) any other relevant factor. Id. The Robinsons could not agree on the conservatorship of the child and thus, produced no written agreement to the trial court. The jury was charged on the foregoing factors to",
+  "primary_url": "https://www.courtlistener.com/opinion/1448504/x/",
+  "source_api": "helm_bundle",
+  "title": "In Re Marriage of Robinson",
+  "verification_status": "pending_human_review"
+}

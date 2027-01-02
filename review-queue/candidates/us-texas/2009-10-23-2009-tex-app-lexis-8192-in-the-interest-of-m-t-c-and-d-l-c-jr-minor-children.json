@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2884233-727dd7808a",
+  "content_sha256": "ac04eeb7a3b5b17d0d3dc1b88e5100130456cb6b29344476a94bd654e51ae0ac",
+  "court_or_body": "Texas Court of Appeals, 6th District (Texarkana)",
+  "decision_or_action_date": "2009-10-23",
+  "docket_or_app_no": "06-08-00145-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "2009 Tex. App. LEXIS 8192",
+  "primary_excerpt": "the judgment accordingly to clarify that she entirely lacked standing herein. (3) The Trial Court Did Not Abuse Its Discretion in Denying Bill Woods’ Requests to be Named Joint Managing Conservator and to Have Access to the Children The trial court held that awarding joint managing conservatorship to Bill Woods was “not in the best interest of the children” and that Bill failed to prove “that denial of possession of or access to the children] would significantly impair the child[ren]’s physical health or emotion[al] well-being.” In the Woodses’ final points of error, they contend that the trial court abused its discretion by denying Bill Woods’ request for joint managing conser-vatorship of, and access to, the children. We disagree. There is a strong presumption that the best interest of a child is",
+  "primary_url": "https://www.courtlistener.com/opinion/2884233/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of M.T.C. and D.L.C., Jr., Minor Children",
+  "verification_status": "pending_human_review"
+}

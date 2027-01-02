@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11241301-e959eaedc0",
+  "content_sha256": "29dfed26614acfe36f9c13ee9dbf04d775f1597696eef5ec3466116594cb8ea9",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2022-04-27",
+  "docket_or_app_no": "04-20-00347-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation"
+  ],
+  "official_citation": "647 S.W.3d 485",
+  "primary_excerpt": "regarding the termination of parental rights. However, Claudia O.'s parental rights were not terminated in this case. We find no merit to Claudia O.'s argument that her constitutional rights were violated. In her fifth issue, Claudia O. argues that the \"trial court err[ed] in following Texas duties.\" Specifically, she argues the trial court did not intervene \"in protecting the child from further parental alienation.\" She also argues that the trial court \"neglected E.A.C. by ... leaving [him] in a situation where the child would be exposed to a substantial risk of physical harm or mental harm.\" As noted previously, the record does not support her assertions, and we must presume the omitted portions of the record support the trial court's order. See Mason, 154 S.W.3d at 822. Finally, Claudia O. argues that",
+  "primary_url": "https://www.courtlistener.com/opinion/11241301/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of E.A.C.",
+  "verification_status": "pending_human_review"
+}

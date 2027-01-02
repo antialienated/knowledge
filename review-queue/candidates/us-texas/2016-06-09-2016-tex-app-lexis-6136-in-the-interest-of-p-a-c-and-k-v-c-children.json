@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3212571-8d49306124",
+  "content_sha256": "e078673669ecd77d0e38571995018cc8c8abf0dab3ad984d93bb1de66432a1cc",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2016-06-09",
+  "docket_or_app_no": "NO. 14-14-00799-CV",
+  "fetched_at": "2027-01-02T02:34:38Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "156.101",
+    "access rights"
+  ],
+  "official_citation": "2016 Tex. App. LEXIS 6136",
+  "primary_excerpt": "of the divorce decree that provide the terms and conditions of conservator-ship or that provide for the possession of or access to a child, if modification would (1) be in the best interest of the child, and (2) the circumstances of the child, a conservator, or other party affected by the order have materially and substantially changed since the rendition date of the divorce decree. See id. § 156.101(a)(1)(A) (Vernon 2014); Flowers, 407 S.W.3d at 456. There is a rebuttable presumption that a standard possession order is in the best interest of a child and provides reasonable minimum possession of a child for a parent named as a joint managing conservator. Tex. FarmCode Ann. § 153.252 (Vernon 2014). “However, a trial court is permitted to place conditions on a parent’s access, such as",
+  "primary_url": "https://www.courtlistener.com/opinion/3212571/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of P.A.C and K.V.C., Children",
+  "verification_status": "pending_human_review"
+}

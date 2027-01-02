@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2845145-88886f8f99",
+  "content_sha256": "f98cfef0d9b4c4dd0e2ce17433bca4659e843391c823d461d3b45cd80796023c",
+  "court_or_body": "Texas Court of Appeals, 2nd District (Fort Worth)",
+  "decision_or_action_date": "2003-05-15",
+  "docket_or_app_no": "02-02-00252-CV",
+  "fetched_at": "2027-01-02T02:34:42Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "109 S.W.3d 61",
+  "primary_excerpt": "a determination under the Hague Convention on the Civil Aspects of International Child Abduction (“Hague Convention”). 1 *64 On April 11, 2002, a divided Nevada Supreme Court issued a writ of mandamus holding that the child custody and visitation provisions of the divorce decree were void for want of subject matter jurisdiction under the Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA). It further held that the district court erred in failing to make a determination of the children’s habitual residence under the Hague Convention. It then held, as a matter of law, that the children’s habitual residence was Norway. Acting in accordance with the supreme court’s decision, the Nevada district court then granted Mother temporary custody of the children so that she could transport",
+  "primary_url": "https://www.courtlistener.com/opinion/2845145/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of K.L v. and K.J v. Minor Children",
+  "verification_status": "pending_human_review"
+}

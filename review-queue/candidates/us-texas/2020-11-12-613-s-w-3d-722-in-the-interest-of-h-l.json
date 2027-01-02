@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11246611-ebe5d708c0",
+  "content_sha256": "cba1159967addc678a1dee59e5789a7d0b31c9f2bfee62a4807d071e1309ddfd",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2020-11-12",
+  "docket_or_app_no": "02-20-00143-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "613 S.W.3d 722",
+  "primary_excerpt": "May 17, 2012, no pet.) (mem. op.).5 Under Family Code Section 153.432(c), a person filing suit for grandparent possession or access must execute and attach an affidavit containing specific items in order to avoid dismissal of the suit: [T]he person filing the suit must execute and attach an affidavit on knowledge or belief that contains, along with supporting facts, the allegation that denial of possession of or access to the child by the petitioner would significantly impair *725the child's physical health or emotional well-being. The court shall deny the relief sought and dismiss the suit unless the court determines that the facts stated in the affidavit, if true, would be sufficient to support the relief authorized under Section 153.433.[6] Tex. Fam. Code Ann. § 153.432(c) (emphases added);",
+  "primary_url": "https://www.courtlistener.com/opinion/11246611/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of H.L.",
+  "verification_status": "pending_human_review"
+}

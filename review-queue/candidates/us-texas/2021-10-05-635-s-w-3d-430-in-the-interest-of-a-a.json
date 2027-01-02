@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11108610-977d932e41",
+  "content_sha256": "4d2d4bc1542c124bc6f623f87c055db6048ae7e9a38b4b21aec09d88ddbf7c13",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2021-10-05",
+  "docket_or_app_no": "07-21-00105-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "holley"
+  ],
+  "official_citation": "635 S.W.3d 430",
+  "primary_excerpt": "Pirtle | text field html_with_citations] Patrick A. Pirtle, Justice Appellant, M.A., is the mother of the three children involved in this appeal.1 By three issues, she appeals from the trial court's order terminating her parental rights to those children.2 In the first issue, she argues the trial court did not have jurisdiction under the Uniform Child Custody Jurisdiction and Enforcement Act (\"UCCJEA\") and thus, the order terminating her parental rights is void. In the second issue, she contends the evidence was legally and factually insufficient under the applicable standard to support termination of her parental rights under section 161.001(b)(1)(O) of the Family Code. Via the third issue, M.A. contends the evidence was legally and factually insufficient to support a finding under the",
+  "primary_url": "https://www.courtlistener.com/opinion/11108610/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A.A.",
+  "verification_status": "pending_human_review"
+}

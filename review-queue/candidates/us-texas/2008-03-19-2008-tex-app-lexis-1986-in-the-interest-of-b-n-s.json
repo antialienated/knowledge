@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5280491-31f732c1d9",
+  "content_sha256": "c72dc7ecd1474f0ab57f4f91e629253eb9479eb99d2aa0a187cc643ca3900357",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2008-03-19",
+  "docket_or_app_no": "No. 05-07-00016-CV",
+  "fetched_at": "2027-01-02T02:34:41Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "2008 Tex. App. LEXIS 1986",
+  "primary_excerpt": "to a grandchild by a grandparent if: (1) at the time the relief is requested, at least one biological or adoptive parent of the child has not had that parent’s parental rights terminated; (2) the grandparent requesting possession of or access to the child overcomes the presumption that a parent acts in the best interest of the parent’s child by proving by a preponderance of the evidence that denial of possession of or access to the child would significantly impair the child’s physical health or emotional well-being; and (3) the grandparent requesting possession of or access to the child is a parent of a parent of the child and that parent of the child: (A) has been incarcerated in jail or prison during the three-month period preceding the filing of the petition; (B) has been found by a court to be",
+  "primary_url": "https://www.courtlistener.com/opinion/5280491/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of B.N.S.",
+  "verification_status": "pending_human_review"
+}

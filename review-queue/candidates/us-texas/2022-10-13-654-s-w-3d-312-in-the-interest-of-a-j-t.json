@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11089865-2a30bacab0",
+  "content_sha256": "a3e59d552ce323ca27f1ac3db6d9ef324ab027e9fc96f5f128574e7101f308c3",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2022-10-13",
+  "docket_or_app_no": "11-21-00122-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "654 S.W.3d 312",
+  "primary_excerpt": "issues regarding jurisdiction. First, he contends that Chapter 152 of the Texas Family Code does not invoke what Joshua terms as \"true\" subject-matter jurisdiction nor does it deprive the district court of authority over child custody issues bestowed under the court's general jurisdiction. Second, he asserts that jurisdiction under the Uniform Child Custody Jurisdiction and Enforcement Act 1 (UCCJEA) can be conferred upon the trial court by the actions of the parties. We affirm. Procedural History Joshua filed a petition for divorce in July 2020 that included a request for a temporary order regarding child custody. Cypreana responded in September 2020 by filing a counterpetition for divorce that also included a request for a determination of child custody. The trial court held a Webex",
+  "primary_url": "https://www.courtlistener.com/opinion/11089865/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A.J.T.",
+  "verification_status": "pending_human_review"
+}

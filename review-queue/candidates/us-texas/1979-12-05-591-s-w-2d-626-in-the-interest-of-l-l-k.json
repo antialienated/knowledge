@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-1792880-596b63fcc8",
+  "content_sha256": "28abf90dd52070bd387c9c0736d40adb073b6f58649d683668228962b012e409",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "1979-12-05",
+  "docket_or_app_no": "9013",
+  "fetched_at": "2027-01-02T02:34:45Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession",
+    "access rights"
+  ],
+  "official_citation": "591 S.W.2d 626",
+  "primary_excerpt": "(a), i. e., “If a managing conservator is appointed,” applies to the subsequent subdivisions of section 14.03. We conclude that it does. By the express provisions of subdivision (a), unless a managing conservator is appointed, then, no possessory conservator may be appointed. The same condition precedent necessarily applies to subdivision (b). Also, subdivision (c) concerning the limitation or denial of possession or access of parents, can have no application unless a managing conservator is appointed under subdivision (a). In subdivision (d), the connecting phrase, “If the court finds,” serves to relate this subdivision to the previous subdivisions and to integrate the four subdivisions into a pragmatic and workable unit. When construing the original provisions of section 14.03, 2 the Dallas Court of",
+  "primary_url": "https://www.courtlistener.com/opinion/1792880/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of L. L. K.",
+  "verification_status": "pending_human_review"
+}

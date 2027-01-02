@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-6241828-800df07da7",
+  "content_sha256": "5b66dc8c5411c275241ecb6e8a01eafd7b2bba433aba1935c7009b314314613c",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2018-04-25",
+  "docket_or_app_no": "No. 08-16-00091-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "549 S.W.3d 293",
+  "primary_excerpt": "to both parents; (7) the child's need for continuity of routine; (8) the ability of the parties to share in the responsibilities, rights, and duties of parenting; and (9) any other evidence of the best interest of the child. TEX. FAM. CODE ANN. § 153.254(a) (West Supp. 2017). When a court concludes that access is not in the best interest of the child, Section 153.193 allows for either a denial of possession or a restriction or limitation on possession or access. TEX. FAM. CODE ANN. § 153.193 (West 2014). *298Here, after determining that joint managing conservatorship of the child was not in the best interest of the child, the trial court appointed M.M. as sole managing conservator and J.J. as possessory conservator. On appeal, J.J. does not challenge his appointment as a possessory conservator.",
+  "primary_url": "https://www.courtlistener.com/opinion/6241828/x/",
+  "source_api": "helm_bundle",
+  "title": "In re Interest of J.M.M.",
+  "verification_status": "pending_human_review"
+}

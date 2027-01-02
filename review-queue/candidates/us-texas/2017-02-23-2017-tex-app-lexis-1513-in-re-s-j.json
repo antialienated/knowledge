@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5448571-8b1cd336f0",
+  "content_sha256": "1527c317cfcd69279ac2cfba584c6dfdfee8ef9e2488db143aaf3fc9f3359b02",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2017-02-23",
+  "docket_or_app_no": "NO. 14-17-00054-CV",
+  "fetched_at": "2027-01-02T02:34:38Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "child abduction"
+  ],
+  "official_citation": "2017 Tex. App. LEXIS 1513",
+  "primary_excerpt": "still has inherent power to apply the equitable principles of parens patriate to issue orders, in its “broad discretion ... for immediate protection of a child,” when it determines those orders to be necessary in the child’s best interest, citing Saavedra, 96 S.W.3d at 544. However, Saavedra did not hold that a trial court may exercise that discretion in the absence of jurisdiction under the UCCJEA; rather, Saavedra held that “[u]nder section 152.204, a court of this state may assume temporary jurisdiction over a custody dispute if the child is present in this state and it is necessary to protect a child subjected to or threatened with mistreatment or abuse” and that “[a] trial court enjoys broad discretion in issuing orders for immediate protection of a child.” Id. at 544. Father cites no",
+  "primary_url": "https://www.courtlistener.com/opinion/5448571/x/",
+  "source_api": "helm_bundle",
+  "title": "In re S.J.",
+  "verification_status": "pending_human_review"
+}

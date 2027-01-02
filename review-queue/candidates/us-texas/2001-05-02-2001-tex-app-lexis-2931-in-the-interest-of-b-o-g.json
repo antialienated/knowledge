@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5273136-92323d023b",
+  "content_sha256": "5b9acd0a33e53459efcb4a006e4638e59b4f02de6edb154574126a256ec89b82",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2001-05-02",
+  "docket_or_app_no": "No. 10-00-198-CV",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2001 Tex. App. LEXIS 2931",
+  "primary_excerpt": "Sabrina and B.O.G. moved to Virginia in August of 1998. Therefore, the trial court did not have jurisdiction to modify child support. John’s and Wanda’s Motion John and Wanda, as part of a motion to enforce they filed on March 21, 2000, included a request for additional visitation as appropriate under the Family Code. We note that the Uniform Child Custody Jurisdiction and Enforcement Act (“UCCJEA”) became effective September 1, 1999, replacing the UCCJA. McGuire v. McGuire, 18 S.W.3d 801, 806 (Tex.App.—El Paso 2000, no pet.). The UC-CJEA applies to any proceeding, including modifications, filed on or after September 1, 1999. Id. Notably, the UCCJEA broadens the matters covered by the act to include all forms of custody and visitation, ie., all matters (excluding child support) which",
+  "primary_url": "https://www.courtlistener.com/opinion/5273136/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of B.O.G.",
+  "verification_status": "pending_human_review"
+}

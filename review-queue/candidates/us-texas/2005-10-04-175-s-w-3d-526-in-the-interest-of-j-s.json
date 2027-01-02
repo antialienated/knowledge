@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5278825-3059a4a407",
+  "content_sha256": "15fa1d2ad44b613c84640ebb993f3ab5408523958bb5c3fa261101b1c2656bb8",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2005-10-04",
+  "docket_or_app_no": "No. 06-05-00045-CV",
+  "fetched_at": "2027-01-02T02:34:41Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "175 S.W.3d 526",
+  "primary_excerpt": "Taneska filed a response entitled Special Answer and Special Motion to Dismiss, in which she specifically denied that the Jefferson County, Texas, court had jurisdiction. She further alleged that the minor child had resided in the State of Georgia since birth and that Georgia was the home state of the child in accordance with the Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA). The trial court considered the motion for temporary orders February 7, 2005, and determined jurisdiction was not proper in the State of Texas and dismissed the case without prejudice March 7, 2005. Joseph appeals alleging Taneska had sufficient contacts with the State of Texas to allow the district court to exercise jurisdiction. *527Joseph argues that Taneska previously attended school in",
+  "primary_url": "https://www.courtlistener.com/opinion/5278825/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of J.S.",
+  "verification_status": "pending_human_review"
+}

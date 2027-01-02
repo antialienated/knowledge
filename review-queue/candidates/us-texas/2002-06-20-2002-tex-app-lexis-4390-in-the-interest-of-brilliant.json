@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2352032-b4675b0f6f",
+  "content_sha256": "2d079d768eb4600c537f218518eb42772a5c7e482202a98f0640fc2e1ada1d4b",
+  "court_or_body": "Texas Court of Appeals, 8th District (El Paso)",
+  "decision_or_action_date": "2002-06-20",
+  "docket_or_app_no": "08-01-00054-CV",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2002 Tex. App. LEXIS 4390",
+  "primary_excerpt": "of the court. Although she was duly served, the mother left Texas with the child and returned to Massachusetts, later claiming that her relocation to Texas was merely a temporary absence. The trial court denied the mother’s plea to the jurisdiction and subsequently entered a default judgment naming the father as sole managing conservator. We conclude that Texas has jurisdiction under the UCCJEA, but we reverse the default judgment and remand for a trial on the merits. FACTUAL SUMMARY Kaylee Lynn-Marie Brilliant was born in Massachusetts on June 15, 1999. She was conceived when her mother, Kristen Lynn Fox (Kristen), was a seventeen-year-old high school student. Reginald Brilliant (Regi) is Kaylee’s father but he and Kristen have never married. Kristen moved in with Regi in March 1999",
+  "primary_url": "https://www.courtlistener.com/opinion/2352032/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of Brilliant",
+  "verification_status": "pending_human_review"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2879535-c01043d047",
+  "content_sha256": "0c29cab1f3b65ce32b947b3ccae10035cc37d33c9175ee881b9aa0abef8afaff",
+  "court_or_body": "Texas Court of Appeals, 4th District (San Antonio)",
+  "decision_or_action_date": "2008-06-11",
+  "docket_or_app_no": "04-07-00656-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "2008 Tex. App. LEXIS 4189",
+  "primary_excerpt": "I respectfully dissent. I note that the trial court’s application of quasi-estoppel to find the Glynns had standing would mean only that the Glynns have the right to be heard, not the right to win. See Whitworth v. Whitworth, 222 S.W.3d 616, 622 n. 3 (Tex.App.-Houston [1st Dist.] 2007, no pet.); see also Tex. Fam.Code Ann. § 153.433 (Vernon Supp. 2007) (requiring grandparent to establish that denial of possession of or access to the child would significantly impair the child’s physical health or emotional well-being). Given the Gibbenses’ unconscionable actions, the Glynns at the very least deserve their day in court. ------------------------------------------------------------------------ [CourtListener opinion 2879535 | type 010combined | author - | text field html_with_citations] OPINION ON",
+  "primary_url": "https://www.courtlistener.com/opinion/2879535/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of H.G., K.G., J.G. and T.G., Children",
+  "verification_status": "pending_human_review"
+}

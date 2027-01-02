@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5281977-65a62cd0b0",
+  "content_sha256": "311522deee1eb8de8b5c3019bd8fd9fe179eb6ddca9aaff40c5abdb6c18d5763",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2012-05-23",
+  "docket_or_app_no": "No. 05-10-00850-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2012 Tex. App. LEXIS 4102",
+  "primary_excerpt": "custody. The standards under each act are different and they evaluate jurisdiction independently. Each act is based on a completely independent uniform law. See Uniform Interstate Family Support Act (amended 2008), 9 U.L.A. 159 (2005 & Supp.2010); Uniform Child Custody Jurisdiction and Enforcement Act, 9 U.L.A. 649 (1999 & Supp.2010). The Uniform Child Custody Jurisdiction and Enforcement Act (“UCCJEA”), codified in chapter 152 of the Family Code, governs child custody.1 The Uniform Interstate Family Support Act (“UIFSA”) is codified in chapter 159 of the Family Code and it governs child support.2 A court’s jurisdiction to hear a child support issue does not confer jurisdiction upon that court to determine issues of custody or visitation. See Flores v. Melo-Palacios, 921 S.W.2d 399",
+  "primary_url": "https://www.courtlistener.com/opinion/5281977/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of M.I.M.",
+  "verification_status": "pending_human_review"
+}

@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2907172-14585463aa",
+  "content_sha256": "91913b29831ada776de4a3e594c99b49d857ef715bd44ebd2bf48da4c25e9f90",
+  "court_or_body": "Texas Court of Appeals, 9th District (Beaumont)",
+  "decision_or_action_date": "2009-07-16",
+  "docket_or_app_no": "09-08-00160-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "hague convention",
+    "holley",
+    "child abduction"
+  ],
+  "official_citation": "292 S.W.3d 764",
+  "primary_excerpt": "(J.O.B., K.B., J.B.) fled from Norway to the United States after Child Welfare Services of the Municipality of Baerum, Norway (“CWS”), petitioned the court in Norway for the transfer of the responsibility *768 for the care of J.O.B. to CWS, and removed J.O.B. from Elizabeth’s custody and placed her in the foster care of her father, Harry. In January 2008, CWS filed a petition pursuant to the Hague Convention on the Civil Aspects of International Child Abduction (“Hague Convention”), October 25, 1980, T.I.A.S. No. 11670, 1343 U.N.T.S. 89, reprinted in 51 Fed. Reg. 10494 (March 26, 1986), and the International Child Abduction Remedies Act (“ICARA”), 42 U.S.C.A. §§ 11601-11611 (West 2005). The petition sought the return of J.O.B. to Norway. 1 The trial court denied the petition, and this appeal",
+  "primary_url": "https://www.courtlistener.com/opinion/2907172/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of S.J.O.B.G.",
+  "verification_status": "pending_human_review"
+}

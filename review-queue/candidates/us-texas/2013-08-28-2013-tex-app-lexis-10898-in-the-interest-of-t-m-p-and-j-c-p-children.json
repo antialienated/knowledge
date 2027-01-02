@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3090865-10b2164888",
+  "content_sha256": "4aa89c4ccdef0b0b546ce53af2e07768a641e2bb4c28ce8d6e8a4c93e9887bfc",
+  "court_or_body": "Texas Court of Appeals, 8th District (El Paso)",
+  "decision_or_action_date": "2013-08-28",
+  "docket_or_app_no": "08-11-00350-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation",
+    "156.101",
+    "holley"
+  ],
+  "official_citation": "2013 Tex. App. LEXIS 10898",
+  "primary_excerpt": "did file a petition to revoke but it was subsequently withdrawn and no revocation ever occurred. The trial court heard testimony that one of Mother’s motives was to have Father arrested and his probation revoked so she could obtain either sole managing conservatorship or termination of Father’s parental rights. There was also testimony concerning attempts by Mother and her parents to engage in parental alienation. Father agreed with the finding of the social study that the maternal grandmother had “spearheaded this crusade.” He and his parents expressed concern that for as long as the children lived in South Carolina, there would be continued efforts by Appellants to interfere with visitation or pursue other criminal complaints. Appellants believed Mother’s husband should adopt these two little children.",
+  "primary_url": "https://www.courtlistener.com/opinion/3090865/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of T.M.P. and J.C.P., Children",
+  "verification_status": "pending_human_review"
+}

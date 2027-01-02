@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11248282-f321660d9f",
+  "content_sha256": "2d212a1f6ee4e62c4fe14c142bbe24937dd18c63b60e06356af524931c8fc1cc",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2022-02-17",
+  "docket_or_app_no": "02-22-00011-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "153.134",
+    "156.101"
+  ],
+  "official_citation": "641 S.W.3d 873",
+  "primary_excerpt": "we have found none, that takes consideration of a child's desires to the extreme of granting that *889child—no matter how mature—complete discretion over possession by a parent.\" In re S.V., 599 S.W.3d 25, 37 (Tex. App.—Dallas 2017, pet. denied) (op. on reh'g) (footnote omitted). For other purposes and in other proceedings, the children's desires might be relevant. See Tex. Fam. Code. Ann. §§ 153.134(a)(6), 156.101(a)(2) (both providing that a child must be at least twelve years old before the child's preference, if any, regarding the person to have the exclusive right to designate the child's primary residence becomes a factor). Nothing in the trial court's possession-and-access order gave the children a veto right. In Mother's first issue, she contends that she \"surrendered\" the children",
+  "primary_url": "https://www.courtlistener.com/opinion/11248282/x/",
+  "source_api": "helm_bundle",
+  "title": "In re D.L.",
+  "verification_status": "pending_human_review"
+}

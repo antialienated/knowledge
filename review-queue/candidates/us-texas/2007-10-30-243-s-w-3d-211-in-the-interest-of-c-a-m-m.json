@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2932933-8c4e6436e3",
+  "content_sha256": "69a3c8f6494375861bc341b3dbb7787f478dc048b0b0094a89c8b45f35f49f0d",
+  "court_or_body": "Texas Court of Appeals, 14th District (Houston)",
+  "decision_or_action_date": "2007-10-30",
+  "docket_or_app_no": "14-06-00279-CV",
+  "fetched_at": "2027-01-02T02:34:41Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "156.101",
+    "holley",
+    "denial of possession"
+  ],
+  "official_citation": "243 S.W.3d 211",
+  "primary_excerpt": "with the court, in writing, the name of the person who is the child’s preference to have the exclusive right to designate the primary residence of the child; or (3) the conservator who has the exclusive right to designate the primary residence of the child has voluntarily relinquished the primary care and possession of the child to another person for at least six months. Tex. Fam. Code Ann. § 156.101 (Vernon Supp.2006). Thus, in a suit for modification, the trial court does not presume that appointment of the surviving parent as sole managing conservator is in the child’s best interest. See V.L.K., 24 S.W.3d at 341. By including the parental presumption in original suits affecting the parent-child relationship but not in suits for modification of conservatorship, the Legislature balanced the",
+  "primary_url": "https://www.courtlistener.com/opinion/2932933/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of C.A.M.M.",
+  "verification_status": "pending_human_review"
+}

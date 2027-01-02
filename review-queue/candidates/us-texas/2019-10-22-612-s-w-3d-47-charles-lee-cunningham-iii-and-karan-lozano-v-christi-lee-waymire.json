@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11074782-685866a3d8",
+  "content_sha256": "ff3698372a5c87767af904040eeb193fe4cd80cc78d9063b4a6f392235e94df3",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2019-10-22",
+  "docket_or_app_no": "14-17-00883-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "coaching"
+  ],
+  "official_citation": "612 S.W.3d 47",
+  "primary_excerpt": "he appeared confused and worried. Max wanted to know why his grandfather was asking him questions about Gary touching him in a way that made him feel uncomfortable or in the shower and whether the Waymires were using drugs. Max said his grandfather would not tell him what was going on but kept talking about Gary touching him in the shower. Christi believed Cunningham was suggesting to Max, or coaching Max to say, he was sexually molested by Gary. That same day, Cunningham initiated a text exchange, asking if he was \"getting [Max] for the weekend,\" apologizing that he \"got so mad,\" and instructing Christi to come by his house because he \"had a lot to say\" to her. Christi expressed frustration that her father had \"go[ne] behind [her] back to talk to [Max] right now with everything going on.\"",
+  "primary_url": "https://www.courtlistener.com/opinion/11074782/x/",
+  "source_api": "helm_bundle",
+  "title": "Charles Lee Cunningham III and Karan Lozano v. Christi Lee Waymire",
+  "verification_status": "pending_human_review"
+}

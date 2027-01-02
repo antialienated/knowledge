@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5274431-60c98a0d0f",
+  "content_sha256": "f2b51f82ffd75384c67df08719a2f32c0ef5fd946de4c30b1753f58ea08810a0",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2002-02-06",
+  "docket_or_app_no": "No. 10-01-207-CV",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "encourage and accept a positive relationship",
+    "153.134"
+  ],
+  "official_citation": "2002 Tex. App. LEXIS 1027",
+  "primary_excerpt": "In making this determination, you shall consider all the following factors: 1. Whether the physical, psychological, or emotional needs and development of the child will benefit from the appointment of joint managing conservators; 2. The ability of the persons to give first priority to the welfare of the child and reach shared decisions in the child’s best interest; 3. Whether each person can encourage and accept a positive relationship between the child and the other person; 4. Whether the persons participated in child-rearing before the filing of this suit; 5. The geographical proximity of the homes of the persons; and 6. Any other relevant factor. The Texas Family Code provides that these factors are to be used to determine if appointment of parents as joint managing conservators is in the best interest of the child. See",
+  "primary_url": "https://www.courtlistener.com/opinion/5274431/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of T.J.S.",
+  "verification_status": "pending_human_review"
+}

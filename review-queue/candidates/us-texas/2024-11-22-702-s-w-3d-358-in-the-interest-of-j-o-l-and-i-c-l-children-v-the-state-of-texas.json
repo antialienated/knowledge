@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-10282916-cbeaf267be",
+  "content_sha256": "e1f0b7ab7e30993a23e74e04a1e5c98600e16091605de925a5d9c7b2512d925f",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "2024-11-22",
+  "docket_or_app_no": "23-0281",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "702 S.W.3d 358",
+  "primary_excerpt": "the presumption in Chapter 156, which governs modification proceedings, it does in other contexts. For example, a trial court may order reasonable possession of or access to a child by the child's grandparent if, among other requirements, the grandparent \"overcomes the presumption that a parent acts in the best interest of the parent's child by proving by a preponderance of the evidence that denial of possession of or access to the child would significantly impair the child's physical health or emotional well-being.\" TEX. FAM. CODE § 153.433(a)(2). Similarly, in an initial child-custody proceeding, a child's parents \"shall\" be appointed managing conservators of the child unless the appointment \"would not be in the best interest of the child because [it] would significantly impair the child's physical",
+  "primary_url": "https://www.courtlistener.com/opinion/10282916/x/",
+  "source_api": "helm_bundle",
+  "title": "In THE INTEREST OF J.O.L. AND I.C.L., CHILDREN v. the State of Texas",
+  "verification_status": "pending_human_review"
+}

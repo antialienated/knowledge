@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2335509-7c897b1971",
+  "content_sha256": "7aa27691ee716c3be5343e046521f84cd999d75a7ba75f81b147d9c4be1aafad",
+  "court_or_body": "Texas Court of Appeals, 6th District (Texarkana)",
+  "decision_or_action_date": "2002-01-23",
+  "docket_or_app_no": "06-01-00054-CV",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2002 Tex. App. LEXIS 411",
+  "primary_excerpt": "Texas, relying on Tex. Fam.Code ÁNN. § 155.003(b)(1) (Vernon 1996). However, we find Tex. Fam. Code Ann. § 152.202 (Vernon Supp.2002) controls in this case and grants Texas exclusive, continuing jurisdiction. In 1999, the Texas Legislature amended the Family Code and replaced the Uniform Child Custody Jurisdiction Act (UCCJA) with the Uniform Child Custody Jurisdic *484 tion and Enforcement Act (UCCJEA). 3 Under the UCCJA, a court could not exercise its continuing jurisdiction to modify custody if the child and the party with custody had established another home state, unless the action was filed before the new home state was established or all parties acquiesced in writing. 4 But the 1999 adoption of the UCCJEA changed the law, and Section 152.202 grants Texas exclusive, continuing",
+  "primary_url": "https://www.courtlistener.com/opinion/2335509/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of Bellamy",
+  "verification_status": "pending_human_review"
+}

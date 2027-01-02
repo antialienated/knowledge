@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-9405687-69a0173e56",
+  "content_sha256": "221a674498adfe8c77a1b9c114d125dee06bb81ee7c846d5e41aa0800a9a489a",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "2023-06-09",
+  "docket_or_app_no": "21-0998",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "holley"
+  ],
+  "official_citation": "670 S.W.3d 520",
+  "primary_excerpt": "rights under Section 161.001(b)(1)(O) for failure to comply with her service plan. The court terminated Father's rights too, but he did not appeal. II Before turning to the main issue, we address Mother's argument that the trial court lacked jurisdiction under the Uniform Child Custody Jurisdiction and Enforcement Act to terminate her parental rights. Texas and New Mexico have both adopted the UCCJEA. In Texas, the Act is codified in Chapter 152 of the Family Code.7 Under Section 202 of the Act, the court that has made an initial child-custody determination \"has exclusive[,] continuing jurisdiction over the determination until\" that court declines or loses jurisdiction in accordance with the Act.8 Under Section 203, a second court \"may not modify a child custody determination made by a court",
+  "primary_url": "https://www.courtlistener.com/opinion/9405687/x/",
+  "source_api": "helm_bundle",
+  "title": "In THE INTEREST OF A.A., G.A., AND K.A., CHILDREN v. the State of Texas",
+  "verification_status": "pending_human_review"
+}
