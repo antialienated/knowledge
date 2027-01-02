@@ -1,0 +1,22 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3122381-7fccfe8bfd",
+  "content_sha256": "17d3069971887161d0e3f4615391dc0f35d12fa88406df619f64a101da261921",
+  "court_or_body": "Texas Court of Appeals, 2nd District (Fort Worth)",
+  "decision_or_action_date": "2011-08-25",
+  "docket_or_app_no": "02-09-00402-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation",
+    "alienating behavior",
+    "denial of possession",
+    "alienating behaviors"
+  ],
+  "official_citation": "2011 Tex. App. LEXIS 6850",
+  "primary_excerpt": "nurture the children. Finally, although Connie testified that she wanted court-ordered visitation with the children, she also testified that she just wanted to be a grandparent and enjoy her grandchildren “like [her] friends get to enjoy theirs.” Dr. Mary Connell is a forensic and clinical psychologist who has studied alienating behaviors and had worked with Connie since late 2004. She described parental alienation as someone trying to turn a child against a parent, and she testified that she had worked with Connie to give her insight into her tendency toward alienation and to help her learn to interact with Ricky and the children in a positive and respectful manner. Dr. Connell described Connie as “quite humbled” in 2004 and testified that Connie understood the egregious and destructive nature of her past",
+  "primary_url": "https://www.courtlistener.com/opinion/3122381/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of B.G.D., A.J.D, and J.B.D., Minor Children",
+  "verification_status": "pending_human_review"
+}

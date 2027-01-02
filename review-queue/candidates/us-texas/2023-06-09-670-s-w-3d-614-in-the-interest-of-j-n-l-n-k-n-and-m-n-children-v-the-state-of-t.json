@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-9405686-acb61e37f0",
+  "content_sha256": "f205b3cb57704e5ba15f78b659de7d4c599ad450fbcaeee4c4c900b7cf82163a",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "2023-06-09",
+  "docket_or_app_no": "22-0419",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "156.101",
+    "holley"
+  ],
+  "official_citation": "670 S.W.3d 614",
+  "primary_excerpt": "receiving a case like this one may wish to determine at the outset whether an interview was required. If so, the court could abate the appeal and remand for the trial court to conduct the interview and (if necessary) amend its judgment. In other cases, circumstances may have materially and substantially changed during the pendency of the appeal, requiring a new trial. See, e.g., TEX. FAM. CODE § 156.101(a). In this case, Mother requested only that this Court reverse and remand the case to the trial court for compliance with Section 153.009(a). We therefore reverse the portion of the judgment giving Father the exclusive right to designate M.N.'s primary residence, and we remand for the trial court to conduct the interview and issue an amended judgment on the primary residence issue.6",
+  "primary_url": "https://www.courtlistener.com/opinion/9405686/x/",
+  "source_api": "helm_bundle",
+  "title": "In THE INTEREST OF J.N., L.N., K.N., AND M.N., CHILDREN v. the State of Texas",
+  "verification_status": "pending_human_review"
+}

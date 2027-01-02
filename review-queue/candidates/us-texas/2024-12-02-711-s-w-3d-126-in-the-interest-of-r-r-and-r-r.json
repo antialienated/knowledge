@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11075542-e39416df5e",
+  "content_sha256": "49719080c34b31556f4452f8c4a6573f6ea02b341dc0102ebc53ba0e0ae4a767",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2024-12-02",
+  "docket_or_app_no": "01-24-00417-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "coaching"
+  ],
+  "official_citation": "711 S.W.3d 126",
+  "primary_excerpt": "parental rights on July 26, 2022.2 DFPS created a family plan of service requiring, among other things, that Mother obtain a psychological evaluation and that she maintain stable housing and employment. Mother met with Dr. T. Maxwell to obtain the psychological evaluation, and Dr. Maxwell provided a report that was filed with the trial court on December 29, 2022. Dr. S. Profilet provided parent-coaching services as part of DFPS's reunification efforts and met with Mother and the children on several occasions. She filed a report with the trial court on December 16, 2022, and corresponded with the children's court-appointed special advocate (CASA) ad litem. DFPS determined that reunification was not in the children's best interests and proceeded with the termination of Mother's parental rights.",
+  "primary_url": "https://www.courtlistener.com/opinion/11075542/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of R.R. and R.R.",
+  "verification_status": "pending_human_review"
+}

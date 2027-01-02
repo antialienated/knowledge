@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2766144-c8ff734c3b",
+  "content_sha256": "8a8c7a03d76908bd816685bfe86114b89442e98db220428abf15c73c411910e7",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2015-01-01",
+  "docket_or_app_no": "NO. 02-12-00498-CV",
+  "fetched_at": "2027-01-02T02:34:38Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "153.134",
+    "parenting time"
+  ],
+  "official_citation": "2014 WL 7473768",
+  "primary_excerpt": "statutory requirements initially because they are the prism through which both Mother’s arguments and Father’s responses are best understood. Texas’s Designation of a Parent Having the Exclusive Right to Determine a Child’s Primary Residence The Texas Family Code requires a divorce decree to designate one parent as *626 having the exclusive right to determine a child’s primary residence. Section 153.134 is the source of that requirement. In relevant part, it provides: (b) In rendering an order appointing joint managing conservators, the court shall: (1)designate the conservator who has the exclusive right to determine the primary residence of the child and: (A) establish, until modified by further order, a geographic area within which the conservator shall maintain the child’s primary",
+  "primary_url": "https://www.courtlistener.com/opinion/2766144/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of C.R.A. and S.A.A.",
+  "verification_status": "pending_human_review"
+}

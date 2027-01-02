@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3074183-9da074de64",
+  "content_sha256": "f26d506406c97e95cdbf53a77e8982638dc6cd81e48ce5e1d91466ed65b187cb",
+  "court_or_body": "Texas Court of Appeals, 5th District (Dallas)",
+  "decision_or_action_date": "2014-06-04",
+  "docket_or_app_no": "05-13-00864-CV",
+  "fetched_at": "2027-01-02T02:34:38Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "2014 Tex. App. LEXIS 6100",
+  "primary_excerpt": "[CourtListener opinion 3074183 | type 010combined | author Fitzgerald | text field html_with_citations] OPINION Opinion by Justice FITZGERALD. Appellee (“Father”) filed a petition for return of his two children to Panama un *796 der the Hague Convention on the Civil Aspects of International Child Abduction. The trial judge granted the petition, finding that the children were habitual residents of Panama at the time appellant (“Mother”) wrongfully retained possession of the children in Texas. Mother appeals. We modify the trial judge’s order and affirm the order as modified. I. Background The following facts find support in the evidence or are",
+  "primary_url": "https://www.courtlistener.com/opinion/3074183/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of S.H v. and P.J.V.C. Children",
+  "verification_status": "pending_human_review"
+}

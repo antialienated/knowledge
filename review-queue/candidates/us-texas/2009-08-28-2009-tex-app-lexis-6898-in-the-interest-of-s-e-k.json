@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5280857-e4738649ff",
+  "content_sha256": "a2fcd6059fad377e0bf05b04e78f7949ba005d5d211140ba09ab4bb537f0019d",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2009-08-28",
+  "docket_or_app_no": "No. 05-08-00858-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation",
+    "156.101",
+    "holley"
+  ],
+  "official_citation": "2009 Tex. App. LEXIS 6898",
+  "primary_excerpt": "*928time, the oldest two children were over eighteen years of age and S.E.K. and H.A.K. were sixteen and fourteen years-old respectively. Both Father and Mother testified at trial. Several experts, both retained and court appointed, testified about the mental health of the children and their parents at various times; about the allegations of sexual abuse by Father; and about the allegations of parental alienation by Mother. Extensive records about the parties and children, including medical, child protective services, and school, were admitted. The oldest child testified by deposition about sexual abuse allegations against Father. The trial court signed the modification order that is the subject of this appeal on April 7, 2008. The order removed both parents as joint managing conservators, and appointed",
+  "primary_url": "https://www.courtlistener.com/opinion/5280857/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of S.E.K.",
+  "verification_status": "pending_human_review"
+}

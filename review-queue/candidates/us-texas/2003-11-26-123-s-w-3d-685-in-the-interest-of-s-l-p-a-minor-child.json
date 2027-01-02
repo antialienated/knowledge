@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2844195-d931f64f39",
+  "content_sha256": "9853bbf4f3addd7a9a9896d253a8b95a9249737544c697c0aea92eb633b0be82",
+  "court_or_body": "Texas Court of Appeals, 2nd District (Fort Worth)",
+  "decision_or_action_date": "2003-11-26",
+  "docket_or_app_no": "02-03-00071-CV",
+  "fetched_at": "2027-01-02T02:34:42Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "123 S.W.3d 685",
+  "primary_excerpt": "pleadings do not affirmatively demonstrate an absence of jurisdiction, a liberal construction of the pleadings in favor of jurisdiction is appro *688 priate. Cont’l Coffee Prods. Co. v. Cazarez, 937 S.W.2d 444, 449 (Tex.1996). Discussion Because the custody of children is the underlying issue in this casé, jurisdiction is predicated on the Uniform Child Custody Jurisdiction and Enforcement Act (“UCCJEA”), which Texas adopted effective September 1, 1999. In re Oates, 104 S.W.3d 571, 576 (Tex.App.-El Paso 2003, orig. proceeding); Saavedra v. Schmidt, 96 S.W.3d 533, 540-41 (Tex.App.-Austin 2002, no pet.). Appellant claims that this court should evaluate jurisdiction under section 152.201, which sets forth when Texas has jurisdiction to make an initial child custody determination. Tex. Fam.Code",
+  "primary_url": "https://www.courtlistener.com/opinion/2844195/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of S.L.P., a Minor Child",
+  "verification_status": "pending_human_review"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11086170-d265379c09",
+  "content_sha256": "630e40ca684adae357fb75d84ee3ce4e0b3ddcb2382c41354917c89d72d443a9",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2019-12-31",
+  "docket_or_app_no": "07-18-00285-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "595 S.W.3d 272",
+  "primary_excerpt": "discretion by dismissing his suit because Texas has \"home state\" jurisdiction pursuant to Chapter 152 of the Texas Family Code. In two sub-issues, Halstead complains that the trial court failed to stay and abate the proceedings prior to deciding jurisdiction. Law Jurisdiction Under the Uniform Child Custody Jurisdiction Enforcement Act The Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA) governs jurisdiction over child custody issues between Texas and other states. TEX. FAM. CODE. ANN. ch. 152. (West 2014);4 In re Isquierdo, 426 S.W.3d 128, 131 (Tex. App.—Houston [1st Dist.] 2012, orig. proceeding). Section 152.201(a) is the \"exclusive jurisdictional basis for making a child custody determination by a court of this state,\" and it provides that Texas has jurisdiction to make an",
+  "primary_url": "https://www.courtlistener.com/opinion/11086170/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of C.H.",
+  "verification_status": "pending_human_review"
+}

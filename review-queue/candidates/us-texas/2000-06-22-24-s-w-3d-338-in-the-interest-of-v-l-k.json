@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5271555-ff7ea1c557",
+  "content_sha256": "70d619d10e8da2457e0af47786c552eb1a39d887bb63f228862f1b7951a3b7e5",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "2000-06-22",
+  "docket_or_app_no": "No. 99-0843",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "153.134",
+    "156.101"
+  ],
+  "official_citation": "24 S.W.3d 338",
+  "primary_excerpt": "suits raise additional policy concerns such as stability for the child and the need to prevent constant litigation in child custody cases. See Taylor, 276 S.W.2d at 790; Watts v. Watts, 563 S.W.2d 314, 316 (Tex.Civ.App.—Dallas 1978, writ ref'd n.r.e.). The Legislature has determined that the standard and burden of proof are different in original and modification suits. Compare Tex. Fam.Code § 153.134 with Tex. Fam.Code § 156.101. A natural parent has the benefit of the parental presumption in an original proceeding, and the nonparent seeking conservatorship has a higher burden. See Brook, 881 S.W.2d at 298; Tex. Fam.Code § 153.131. However, the Legislature did not impose different burdens on parents and nonparents in modification suits. When we construe a statute, our primary objective is to",
+  "primary_url": "https://www.courtlistener.com/opinion/5271555/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of V.L.K.",
+  "verification_status": "pending_human_review"
+}

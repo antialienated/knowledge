@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11100797-4387e4dc21",
+  "content_sha256": "efb9c809bad0593ad532f846c79fcb7dbff29ef568843ccce595e4cbfe0a7f62",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2023-03-09",
+  "docket_or_app_no": "14-22-00361-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "holley"
+  ],
+  "official_citation": "665 S.W.3d 800",
+  "primary_excerpt": "for the contentions made, with appropriate citations to authorities and to the record\"). See Tex. R. App. P. 38.1(i). Nonetheless, as we explain below, we conclude that the trial court had jurisdiction in this case. A district court's statutory authority for subject matter jurisdiction over suits involving child custody is found in the Uniform Child Custody Jurisdiction and Enforcement Act (\"UCCJEA\"), as incorporated in the Texas Family Code. See Tex. Fam. Code Ann. §§ 102.011, 152.201; Arteaga v. Tex. Dep't of Protective & Regul. Servs., 924 S.W.2d 756, 759 (Tex. App.—Austin 1996, writ denied). The UCCJEA applies to a suit by the State to terminate parental rights. See Tex. Fam. Code Ann. § 152.102(4) (\"Child custody proceeding\" includes a proceeding for termination of parental rights.);",
+  "primary_url": "https://www.courtlistener.com/opinion/11100797/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A.Y.C.",
+  "verification_status": "pending_human_review"
+}

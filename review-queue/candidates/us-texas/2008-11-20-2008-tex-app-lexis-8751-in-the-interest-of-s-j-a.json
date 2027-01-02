@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5280684-49e2c72b6e",
+  "content_sha256": "f07fccee3f5b8b811acdb12d535f2ff77f9afaef1c45c18c33ef1cfee2a11186",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2008-11-20",
+  "docket_or_app_no": "No. 05-08-00183-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "2008 Tex. App. LEXIS 8751",
+  "primary_excerpt": "Antonio 2003, orig. proceeding). Subject matter jurisdiction is never presumed, cannot be waived, and may be raised for the first time on appeal. Tex. Ass’n of Bus. v. Tex. Air Control Bd., 852 S.W.2d 440, 443-44 (Tex.1993); Seligman-Hargis, 186 S.W.3d at 585. Applicable Law Jurisdiction over child custody issues in Texas is governed by the Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA). Tex. Fam.Code Ann. §§ 152.201-.317 (Vernon 2002 & Supp. 2008); Seligman-Hargis, 186 S.W.3d at 585.4 Under the UCCJEA, the court that makes the initial “child custody determination” generally retains exclusive continuing jurisdiction over ongoing custody disputes. Saavedra v. Schmidt, 96 S.W.3d 533, 541 (Tex.App.-Austin 2002, no pet.). A “child custody determination” is an order of a court",
+  "primary_url": "https://www.courtlistener.com/opinion/5280684/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of S.J.A.",
+  "verification_status": "pending_human_review"
+}

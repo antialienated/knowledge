@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11237757-2f2c4b17b9",
+  "content_sha256": "b2c28f84a41c0fd2e80fdf30d10578f1b0765ab917c68ad8ba5ab38db834c436",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2023-10-06",
+  "docket_or_app_no": "12-23-00042-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "676 S.W.3d 355",
+  "primary_excerpt": "shall receive notice \"in accordance with the applicable law governing notice in interstate child custody proceedings.\" 22 U.S.C. § 9003(c). Courts interpreting this provision in the context of petitions under the Hague Convention have found the \"applicable law\" to be the federal Parental Kidnapping Prevention Act (PKPA) as well as the Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA). Velez, 89 S.W.3d at 84-5. And both the PKPA and the UCCJEA provide for \"reasonable notice and opportunity to be heard,\" meaning a hearing at which both sides are heard. 28 U.S.C.A. § 1738A(e); TEX. FAM. CODE ANN. § 152.205 (West 2023). Analysis Father contends that he was denied due process because he received insufficient notice of the non-evidentiary hearing on Mother's Motion. However, the",
+  "primary_url": "https://www.courtlistener.com/opinion/11237757/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A. H. S. and A. Y. S.",
+  "verification_status": "pending_human_review"
+}

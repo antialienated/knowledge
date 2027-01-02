@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11084939-0f31908b2c",
+  "content_sha256": "21b4d382d9b47ca14b0f90230ea878b982e59808f4e6e0caa666bef41aed58e0",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2020-04-23",
+  "docket_or_app_no": "14-18-00281-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "access rights"
+  ],
+  "official_citation": "631 S.W.3d 244",
+  "primary_excerpt": "because any or all of the allegedly offending provisions violate public policy and are void, the entire MSA is void. Mother urges us to vacate the MSA and reverse the Second SAPCR Order because it is based on the void MSA. a. Provision One The first challenged provision is contained in the \"possession and access\" section of the Second SAPCR Order. That section describes Mother's possession and access rights in a series of four \"steps.\" Mother's bundle of rights expands with each progressive step, from step one to step four. Step one describes the \"floor\" or minimum possession and access rights *252Mother enjoys under the order.7 After a designated amount of time, Mother's rights increase to those described in step two, and so on. Mother's progression to each successive step's increased possession",
+  "primary_url": "https://www.courtlistener.com/opinion/11084939/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of M.E.H.",
+  "verification_status": "pending_human_review"
+}

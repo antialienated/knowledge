@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11095130-a527da0880",
+  "content_sha256": "7a10687512a13d8ebc7f059c0fc45b1e258dae25f3fb2c0d3a13637139bf0816",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2022-07-14",
+  "docket_or_app_no": "14-21-00409-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "652 S.W.3d 488",
+  "primary_excerpt": "burden of proof, other provisions reflect a legislative judgment that there must be a showing of harm to the child before any sort of nonparent can obtain court-ordered visitation. The clearest reflection of this judgment is the statute for grandparent visitation, which provides that the grandparent can only obtain possession if the grandparent shows by a preponderance of the evidence that the denial of possession \"would significantly impair the child's physical health or emotional well-being.\" See Tex. Fam. Code § 153.433(a)(2). A similarly worded standard appears in the separate statute governing parents as managing conservators. That statute pro-vides that when there is only one parent, as there is here, the trial court must appoint that parent as sole managing conservator, unless the appointment would",
+  "primary_url": "https://www.courtlistener.com/opinion/11095130/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of N.H.",
+  "verification_status": "pending_human_review"
+}

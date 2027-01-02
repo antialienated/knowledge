@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2718787-9e10eeddf5",
+  "content_sha256": "b60430374453290dcb4f460c37bd08c29cd1d80e554434c4c1ee24a289bfb032",
+  "court_or_body": "Texas Court of Appeals, 14th District (Houston)",
+  "decision_or_action_date": "2014-08-19",
+  "docket_or_app_no": "14-13-00536-CV",
+  "fetched_at": "2027-01-02T02:34:38Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "encourage and accept a positive relationship",
+    "153.134"
+  ],
+  "official_citation": "2014 Tex. App. LEXIS 9147",
+  "primary_excerpt": "its determination, the trial court is to consider the following factors: (1) whether the physical, psychological, or emotional needs and development of the child will benefit from the appointment of joint managing conservators; (2) the ability of the parents to give first priority to the welfare of the child and reach shared decisions in the child’s best interest; (3) whether each parent can encourage and accept a positive relationship between the child and the other parent; (4) whether both parents participated in child rearing before the filing of the suit; *155 (5) the geographical proximity of the parents’ residences; (6) if the child is 12 years of age or older, the child’s preference, if any, regarding the person to have the exclusive right to designate the primary residence of the child; and (7) any other relevant",
+  "primary_url": "https://www.courtlistener.com/opinion/2718787/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Matter of the Marriage of Isis Spencer Butts and Rickey Sharnard Butts",
+  "verification_status": "pending_human_review"
+}

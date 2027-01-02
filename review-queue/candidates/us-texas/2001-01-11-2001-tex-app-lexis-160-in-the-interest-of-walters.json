@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-1947373-0934fe3d40",
+  "content_sha256": "410ea44379bd259ed43964b852fce19e94a1317e7b62441a5cef40982710874e",
+  "court_or_body": "Texas Court of Appeals, 6th District (Texarkana)",
+  "decision_or_action_date": "2001-01-11",
+  "docket_or_app_no": "06-00-00040-CV",
+  "fetched_at": "2027-01-02T02:34:43Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "denial of possession"
+  ],
+  "official_citation": "2001 Tex. App. LEXIS 160",
+  "primary_excerpt": "access to his children. Id. at 643. The court held that the trial court should have set out the specific limitations *288 and safeguards in its order to guard the welfare of the children and avoid future litigation. Id. Reviewing the order in the present case, it is clear the trial court did not intend to completely deny Deborah access to Christopher, but to restrict her possession and access. A denial of possession or access should be ordered in plain, unambiguous language. The Roosth court expressed a legitimate concern that an order like the order in the present case is unenforceable by contempt and gives too much discretion to the managing conservator. However, the real problem with the trial court’s order in the present case is that it is not sufficiently specific as to the times and conditions for",
+  "primary_url": "https://www.courtlistener.com/opinion/1947373/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of Walters",
+  "verification_status": "pending_human_review"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11098594-f2ba5174e8",
+  "content_sha256": "12d6ea139a58c81dcd269bbccb9d50cdfc0f796128ced32441084ff06927addf",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2023-02-15",
+  "docket_or_app_no": "04-21-00453-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "665 S.W.3d 763",
+  "primary_excerpt": "Poindexter, 306 S.W.3d at 806 (citing BMC Software Belgium, N.V. v. Marchand, 83 S.W.3d 789, 795 (Tex. 2002)); accord In re Y.B., 300 S.W.3d 1, 4 (Tex. App.—San Antonio 2009, pet. denied). We review de novo the trial court's determination of its subject matter jurisdiction. City of Dallas v. Carbajal, 324 S.W.3d 537, 538 (Tex. 2010) (citing Miranda, 133 S.W.3d at 226). D. Jurisdiction under the UCCJEA For a SAPCR, \"the UCCJEA articulates circumstances under which a court has, or loses, 'jurisdiction' over child-custody determinations.\" In re D.S., 602 S.W.3d 504, 513 (Tex. 2020) (citing TEX. FAM. CODE ANN. § 152.201(a)). \"The party seeking to invoke the trial court's jurisdiction has the burden to allege facts that affirmatively demonstrate the court's authority to hear the case.\" Cortez v.",
+  "primary_url": "https://www.courtlistener.com/opinion/11098594/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of E.A.C.",
+  "verification_status": "pending_human_review"
+}

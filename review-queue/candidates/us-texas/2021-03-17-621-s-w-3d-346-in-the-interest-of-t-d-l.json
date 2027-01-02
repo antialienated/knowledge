@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11090906-8b1521018b",
+  "content_sha256": "405d793ca2418125cb602aa221bb5bb82fb0cedf746c0399986dba8d6977e2bc",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2021-03-17",
+  "docket_or_app_no": "04-20-00274-CV",
+  "fetched_at": "2027-01-02T02:34:36Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "gatekeeping",
+    "parental responsibility"
+  ],
+  "official_citation": "621 S.W.3d 346",
+  "primary_excerpt": "proof” of standing to file a SAPCR, section 102.003(a)(9) is not one of those provisions. Compare TEX. FAM. CODE § 102.003(a)(9), with id. at § 102.004(a); see also In re K.D.H., 426 S.W.3d at 884-85 (comparing evidentiary requirements of sections 102.003(a)(9) and 102.004(a) and describing section 102.004(a)’s satisfactory proof standard as a “gatekeeper” ruling). Even under the more rigorous gatekeeping function of a “satisfactory proof” statute, our sister court has declined to treat a trial court deciding a plea to the jurisdiction as “the factfinder who makes credibility determinations.” In re K.D.H., 426 S.W.3d at 887.",
+  "primary_url": "https://www.courtlistener.com/opinion/11090906/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of T.D.L.",
+  "verification_status": "pending_human_review"
+}

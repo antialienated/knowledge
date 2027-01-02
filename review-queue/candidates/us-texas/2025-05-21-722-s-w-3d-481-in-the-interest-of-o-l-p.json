@@ -1,0 +1,22 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11096071-ec2c0f984a",
+  "content_sha256": "bd1ed2ea3a57d57401d9671c689acc977e85a2656a5823096ef29d768c79ae7f",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2025-05-21",
+  "docket_or_app_no": "04-23-00838-CV",
+  "fetched_at": "2027-01-02T02:34:35Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "hague convention",
+    "153.134",
+    "holley",
+    "child abduction"
+  ],
+  "official_citation": "722 S.W.3d 481",
+  "primary_excerpt": "would return to Texas after the trip. However, while Karen was in Germany, Evan told Karen the marriage was over, and Karen decided she and O.L.P. would not return to Texas. Evan initially acquiesced to Karen and O.L.P. remaining in Germany; however, he soon changed his mind and asked Karen to bring O.L.P. back to Texas. Karen refused. In July 2021, Evan sued Karen for child abduction under the Hague Convention.1 Evan traveled to Germany for the Hague proceedings. The Hague proceedings were resolved when Evan and Karen reached an agreement for Karen and O.L.P. to return *487to Texas. Days after Karen and O.L.P. returned to Texas, Evan filed a petition for divorce. Karen answered and counter-petitioned for divorce. On September 13, 2021, Karen returned to Germany, leaving O.L.P. with Evan in Texas. On",
+  "primary_url": "https://www.courtlistener.com/opinion/11096071/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of O.L.P.",
+  "verification_status": "pending_human_review"
+}

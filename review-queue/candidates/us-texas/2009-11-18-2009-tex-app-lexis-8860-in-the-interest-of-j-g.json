@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5280891-259157d633",
+  "content_sha256": "5b5b3098a6505359778393cc3af194337c28fd0f6b76137141e1df8b7763f831",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2009-11-18",
+  "docket_or_app_no": "No. 05-08-00717-CV",
+  "fetched_at": "2027-01-02T02:34:40Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "2009 Tex. App. LEXIS 8860",
+  "primary_excerpt": "[CourtListener opinion 5108767 | type 020lead | author Fitzgerald | text field html_with_citations] OPINION Opinion By Justice FITZGERALD. J.B. (“Father”) filed a Petition for Return of Children to the Petitioner in the trial court, pursuant to the Hague Convention on the Civil Aspects of International Child Abduction (the “Hague Convention” or the “Convention”). In the petition, Father charged that E.G.H. (“Mother”) wrongfully removed their two children, J.G. and C.G., from Mexico and brought them to Texas in an effort to avoid custody proceedings Father initiated in Mexico. The trial court agreed with Father and signed an Order Granting Petition to",
+  "primary_url": "https://www.courtlistener.com/opinion/5280891/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of J.G.",
+  "verification_status": "pending_human_review"
+}

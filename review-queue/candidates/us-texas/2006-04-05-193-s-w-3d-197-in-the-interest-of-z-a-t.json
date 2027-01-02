@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5279281-5f5f6f0c01",
+  "content_sha256": "7a007eb53d9118a1e71e587f8fc80fdbcc1a26917ee0e8eff27d1754f28325bc",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2006-04-05",
+  "docket_or_app_no": "No. 10-04-00347-CV",
+  "fetched_at": "2027-01-02T02:34:41Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "156.101",
+    "holley",
+    "access rights"
+  ],
+  "official_citation": "193 S.W.3d 197",
+  "primary_excerpt": "Norns v. Norris, 56 S.W.3d 333, 338 (Tex.App.-El Paso 2001, no pet.). Rather, legal and factual sufficiency are factors which can be considered in determining whether an abuse of discretion has occurred. J.C.K, 148 S.W.3d at 135; London, 94 S.W.3d at 143-44; accord Beaumont Bank, N.A. v. Buller, 806 S.W.2d 223, 226 (Tex.1991). In re A.C.S., 157 S.W.3d 9, 20 (Tex.App.Waco 2004, no pet.). Section 156.101(1) of the Family Code1 provides: The court may modify an order that provides for the appointment of a conservator of a child, that provides the terms and conditions of conservatorship, or that provides for the possession of or access to a child if modification would be in the best interest of the child and: (1) the circumstances of the child, a conservator, or other party affected by the order",
+  "primary_url": "https://www.courtlistener.com/opinion/5279281/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of Z.A.T.",
+  "verification_status": "pending_human_review"
+}

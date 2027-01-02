@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-5278169-3d82fe937a",
+  "content_sha256": "991726838b82f1f5409812660121beaba59169e986dabb416ca768641a05a13c",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2004-12-15",
+  "docket_or_app_no": "No. 10-03-00392-CV",
+  "fetched_at": "2027-01-02T02:34:42Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation",
+    "uccjea",
+    "holley"
+  ],
+  "official_citation": "157 S.W.3d 9",
+  "primary_excerpt": "in balance, he did sign it). 4. [Scott] did not consent to [Andrea’s] moving the children to South Carolina. [Andrea’s] moving the children to South Carolina was done completely without consulting with [Scott]. 5. [Andrea], over the course of many months since the divorce, has impeded the communications between the children and their father, [Scott]. [Andrea] has also engaged in a pattern of parental alienation. That is, she has sought to minimize or thwart both verbal communications between the children and their father and physical visits during what would be normal periods of possession under the Court’s orders. [[Image here]] 7. [Andrea’s] unilateral decision to move the children to South Carolina has resulted in a substantial increase in costs of transporting the children to and from [Scott]",
+  "primary_url": "https://www.courtlistener.com/opinion/5278169/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of A.C.S.",
+  "verification_status": "pending_human_review"
+}

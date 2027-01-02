@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-2372648-9676adf65d",
+  "content_sha256": "878df2a0b3b38f941a8894c1194163807e9c31188c54d5b0ab84fb654a7c99bc",
+  "court_or_body": "Texas Supreme Court",
+  "decision_or_action_date": "1992-09-09",
+  "docket_or_app_no": "D-0477",
+  "fetched_at": "2027-01-02T02:34:44Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "child abduction"
+  ],
+  "official_citation": "1992 WL 140837",
+  "primary_excerpt": "[CourtListener opinion 9760883 | type 020lead | author Gonzalez | text field html_with_citations] OPINION GONZALEZ, Justice. This is a child abduction case. Based on favorable jury findings, the trial court rendered judgment for the plaintiff. The court of appeals reversed and rendered a take nothing judgment. 796 S.W.2d 513. Among other things, we must decide whether the record contains some evidence that the respondent, Opal Weirich, violated the Texas Family Code’s child custody provisions. We hold that there is some evidence that she did.",
+  "primary_url": "https://www.courtlistener.com/opinion/2372648/x/",
+  "source_api": "helm_bundle",
+  "title": "Weirich v. Weirich",
+  "verification_status": "pending_human_review"
+}

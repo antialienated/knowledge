@@ -1,0 +1,19 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11242753-9ae235d049",
+  "content_sha256": "522643def5061df83696edd4a18662efb43ffe4c47cbd35a868985b55a22928d",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2020-03-26",
+  "docket_or_app_no": "02-19-00360-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea"
+  ],
+  "official_citation": "598 S.W.3d 789",
+  "primary_excerpt": "Court of Muskegon Co[.], MI[,] and the judge of said court waived jurisdiction.\" Standard of Review Whether a court has subject-matter jurisdiction is a question of law that we review de novo, and whether undisputed evidence of jurisdictional facts established a trial court's jurisdiction is also a question of law. In re T.B., 497 S.W.3d 640, 644 (Tex. App.—Fort Worth 2016, pet. denied). The UCCJEA Texas has adopted the UCCJEA, which is codified in Chapter 152 of the Family Code. See Tex. Fam. Code Ann. §§ 152.001–.317. The UCCJEA encourages national uniformity in child-custody disputes and attempts to address problems endemic to American families' increasing mobility, such as *795 competing jurisdictions entering conflicting interstate child-custody orders, forum shopping, and the drawn",
+  "primary_url": "https://www.courtlistener.com/opinion/11242753/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of J.P. and A. P.",
+  "verification_status": "pending_human_review"
+}

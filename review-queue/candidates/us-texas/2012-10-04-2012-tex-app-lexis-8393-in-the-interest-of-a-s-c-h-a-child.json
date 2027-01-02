@@ -1,0 +1,21 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-3120253-98d5832fe2",
+  "content_sha256": "167c8f2747f631bb23ced8fa2007e63142ad02046e5111e759de26661a55ecf1",
+  "court_or_body": "Texas Court of Appeals, 5th District (Dallas)",
+  "decision_or_action_date": "2012-10-04",
+  "docket_or_app_no": "05-11-01185-CV",
+  "fetched_at": "2027-01-02T02:34:39Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "uccjea",
+    "hague convention",
+    "child abduction"
+  ],
+  "official_citation": "2012 Tex. App. LEXIS 8393",
+  "primary_excerpt": "of a managing conservator or a pos-sessory conservator, access to or support of a child, or establishment or termination of the parent-child relationship is requested.” Tex. Fam.Code Ann. § 101.032(a) (West 2008). Jurisdiction for making a child custody determination by a court of this state is governed by section 152.201(a) of the Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA). See id. § 152.201(b). Under that section, a Texas court has jurisdiction to make an initial custody determination only if (1) Texas is the home state of the child on the date of the commencement of the proceeding, (2) a court of another state does not have “home state” jurisdiction or the court having “home state” jurisdiction has declined to exercise jurisdiction on the ground that Texas is",
+  "primary_url": "https://www.courtlistener.com/opinion/3120253/x/",
+  "source_api": "helm_bundle",
+  "title": "in the Interest of A.S.C.H., a Child",
+  "verification_status": "pending_human_review"
+}

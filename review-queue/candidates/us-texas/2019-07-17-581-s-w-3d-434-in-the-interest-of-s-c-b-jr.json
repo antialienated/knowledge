@@ -1,0 +1,20 @@
+{
+  "candidate_id": "helm-bundle-us-texas-cl-11107782-6ce94595a1",
+  "content_sha256": "f1079fb147fe0c5fac28842ede9cc26306051f858bfb26953668534c749f3bdd",
+  "court_or_body": "Court of Appeals of Texas",
+  "decision_or_action_date": "2019-07-17",
+  "docket_or_app_no": "08-18-00117-CV",
+  "fetched_at": "2027-01-02T02:34:37Z",
+  "jurisdiction": "us-texas",
+  "kind": "case_law",
+  "matched_terms": [
+    "encourage and accept a positive relationship",
+    "153.134"
+  ],
+  "official_citation": "581 S.W.3d 434",
+  "primary_excerpt": "whether the presumption has been rebutted, the trial court must consider: (1) whether the physical, psychological, or emotional needs and development of the child will benefit from the appointment of joint managing conservators; (2) the ability of the parents to give first priority to the welfare of the child and reach shared decisions in the child's best interest; (3) whether each parent can encourage and accept a positive relationship between the child and the other parent; (4) whether both parents participated in child rearing before the filing of the suit; (5) the geographical proximity of the parents' residences; (6) if the child is 12 years of age or older, the child's preference, if any, regarding the person to have the exclusive right to designate the primary residence of the child; and (7) any other relevant factor.",
+  "primary_url": "https://www.courtlistener.com/opinion/11107782/x/",
+  "source_api": "helm_bundle",
+  "title": "In the Interest of S.C.B., Jr.",
+  "verification_status": "pending_human_review"
+}
