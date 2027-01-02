@@ -2,7 +2,7 @@
   "manifest_version": "1.2",
   "repository": "antialienated/knowledge",
   "license": "CC-BY-4.0",
-  "generated": "2027-01-02T08:22:32Z",
+  "generated": "2027-01-02T16:38:33Z",
   "schemas": {
     "practitioner": "https://knowledge.antialienate.com/schemas/practitioner.schema.json",
     "case-study": "https://knowledge.antialienate.com/schemas/case-study.schema.json",
@@ -50,10 +50,10 @@
     "guidance_count": 1,
     "jurisdictions": 358,
     "evidence_pages": 29,
-    "playbooks": 20,
+    "playbooks": 23,
     "statutes": 6,
     "clinical": 5,
-    "templates": 9
+    "templates": 11
   },
   "indexes": {
     "practitioners_therapists": "https://knowledge.antialienate.com/practitioners/therapists/index.json",
@@ -1704,6 +1704,12 @@
       "html_url": "https://knowledge.antialienate.com/playbooks/darvo-false-allegations-cps-defense/"
     },
     {
+      "id": "digital-evidence-wiretap-recording-matrix",
+      "title": "Digital Evidence Authentication & Wiretap / Recording Consent Matrix (US, UK & EU)",
+      "path": "playbooks/digital-evidence-wiretap-recording-matrix.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/digital-evidence-wiretap-recording-matrix/"
+    },
+    {
       "id": "documentation-system",
       "title": "Documentation System — What to Capture, Where to Store It, How to Retain It",
       "path": "playbooks/documentation-system.md",
@@ -1746,6 +1752,12 @@
       "html_url": "https://knowledge.antialienate.com/playbooks/parental-gatekeeping-continuum-austin-pruett/"
     },
     {
+      "id": "relocation-move-away-ambush-defense",
+      "title": "Domestic & International Relocation (\\\"Move-Away\\\") Ambush Defense",
+      "path": "playbooks/relocation-move-away-ambush-defense.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/relocation-move-away-ambush-defense/"
+    },
+    {
       "id": "reunification-therapy",
       "title": "Reunification Therapy — What to Ask For and What to Avoid",
       "path": "playbooks/reunification-therapy.md",
@@ -1756,6 +1768,12 @@
       "title": "Reunification & Two Healthy Parents Reference Pack (USA & Europe)",
       "path": "playbooks/reunification-two-parents-playbook.md",
       "html_url": "https://knowledge.antialienate.com/playbooks/reunification-two-parents-playbook/"
+    },
+    {
+      "id": "school-medical-gatekeeping-ferpa-hipaa-gdpr",
+      "title": "School & Medical Information-Gatekeeping Enforcement Toolkit (FERPA, HIPAA, UK & GDPR)",
+      "path": "playbooks/school-medical-gatekeeping-ferpa-hipaa-gdpr.md",
+      "html_url": "https://knowledge.antialienate.com/playbooks/school-medical-gatekeeping-ferpa-hipaa-gdpr/"
     },
     {
       "id": "step-parent-dynamics",
@@ -1918,6 +1936,18 @@
       "title": "Third-Party Witness Statement — Template Structure",
       "path": "templates/third-party-witness-statement.md",
       "html_url": "https://knowledge.antialienate.com/templates/third-party-witness-statement/"
+    },
+    {
+      "id": "us-ferpa-school-records-demand",
+      "title": "US FERPA School Records, Attendance Log & Portal Access Demand",
+      "path": "templates/us-ferpa-school-records-demand.md",
+      "html_url": "https://knowledge.antialienate.com/templates/us-ferpa-school-records-demand/"
+    },
+    {
+      "id": "us-hipaa-pediatric-records-demand",
+      "title": "US HIPAA Pediatric & Mental-Health Records Access Demand",
+      "path": "templates/us-hipaa-pediatric-records-demand.md",
+      "html_url": "https://knowledge.antialienate.com/templates/us-hipaa-pediatric-records-demand/"
     }
   ]
 }
