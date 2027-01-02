@@ -1,0 +1,19 @@
+{
+  "candidate_id": "uk-tna-uk-d-b5ef2468-c32b-4c6d-8f9c-04975ad7a33b-2bb8443242",
+  "content_sha256": "71dcf2966de034d0c01ea8e8c694bd88933a2dd272603ceeed181ed5f6a230c9",
+  "court_or_body": "High Court (Family Division)",
+  "decision_or_action_date": "2026-11-02",
+  "docket_or_app_no": "ewhc/fam/2026/3151",
+  "fetched_at": "2027-01-02T00:35:14Z",
+  "jurisdiction": "uk",
+  "kind": "case_law",
+  "matched_terms": [
+    "parental alienation"
+  ],
+  "official_citation": "[2026] EWHC 3151 (Fam)",
+  "primary_excerpt": "Ms B worked with R. She had a session with F on 20 January 2026 for context, and then sessions with R from January to March 2026. She said that F had raised parental alienation with her. Ms B refers to reports of the grandfather exhibiting inappropriate behaviour such as keeping his hands on his genitals in the child’s presence, and leaving the bathroom with his zip open.R referred to the grandparents arguing, and episodes of night terror and sleepwalking. She was experiencing episodes of intense anger, accompanied by crying and screaming, in response to rejection or frustration. Feelings of excessive guilt following conflicts, a tendency towards self-criticism and a marked need for external approval were observed. R expressed frustration about her mother’s insistence that she return to Brazil. “The mother’s physical absence, combined with interactions that generate anxiety and anger, re",
+  "primary_url": "https://caselaw.nationalarchives.gov.uk/ewhc/fam/2026/3151",
+  "source_api": "uk_tna",
+  "title": "DL v NA",
+  "verification_status": "pending_human_review"
+}

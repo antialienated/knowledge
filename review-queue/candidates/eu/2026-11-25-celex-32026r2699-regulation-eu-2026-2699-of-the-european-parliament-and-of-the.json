@@ -1,0 +1,20 @@
+{
+  "candidate_id": "eurlex-eu-eurlex-32026r2699-501b7e7d0a",
+  "content_sha256": "3b7e05bd912fce55696e35e35607274df58cd66d903fcab636b7a9d3260514cf",
+  "court_or_body": "European Union (EUR-Lex Official Journal)",
+  "decision_or_action_date": "2026-11-25",
+  "docket_or_app_no": "CELEX:32026R2699",
+  "fetched_at": "2027-01-02T00:35:30Z",
+  "jurisdiction": "eu",
+  "kind": "statute",
+  "matched_terms": [
+    "2019/1111",
+    "brussels ii"
+  ],
+  "official_citation": "CELEX:32026R2699",
+  "primary_excerpt": "Regulation (EU) 2026/2699 of the European Parliament and of the Council of 25 November 2026 on jurisdiction, applicable law, recognition and enforcement of measures and cooperation in matters relating to the protection of adults",
+  "primary_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2699",
+  "source_api": "eurlex",
+  "title": "Regulation (EU) 2026/2699 of the European Parliament and of the Council of 25 November 2026 on jurisdiction, applicable law, recognition and enforcement of measures and cooperation in matters relating to the protection of adults",
+  "verification_status": "pending_human_review"
+}

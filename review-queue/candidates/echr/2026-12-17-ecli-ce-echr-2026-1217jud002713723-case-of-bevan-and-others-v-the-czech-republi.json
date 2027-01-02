@@ -1,0 +1,20 @@
+{
+  "candidate_id": "hudoc-echr-hudoc-001-254053-27137-23-d88c7b5f79",
+  "content_sha256": "4172f4aee4c441bbdf004443c5da9c499bc421869fa8fa103bf35e5eea4a88d8",
+  "court_or_body": "European Court of Human Rights (CHAMBER)",
+  "decision_or_action_date": "2026-12-17",
+  "docket_or_app_no": "27137/23",
+  "fetched_at": "2027-01-02T00:35:29Z",
+  "jurisdiction": "echr",
+  "kind": "case_law",
+  "matched_terms": [
+    "Article 8",
+    "Article 8 contact/family life"
+  ],
+  "official_citation": "ECLI:CE:ECHR:2026:1217JUD002713723",
+  "primary_excerpt": "CASE OF BEVAN AND OTHERS v. THE CZECH REPUBLIC (App. no. 27137/23; Respondent: CZE; Articles: 8;8-1;8-2;41). Conclusion: Violation of Article 8 - Right to respect for private and family life (Article 8-1 - Respect for family life;Respect for private life);Non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Just satisfaction) ECLI: ECLI:CE:ECHR:2026:1217JUD002713723",
+  "primary_url": "https://hudoc.echr.coe.int/eng?i=001-254053",
+  "source_api": "hudoc",
+  "title": "CASE OF BEVAN AND OTHERS v. THE CZECH REPUBLIC",
+  "verification_status": "pending_human_review"
+}

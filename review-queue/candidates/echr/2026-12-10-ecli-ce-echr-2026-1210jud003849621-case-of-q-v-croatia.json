@@ -1,0 +1,20 @@
+{
+  "candidate_id": "hudoc-echr-hudoc-001-253953-38496-21-d761d7cc73",
+  "content_sha256": "530781c2fbf663467030f378100b96d47a25390097df049159f4b38cb7166637",
+  "court_or_body": "European Court of Human Rights (CHAMBER)",
+  "decision_or_action_date": "2026-12-10",
+  "docket_or_app_no": "38496/21",
+  "fetched_at": "2027-01-02T00:35:29Z",
+  "jurisdiction": "echr",
+  "kind": "case_law",
+  "matched_terms": [
+    "Article 8",
+    "Article 8 contact/family life"
+  ],
+  "official_citation": "ECLI:CE:ECHR:2026:1210JUD003849621",
+  "primary_excerpt": "CASE OF Q v. CROATIA (App. no. 38496/21; Respondent: HRV; Articles: 3;8;8-1;41). Conclusion: Violation of Article 3 - Prohibition of torture (Article 3 - Effective investigation;Positive obligations) (Procedural aspect);Violation of Article 8 - Right to respect for private and family life (Article 8 - Positive obligations;Article 8-1 - Respect for private life);Non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Just satisfaction) ECLI: ECLI:CE:ECHR:2026:1210JUD003849621",
+  "primary_url": "https://hudoc.echr.coe.int/eng?i=001-253953",
+  "source_api": "hudoc",
+  "title": "CASE OF Q v. CROATIA",
+  "verification_status": "pending_human_review"
+}

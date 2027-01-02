@@ -1,0 +1,20 @@
+{
+  "candidate_id": "uk-tna-uk-d-3c6a28f9-6a03-4a1c-8423-a187dc8ae79c-7546af880b",
+  "content_sha256": "03706b2e8fe6d6b99837618843402ed1e830588fc13bc44ffc9b33e236ee21ba",
+  "court_or_body": "Family Court (District and circuit judges)",
+  "decision_or_action_date": "2026-10-14",
+  "docket_or_app_no": "ewfc/b/2026/300",
+  "fetched_at": "2027-01-02T00:35:13Z",
+  "jurisdiction": "uk",
+  "kind": "case_law",
+  "matched_terms": [
+    "alienating behaviour",
+    "family justice council"
+  ],
+  "official_citation": "[2026] EWFC 300 (B)",
+  "primary_excerpt": "I considered the contents of the bundle of 368 pages and two further documents referred to me by Mr Peake: Family Justice Council Guidance on responding to a child’s unexplained reluctance, resistance or refusal to spend time with a parent and allegations of alienating behaviour, dated December 2024; and Re Y (Experts and Alienating Behaviour: The Modern Approach) [2026] EWFC 38.",
+  "primary_url": "https://caselaw.nationalarchives.gov.uk/ewfc/b/2026/300",
+  "source_api": "uk_tna",
+  "title": "QR v ST",
+  "verification_status": "pending_human_review"
+}

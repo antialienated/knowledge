@@ -1,0 +1,20 @@
+{
+  "candidate_id": "uk-tna-uk-d-fee53ca6-e154-4e63-85b0-4aeacf2653cf-f0c766c01e",
+  "content_sha256": "be8b519a98406f47176766e1886aa419bb16f2bf420469689a3a9a7c2cf31d92",
+  "court_or_body": "High Court (Family Division)",
+  "decision_or_action_date": "2026-10-22",
+  "docket_or_app_no": "ewhc/fam/2026/2668",
+  "fetched_at": "2027-01-02T00:35:15Z",
+  "jurisdiction": "uk",
+  "kind": "case_law",
+  "matched_terms": [
+    "children act 1989",
+    "parental alienation"
+  ],
+  "official_citation": "[2026] EWHC 2668 (Fam)",
+  "primary_excerpt": "I have been given extensive reference to other decisions on “parental alienation”. In my view these judgments are of very limited assistance, because each case in this very emotionally fraught area necessarily turns on its own facts. These cases require an intense focus on the needs and best interests of the particular child. Extrapolating from one child and family dynamic onto another is not a very helpful exercise. In every case the Judge’s task is to consider the welfare checklist in s.1 Children Act 1989 and to try to determine what is in that child’s best interests.",
+  "primary_url": "https://caselaw.nationalarchives.gov.uk/ewhc/fam/2026/2668",
+  "source_api": "uk_tna",
+  "title": "B v G (Test for Appeal)",
+  "verification_status": "pending_human_review"
+}
